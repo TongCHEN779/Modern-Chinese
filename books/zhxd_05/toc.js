@@ -1,0 +1,7 @@
+(function(){var D=[["g","中国中古文学史"],["l","p01.html","第一课 概论"],["l","p02.html","第二课 文学辨体"],["l","p03.html","第三课 论汉魏之际文学变迁"],["l","p04.html","第四课 魏晋文学之变迁"],["l","p05.html","第五课 宋齐梁陈文学概略"],["g","汉魏六朝专家文研究"],["l","p06.html","一、绪论"],["l","p07.html","二、各家总论"],["l","p08.html","三、学文四忌"],["l","p09.html","四、论谋篇之术"],["l","p10.html","五、论文章之转折与贯串"],["l","p11.html","六、论文章之音节"],["l","p12.html","七、论文章有生死之别"],["l","p13.html","八、《史》、《汉》之句读"],["l","p14.html","九、蔡邕精雅与陆机清新"],["l","p15.html","十、论各家文章与经子之关系"],["l","p16.html","十一、论文章有主观客观之别"],["l","p17.html","十二、神似与形似"],["l","p18.html","十三、文质与显晦"],["l","p19.html","十四、文章变化与文体迁讹"],["l","p20.html","十五、汉魏六朝之写实文学"],["l","p21.html","十六、论研究文学不可为地理及时代之见所囿"],["l","p22.html","十七、论各家文章之得失应以当时人之批评为准"],["l","p23.html","十八、洁与整"],["l","p24.html","十九、论记事文之夹叙夹议及传赞碑铭之繁简有当"],["l","p25.html","二十、轻滑与蹇涩"],["l","p26.html","二十一、论文章宜调称"],["l","p27.html","附录 论文杂记"],["g","附录"],["l","p28.html","刘师培先生学术年表"],["l","p29.html","刘师培文学思想概述"]];var t=document.querySelector('.toc.side');if(!t)return;var ul=t.querySelector('ul'),cur=t.getAttribute('data-cur'),tp=t.querySelector('template');
+D.forEach(function(d){var li=document.createElement('li');
+if(d[0]==='g'){li.className='grp';li.textContent=d[1];}
+else if(d[0]==='x'){var s=document.createElement('span');s.textContent=d[1];li.appendChild(s);}
+else{var a=document.createElement('a');a.href=d[1];a.innerHTML=d[2];li.appendChild(a);
+if(d[1]===cur){li.className='cur';a.setAttribute('aria-current','page');if(tp)li.appendChild(tp.content.cloneNode(true));}}
+ul.appendChild(li);});})();

@@ -1,0 +1,7 @@
+(function(){var D=[["l","p01.html","《国故论衡》赞"],["g","上卷 小学十一篇"],["l","p02.html","小学略说"],["l","p03.html","成均图"],["l","p04.html","音理论"],["l","p05.html","二十三部音准"],["l","p06.html","一字重音说"],["l","p07.html","古音娘日二纽归泥说"],["l","p08.html","古双声说"],["l","p09.html","语言缘起说"],["l","p10.html","转注假借说"],["l","p11.html","理惑论"],["l","p12.html","正言论"],["g","中卷 文学七篇"],["l","p13.html","文学总略"],["l","p14.html","原经"],["l","p15.html","明解故上"],["l","p16.html","明解故下"],["l","p17.html","论式"],["l","p18.html","辨诗"],["l","p19.html","正赍送"],["g","下卷 诸子学九篇"],["l","p20.html","原学"],["l","p21.html","原儒"],["l","p22.html","原道上"],["l","p23.html","原道中"],["l","p24.html","原道下"],["l","p25.html","原名"],["l","p26.html","明见"],["l","p27.html","辨性上"],["l","p28.html","辨性下"],["g","附录"],["l","p29.html","古今音损益说"],["l","p30.html","论语言文字之学"],["l","p31.html","驳中国用万国新语说"],["g","卷末附文"],["l","p32.html","章太炎先生学术年表"],["l","p33.html","论章太炎先生的学术成就"],["l","p34.html","编后记"]];var t=document.querySelector('.toc.side');if(!t)return;var ul=t.querySelector('ul'),cur=t.getAttribute('data-cur'),tp=t.querySelector('template');
+D.forEach(function(d){var li=document.createElement('li');
+if(d[0]==='g'){li.className='grp';li.textContent=d[1];}
+else if(d[0]==='x'){var s=document.createElement('span');s.textContent=d[1];li.appendChild(s);}
+else{var a=document.createElement('a');a.href=d[1];a.innerHTML=d[2];li.appendChild(a);
+if(d[1]===cur){li.className='cur';a.setAttribute('aria-current','page');if(tp)li.appendChild(tp.content.cloneNode(true));}}
+ul.appendChild(li);});})();

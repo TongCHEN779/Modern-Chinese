@@ -1,0 +1,7 @@
+(function(){var D=[["l","p01.html","导论"],["g","卷上　历代的音系"],["l","p02.html","第一章 先秦音系（—前206年）"],["l","p03.html","第二章 汉代音系（前206—公元220）"],["l","p04.html","第三章 魏晋南北朝音系（220—581）"],["l","p05.html","第四章 隋—中唐音系（581—836）"],["l","p06.html","第五章 晚唐五代音系（836—960）"],["l","p07.html","第六章 宋代音系（960—1279）"],["l","p08.html","第七章 元代音系（1279—1368）"],["l","p09.html","第八章 明清音系（1368—1911）"],["l","p10.html","第九章 现代音系（1911—）"],["l","p11.html","第十章 历代语音发展总表"],["g","卷下　语音的发展规律"],["l","p12.html","第一章 语音发展的四种主要方式"],["l","p13.html","第二章 自然的变化（上）　辅音的变化"],["l","p14.html","第三章 自然的变化（中）　元音的变化"],["l","p15.html","第四章 自然的变化（下）　声调的变化"],["l","p16.html","第五章 条件的变化（一）　声母对韵母的影响"],["l","p17.html","第六章 条件的变化（二）　韵母对声母的影响"],["l","p18.html","第七章 条件的变化（三）　等呼对韵母的影响"],["l","p19.html","第八章 条件的变化（四）　声母对声调的影响"],["l","p20.html","第九章 不规则的变化"],["g","附录"],["l","p21.html","王力先生学术年表"],["l","p22.html","试谈王力先生的治学"],["l","p23.html","王力先生的《汉语语音史》简介"]];var t=document.querySelector('.toc.side');if(!t)return;var ul=t.querySelector('ul'),cur=t.getAttribute('data-cur'),tp=t.querySelector('template');
+D.forEach(function(d){var li=document.createElement('li');
+if(d[0]==='g'){li.className='grp';li.textContent=d[1];}
+else if(d[0]==='x'){var s=document.createElement('span');s.textContent=d[1];li.appendChild(s);}
+else{var a=document.createElement('a');a.href=d[1];a.innerHTML=d[2];li.appendChild(a);
+if(d[1]===cur){li.className='cur';a.setAttribute('aria-current','page');if(tp)li.appendChild(tp.content.cloneNode(true));}}
+ul.appendChild(li);});})();
