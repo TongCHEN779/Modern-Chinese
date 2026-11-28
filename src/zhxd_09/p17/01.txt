@@ -1,0 +1,467 @@
+# 第六章 条件的变化（二）　韵母对声母的影响
+原：韵母对声母的影响，主要有五种情况：(一)腭化；(二)轻唇音的产生；(三)新的[f][h]的产生；(四)新的[te][t][e]的产生；(五)新的[n][n]的产生。
+
+# （一）腭化
+原：腭化，指的是辅音的舌面化。在汉语语音发展史上，最早的是舌尖音的舌面化，即舌头音端透定泥分化为舌上音知彻澄娘。分化的条件是韵头[i][iu]或主要元音[i](还有少数是韵头或主要元音[e])。由于[i][iu]([y])是舌面元音，所以影响前面的舌尖辅音，使之变为舌面辅音,即[ti-, t i-, di-, ni-]→[ti-, t i-,di-, ni-]一[tci-,ti-,dzi-]。例如：
+原：例字　南北朝　唐　宋　今北京
+注：例字　南北朝　唐：这里指中晚唐。
+原：置　[tə]　[ti]　[tei]　[tșl]
+原：致　[tei]　[ti]　[tei]　[tșl]
+原：侄　[det]　[diet]　[tei]　[tșl]
+原：直　[dək]　[diək]　[tei]　[tșl]
+原：知　[tie]　[ti]　[tei]　[tșl]
+原：治　[də]　[di]　[tei]　[tșl]
+原：秩　[diet]　[di]　[tei]　[tsl]
+原：摘　[tek]　[tek]　[tcek]　[tşai]
+原：朝　[tiou]　[t iæu]　[tciæu]　[tşau]
+原：赵　[dou]　[diæu]　[tciæu]　[tşau]
+原：昼　[tu]　[t ou]　[tciəu]　[tşəu]
+原：肘　[tiu]　[t iou]　[tciəu]　[tşəu]
+原：展　[tæn]　[t iæn]　[teiæn]　[tşan]
+原：阵　[den]　[dien]　[teən]　[tşən]
+原：珍　[tien]　[ten]　[teiən]　[tşən]
+原：镇　[tien]　[ten]　[tçiən]　[tşən]
+原：张　[tan]　[t an]　[tean]　[tşan]
+原：杖　[dan]　[dan]　[tean]　[tşan]
+原：郑　[dien]　[dien]　[tei]　[tșət]
+原：著　[dio]　[diu]　[teiu]　[tșu]
+原：竹　[tiok]　[t uk]　[tcuk]　[tșu]
+原：筑　[tiok]　[t uk]　[tcuk]　[tșu]
+原：猪　[tio]　[tiu]　[teu]　[tșu]
+原：卓　[teuk]　[tok]　[tciak]　[tșuo]
+原：中　[tion]　[t un]　[teun]　[tşun]
+原：重　[dun]　[diun]　[teun]　[tşun]
+原：迟　[dei]　[di]　[tei]　[ts1]
+原：池　[de]　[di]　[tei]　[t§1]
+原：耻　[t‘ə]　[t‘i]　[tei]　[tl]
+原：彻　[tæt]　[t‘æt]　[teæt]　[te]
+原：潮　[dou]　[diæu]　[teæu]　[tau]
+原：筹　[du]　[diou]　[teu]　[təu]
+原：抽　[t‘iu]　[tiou]　[teəu]　[tșəu]
+原：缠　[diæn]　[diæn]　[teæn]　[tan]
+原：尘　[den]　[dien]　[teən]　[tən]
+原：沉　[dəm]　[diəm]　[te‘im]　[tən]
+原：陈　[den]　[dien]　[teiən]　[tən]
+原：畅　[tan]　[tan]　[tean]　[tan]
+原：长　[dan]　[dian]　[tean]　[tan]
+原：场　[dian]　[dian]　[tan]　[taη]
+原：程　[den]　[dien]　[tei]　[tt]
+原：储　[dip]　[diu]　[teu]　[tșu]
+原：除　[do]　[diu]　[teiu]　[tșu]
+原：厨　[diu]　[diu]　[teu]　[tșu]
+原：畜　[tok]　[t‘uk]　[teuk]　[tșu]
+原：锤　[due]　[dui]　[teui]　[tșuəi]
+原：传　[duæn]　[duæn]　[teuæn]　[tuan]
+原：虫　[don]　[diun]　[teun]　[tșun]
+原：尼　[niei]　[ni]　[ni]　[ni]
+原：娘　[nian]　[nian]　[nian]　[n aη]
+原：浓　[niun]　[niun]　[nun]　[nun]
+原：女　[nio]　[nu]　[nu][ny]
+原：[ts,ts,s]和[k,k,x]在[i][y]前面变为[tc,t,],也是一种腭化。详见下文(四)新的[tc,t,]的产生。
+
+# （二）轻唇音的产生
+原：从晚唐时代起，唇音合口三等字变为唇齿音，即轻唇音。合口三等，是轻唇音产生的条件。
+原：《切韵》的反切，于唇音字的开合口，往往混淆。这是因为唇音声母发音部位在双唇，而合口呼又是圆唇元音。即使在唇音声母后面没有圆唇元音[u][iu]([y])跟着，也往往令人误会是合口呼。有时候，《切韵》反切自相矛盾，例如“陂皮糜”本该都属开口三等，而《切韵考》以“皮”为开三，“陂糜”为合三。现在把本该是唇音开口三等字，而《切韵考》误入合口三等者，列表举例如下：
+原：例字　切韵考　七音略　韵镜
+原：陂糜　合三　开三　开三
+原：支{
+原：彼破被靡　合三　开三　开三
+原：悲丕邳眉　合三　开三　开三
+原：脂鄙嚭否美　合三　开三　开三
+原：祕濞备郿　合三　开三　开三
+原：真一愍　合三　开三　开四
+注：真一愍　合三　开三　开四：当在开三，《韵镜》误开四。
+原：仙一变　合三　开三　开三
+原：兵平明　合三　开三　开三
+原：庚丙皿　合三　开三　开三
+原：柄病命　合三　开三　开三
+原：昔一碧　合三　开三　开三
+原：也有相反的情况。阳韵合口三等字，《切韵考》于平上声为开三，于去入声多为合三；《七音略》与《韵镜》全归开三，只有《切韵指掌图》全归合三。
+注：音略》与《韵镜》全归开三：《四声等子》、《切韵指南》也归开三。
+原：例字　切韵考　七音略　韵镜　指掌图
+原：方芳房亡　开三　开三　开三　合三
+原：昉髣骠网　开三　开三　开三　合三
+原：阳访　开三　开三　开三　合三
+原：放防妄　合三　开三　开三　合三
+原：薄缚　合三　开三　开三　合三
+原：凡是真正的唇音合口三等字，到了晚唐时代(或较早），帮滂並三母全部变为轻唇非敷奉，明母也差不多全部变为轻唇微母。例如：
+原：例字　隋　晚唐　今北京
+原：风讽　[pion]　[fiun]　[fəf]
+原：东豐赗　[pon]　[fun]　[fəj]
+原：冯凤　[bion]　[vun]　[fən]
+原：福　[piok]　[fiuk]　[fu]
+原：屋蝮　[piok]　[fiuk]　[fu]
+原：伏　[biok]　[vuk]　[fu]
+原：封葑　[pun]　[fiun]　[fəj]
+原：鍾峰栗　[piug]　[fun]　[fəj]
+原：逢奉俸　[bun]　[viun]　[fəf]
+原：非匪沸　[puəi]　[fui]　[fəi]
+原：菲斐费　[i]　[fui]　[fəi]
+原：微
+原：肥臆痱　[buəi]　[viui]　[fəi]
+原：微尾未　[miuəi]　[mui]　[wəi]
+原：肤甫付　[piu]　[fiu]　[fu]
+原：敷抚赴　[piu]　[fiu]　[fu]
+原：虞
+原：符父附　[bu]　[vu]　[fu]
+原：无武务　[miu]　[miu]　[wu]
+原：废　[puei]　[fuei]　[fəi]
+原：废肺　[uei]　[fuei]　[fəi]
+原：吠　[buei]　[vuei]　[fəi]
+原：分粉粪　[puən]　[fuən]　[fən]
+原：芬忿湓　[nun]　[fuən]　[fən]
+原：文
+原：汾愤分　[buən]　[vuən]　[fən]
+原：文吻问　[muən]　[nuən]　[wən]
+原：弗　[puət]　[fuət]　[fu]
+原：拂　[puət]　[fiuet]　[fu]
+原：物
+原：佛　[buət]　[vuət]　[fo]
+原：物　[muət]　[m uət]　[wu]
+原：蕃反贩　[puen]　[fuen]　[fan]
+原：翻娩　[puen]　[fuen]　[fan]
+原：元
+原：烦饭　[biuen]　[vuen]　[fan]
+原：滿晚万　[miuen]　[muen]　[wan]
+原：髮　[puet]　[fuet]　[fa]
+原：怖　[piuet]　[fuet]　[fa]
+原：月
+原：伐　[biuet]　[viuet]　[fa]
+原：[miuet]　[miuet]　[wa]
+原：方昉放　[puan]　[fuan]　[fan]
+原：芳髣访　[puan]　[fuan]　[fan]
+原：阳
+原：房防　[buan]　[vuan]　[fan]
+原：亡罔妄　[miuan]　[muan]　[wan]
+原：簿　[piuak]　[fuak]　[fu]
+原：药
+原：缚　[buak]　[vuak]　[fu]
+原：[piuem]　[fuem]　[fan]
+原：钒汎　[piuem]　[fuem]　[fan]
+原：凡
+原：凡范梵　[buem]　[viuem]　[fan]
+原：鍰　[miuem]　[miuem]　[wan]
+原：法　[puep]　[fuep]　[fa]
+原：乏去　[piuep]　[fuep]　[fa]
+原：乏　[buep]　[viuep]　[fa]
+原：尤韵字本属开口三等，但是，由于韵母是[iou],其中的[ou]是后高复合元音(接近[u]),韵母[iou]也就具有合口三等的性质(接近[iu])，能使重唇音变为轻唇。例如：
+原：例字　隋　晚唐　今北京
+原：不缶富　[piou]　[fu]　[fu]
+原：尤恒副　[piou]　[fu]
+原：浮妇复　[bou]　[vu]　[fu]
+原：为什么唇音合口三等字变为轻唇呢？因为韵头[iu](=[y])是圆唇元音，它往往使牙床骨向前伸，以致上齿接触下唇，所以前面的唇音变为唇齿音(轻唇)。那么，为什么韵头[u]不能使唇音变为唇齿音呢？这是因为[y]比[u]能使牙床骨更向前伸，所以合口一等的唇音字没有变为唇齿音，而合口三等的唇音字变为唇齿音了。
+注：三等的唇音字变为唇齿音了：参看美国汉学家E.G.Pulleyblank:《中古汉语唇音的唇齿化》,4—5页。
+原：东韵的“瞢梦”,屋韵的“目牧穆”，尤韵的“谋牟矛”等，都是合口三等字，为什么不唇齿化呢？这大概是由于这些三等字在其他唇音字唇齿化以前已经转人了一等，所以不受唇齿化条件的影响。《四声等子》通摄三等微母去声不收“梦”字，微母入声不收“目”字，《切韵指掌图》“谋”字收入一等，《切韵指南》虽于三等栏内收“谋莓”二字，却于明母栏下注云：“此下二字并入头等。”《康熙字典》卷首所载《等韵切音指南》把“谋莓”二字排在二等，这是调和的说法。其实，“梦目谋”等字早已转人一等了。
+注：“此下二字并入头等：据沈上墉本《切韵指南》。
+
+# （三）新的[f][h]的产生
+原：在合口呼[u,iu]的前面，[f]往往转化为[h]，[h]往往转化为[f]。日语吴音早已有了先例。“夫”字在日语吴音读[ho],“方”字在日语吴音读[ho:]，等等。
+原：在现代闽语里没有[f]音，非敷奉三母字在厦门、潮州、福州多数转化为[h]。例如：
+注：福州多数转化为[h]：少数保存重唇音，如“缚”,厦门读[pok],福州读[pu2];“肥”厦门读[pui]，福州读[pi];“房”厦门读[pon],福州读[pun];“飞”潮州读[pue]。
+原：例字　唐音　厦门　潮州　福州　北京
+原：發　[fuet]　[huat]　[huek]　[hua?]　[fa]
+原：罚　[vuet]　[huat]　[huek]　[hua?]　[fa]
+原：法　[fuep]　[huat]　[huek]　[hua?]　[fa]
+原：乏　[vuep]　[huat]　[huep]　[hua?]　[fa]
+原：佛　[vuət]　[hut]　[huk]　[hu?]　[fo]
+注：[vuət]　[hut]：“佛”字厦门白话说[put]。
+原：非　[fui]　[hui]　[hui]　[hi]　[fəi]
+原：废　[fuæi]　[hue]　[hui]　[hie]　[fəi]
+原：繁　[viuen]　[huan]　[huen]　[huan]　[fan]
+原：凡　[vuem][huan]　[huam]　[huan]　[fan]
+原：反　[fuen]　[huan]　[huen]　[huan]　[fan]
+原：饭　[vuen]　[huan][pun]　[huan]　[fan]
+注：vuen]　[huan]：“饭”字厦门白话说[pη]。
+注：　[huan][pun]：读[pun][pun]是保存重唇音。
+原：坟　[vuən]　[hun]　[pun]　[hun]　[fən]
+原：分　[fuən]　[hun]　[hun]　[hun]　[fən]
+原：粉　[fuən]　[hun]　[hun]　[hug]　[fən]
+原：方　[fuan]　[hon]　[huan]　[huon]　[fan]
+原：防　[viuan]　[hon]　[huan]　[huon]　[fan]
+原：封　[fun]　[hon]　[huaη]　[hun]　[fəf]
+原：逢　[viun]　[hon]　[hon]　[hun]　[fəf]
+原：风　[fun]　[hon]　[hon]　[hun]　[fəf]
+原：附　[viu]　[hu]　[hu]　[hu]　[fu]
+原：夫　[fu]　[hu]　[hu]　[hu]　[fu]
+原：服　[vuk]　[hok]　[hok]　[hu?]　[fu]
+原：福　[fuk]　[hok]　[hok]　[hou?]　[fu]
+原：腐　[vu]　[hu]　[hu]　[hu]　[fu]
+原：妇　[viu]　[hu]　[hu]　[hu]　[fu]
+注：妇　[viu]　[hu]：“妇”字厦门白话说[pu]。
+原：父　[vu]　[hu]　[pe]　[hu]　[fu]
+注：u]　[hu]　[pe]：“父”字潮州读[pe]，厦门白话说[pe]，是保存重唇音。
+原：富　[fiu]　[hu]　[pu]　[hu]　[fu]
+注：u]　[hu]　[pu]：“富”字潮州读[pu]，厦门白话说[pu]，是保存重唇音。
+原：也有相反的情况。晓匣合口字[h,6]，在现代长沙话里多数转化为[f],少数读[x]；在梅县话里，多数转化为[f]，有些匣母字转化为[w];在广州话里，晓母合口字变[f]，匣母合口字变[w]。例如：
+原：例字　唐音　长沙　梅县　广州　北京
+注：例字　唐音：这里的唐音指晚唐五代。
+原：花　[hua]　[fa]　[fa]　[fa]　[xua]
+原：华　[hua]　[fa]　[fa]　[wa]　[xua]
+原：滑　[huat]　[fa]　[wat]　[wat]　[xua]
+原：化　[hua]　[fa]　[fa]　[fa]　[xua]
+原：画　[huək]　[fa]　[fa]　[wa]　[xua]
+原：话　[huai]　[fa]　[fa]　[wa]　[xua]
+原：火　[hua]　[xo]　[fo]　[fo]　[xuo]
+原：祸　[hua]　[xo]　[fo]　[wo]　[xuo]
+原：货　[hua]　[xo]　[fo]　[fo]　[xuo]
+原：和　[hua]　[xo]　[fo]　[wo]　[xx]
+原：获　[kuek]　[xo]　[fet]　[wok]　[xuo]
+原：或　[huək]　[xo]　[fet]　[wak]　[xuo]
+原：活　[huat]　[xo]　[fat]　[wut]　[xuo]
+原：怀　[huai]　[fai]　[foi]　[wai]　[xuai]
+原：槐　[huai]　[fai]　[foi]　[wai]　[xuai]
+原：坏　[huai]　[fai]　[fai]　[wai]　[xuai]
+原：灰　[huei]　[fei]　[foi]　[fui]　[xuəi]
+原：回　[huei]　[fei]　[fi]　[wui]　[xuəi]
+原：悔　[huei]　[fei]　[fi]　[fui]　[xuəi]
+原：毁　[hui]　[fei]　[fui]　[wai]　[xuei]
+原：徽　[hui]　[fei]　[fi]　[fei]　[xuəi]
+原：挥　[hui]　[fei]　[fi]　[fei]　[xuəi]
+原：惠　[hiuæi]　[fei]　[fi]　[wei]　[xuəi]
+原：会　[huei]　[fei]　[fi]　[wui]　[xuəi]
+原：欢　[huan]　[xō]　[fon]　[fun]　[xuan]
+原：环　[huan]　[fan]　[fan]　[wan]　[xuan]
+原：换　[huan]　[xō]　[fan]　[wun]　[xuan]
+原：“火祸货活”等字在长沙读[x]是例外。
+原：缓　[huan]　[xō]　[fan]　[wun]　[xuan]
+原：还　[huan]　[fan]　[fan]　[wan]　[xuan]
+原：患　[huan]　[x]　[fan]　[wan]　[xuan]
+原：昏　[huen]　[fən]　[fun]　[fan]　[xuən]
+原：魂　[huen]　[fən]　[fun]　[wan]　[xuən]
+原：混　[huen]　[fən]　[fun]　[wan]　[xuən]
+原：荒　[huan]　[fan]　[fon]　[fon]　[xuan]
+原：皇　[huan]　[fan]　[fon]　[won]　[xuaη]
+原：黄　[huan]　[fan]　[won]　[won]　[xuan]
+原：烘　[hun]　[xun]　[fun]　[hun]　[xun]
+注：　[fun]　[hun]：广州话“烘红”读[hun]，大概是因为当时东韵不够圆唇，所以没有变[f]。
+原：横　[fuey]　[fən]　[wan]　[wan]　[fəx]
+原：洪　[hug]　[xun]　[fun]　[hun]　[xun]
+原：红　[hun]　[xun]　[fun]　[hun]　[xun]
+原：轰　[huen]　[xun]　[fun]　[kwen]　xun]
+原：呼　[hu]　[fu]　[fu]　[fu]　[xu]
+原：胡　[hu]　[fu]　[fu]　[wu]　[xu]
+原：壶　[hu]　[fu]　[fu]　[wu]　[xu]
+原：虎　[hu]　[fu]　[fu]　[fu]　[xu]
+原：户　[hu]　[fu]　[fu]　[wu]　[xu]
+原：互　[hu]　[fu]　[fu]　[wu]　[xu]
+原：护　[hu]　[fu]　[fu]　[wu]　[xu]
+原：忽　[huet]　[fu]　[fut]　[fat]　[xu]
+原：溪母字本读[k]，但是在现代广州话里，溪母字多数转化为[h](与晓母混)，这是由于[k]是塞音送气，这“气”就近似喉擦音[h]，所以[k]也可以写成[kh]。这“气”越来越强烈，影响到前面[k]的消失，于是[h]取代了k]。例如：
+注：[k]也可以写成[kh]：一切塞音送气都可能变为[h]，例如现代台山话透母[t]变为[h]，“天”读[hin]。
+原：例字　隋唐音　今北京　今广州
+原：克　[kək]　[k]　[hek]
+原：刻　[kək]　[kə]　[hek]
+原：可　[ka]　[k]　[ho]
+原：客　[kek]　[k]　[hak]
+原：渴　[kat]　[kə]　[hot]
+原：开　[kai]　[kai]　[hoi]
+原：口　[kou]　[ku]　[heu]
+原：砍　[kam]　[kan]　[hem]
+原：看　[kan]　[kan]　[hon]
+原：刊　[kan]　[kan]　[hon]
+原：肯　[kə]　[kən]　[hen]
+原：恳　[ken]　[kən]　[hen]
+原：康　[kan]　[kan]　[hon]
+原：坑　[ken]　[kj]　[hen]
+原：哭　[kok]　[k‘u]　[huk]
+注：哭　[kok]：“哭筐孔空控恐”等字都是合口字，依发展规律，广州话溪母合口字应该变[f](见下文)。其所以没有变[f]，大概是因为当时这些字读得不够圆唇。
+原：筐　[kiuan]　[kuan]　[hon]
+原：孔　[kon]　[kun]　[hun]
+原：空　[kon]　[kun]　[hun]
+原：控　[kon]　[kun]　[hun]
+原：恐　[kon]　[kun]　[hun]
+原：溪母合口字，在现代广州话里多数读[f]。这应该是以[h]为过渡，即[k]一[h]一[f]。上文讲过，晓母合口字[hu-,hiu-]在广州话里变了[f]，那么，溪母合口字先变[h],后变[f],就是很自然的了。
+原：例字　隋唐音　今北京　今广州
+原：库　[k‘u]　[k‘u]　[fu]
+原：裤　[k‘u]　[k‘u]　[fu]
+原：苦　[k‘u]　[k‘u]　[fu]
+原：枯　[k‘u]　[k‘u]　[fu]
+原：阔　[k‘uat]　[kuo]　[fut]
+原：快　[kuai]　[kuai]　[fai]
+原：块　[kuai]　[kuai]　[fai]
+原：宽　[kuan]　[kuan]　[fun]
+原：款　[kuan]　[kuan]　[fun]
+
+# （四）新的[t][t][]的产生
+原：上古汉语里没有声母[tc,t,e](舌面前塞擦音和擦音)。到了南北朝,照系字由舌面前塞音[t,t,d]转化为[tc,t,e]。到了唐代，知系字由[t,t,d]的二三等转化为[t,t,d]，填补了照系的遗缺。到了宋代，知系字又由[t,t,d]转化为[te,t,e],与照系合流。到了元代，部分照系转化为[t,t§,s]。到了明代，全部知照系字都转化为[t,t,s]。这时，[tc,t,c的位置又空出来了,由精系齐撮字和见系齐撮字先后变为[tc,tc,c出来填补知照系的遗缺。这种声母递变的情况是很有趣的。
+原：近代精系[ts,ts,s]和见系[k,k,x]转化的条件是齐撮呼。各地方言的情况不一样，例如北京话精见两系齐撮字都变te,te,e],苏州话见系齐撮字变了te,te,dz,c,z,而精系齐撮字未变;广州话见精两系都未变(精系读[tʃ,t∫,∫],与[ts,ts,s]音近，所以算是未变）。现在举例比较如下：
+注：撮字都变te,te,e]：和北京话情况相同者，有济南、西安、太原、汉口、扬州等处方言。
+注：c,z,而精系齐撮字未变：和苏州话情况相同者，有上海，温州、南京、开封、长沙等处方言。
+注：所以算是未变）：和广州话情况相同者，有梅县、厦门、潮州、福州等处方言。
+原：例字　隋唐音　北京　苏州　广州
+原：精积　[tsiek]　[tei]　[tsiə?]　[tʃik]
+原：见击　[kik]　[tei]　[teiə?]　[kik]
+原：从籍　[dziek]　[tei]　[ziə?]　[t∫ik]
+原：群极　[giək]　[tei]　[dziə?]　[kik]
+原：从疾　[dzet]　[tei]　[ziə?]　[t∫et]
+原：群及　[giəp]　[tei]　[dziə?]　[kep]
+原：精祭　[tsiæi]　[tei]　[tsi]　[t∫ei]
+原：见寄　[ki]　[tei]　[tei]　[kei]
+原：精煎　[tsiæn]　[tean]　[tsie]　[tʃin]
+原：见兼　[kiæm]　[tean]　[teie]　[kim]
+原：精剪　[tsiæn]　[teian]　[tsie]　[tʃin]
+原：见检　[kiæm]　[tean]　[teie]　[kim]
+原：精箭　[tsiæn]　[tean]　[tsie]　[tʃin]
+原：见剑　[kiæm]　[tean]　[teie]　[kim]
+原：从贱　[dziæn]　[tean]　[ze]　[tʃin]
+原：群健　[giæn]　[teian]　[dzie]　[kin]
+原：精将　[tsian]　[teian]　[tsian]　[t∫en]
+原：见姜　[kian]　[teian]　[teian]　[koeη]
+原：精椒　[tsiæu]　[teiau]　[tsæ]　[tʃiu]
+原：见娇　[kiæu]　[teiau]　[teiæ]　[kiu]
+原：精接　[tsiæp]　[teie]　[tsie?]　[t∫ip]
+原：见结　[kiet]　[teie]　[teie?]　[kit]
+原：从捷　[dziæp]　[tcie]　[zie?]　[t∫ip]
+原：群竭　[giet]　[teie]　[dzie?]　[kit]
+原：精津　[tsien]　[tein]　[tsin]　[t∫æn]
+原：见斤　[kien]　[tein]　[tein]　[ken]
+原：精浸　[tsiəm]　[tein]　[tsin]　[t∫em]
+原：见禁　[kiəm]　[tein]　[tein]　[kem]
+原：精精　[tsien]　[tcin]　[tsin]　[tʃin]
+原：见京　[kien]　[tein]　[tein]　[kin]
+原：精井　[tsien]　[tein]　[tsin]　[tʃin]
+原：见景　[kien]　[tein]　[tein]　[kin]
+原：从净　[dzien]　[tein]　[zin]　[tʃin]
+原：群劲　[gien]　[tein]　[dzin]　[kin]
+原：精酒　[tsiou]　[teiəu]　[tsy]　[t∫eu]
+原：见九　[kiou]　[teiəu]　[tex]　[keu]
+原：从就　[dziou]　[teiəu]　[zY]　[t∫eu]
+原：群旧　[giou]　[teiəu]　[dzy]　[keu]
+原：从聚　[dziu]　[tey]　[zi]　[t∫œy]
+原：群巨　[gio]　[tey]　[dzy]　[koey]
+原：从绝　[dziuæt]　[teye]　[ziə?]　[t∫yt]
+原：见决　[kuæt]　[tye]　[tye?]　[kyt]
+原：精俊　[tsuen]　[teyn]　[tsin]　[t∫æn]
+原：群郡　[giuən]　[teyn]　[dzyən]　[ken]
+原：清妻　[tsæi]　[tei]　[tsi]　[t∫ei]
+原：溪欺　[kæi]　[tei]　[tei]　[hei]
+原：从齐　[dziæi]　[tei]　[zi]　[t∫ei]
+原：群旗　[gi]　[tei]　[dzi]　[kei]
+原：清砌　[tsiæi]　[tei]　[tsi]　[t∫ei]
+原：溪契　[kiæi]　[tei]　[tei]　[kei]
+原：清签　[tsæm]　[teian]　[tsie]　[t∫im]
+原：溪谦　[kæm]　[tean]　[teie]　[him]
+原：清千　[tsiæn]　[tean]　[tsie]　[t∫‘in]
+原：溪牵　[kiæn]　[tean]　[teie]　[hin]
+原：从钱　[dzæn]　[tean]　[zie]　[t∫in]
+原：群乾　[giæn]　[tean]　[dzie]　[kin]
+原：清浅　[tsæn]　[teian]　[tsie]　[t∫in]
+原：溪遣　[kæn]　[tean]　[teie]　[hin]
+原：从墙　[dzan]　[tean]　[zian]　[t∫eη]
+原：群强　[gian]　[tean]　[dz an]　[keη]
+原：清枪　[tsan]　[tean]　[tsan]　[t∫eη]
+原：溪腔　[koj]　[tean]　[tean]　[hən]
+原：从樵　[dzæu]　[teau]　[ziæ]　[t∫iu]
+原：群桥　[giæu]　[teau]　[dz æ]　[kiu]
+原：清俏　[tsæu]　[teau]　[tsæ]　[t∫iu]
+原：溪窃　[kæu]　[teau]　[teæ]　[kiu]
+原：清妾　[tsæp]　[teie]　[tsiə?]　[t∫‘ip]
+原：溪怯　[kep]　[tee]　[teiə?]　[hip]
+原：清侵　[tsəm]　[tein]　[tsin]　[t∫em]
+原：溪钦　[kəm]　[tein]　[tein]　[jem]
+注：[tein]　[jem]：广州“钦”读[jem]，“丘”读[jeu]，是例外。
+原：从秦　[dzien]　[tein]　[zin]　[t∫en]
+原：群勤　[gien]　[tein]　[dzin]　[ken]
+原：清清　[tss]　[tein]　[tsin]　[t∫‘in]
+原：溪轻　[kien]　[tein]　[tein]　[hin]
+原：从情　[dzien]　[tein]　[zin]　[t∫in]
+原：群擎　[gien]　[tein]　[dzin]　[kin]
+原：清秋　[tsou]　[teu]　[ts‘y]　[t∫eu]
+原：溪丘　[kou]　[tejəu]　[teγ]　[jeu]
+原：邪囚　[ziou]　[teu]　[zy]　[t∫eu]
+原：群求　[giou]　[teəu]　[dzy]　[keu]
+原：清趋　[tsu]　[tey]　[tsy]　[t∫œy]
+原：溪驱　[kiu]　[tey]　[tey]　[kœy]
+原：清趣　[tsu]　[tey]　[tsi]　[t∫ey]
+原：溪去　[kio]　[tey]　[tey]　[kœy]
+原：从泉　[dzuæn]　[teyan]　[zie]　[t∫yn]
+原：群权　[giuæn]　[teyan]　[dz iø]　[kyn]
+原：清雀　[tsiak]　[teye]　[tsa?]　[t∫æk]
+原：溪阙　[kuet]　[teye]　[te ye?]　[kyt]
+原：心西　[siæi]　[ei]　[si]　[sei]
+原：晓羲　[xi]　[ei]　[ei]　[hei]
+原：邪席　[ziek]　[ei]　[ziə?]　[tʃik]
+原：匣檄　[xik]　[ei]　[hə?]　[het]
+注：]　[ei]　[hə?]：匣母字，苏州都读[6]，下仿此。
+原：心洗　[siæi]　[ei]　[si]　[sei]
+原：晓喜　[xi]　[ei]　[ei]　[hei]
+原：心细　[siæi]　[ei]　[si]　[sei]
+原：晓戏　[xi]　[ei]　[ei]　[hei]
+原：心先　[siæn]　[cian]　[sie]　[[in]
+原：晓掀　[xen]　[cian]　[eie]　[hin]
+原：邪涎　[zæn]　[eian]　[ze]　[jin]
+注：]　[ze]　[jin]：“涎”字广州读[jin]是误读。
+原：匣贤　[xæn]　[ean]　[hie]　[jin]
+注：　[hie]　[jin]：匣母齐撮字，广州读[j]，下仿此。
+原：邪羡　[zæn]　[eian]　[zie]　[∫in]
+原：匣现　[xæn]　[eian]　[hie]　[jin]
+原：心线　[siæn]　[eian]　[sie]　[∫in]
+原：晓献　[xen]　[can]　[cie]　[hin]
+原：心湘　[sian]　[ean]　[sian]　[∫enη]
+原：晓香　[xian]　[ean]　[eian]　[hoen]
+原：心想　[sian]　[eian]　[sian]　[∫œη]
+原：晓享　[xian]　[eian]　[eian]　[hoeη]
+原：心消　[siæu]　[eau]　[siæ]　[∫iu]
+原：晓嚣　[xæu]　[eau]　[cæ]　[hiu]
+原：心小　[siæu]　[ciau]　[siæ]　[∫iu]
+原：晓晓　[xæu]　[eau]　[cæ]　[hiu]
+原：心笑　[sæu]　[eau]　[siæ]　[Siu]
+原：晓孝　[xau]　[ciau]　[ciæ]　[hau]
+原：邪邪　[zia]　[eie]　[zia]　[tʃe]
+原：匣协　[xiæp]　[eie]　[hiə?]　[hip]
+原：心辛　[sien]　[ein]　[sin]　[∫en]
+原：晓欣　[xien]　[ein]　[ein]　[jen]
+注：　[ein]　[jen]：“欣”“衅”“休”，广州读[]是例外。
+原：心信　[sien]　[ein]　[sin]　[∫oen]
+原：晓衅　[xien]　[ein]　[ein]　[jen]
+原：心星　[sin]　[ein]　[sin]　[∫in]
+原：晓兴　[xiəj]　[ein]　[ein]　[hin]
+原：心羞　[siou]　[neiu]　[sy]　[∫eu]
+原：晓休　[xiou]　[neəs]　[ey]　[jen]
+原：心须　[siu]　[ey]　[si]　[∫œy]
+原：晓虚　[xio]　[ey]　[ey]　[hoey]
+原：京剧唱腔区别尖团字。尖字指的是精系齐撮字，读ts-,ts-,s-];团字指的是见系齐撮字，读[te-,te-,φ-]。这就是说,京剧于精系齐撮字保存了古音，而见系齐撮字由舌根音变为舌面前音。
+
+# （五）新的[n][n]的产生
+原：影母本是零声母，在现代某些方言里，影母开口呼的字转入疑母[n]或泥母[n]。转入疑母[n]的，有济南、西安、太原、汉口、长沙、成都、南昌、桂林等地的方言。今以太原、汉口、成都、南昌举例如下：
+注：影母本是零声母：有时候我们说影母是喉塞音[]，但这种喉塞音是可有可无的。
+注：桂林等地的方言：今广州话也有读成[n]的。
+原：例字　隋唐音　太原　汉口　成都　南昌
+原：恶　[?ak]　[nə?]　[no]　[go]　[nok]
+原：爱　[ai]　[nai]　[nai]　[nai]　[nai]
+原：哀　[?ai]　[nai]　[ai]　[nai]　[nai]
+注：]　[nai]　[ai]：“哀”“挨”汉口读[ai]是例外。
+原：挨　[ai]　[nai]　[ai]　[gai]　[nai]
+原：矮　[ai]　[nai]　[nai]　[nai]　[nai]
+原：袄　[au]　[nau]　[nau]　[gau]　[nau]
+原：欧　[?ou]　[gou]　[gou]　[gou]　[neu]
+原：呕　[ou]　[nou]　[nou]　[gou]　[niəu]
+注：[gou]　[niəu]：“呕”字南昌读[niu]是例外。
+原：安　[?an]　[nã]　[nan]　[nan]　[non]
+原：按　[?an]　[næ]　[gan]　[gan]　[gon]
+原：案　[?an]　[næ]　[nan]　[gan]　[non]
+原：暗　[am]　[næ]　[nan]　[gan]　[non]
+原：恩　[?en]　[]　[nən]　[nən]　[ηen]
+原：肮　[an]　[n]　[nan]　[nan]　[nan]
+原：大约因为影母是喉塞音[?]，发音部位转移为舌根鼻音[n],是很自然的。
+原：转入泥母[n]的，有保定、大同、兰州、平凉等地的方言。今以保定、大同、兰州、平凉举例如下：
+原：例字　隋唐音　保定　大同　兰州　平凉
+原：哀　[ai]　[nai]　[nεi]　[nε]　[nε]
+原：爱　[?ai]　[nai]　[nεi]　[nε]　[nε]
+原：暗　[?am]　[nan]　[næ]　[næ]　[næ]
+原：安鞍　[?an]　[nan]　[næ]　[næ]　[nã]
+原：案按　[an]　[nan]　[næ]　[næ]　[næ]
+原：欧　[?ou]　[nou]　[neu]　[nəu]　[nou]
+注：　[nəu]　[nou]：“欧”字平凉读[nou]是例外。
+原：袄　[au]　[nau]　[no]　[no]　[nau]
+原：保定等地影母开口字转入泥母[n]，大约是先过渡到疑母[n]，然后伴随着疑母开口字，一起转入泥母[n]的。所以这些地方的疑母开口字，今天也都转入了泥母。例如：
+原：例字　隋唐音　保定　大同　兰州　平凉
+原：碍　[nai]　[nai]　[nεi]　[nε]　[nε]
+原：艾　[gai]　[nai]　[nei]　[nε]　[nε]
+原：岸　[gan]　[nan]　[næ]　[næn]　[nã]
+原：[you]　[nou]　[neu]　[nəu]　[gou]
+注：　[nəu]　[gou]：“偶”“藕”平凉读[nou]是保存古音。
+原：偶藕傲昂　[nou]　[nou]　[neu]　[nəu]　[gou]
+原：[nau]　[nau]　[no]　[no]　[nau]
+原：[ηaη]　[nan]　[no]　[n5]　[nan]
+注：[nan]：“昂”字平凉读[nan]是保存古音。
