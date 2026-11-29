@@ -148,6 +148,9 @@ def _locate_zgc(texts, note):
     return 0, (best if best is not None else min(n, len(text)))
 
 
+_PUNC_RE = re.compile(r'[，。、；：？！“”‘’《》〈〉·]')
+
+
 def _locate_note(texts, note, p0, pos0):
     """在 texts（正文各段）里找注释词语：先从上一条注释之后找，找不到再从头找。返回 (段号, 词语末尾位置) 或 None。"""
     zgc = _locate_zgc(texts, note)
@@ -159,6 +162,18 @@ def _locate_note(texts, note, p0, pos0):
                 k = texts[p].find(cand, start_pos if p == start_p else 0)
                 if k >= 0:
                     return p, k + len(cand)
+    for cand in _note_terms(note):      # 词语跨过后加的标点时，忽略标点再找一遍
+        cs = _PUNC_RE.sub("", cand)
+        if not cs:
+            continue
+        for start_p, start_pos in ((p0, pos0), (0, 0)):
+            for p in range(start_p, len(texts)):
+                idx = [i for i, ch in enumerate(texts[p]) if not _PUNC_RE.match(ch)]
+                plain = "".join(texts[p][i] for i in idx)
+                lo = sum(1 for i in idx if i < start_pos) if p == start_p else 0
+                k = plain.find(cs, lo)
+                if k >= 0:
+                    return p, idx[k + len(cs) - 1] + 1
     return None
 
 
@@ -1640,10 +1655,16 @@ def build_poetry(bslug, spec):
         pages.append((slug, title, files))
     avail = [i for i, (_, _, f) in enumerate(pages) if f]
     cells, total = [], 0
+    skip_dup = None
     for i, (slug, title, files) in enumerate(pages):
         if slug is None:
             wide = ' style="grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))"' if spec.get("wide_index") else ""
-            cells.append(f'</ul><h3 class="grp">{esc(title)}</h3><ul class="vols"{wide}>')
+            nxt = pages[i + 1] if i + 1 < len(pages) else None
+            if nxt and nxt[0] and nxt[1] == title and nxt[2]:       # 编名页与分组标题同名：分组标题本身链到该页，不再重复一条目录
+                cells.append(f'</ul><h3 class="grp"><a href="{nxt[0]}.html">{esc(title)}</a></h3><ul class="vols"{wide}>')
+                skip_dup = nxt[0]
+            else:
+                cells.append(f'</ul><h3 class="grp">{esc(title)}</h3><ul class="vols"{wide}>')
             continue
         if not files:
             status = "阙" if slug in spec.get("missing_slugs", ()) else "亡" if slug in spec.get("lost_slugs", ()) else "待整理"
@@ -1665,7 +1686,10 @@ def build_poetry(bslug, spec):
         index_label = spec.get("page_options", {}).get(slug, {}).get("index_label")
         if index_label:
             small = f"<small>{esc(index_label)}</small>"
-        cells.append(f'<li class="ok"><a href="{slug}.html">{title_h(title)}{small}</a></li>')
+        if slug == skip_dup:
+            skip_dup = None
+        else:
+            cells.append(f'<li class="ok"><a href="{slug}.html">{title_h(title)}{small}</a></li>')
         uid = 0
         body_secs = []
         for si, sec in enumerate(secs, 1):
