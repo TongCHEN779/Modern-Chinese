@@ -1,0 +1,7 @@
+(function(){var D=[["g","文言文本"],["l","p01.html","题记（文言文本）"],["l","p02.html","序"],["l","p03.html","绪言"],["g","文言文本·部甲（境论）"],["l","p04.html","明宗"],["l","p05.html","唯识"],["l","p06.html","转变"],["l","p07.html","功能"],["l","p08.html","成色上"],["l","p09.html","成色下"],["l","p10.html","明心上"],["l","p11.html","明心下"],["g","语体文删定本"],["l","p12.html","题记（语体文删定本）"],["l","p13.html","赘语"],["l","p14.html","新唯识论语体文本壬辰删定记"],["l","p15.html","节录印存上中卷初稿记"],["l","p16.html","节录原本绪言"],["g","语体文删定本·卷上"],["l","p17.html","第一章 明宗"],["l","p18.html","第二章 唯识上"],["l","p19.html","第三章 唯识下"],["l","p20.html","第四章 转变"],["g","语体文删定本·卷中"],["l","p21.html","第五章 功能上"],["l","p22.html","第六章 功能下"],["g","语体文删定本·卷下之一"],["l","p23.html","第七章 成物"],["l","p24.html","第八章 明心上"],["g","语体文删定本·卷下之二"],["l","p25.html","第九章 明心下"],["g","语体文删定本"],["l","p26.html","附录"],["g","卷末附文"],["l","p27.html","读熊十力札记"],["l","p28.html","熊十力先生学术年表"],["l","p29.html","《新唯识论》述评"]];var t=document.querySelector('.toc.side');if(!t)return;var ul=t.querySelector('ul'),cur=t.getAttribute('data-cur'),tp=t.querySelector('template');
+D.forEach(function(d){var li=document.createElement('li');
+if(d[0]==='g'){li.className='grp';li.textContent=d[1];}
+else if(d[0]==='x'){var s=document.createElement('span');s.textContent=d[1];li.appendChild(s);}
+else{var a=document.createElement('a');a.href=d[1];a.innerHTML=d[2];li.appendChild(a);
+if(d[1]===cur){li.className='cur';a.setAttribute('aria-current','page');if(tp)li.appendChild(tp.content.cloneNode(true));}}
+ul.appendChild(li);});})();

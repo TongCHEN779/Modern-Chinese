@@ -1,0 +1,7 @@
+(function(){var D=[["l","p01.html","现代物理学中的因果性问题"],["l","p02.html","莫里兹·石里克与现代经验论"],["l","p03.html","关于逻辑经验主义——我的个人见解"],["l","p04.html","关于逻辑经验主义的几个问题"],["l","p05.html","逻辑经验主义概述"],["l","p06.html","克拉夫特哲学简述"],["l","p07.html","维特根斯坦和石里克"],["l","p08.html","论“确证”"],["l","p09.html","艾耶尔和维也纳学派"],["l","p10.html","[附]答洪谦"],["l","p11.html","评石里克的《哲学诸问题及其相互关联》"],["l","p12.html","休谟的《人类理解研究》评介"],["l","p13.html","康德的星云假说的哲学意义——读《自然通史与天体理论》的一些理解"],["l","p14.html","马赫哲学的基本思想"],["l","p15.html","谈谈马赫"],["l","p16.html","《哲学家马赫》译后记"],["l","p17.html","[附]哲学家马赫"],["l","p18.html","悼念费格尔"],["l","p19.html","悼念艾耶尔"],["l","p20.html","艾耶尔和逻辑实证主义"],["l","p21.html","鲁道夫·卡尔纳普"],["l","p22.html","应该重视西方哲学史的研究"],["l","p23.html","国际维特根斯坦哲学讨论会观感"],["l","p24.html","欧行哲学见闻"],["g","附录"],["l","p25.html","洪谦教授访问记"],["l","p26.html","洪谦和逻辑经验论"],["l","p27.html","洪谦论著目录"],["l","p28.html","编后记"],["l","p29.html","洪谦先生学术年表"]];var t=document.querySelector('.toc.side');if(!t)return;var ul=t.querySelector('ul'),cur=t.getAttribute('data-cur'),tp=t.querySelector('template');
+D.forEach(function(d){var li=document.createElement('li');
+if(d[0]==='g'){li.className='grp';li.textContent=d[1];}
+else if(d[0]==='x'){var s=document.createElement('span');s.textContent=d[1];li.appendChild(s);}
+else{var a=document.createElement('a');a.href=d[1];a.innerHTML=d[2];li.appendChild(a);
+if(d[1]===cur){li.className='cur';a.setAttribute('aria-current','page');if(tp)li.appendChild(tp.content.cloneNode(true));}}
+ul.appendChild(li);});})();

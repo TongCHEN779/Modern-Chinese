@@ -1,0 +1,7 @@
+(function(){var D=[["l","p01.html","自叙"],["l","p02.html","再版序"],["l","p03.html","三版自序"],["l","p04.html","第一章 由音乐探索孔子的艺术精神"],["l","p05.html","第二章 中国艺术精神主体之呈现——庄子的再发现"],["l","p06.html","第三章 释气韵生动"],["l","p07.html","第四章 魏晋玄学与山水画的兴起"],["l","p08.html","第五章 唐代山水画的发展及其画论"],["l","p09.html","第六章 荆浩《笔法记》的再发现"],["l","p10.html","第七章 逸格地位的奠定——《益州名画录》的一研究"],["l","p11.html","第八章 山水画创作体验的总结——郭熙的《林泉高致》"],["l","p12.html","第九章 宋代的文人画论"],["l","p13.html","第十章 环绕南北宗的诸问题"],["l","p14.html","附录一 中国画与诗的融合——东海大学建校十周年纪念学术讲演讲稿"],["l","p15.html","附录二 故宫《卢鸿草堂十志图》的根本问题 附后记"],["l","p16.html","附录三 张大千《大风堂名迹》第四集王诜《西塞渔社图》的作者问题"],["l","p17.html","附录四 故宫《卢鸿草堂十志图》的根本问题补志"],["l","p18.html","附录五 “兰亭争论”的检讨"],["l","p19.html","附录六 兰千阁藏褚临兰亭的有关问题"],["l","p20.html","附录七 溥心畬先生的人格与画格"],["l","p21.html","徐复观先生学术年表"],["l","p22.html","徐复观与《中国艺术精神》"],["l","p23.html","致谢"]];var t=document.querySelector('.toc.side');if(!t)return;var ul=t.querySelector('ul'),cur=t.getAttribute('data-cur'),tp=t.querySelector('template');
+D.forEach(function(d){var li=document.createElement('li');
+if(d[0]==='g'){li.className='grp';li.textContent=d[1];}
+else if(d[0]==='x'){var s=document.createElement('span');s.textContent=d[1];li.appendChild(s);}
+else{var a=document.createElement('a');a.href=d[1];a.innerHTML=d[2];li.appendChild(a);
+if(d[1]===cur){li.className='cur';a.setAttribute('aria-current','page');if(tp)li.appendChild(tp.content.cloneNode(true));}}
+ul.appendChild(li);});})();
