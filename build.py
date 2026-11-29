@@ -34,7 +34,9 @@ def cn(n):
 
 BOOKS = []
 
-CSS_LINK = '<link rel="stylesheet" href="{r}assets/style.css">'
+import hashlib as _hl
+_CSS_V = _hl.md5((Path(__file__).resolve().parent / "assets" / "style.css").read_bytes()).hexdigest()[:8]      # 样式改了就换链接，避免浏览器沿用旧缓存
+CSS_LINK = '<link rel="stylesheet" href="{r}assets/style.css?v=' + _CSS_V + '">'
 
 
 def esc(s):
