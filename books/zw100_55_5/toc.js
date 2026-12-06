@@ -1,0 +1,7 @@
+(function(){var D=[["l","p001.html","第一七五回 图解勤参寸心通妙谛　飞云可捉咫尺误仙缘"],["l","p002.html","第一七六回 阻险窜荒山落日穷途仙乡何处　兴亡说古国尺刀寸弩殷鉴空悲"],["l","p003.html","第一七七回 疾老成僬人初窃位　拯生灵侠女再除妖"],["l","p004.html","第一七八回 云腾鹤举飞剑斩毒虺　电掣雷轰神光歼巨憝"],["l","p005.html","第一七九回 灵根不昧再世修真　狭路逢仇初番涉险"],["l","p006.html","第一八〇回 偷秘籍密炼花煞罡　聚阴魂暗设玄牝阵"],["l","p007.html","第一八一回 一篑亏功桥陵失宝　浃旬有难古墓羁身"],["l","p008.html","第一八二回 探地穴侏儒建奇勋　斗妖尸仙童消隐患"],["l","p009.html","第一八三回 功成一击金菩提暗藏白眉针　计斩双凶太虚鉴巧制九疑鼎"],["l","p010.html","第一八四回 照影视晶盘滟滟神光散花雨　先声惊鬼物琅琅梵唱彻山林"],["l","p011.html","第一八五回 月夜挟飞仙万里惊波明远镜　山雷攻异魅千峰回雪荡妖氛"],["l","p012.html","第一八六回 大地焕珠光念悔贪愚始悉玄门真妙谛　法轮辉宝气危临梦觉惊回孽海老精魂"],["l","p013.html","第一八七回 巨掌雀环神光寒敌胆　皓戈禹令慧眼识仙藏"],["l","p014.html","第一八八回 毒雾网中看岩壑幽深逢丑怪　罡风天外立关山迢遥走征人"],["l","p015.html","第一八九回 念切蒸尝还乡求嗣子　舌如簧鼓匿怨蓄阴谋"],["l","p016.html","第一九〇回 射影噀毒沙平地波澜飞劳燕　昏灯摇冷焰弥天风雪失娇妻"],["l","p017.html","第一九一回 雪虐风饕凄绝思母泪　人亡物在愁煞断肠人"],["l","p018.html","第一九二回 悔过输诚灵前遭惨害　寒冰冻髓孽满伏冥诛"],["l","p019.html","第一九三回 隔室庆重圆悲喜各殊遗憾在　深宵逢狭路仇冤难解忒心惊"]];var t=document.querySelector('.toc.side');if(!t)return;var ul=t.querySelector('ul'),cur=t.getAttribute('data-cur'),tp=t.querySelector('template');
+D.forEach(function(d){var li=document.createElement('li');
+if(d[0]==='g'){li.className='grp';li.textContent=d[1];}
+else if(d[0]==='x'){var s=document.createElement('span');s.textContent=d[1];li.appendChild(s);}
+else{var a=document.createElement('a');a.href=d[1];a.innerHTML=d[2];li.appendChild(a);
+if(d[1]===cur){li.className='cur';a.setAttribute('aria-current','page');if(tp)li.appendChild(tp.content.cloneNode(true));}}
+ul.appendChild(li);});})();
