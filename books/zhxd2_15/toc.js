@@ -1,0 +1,7 @@
+(function(){var D=[["g","科学方法论"],["l","p01.html","序言"],["l","p02.html","引说"],["l","p03.html","第一章 现象界之繁复"],["l","p04.html","第二章 或然之理论和他的测算"],["l","p05.html","第三章 归纳的论理"],["l","p06.html","第四章 现象的权量"],["l","p07.html","第五章 错误之免除和减少"],["l","p08.html","第六章 观察和试验"],["l","p09.html","第七章 逼近之理论"],["l","p10.html","第八章 假定之用法"],["l","p11.html","第九章 知识之类别"],["l","p12.html","第十章 综合和推较"],["l","p13.html","第十一章 分类"],["l","p14.html","第十二章 例外之应付"],["l","p15.html","第十三章 概括的结论"],["g","科学概论"],["l","p16.html","序"],["l","p17.html","第一章 联续和无限"],["l","p18.html","第二章 附时间与空间之相对观"],["l","p19.html","第三章 物质"],["l","p20.html","第四章 能力"],["l","p21.html","第五章 生物进化与球面沿革"],["l","p22.html","第六章 科学与哲学"],["l","p23.html","第七章 科学与美术"],["l","p24.html","第八章 科学与伦理"],["g","附录"],["l","p25.html","王星拱先生学术年表"],["l","p26.html","王星拱的人生、著述与科学主义哲学思想"]];var t=document.querySelector('.toc.side');if(!t)return;var ul=t.querySelector('ul'),cur=t.getAttribute('data-cur'),tp=t.querySelector('template');
+D.forEach(function(d){var li=document.createElement('li');
+if(d[0]==='g'){li.className='grp';li.textContent=d[1];}
+else if(d[0]==='x'){var s=document.createElement('span');s.textContent=d[1];li.appendChild(s);}
+else{var a=document.createElement('a');a.href=d[1];a.innerHTML=d[2];li.appendChild(a);
+if(d[1]===cur){li.className='cur';a.setAttribute('aria-current','page');if(tp)li.appendChild(tp.content.cloneNode(true));}}
+ul.appendChild(li);});})();

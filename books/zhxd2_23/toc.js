@@ -1,0 +1,7 @@
+(function(){var D=[["l","p01.html","编辑大意"],["g","第一编 监狱学与监狱"],["l","p02.html","第一章 总论"],["l","p03.html","第二章 监狱之沿革"],["l","p04.html","第三章 各国狱制改良经过及其现状"],["l","p05.html","第四章 我国狱制沿革及改良情形"],["g","第二编 行刑制度"],["l","p06.html","第一章 通论"],["l","p07.html","第二章 杂居制"],["l","p08.html","第三章 分房制"],["l","p09.html","第四章 阶级制"],["l","p10.html","第五章 假释制"],["l","p11.html","第六章 自治制"],["g","第三编 感化教育"],["l","p12.html","第一章 概论"],["l","p13.html","第二章 感化教育史"],["l","p14.html","第三章 感化教育之实施制度及处遇规程"],["l","p15.html","第四章 感化教育之各国最近立法"],["g","第四编 出狱人保护事业"],["l","p16.html","第一章 概论"],["l","p17.html","第二章 日本及我国之出狱人保护事业"],["g","第五编 监狱构造"],["l","p18.html","第一章 通论"],["l","p19.html","第二章 光线式监狱构造法"],["l","p20.html","第三章 监狱构造之经济研究"],["g","第六编 万国监狱会议"],["l","p21.html","第一章 第一期会议"],["l","p22.html","第二章 第二期会议"],["l","p23.html","新旧译名对照表"],["l","p24.html","本书引用及参考材料"],["l","p25.html","孙雄先生学术年表"],["l","p26.html","孙雄的监狱学贡献"],["l","p27.html","编后记"]];var t=document.querySelector('.toc.side');if(!t)return;var ul=t.querySelector('ul'),cur=t.getAttribute('data-cur'),tp=t.querySelector('template');
+D.forEach(function(d){var li=document.createElement('li');
+if(d[0]==='g'){li.className='grp';li.textContent=d[1];}
+else if(d[0]==='x'){var s=document.createElement('span');s.textContent=d[1];li.appendChild(s);}
+else{var a=document.createElement('a');a.href=d[1];a.innerHTML=d[2];li.appendChild(a);
+if(d[1]===cur){li.className='cur';a.setAttribute('aria-current','page');if(tp)li.appendChild(tp.content.cloneNode(true));}}
+ul.appendChild(li);});})();

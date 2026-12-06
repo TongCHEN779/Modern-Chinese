@@ -1,0 +1,7 @@
+(function(){var D=[["g","上册"],["l","p01.html","序"],["l","p02.html","第一章 “说话”的起源和演变"],["l","p03.html","第二章 宋代的说话"],["l","p04.html","第三章 宋代说话的政治倾向和艺术特色"],["l","p05.html","第四章 说话的家数"],["l","p06.html","第五章 话本"],["l","p07.html","第六章 话本的名称"],["l","p08.html","第七章 现存的宋人话本"],["l","p09.html","第八章 宋元以来官私著述中所载的宋人话本名目"],["l","p10.html","第九章 元代的说书与话本"],["l","p11.html","第十章 宋元话本小说的思想性与艺术性"],["l","p12.html","附录 宋元话本钩沉"],["g","下册"],["l","p13.html","第十一章 明代的说书和话本"],["l","p14.html","第十二章 《三言》、《二拍》及其他拟话本小说"],["l","p15.html","第十三章 明代话本的著录和叙录"],["l","p16.html","第十四章 明代拟话本故事的来源和影响"],["l","p17.html","第十五章 清代的说书和拟话本"],["l","p18.html","第十六章 明清说公案"],["l","p19.html","第十七章 关于讲史"],["l","p20.html","第十八章 总论——话本小说的发展规律和展望"],["l","p21.html","后记"],["l","p22.html","胡士莹先生学术年表"],["l","p23.html","胡士莹先生的学术生涯与《话本小说概论》"],["l","p24.html","校后记"]];var t=document.querySelector('.toc.side');if(!t)return;var ul=t.querySelector('ul'),cur=t.getAttribute('data-cur'),tp=t.querySelector('template');
+D.forEach(function(d){var li=document.createElement('li');
+if(d[0]==='g'){li.className='grp';li.textContent=d[1];}
+else if(d[0]==='x'){var s=document.createElement('span');s.textContent=d[1];li.appendChild(s);}
+else{var a=document.createElement('a');a.href=d[1];a.innerHTML=d[2];li.appendChild(a);
+if(d[1]===cur){li.className='cur';a.setAttribute('aria-current','page');if(tp)li.appendChild(tp.content.cloneNode(true));}}
+ul.appendChild(li);});})();

@@ -1,0 +1,7 @@
+(function(){var D=[["l","p01.html","自序"],["l","p02.html","导言　历史研究法与社会科学"],["g","上编　社会史料研究法"],["l","p03.html","第一章　史料之理论"],["l","p04.html","第二章　考订之原理"],["l","p05.html","第三章　史料来历之考订"],["l","p06.html","第四章　诠释之考订"],["l","p07.html","第五章　诚伪及正确之考订"],["l","p08.html","第六章　事实之利用"],["l","p09.html","第七章　事实之编比"],["l","p10.html","第八章　社会科学事实之编比"],["l","p11.html","第九章　并时事实之编比法"],["l","p12.html","第十章　连续事实之编比法"],["g","下编　社会史研究法"],["l","p13.html","第十一章　历史之种类"],["l","p14.html","第十二章　社会史之现状"],["l","p15.html","第十三章　社会事实之编比"],["l","p16.html","第十四章　社会史之特殊困难"],["l","p17.html","第十五章　社会团体之决定"],["l","p18.html","第十六章　演化之研究"],["l","p19.html","第十七章　各类历史联合之必要"],["l","p20.html","第十八章　社会史之系统"],["l","p21.html","第十九章　社会史与其他历史之连锁"],["l","p22.html","第二十章　单独事实及于社会事实之影响"],["l","p23.html","第二十一章　集合事实及于社会生活之影响"],["l","p24.html","结论"],["l","p25.html","何炳松先生学术年表"],["l","p26.html","《通史新义》简评"]];var t=document.querySelector('.toc.side');if(!t)return;var ul=t.querySelector('ul'),cur=t.getAttribute('data-cur'),tp=t.querySelector('template');
+D.forEach(function(d){var li=document.createElement('li');
+if(d[0]==='g'){li.className='grp';li.textContent=d[1];}
+else if(d[0]==='x'){var s=document.createElement('span');s.textContent=d[1];li.appendChild(s);}
+else{var a=document.createElement('a');a.href=d[1];a.innerHTML=d[2];li.appendChild(a);
+if(d[1]===cur){li.className='cur';a.setAttribute('aria-current','page');if(tp)li.appendChild(tp.content.cloneNode(true));}}
+ul.appendChild(li);});})();

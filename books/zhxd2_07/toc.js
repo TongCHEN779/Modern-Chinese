@@ -1,0 +1,7 @@
+(function(){var D=[["g","司马迁之人格与风格"],["l","p01.html","自序"],["l","p02.html","第一章 司马迁及其时代精神"],["l","p03.html","第二章 司马迁的父亲"],["l","p04.html","第三章 司马迁和孔子"],["l","p05.html","第四章 司马迁之体验与创作（上）——无限之象征"],["l","p06.html","第五章 司马迁之体验与创作（中）——必然的悲剧"],["l","p07.html","第六章 司马迁之体验与创作（下）——《史记》各篇著作先后之可能的推测"],["l","p08.html","第七章 司马迁的精神宝藏之内容——浪漫的自然主义"],["l","p09.html","第八章 司马迁的风格之美学上的分析"],["l","p10.html","第九章 文学史上之司马迁"],["g","道教徒的诗人李白及其痛苦"],["l","p11.html","怀李太白——为本书渝版题"],["l","p12.html","序"],["l","p13.html","第一章 导论"],["l","p14.html","第二章 李白求仙学道的生活之轮廓"],["l","p15.html","第三章 道教思想之体系与李白"],["l","p16.html","第四章 失败了的鲁仲连——李白的从政"],["l","p17.html","第五章 李白的文艺造诣与谢朓"],["l","p18.html","第六章 李白：寂寞的超人"],["g","附录"],["l","p19.html","李长之先生学术年表"],["l","p20.html","了解一种文化，价值在被了解者，也在了解者——谈李长之的《司马迁之人格与风格》"],["l","p21.html","李白研究中的常青树——谈李长之的《道教徒的诗人李白及其痛苦》"]];var t=document.querySelector('.toc.side');if(!t)return;var ul=t.querySelector('ul'),cur=t.getAttribute('data-cur'),tp=t.querySelector('template');
+D.forEach(function(d){var li=document.createElement('li');
+if(d[0]==='g'){li.className='grp';li.textContent=d[1];}
+else if(d[0]==='x'){var s=document.createElement('span');s.textContent=d[1];li.appendChild(s);}
+else{var a=document.createElement('a');a.href=d[1];a.innerHTML=d[2];li.appendChild(a);
+if(d[1]===cur){li.className='cur';a.setAttribute('aria-current','page');if(tp)li.appendChild(tp.content.cloneNode(true));}}
+ul.appendChild(li);});})();
