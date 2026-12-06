@@ -2000,7 +2000,8 @@ def overlay_gloss(bslug, slug, secs):
             c = chunks[start + k]
             sents, parts = split_sents(c["o"]), tr.split("¦")
             assert len(parts) == len(sents) and all(x.strip() for x in parts), (bslug, slug, start + k, "句数", len(sents), len(parts))
-            assert [o for o, _t in split_pairs(c["o"], tr)] == sents, (bslug, slug, start + k, "会退回整段悬浮")
+            # 段末孤立的“……”等残片会被 split_pairs 并入上一句，此类段退回整段悬浮，不算错
+            assert [o for o, _t in split_pairs(c["o"], tr)] == sents or _ORPHAN.fullmatch(sents[-1]), (bslug, slug, start + k, "会退回整段悬浮")
             c["t"] = tr
 
 
