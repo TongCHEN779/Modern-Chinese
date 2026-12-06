@@ -1,0 +1,114 @@
+# 新旧译名对照表
+原：本表谨为参考。因有的原书外文有误，难以核查对应译名，故仅译出字头，请读者留意。
+原：新译名　旧译名　页
+原：A
+原：Auburn　奥本，奥伯恩　奥本奥蓬　26;27
+原：Alsac　阿尔萨克　阿尔若斯　33
+原：Angouleme　安吉莱姆　汪各雷满　33
+原：Andhan　安德　安内堂　48
+原：Alfredo Rocco　阿尔弗里　洛高　175
+原：达·罗克
+原：B
+原：Beccaria　贝卡利亚　培卡利阿　1
+原：Bolcheves　博尔奇福斯　布耳什服　43
+原：Brunderburg　布鲁德伯格　白兰地堡　46
+原：Bruxelles　布鲁塞尔　不鲁日
+原：伯鲁塞尔　48;232;264
+原：Bermingham　伯明翰　伯明罕　152
+原：Brenton　布伦顿　勃兰顿　152
+原：Brockway　布罗克韦　勃洛克凡　154
+原：Bolchiwes　博尔基　布耳什服　155
+原：C
+原：Crofton　克罗夫顿　克劳甫顿　99
+原：Chiswick　奇兹威克　牵斯卫克　152
+原：Concorde　孔科尔德　康可达　155
+原：D
+原：Dartmoor　达特　打马　29
+原：Dijon　第戎　地容　33
+原：Ducpetiaux　迪克玻蒂奥　狄克百西阿　48
+原：Delienneux　德利耶纳　特乃溜才　52
+原：Duesselthal　迪塞尔　达消奥　152
+原：Demetz　德姆塞茨　提弥刺　153
+原：E
+原：Elmira　埃尔米拉　爱米拉　154
+原：F
+原：Ferri　菲利　斐利　2
+原：Forest　福里斯特　福锐　51
+原：Fuengers　芬格斯　泛其撒耳　53
+原：Francke　弗兰克　佛兰克　152
+原：G
+原：Grenoble　格雷诺布尔　雷拏勃　33
+原：Gand　冈　刚城　48
+原：Gonne　戈纳　哥纳　49
+原：Gopenhagen　哥本哈根　哥平哈根　54
+原：H
+原：Henry Cheron　亨利·谢龙　亨利·薛龙　31
+原：Hueffer　许弗　海夫脱　53
+原：Horsens　霍尔　花而森斯　54
+原：Horn　霍恩　荒恩　153
+原：J
+原：John Howard　约翰·霍华德　约翰·哈华尔德
+原：约翰·哈华特　1;239
+原：Jutila　尤特拉　极脱来地　54
+原：Johannes Falk　约翰尼斯·福尔克
+原：约罕内斯　152
+原：L
+原：Lombroso　龙布罗梭　2
+原：Cesare Lombroso 切萨雷·龙布罗梭
+原：龙波洛梭
+原：龙伯罗梭　2;240
+原：Lorraine　洛兰　劳伦　33
+原：Louvain　卢万　路文　48
+原：Legrand　勒格朗　雷格让　50
+原：M
+原：Mott Osborne　莫特·奧斯本　奥斯蓬　27
+原：Matter　马特　马德　32
+原：Merxplas　默克斯　麦撒白尔斯　51
+原：Masarik　马萨日克　马萨利克　55
+原：Mettray　梅特拉　梅特莱
+原：梅脱拉　153
+原：Massachusetts　马萨诸塞　马沙诸塞　154
+原：Miricka　米利克　米利慈克　265
+原：N
+原：Noncy　农　囊西　33
+原：Nyborg　尼堡　泥保　54
+原：S
+原：Sing Sing Prison　辛辛监狱　新新监狱　27
+原：Seine　塞内　圣纳　35
+原：Sikherhedsforvaring
+原：希克　雪构海佛领　54
+原：Sherborn　舍　希旁　154
+原：Smith　史密斯　史密斯　160
+原：P
+原：Pennsylvania　宾夕法尼亚　编斯非尼亚
+原：本雪尔文尼亚　25;183
+原：Philadelphia　费城　费拉德尔菲亚
+原：非拉特尔菲亚　25
+原：Plass　普拉斯　柏辣师　27;162
+原：Phalsbourg　法尔斯堡　法尔斯堡　33
+原：R
+原：Rouen　鲁昂　河往　33
+原：Regie　雷吉　雷其　55
+原：Randall　兰德尔　兰达儿　153
+原：Ralston　罗尔斯顿　劳司顿　164
+原：T
+原：Thouart　图阿尔　度阿　33
+原：Thuringia　蒂林　酸林其亚　46
+原：U
+原：Urban　厄本　欧本　27;162
+原：V
+原：Virvolde　维尔　非尔福德　48
+原：Vridselille　弗里　梵立特拔厘　54
+原：Victor Hugo　维克托·雨果　嚣俄　149
+原：W
+原：Wiekerm　维克　卫寇　153
+原：Y
+原：Yenikin　耶尼　让根　49
+原：Z
+原：Zwenegorod　兹温格罗　温尼哥罗　43
+原：尤斯丁尼安　犹斯嫡尼安　18
+原：爱尔兰　哀尔兰　239
+原：布达佩斯　伯达拍斯　246
+原：俄亥俄　我海我　140
+原：伊利诺伊　义利诺　140
+原：斯德哥尔摩　斯特克孚尔姆　243

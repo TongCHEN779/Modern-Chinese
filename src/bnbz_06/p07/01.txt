@@ -174,9 +174,7 @@
 原：THE ISLES OF GREECE
 原：I
 原：The isles of Greece, the isles of Greece!
-原：Where burning Sappho loved and sung,
-原：Where grew the arts of war and peace,
-原：Where Delos rose, and Phoebus sprung!
+原：Where burning Sappho loved and sung,Where grew the arts of war and peace,Where Delos rose, and Phoebus sprung!
 原：Eternal summer gilds them yet,
 原：But all, except the sun, is set.
 原：沙浮古代女诗人。生西历前六百年。
@@ -232,11 +230,7 @@
 原：瘦马披离，关名。西历前四百八十年希腊列国协商以此为列国枢纽。及波斯军来侵，斯巴达勇士三百人守此。关破，三百人皆死之。
 原：VIII
 原：What, silent still? and silent all?
-原：Ah! no ; - the voices of the dead
-原：Sound like a distant torrent's fall,
-原：And answer, "Let one living head,
-原：But one arise, – we come, we come! "
-原：'Tis but the living who are dumb.
+原：Ah! no ; - the voices of the deadSound like a distant torrent's fall,And answer, "Let one living head,But one arise, – we come, we come! "'Tis but the living who are dumb.
 原：IX
 原：In vain – in vain: strike other chords;
 原：Fill high the cup with Samian wine!
