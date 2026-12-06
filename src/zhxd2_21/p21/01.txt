@@ -1,0 +1,671 @@
+# 人名
+原：Almond,G.奥门
+原：Amherest 阿门赫斯
+原：Ankermann 安克尔曼
+原：Apollo 亚波罗
+原：Aristotle 亚里士多德
+原：Armold，Mattew 阿劳德
+原：Aswan 阿斯万
+原：Athenagoras, Greek Orthodox Patriarch 希腊正教的大主教阿塞那哥拉斯
+原：Attila 阿提拉
+原：Ayub 阿育布
+原：Bacon， Francis 培根
+原：Baraclough, G.巴拉克劳
+原：Bay 贝意
+原：Bell，Daniel 丹尼·柏勒
+原：Bennett 班纳特
+原：Bentham，Jeremy 边沁
+原：Berlin，Isaiah 艾撒克·柏林；柏尔林
+原：Beuve，Saint 绅·比文
+原：Bidney 比德尼
+原：Bismarck 俾斯麦
+原：Blache， Vidal de La 柏拉雪
+原：Blanc， Louis 布郎
+原：Block，A-lexander 布拉克
+原：Blumenthal 布洛门塔斯
+原：Boas 博亚斯
+原：Bogardus 波格都斯
+原：Bonald 波纳德
+原：Brezhnev 柏兹涅夫
+原：Bruno,Giordano 布鲁诺
+原：Burgess 波尔格斯
+原：Bury， J. B.柏利
+原：Carlycle，Thomas 卡莱尔
+原：Carrington，Hereward 开瑞顿
+原：Carver 卡富尔
+原：Castro 卡斯楚
+原：Cherbullicz, Victor 齐布利兹
+原：Church，A.乔琪
+原：Cicero 希西诺
+原：Clausewitz, Karl. von 克劳塞维茨
+原：Coleridge 柯利瑞基
+原：Constantine the Great 君士坦丁大帝
+原：Cortes, Donose 科特士
+原：Coutu 蔻图
+原：Curr 蔻尔
+原：Dalton，John 达勒顿
+原：Darwin, Charles Rober 达尔文
+原：Davis 戴维斯
+原：Delphi 德勒菲
+原：Democritus, C.德摩克利图
+原：Descartes, Rene 代嘉德
+原：Desdemona 德士底摩纳
+原：Dionysus 岱俄尼塞斯
+原：Dollard 达拉德
+原：Douglas，William O.道格拉斯
+原：Einstein，Albert 爱因斯坦
+原：Elliot， Chales 嘉理义律
+原：Euclid 欧基理德
+原：Fallers，Lloyd 弗勒斯
+原：Faraday，Michael 法拉第
+原：Farouk I 法鲁克一世
+原：Fichet, J. G.菲希特
+原：Ford, C. S.福尔特
+原：Ford, H.福特
+原：Ford, J.福尔德
+原：Frank，Walter 法兰克
+原：Franke, Otto 鄂图·法兰克
+原：Frankenstein 弗兰坎斯坦
+原：Frazer, Sir James George 瑞兹
+原：Freud, S.弗洛依德
+原：Frobenius 福洛宾尼斯
+原：Fromm，Erich 弗洛门
+原：Galilei，Galileo 伽利略
+原：Gasset， José Ortegay Y.嘉赛特
+原：Gillin and Gillin 吉琳与吉琳
+原：Glanvill, Joseph 格兰维勒
+原：Goethe 歌德
+原：Graebner 格雷布尼尔
+原：Gustavson， Carl G.格斯塔夫逊
+原：Hall, Alexander Wiford 荷勒
+原：Hallowell 赫鲁维勒
+原：Hamlet 哈姆雷特
+原：Hammarskjold, Dag 达格·哈玛绍
+原：Hannibal 汉尼拔
+原：Harris，M.哈瑞斯
+原：Hay，John 约翰·海
+原：Hayek，F.A.海耶克
+原：Heaviside， Oliver 希维赛
+原：Herskovits 赫尔柯维兹
+原：Hitler，A.希特勒
+原：Hobbes，Thomas 霍布斯
+原：Hoffer， Eric 霍弗尔
+原：Hofstadter，Richard 霍夫斯泰德
+原：Humboldt， Baron Von 洪波特
+原：Hume， David 休谟
+原：Hutchins，Robert 赫钦士
+原：Hutton, Granam 赫顿
+原：Huxley, Aldous 赫胥黎
+原：Huxley, Julian 赫胥黎1
+原：Iago 伊亚哥
+原：Jacobs 雅各斯
+原：James， William 詹美士
+原：Jaspers， Karl 耶司帕司
+原：Kafirs 克夫尔
+原：Kant, Immanuel 康德
+原：Katz 克茨
+原：Keesing， Felix M.奇森
+原：Kelly 凯利
+原：Kennedy 甘尼迪
+原：Kenyatta，Jomo 坎亚塔
+原：Kipling, Rudyard 齐柏玲
+原：Kluckhohn, Clyde 克罗孔
+原：Koch， Adrienne 柯赫
+原：Kosygin 柯锡金
+原：Kotarbinski， T.科塔宾斯奇
+原：Kroeber， A. L.克鲁伯
+原：Kuznetsov，Nikolai G.库真托夫
+原：Lalourette，Kenneth Scott 勒托雷
+原：Langer, S.兰格
+原：Lasch，Christopher 勒希
+原：Laski， H.拉斯奇
+原：Leakey 利凯
+原：Leibniz, G.莱布尼兹
+原：Leighton 莱顿
+原：Lerner, D.冷纳
+原：Lerner， Max 伦纳尔
+原：Lesniewski,S.勒斯尼夫斯奇
+原：Levy, M.李维
+原：Liberman，Evsei 李伯曼
+原：Linton， R.林顿
+原：Locke, John 洛克
+原：Lowell, A. Lawrencc 罗威勒
+原：Lowie 洛维
+原：Lukasiewicz， Jan 卢加希维支
+原：Macartney 马嘉尼
+原：Machiavelli 马基维里
+原：MacIVER,R.M.墨克斐
+原：Maistre，De 狄·梅斯特
+原：Maitland, F. W.梅特伦
+原：Malinowski 墨林洛弗斯奇
+原：Marcuse, H.马尔刻塞
+原：Maxwell, James Clcrk 马克司威勒
+原：McNeill, William H.麦克尼勒
+原：Mead 梅德
+原：Mead， George Herbert 米谛
+原：Mead，Margaret 梅德
+原：Meerloo, Joost A.美尔乐
+原：Merton, Rober K 麦尔顿
+原：Meyerhoff, Hans 梅叶霍夫
+原：Midas 迈达斯
+原：Mill, J.S.穆勒
+原：Mills， C. Wright 穆勒斯
+原：Mises， Von 米哲士
+原：Morris 莫利斯
+原：Mosser， Justus 缪哲尔
+原：Mueller， Karl Alexander Von 缪勒尔
+原：Murdock 孟达克
+原：Murdock， George 莫达克
+原：Napier，William John 律劳卑
+原：Nehru， J.尼鲁
+原：Newton， Isaac 牛顿
+原：Nimkoff 尼门可夫
+原：Northrop， F. S.C.诺浦0
+原：O'Dea，Thomas 阿底亚
+原：Ogburn 奥格本;欧格本
+原：Oppenheim， Felix E.奥本海门
+原：Orwell， George 奥维勒
+原：Osgood 阿斯各
+原：Othello 阿塞罗
+原：Palmerston 巴门斯顿
+原：Panunzio 潘伦齐阿
+原：Pareto， V.柏瑞图
+原：Park 巴尔克
+原：Parsons，Talcott 柏逊斯
+原：Pericles 波利克里兹
+原：Perry，Commodore 柏利
+原：Plato 柏拉图
+原：Pollock，F.波拉克
+原：Popper, Karl R.波柏尔
+原：Protagoras of Abdera 普罗泰哥拉斯
+原：Proudhon 普鲁东
+原：Radin，Paul 雷顿
+原：Rank 兰克
+原：Redfield，Robert 拉德非得
+原：Reichenbach，Hans 莱兴巴赫
+原：Reischuer，Edwin O.赖世和
+原：Rickert 瑞克特
+原：Riesman， David 黎斯曼
+原：Riggs， F. W.雷格斯
+原：Russell， Bertrand 罗素
+原：Sapir 萨皮尔
+原：Schaff 雪弗
+原：Schanck 施恩克
+原：Schils， Edward 希勒斯
+原：Schleiemacher 施莱尔马赫尔
+原：Schmidt 施梅特
+原：Schumpeter, J.舒彼德
+原：Schwartz， Benjamin 史华泽
+原：Schweitzer，Albert 史怀哲
+原：Semple， Ellen Churchill 塞门波
+原：Shah Reza 瑞查夏(沙乌地阿拉伯王名）
+原：Singer. M.辛格
+原：Small 史莫勒
+原：Socrates 苏格拉底
+原：Sorokin 索罗金
+原：Spencer, Herbert 斯宾塞
+原：Spengler, Oswald 史宾格勒
+原：Spock， B.施巴克
+原：Stein，Maurice R.斯泰因
+原：Stern 史特恩
+原：Stevenson, Adlai 史迪文逊
+原：Strawson, P. F.斯塔逊
+原：Sukarno 苏卡诺
+原：Sutbeland 苏柏兰特
+原：Swishert， Earl 施威雪
+原：Talmon, J. L.陶勒曼
+原：Tarski， A.塔斯奇
+原：Thomas 汤玛斯
+原：Titiev，M.提第也夫
+原：Tocqueville, Alexisde 托克维勒
+原：Toennies. F.顿尼斯
+原：Tonnies, Ferdinand 顿尼斯
+原：Toynbee,Arnold Joseph 陶英贝
+原：Trendelenburg 传德伦堡
+原：Trotsky, Leon 托洛斯基
+原：Tumin 杜明
+原：Tylor 泰勒
+原：Untereiner，Wayne 翁特瑞纳
+原：Veblen, Thorstein 法布伦
+原：Vidich, Arthur J.维底奇
+原：Voltaire, Jean Francois Marie Arouet福尔泰
+原：Vries， Egbert de.芬利士
+原：Wallace， Anthony 华勒士
+原：Ward 华尔德
+原：Washburn， S. L.华希本
+原：Weber, Max 韦伯
+原：Weiss，Paul 维斯
+原：Westermarck，Edward 维斯特马克
+原：Wiener，Norbert 维那尔
+原：Willey 维利
+原：Williams 威廉
+原：Williams, Francis 威廉斯
+原：Wilson, Woodrow 威廉逊
+原：Wilthey 狄勒泰
+原：Windelband，Wilhelm 温德邦
+原：Winston 温斯顿
+原：Wissler 维斯勒
+原：Wittfogel， Karl A.维特夫哥
+原：Wodziwob 瓦德奇瓦布
+原：Woodward 乌德吾
+原：Worshorne，Peregrine 华斯霍恩
+原：Wovoka 乌法加
+原：Wright, Arthur F.莱特
+原：Yinger, J. Milon 英格尔
+原：Zhukov， Georgy 朱可夫
+原：Znaniecki， Florian 詹尼士
+
+# 名词
+原：a closed society 封闭的社会
+原：a cognitive statement 认知的陈述词
+原：a dyanmic category 动态的范畴
+原：a metaphysical fiction 玄学的构想
+原：a necessary cvil 必要之恶
+原：a self-sufficient system 自足的系统
+原：A Unified Science of Culture 统一的文化科学
+原：a value statement 价值的陈述词
+原：accommodation and adjustment 调整
+原：acculturation 濡化
+原：Actone 行子
+原：actual man of action 实际的行动人物
+原：adaptation level 适应平面
+原：affinal family 配偶家庭
+原：agents 动因
+原：Ainu 艾奴人
+原：alternatives 选样
+原：ambivalent character 对极性
+原：analytical model 分析的型模
+原：Anomie 脱序
+原：approach-approach conflict 趋进与趋进的冲突
+原：approach-avoidance conflict 趋进与规避的冲突
+原：Archimedes-like 阿基米德似的
+原：arrested 拘束
+原：artifact 人为物件
+原：aspects 方相
+原：assimilative nativistic movement 同化式的本土运动
+原：asymmetrical 对称性的
+原：atomic fact 原子事实
+原：authoritarian 权威的；权威主义的
+原：authoritarian atmosphere 权威主义的气氛
+原：authoritarian personality 权威性格
+原：authoritative 可靠的
+原：authority 权威
+原：autochthonous origin 野蛮的根源
+原：automatization 自动化
+原：avoidance-avoidance conflict 规避与规避的冲突
+原：axiom 设理公理
+原：Banks Islands 班克斯群岛
+原：base line of accutluration 文化濡化的基线
+原：base of acculturation 濡化基线
+原：being betrayed 被诱拐
+原：bifurcation 对分
+原：bio-cultural 生物文化的
+原：Bolshevik System 波尔希维克制度
+原：Boyle's Law 波义尔定律
+原：built-in 装进去的
+原：bureaucracy 官办制度
+原：Calvinist 克尔文主义者
+原：cancerization 癌化
+原：capability 能量
+原：caste 封级
+原：cause 原因
+原：Charisma 奇理斯玛
+原：Charismatic character 奇理斯玛人物
+原：Cherkess 切尔克斯
+原：Chipewas 奇帕瓦斯人
+原：Chukchi 楚克齐人
+原：claim 要求，意见
+原：closed society 封闭的社会
+原：coercion 镇摄作用
+原：coercive power 镇制力
+原：cognitive thinking 认知的思想
+原：communication theory 信息论
+原：communist personality 共产性格
+原：complex minded 心思复杂
+原：compulsion 强制
+原：conceptual meaning 概念意义
+原：conceptual scheme 概念图式
+原：conformity 合模
+原：confused verbiage 混乱的空词
+原：consanguineous family 血缘家庭
+原：conservative reorgnization 保守性的再组合
+原：consolidate 巩固
+原：construct(s)构造；建构
+原：contra-acculturation 反濡化
+原：coordinative definition 坐标界说
+原：corollary 绪论
+原：cosmic feeling 宇宙感
+原：cosmopolitanism 世界的主义
+原：coup détat 苦迭打
+原：creative reogranization 创造性的再组合
+原：Crimean War 克里米亚战争
+原：cultural axioms of groups 文化公设
+原：cultural base line 文化基线
+原：cultural determnism 文化的决定论
+原：cultural dignity 文化的尊严
+原：cultural dynamics 文化动理
+原：cultural material 文化材料
+原：cultural self-reassertion 文化的重新自我肯定
+原：cultural self-justification文化的自圆
+原：cultural tension 文化紧张
+原：cultural utopianism 文化的乌托邦论
+原：cybernetics 电脑学
+原：Damocles sword 德谟克利斯的剑
+原：defence mechanism 防卫轨序
+原：Demythologization 反神话化
+原：descriptive 记述名词
+原：Descriptive Metaphysics 记述的形上学
+原：developmem 发展
+原：dichotomous division 二分法
+原：dichotomy 二值法
+原：diffused 扩散
+原：dilemma 两难论式
+原：dimensions 次元
+原：discipline man 训练人
+原：discursive discourse 析理式的讨论
+原：dislocation 失所
+原：dogma 独格码
+原：dogmatic democracy 独断的民主
+原：Dorian 多利安人
+原：Double-Mindedness 二心
+原：duplicate 复制
+原：dynamic equilibrium 动理的平衡
+原：dynamism 动理
+原：dysfunction 功能退废
+原：Easter Island 复活岛
+原：ecumenicalization 普遍化
+原：effective 效力的
+原：efficacy 效能
+原：efficiency 效力
+原：ego-synthesis 自我综合
+原：egotism 唯我主义
+原：elite 精干
+原：emotive meaning 情绪意义
+原：enumerative definition 权举定义
+原：Eskimo of Morton Sound 莫顿桑的爱斯基摩人
+原：estrangement 离异
+原：ethical orientation 伦向
+原：ethical status 伦况
+原：ethnocentrism 我族中心主义
+原：ethocracy 儒治
+原：ethos 意索
+原：evil 恶
+原：existentialism 存在主义
+原：exit 活口
+原：explanatory power 说明力
+原：factual statement 事实陈述词
+原：father-image 父亲意像
+原：fiction 虚构
+原：Fiji 费基岛
+原：Fijian 费基岛人
+原：folklore 氏族传统
+原：folkway 氏族生活方式;社习
+原：form 形式
+原：formulate 形制，型定
+原：frame of reference 指涉架构
+原：free 自由的
+原：freedom 自由
+原：functional relationship 功能的关系
+原：functionally-diffuse 功能普化的
+原：functionally specific 功能专化的
+原：funeral oration 葬礼演词
+原：gamut 全音阶
+原：Garantua 大食魔
+原：Gemeinschaft society 通体社会
+原：gene 基因
+原：gco-centric theory 地球中心论
+原：Gesllschaft Society 联组社会
+原：Gestapo 盖世太保
+原：given part 所设部分
+原：goal orientation 目标定向型
+原：Gordian Knot 哥底安结
+原：grounds 理由
+原：group feeling 群体情绪
+原：group imperative 团体的应迫；团体应迫
+原：guilds 基尔特
+原：Hayti 海第(岛)
+原：heterogeneity 异质
+原：heterogeneous elements 异质要素
+原：historicism 历史中心论
+原：homeostatic system 自定体系
+原：hominine 拟人
+原：homo faber 思人
+原：homo sapiens 真人
+原：homogeneous 同质
+原：Hottentots 霍顿图人
+原：Hudson Bay 赫德逊湾
+原：humanics 人理学
+原：I 主我
+原：iconoclast 偶像破坏主义者
+原：ideal culture 理想文化
+原：ideal type 理构类型
+原：ideal types 理构型模
+原：idealistic 理想主义的
+原：idealized 理想化
+原：identify with 认同于
+原：ideological combat 意底牢结冲斗
+原：ideology 意底牢结
+原：image of language 语言的意像
+原：imperative 应迫
+原：Inca culture 印加文化
+原：incest taboos 亲子性忌
+原：independence proof 独立证明
+原：Index Expurgatories 禁书目
+原：individualism 个体主义
+原：inner-directed types 内导类型
+原：inner solidarity 内部巩固
+原：innovation 革新
+原：instinctively 本能地
+原：institution 制度
+原：institutional behavior 制度行为
+原：institutional imperative 建制的应迫
+原：institutional psychology 制度的心理
+原：institutionalized thought 制度化的思想
+原：instrumentalized 工具化
+原：integration 整合
+原：internalization 内化
+原：interpenetrating互相渗透的
+原：in-nu 英绿
+原：inversion 逆反
+原：Iroguois Indians 艾科斯印第安人
+原：Isfahan 伊士法罕人
+原：Jacobin democracy 雅各宾士的民主
+原：Kenya 坎亚
+原：Kob-ln-na 苦农纳
+原：Koriaks 柯瑞克斯人
+原：Kurds 苦尔德
+原：larger developmental continuum 广大的发展地持续面
+原：legitimacy 合法性
+原：Leviathan 巨灵
+原：libido 力必多
+原：limit 极限
+原：limit of adjustment 适应极限
+原：linguistic accident 语言上的偶然
+原：Lower paleolithic 旧石器时代中期
+原：Magna Charta 大宪章
+原：maladjusment 适应不良
+原：Mana 玛纳
+原：marginal differentiation 边际的区别
+原：Marie Bonaparte 波拿泡特
+原：mass society 群集社会
+原：materialistic 唯物的
+原：Maya Culture 马耶文化
+原：Me 社我
+原：mental immobility 心性凝滞
+原：mentality 心性
+原：Mesolithic 中石器时代
+原：Messianic prophecy 弥赛亚式的预言
+原：metaphysical myth 玄学迷执
+原：mobile habit 机动习惯
+原：model personality 模式性格
+原：Model T 汽车
+原：Mogul 蒙古儿
+原：momentum 动机
+原：moral exhortation 道德劝戒
+原：moral framework 道德架构
+原：moral parochialism 道德的地域主义
+原：moral potentiality 道德势能
+原：moral universalism 道德的普遍主义
+原：norally free 外于道德
+原：Mores 基德
+原：Morocco 摩洛哥
+原：motivational conflict 动机冲突
+原：myth 迷执
+原：naked power 赤裸权力
+原：national feeling 民族情绪
+原：nativistic movement 本土运动
+原：nenenot 尼尼奈
+原：Neolithic 新石器时代
+原：Nevada Paiute 派乌特部族
+原：nimbus 光圈
+原：nominalism 唯名主义
+原：normative pattern 规范型模
+原：nostalgia 怀乡愁0
+原：obscurantism 蒙昧主义
+原：One-man decision 一人决定
+原：One-one correspondence 一一相当
+原：open society 开放社会
+原：oracular philosophy 神谕哲学
+原：other-directed types 他导类型
+原：pan-moralism 泛道德主义
+原：pan-politicism 泛政治主义
+原：participation 参预
+原：particularism 特殊主义
+原：paternalism 父权主义
+原：pathos 拒评
+原：patriarchal complex 长老意结
+原：perpetuative nativistic movement 存续式的本土运动
+原：personality formation 性格形成
+原：personality system 性格系统
+原：Peyote 皮约特教
+原：phases 方相
+原：phlogiston theory 火气说
+原：physico-biological 物理生物的
+原：point of reference 参考点
+原：political monopoly 政治专利
+原：postulate 设准
+原：potential man of action 潜在的行动人物
+原：power 权力
+原：pragmatism 实效主义
+原：pre-freedom period 自由先期
+原：prescientific 前科学
+原：prescription 预规
+原：prescriptive thinking 方范的思想
+原：prestige 声威
+原：prestige suggestion 声威提示
+原：prestige symbol 声威符号
+原：presupposed 预先设定的
+原：primary group 始原群体
+原：primary relation 始原关系
+原：primary society 原级社会
+原：primitive integrity 始原的完整性
+原：Priscillismin Spain 西班牙的普林斯林
+原：proto-institute 雏型制度
+原：proto-relationship 原基的关系
+原：Provincalism 区域主义
+原：pseudo-philosophical 拟似哲学的
+原：pseudo-problem 拟似问题
+原：pseudo-religion 拟似的宗教
+原：pseudo-revolution 拟似革命
+原：psychological anthropology 心理人类学
+原：rational liberalism 理智的自由主义
+原：rationalistic constuctivism 理性主义的建构主义
+原：rationalization 理由化；合理化
+原：reaction 回动
+原：reactive adaptation 回反适应
+原：reading base line 阅读基线
+原：real culture 实际文化
+原：reason 理由
+原：reasoning 推理
+原：regression 返退作用
+原：reified 实化
+原：reinen Vernuft 纯粹理性
+原：revolutionism 革命主义
+原：rhapsody 狂想曲
+原：romet人
+原：roughly 大致地
+原：ruminate 反刍
+原：scientific humanism 科学的人本主义
+原：secondary reinforcement 加強激励
+原：secondary society 次级社会
+原：secularization 俗世化
+原：self-castigation 自我酷评
+原：self-sameness 自同
+原：semantic circumscribing 语意范限
+原：semantical circums-cribing语意的划限
+原：semantics 语意学
+原：sense-data 感觉基科
+原：sense of apodictic certainty 毋庸置疑的确定感
+原：sense of mission 使命感
+原：significance 意义
+原：simple certainty 简单的确定
+原：single minded 心思单纯
+原：social character 社会性格
+原：social control 社会控制
+原：social mobility 社会流动
+原：social myth 社会迷执
+原：social stratification 社会阶级
+原：socialization 社化
+原：special pleading 片面之词
+原：specific 特定的
+原：speculation 玄思
+原：speedomania 恐速病
+原：spheres of life 生活圈子
+原：spiritual 精神的
+原：spontaneity 状态
+原：spontaneous 未经意的
+原：state of affair 事态
+原：status orientation 地向定向型
+原：straight-jacketism 夹克主义
+原：sufficient-necessary condition 充足而又必要的条件
+原：supernatural 超自然的
+原：symmetry 对称
+原：syncretism 综摄
+原：syndrome 森多门
+原：system-like 准系统
+原：taboo 禁忌
+原：tabular rase 心如白纸
+原：taming of the shrew 驯悍
+原：telocratic society 目的社会
+原：temporal 世俗的
+原：tender-minded 软心
+原：the philosophy of denial 否定的哲学
+原：The prince 霸术
+原：the sense of self-importance 自我重要感
+原：the sociology of knowledge 知识社会学
+原：theoretic polarization 理论上的两极性
+原：theoretical knowledge 理论知识
+原：theoretical philosophy 理论哲学
+原：theory construction 理论构造
+原：Thesis on Feuerbach 费尔巴赫论纲
+原：thinking phobia 恐思症
+原：total system 全系统
+原：tough-minded 硬心
+原：tradition-directed types 跟着传统走的类型
+原：tradition following 传统跟随
+原：trait特征
+原：trait-complex 特征丛结
+原：transformation 形变
+原：transvaluation of all values 重新评估一切价值
+原：Treaty of Karlowitz 卡洛维兹条约(1699,土奥签订)
+原：trend 趋向
+原：truth value 真值
+原：TV-Apathy 电视冷漠症
+原：tyranny of majority 多数的暴力
+原：Ungava Bay 乌格瓦区湾
+原：unique 单一的
+原：Universalism 普遍主义
+原：Upper Paleolithic 旧石器时代上期
+原：valuative term 价值名词
+原：value curtain 价值之幕
+原：value fad 价值迷
+原：value orientation 价值取向
+原：variable 变数
+原：Veddah 维达人
+原：vices 恶目
+原：vicinal isolation 邻近离隔
+原：Wahrlehre 真理论
+原：Weltanschauungen 世界观
+原：Winnebago Indians 温尼悲歌族的印第安人
+原：Wooblands 乌兰滋
+原：xenophobia 恐外症
