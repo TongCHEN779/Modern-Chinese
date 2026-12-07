@@ -1,0 +1,7 @@
+(function(){var D=[["l","p01.html","前言"],["g","小说"],["l","p02.html","海滨故人"],["l","p03.html","一个著作家"],["l","p04.html","一封信"],["l","p05.html","两个小学生"],["l","p06.html","灵魂可以卖吗？"],["l","p07.html","或人的悲哀"],["l","p08.html","彷徨"],["l","p09.html","丽石的日记"],["l","p10.html","父亲"],["l","p11.html","幽弦"],["l","p12.html","胜利以后"],["l","p13.html","蓝田的忏悔录"],["l","p14.html","何处是归程"],["l","p15.html","秋风秋雨愁煞人"],["l","p16.html","时代的牺牲者"],["l","p17.html","西窗风雨"],["l","p18.html","一幕"],["l","p19.html","曼丽"],["l","p20.html","房东"],["l","p21.html","一个情妇的日记"],["l","p22.html","水灾"],["g","散文"],["l","p23.html","月下的回忆"],["l","p24.html","蓬莱风景线"],["l","p25.html","愁情一缕付征鸿"],["l","p26.html","雷峰塔下"],["l","p27.html","夜的奇迹"],["l","p28.html","春的警钟"],["l","p29.html","秋声"],["l","p30.html","生命的光荣"],["l","p31.html","东京小品"],["l","p32.html","异国秋思"],["l","p33.html","夏的歌颂"],["l","p34.html","我愿秋常驻人间"],["l","p35.html","玫瑰的刺"]];var t=document.querySelector('.toc.side');if(!t)return;var ul=t.querySelector('ul'),cur=t.getAttribute('data-cur'),tp=t.querySelector('template');
+D.forEach(function(d){var li=document.createElement('li');
+if(d[0]==='g'){li.className='grp';li.textContent=d[1];}
+else if(d[0]==='x'){var s=document.createElement('span');s.textContent=d[1];li.appendChild(s);}
+else{var a=document.createElement('a');a.href=d[1];a.innerHTML=d[2];li.appendChild(a);
+if(d[1]===cur){li.className='cur';a.setAttribute('aria-current','page');if(tp)li.appendChild(tp.content.cloneNode(true));}}
+ul.appendChild(li);});})();

@@ -1,0 +1,7 @@
+(function(){var D=[["l","p01.html","总序"],["g","梨花开处忆家山"],["l","p02.html","回归"],["l","p03.html","乡音"],["l","p04.html","“三过门间老病死”"],["l","p05.html","西厢记"],["l","p06.html","空山鸟语"],["l","p07.html","乾坤清气得来难"],["l","p08.html","寻觅"],["l","p09.html","梨花开处忆家山"],["g","雅隆河一首雄奇的史诗"],["l","p10.html","用破一生心"],["l","p11.html","少帅诗怀"],["l","p12.html","雅隆河，一首雄奇的史诗"],["l","p13.html","黄陵思絮"],["l","p14.html","香冢"],["l","p15.html","情在不能醒"],["l","p16.html","神女仍无恙"],["l","p17.html","石上精灵"],["l","p18.html","龙湖之会"],["g","西洋景"],["l","p19.html","“少年版”福尔摩斯"],["l","p20.html","李煜与爱因斯坦"],["l","p21.html","西洋景"],["l","p22.html","机器人演剧"],["l","p23.html","剧作家的生命原版"],["l","p24.html","冷硬而炽烈的生命之华"],["g","一蓑烟雨任平生"],["l","p25.html","独托诗文展素心"],["l","p26.html","谈龙录"],["l","p27.html","昏镜词"],["l","p28.html","押会"],["l","p29.html","闲话酒令"],["l","p30.html","“智囊”古今谈"],["l","p31.html","“错认颜标”的笑话"],["l","p32.html","公道，站在时间老人的门口"],["l","p33.html","废物——放错了位置的有用之材"],["l","p34.html","一蓑烟雨任平生"]];var t=document.querySelector('.toc.side');if(!t)return;var ul=t.querySelector('ul'),cur=t.getAttribute('data-cur'),tp=t.querySelector('template');
+D.forEach(function(d){var li=document.createElement('li');
+if(d[0]==='g'){li.className='grp';li.textContent=d[1];}
+else if(d[0]==='x'){var s=document.createElement('span');s.textContent=d[1];li.appendChild(s);}
+else{var a=document.createElement('a');a.href=d[1];a.innerHTML=d[2];li.appendChild(a);
+if(d[1]===cur){li.className='cur';a.setAttribute('aria-current','page');if(tp)li.appendChild(tp.content.cloneNode(true));}}
+ul.appendChild(li);});})();
