@@ -628,12 +628,12 @@ POETRY = {
     "baiyimeng": _scan_spec("baiyimeng", "一个白日梦", "闻一多 著"),
     "yidaicirenliqingzhao": _scan_spec("yidaicirenliqingzhao", "一代词人李清照", "前进、李宗益 主编"),
     "yishengqishi": _scan_spec("yishengqishi", "一生的启示：100个圣经故事", "郭成 主编"),
-    "qiguochunqiu": _scan_spec("qiguochunqiu", "七国春秋平话", "佚名 著"),
+    "qiguochunqiu": {**_scan_spec("qiguochunqiu", "七国春秋平话", "佚名 著"), "original_footer": "标点、注释、题解、白话为整理时所加（编者自撰，仅供辅助阅读，以原文为准）；文字据书籍扫描件识别整理，尚未逐字校对。"},
     "sanguorenwusanlun": _scan_spec("sanguorenwusanlun", "三国人物散论", "方诗铭 著"),
     "sanguoshihua": _scan_spec("sanguoshihua", "三国史话", "吕思勉 著"),
     "yuguofan": _scan_spec("yuguofan", "《红楼梦》、《西游记》与其他：余国藩论学文选", "余国藩 著　李奭学 编译"),
     "lixiangguoshixue": _scan_spec("lixiangguoshixue", "《理想国》的诗学研究", "王柯平 著"),
-    "sanrenxing": _scan_spec("sanrenxing", "三人行：鲁迅、许广平与朱安", "曾智中 著"),
+    "sanrenxing": {**_scan_spec("sanrenxing", "三人行：鲁迅、许广平与朱安", "曾智中 著"), "sub_vertical": True},
     "jinsebiji": _scan_spec("jinsebiji", "《金色笔记》阅读提示与背景材料", "陈才宇 著"),
     "yigerentiaowu": _scan_spec("yigerentiaowu", "一个人跳舞：西方文人的独身", "青黛 著"),
     "yigerencunzhuang": _scan_spec("yigerencunzhuang", "一个人的村庄", "刘亮程 著"),
@@ -645,7 +645,7 @@ POETRY = {
     "feiwuyishujia": _scan_spec("feiwuyishujia", "一个废物艺术家的自白", "［美］菲利普·迪克 著　范小青 译"),
     "zgsixiangshijiangao": _scan_spec("zgsixiangshijiangao", "中国思想史讲稿", "方旭东　朱承 编写"),
     "luandouzhilian": _scan_spec("luandouzhilian", "乱都之恋", "张我军 作"),
-    "ershiwushikuaidu": _scan_spec("ershiwushikuaidu", "二十五史快读", "周德钧 主编"),
+    "ershiwushikuaidu": {**_scan_spec("ershiwushikuaidu", "二十五史快读", "周德钧 主编"), "original_footer": "白话据原书译述逐句整理；文字据书籍扫描件识别整理，尚未逐字校对。"},
     "zgjdsshiwujiang": _scan_spec("zgjdsshiwujiang", "中国近代史十五讲", "朱英 著"),
     "dwzj_30": _scan_spec("dwzj_30", "光绪传", "孙孝恩　丁琪 著"),
     "dwzj_29": _scan_spec("dwzj_29", "雍正传", "冯尔康 著"),
@@ -1906,6 +1906,10 @@ def parse_poems(paths):
                 else:
                     o, t = ln[2:].strip(), None
                 cur["chunks"].append({"o": o, "t": t, "notes": []})
+            elif ln.startswith("引："):      # 独立成段的引文：整段缩进，与正文区分
+                cur["chunks"].append({"o": ln[2:].strip(), "t": None, "quote": True, "notes": []})
+            elif ln.startswith("小题："):      # 篇内小标题：页内黑体显示，不进目录
+                cur["chunks"].append({"o": ln[3:].strip(), "t": None, "subh": True, "notes": []})
             elif ln.startswith("诗："):
                 if "||" in ln:      # 带白话的诗行：居中显示，逐句悬浮白话
                     o, t = (x.strip() for x in ln[2:].split("||", 1))
@@ -2249,7 +2253,7 @@ def build_poetry(bslug, spec):
                         if spec.get("ed_notes"):
                             body = ed_html(body, ed_state)
                         body += NOTE_MARK * tail
-                        parts.append(f'<p class="v {pstyle}{poem}">{circ_sup(body, src_marks)}</p>')
+                        parts.append(f'<p class="v {pstyle}{poem}{" quote" if ch.get("quote") else ""}{" subh" if ch.get("subh") else ""}">{circ_sup(body, src_marks)}</p>')
                 else:
                   spans = ""
                   pairs = marked_pairs(ch["o"], ch["t"], at)
