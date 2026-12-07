@@ -628,7 +628,7 @@ POETRY = {
     "baiyimeng": _scan_spec("baiyimeng", "一个白日梦", "闻一多 著"),
     "yidaicirenliqingzhao": _scan_spec("yidaicirenliqingzhao", "一代词人李清照", "前进、李宗益 主编"),
     "yishengqishi": _scan_spec("yishengqishi", "一生的启示：100个圣经故事", "郭成 主编"),
-    "qiguochunqiu": {**_scan_spec("qiguochunqiu", "七国春秋平话", "佚名 著"), "original_footer": "标点、注释、题解、白话为整理时所加（编者自撰，仅供辅助阅读，以原文为准）；文字据书籍扫描件识别整理，尚未逐字校对。"},
+    "qiguochunqiu": {**_scan_spec("qiguochunqiu", "七国春秋平话", "佚名 著"), "original_footer": "标点、注释、题解为整理时所加（编者自撰，仅供辅助阅读，以原文为准）；文字据书籍扫描件识别整理，尚未逐字校对。"},
     "sanguorenwusanlun": _scan_spec("sanguorenwusanlun", "三国人物散论", "方诗铭 著"),
     "sanguoshihua": _scan_spec("sanguoshihua", "三国史话", "吕思勉 著"),
     "yuguofan": _scan_spec("yuguofan", "《红楼梦》、《西游记》与其他：余国藩论学文选", "余国藩 著　李奭学 编译"),
