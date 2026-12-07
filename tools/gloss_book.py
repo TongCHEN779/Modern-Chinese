@@ -17,7 +17,7 @@ import build
 
 def chunks_of(book, page):
     secs = build.parse_poems(sorted((ROOT / "src" / book / page).glob("*.txt")))
-    return [c for s in secs for c in s["chunks"] if "tbl" not in c]
+    return [c for s in secs for c in s["chunks"] if "tbl" not in c and not c.get("subh")]
 
 
 def main():

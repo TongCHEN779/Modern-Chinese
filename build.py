@@ -2122,7 +2122,7 @@ def overlay_gloss(bslug, slug, secs):
     files = sorted(d.glob(f"{slug}__*.json")) + ([d / f"{slug}.json"] if (d / f"{slug}.json").exists() else [])
     if not files:
         return
-    chunks = [c for s_ in secs for c in s_["chunks"] if "tbl" not in c]
+    chunks = [c for s_ in secs for c in s_["chunks"] if "tbl" not in c and not c.get("subh")]      # 篇内小标题不配白话
     for f in files:
         data = json.loads(f.read_text(encoding="utf8"))
         start = data.get("start", 0)
@@ -2216,6 +2216,9 @@ def build_poetry(bslug, spec):
                 if ch.get("diagram"):
                     parts.append(f'<pre class="source-diagram" style="max-width:100%;overflow-x:auto">{esc(ch["o"])}</pre>')
                     continue
+                if ch.get("subh"):      # 篇内小标题：与节标题同样式，不进目录
+                    parts.append(f'<h3 class="subh">{ed_plain(esc(ch["o"]))}</h3>')
+                    continue
                 chunk_start = len(parts)
                 _tune = lambda c: "o" in c and bool(re.fullmatch(r"〔[^〕]*〕", c["o"].strip()))
                 _stage = lambda c: "o" in c and bool(re.fullmatch(r"（[^）]*）", c["o"].strip()))
@@ -2253,7 +2256,7 @@ def build_poetry(bslug, spec):
                         if spec.get("ed_notes"):
                             body = ed_html(body, ed_state)
                         body += NOTE_MARK * tail
-                        parts.append(f'<p class="v {pstyle}{poem}{" quote" if ch.get("quote") else ""}{" subh" if ch.get("subh") else ""}">{circ_sup(body, src_marks)}</p>')
+                        parts.append(f'<p class="v {pstyle}{poem}{" quote" if ch.get("quote") else ""}">{circ_sup(body, src_marks)}</p>')
                 else:
                   spans = ""
                   pairs = marked_pairs(ch["o"], ch["t"], at)
