@@ -22,7 +22,7 @@ def main(slugs):
         i = s.index('    "bnbz_100": "')
         j = s.index("\n", i) + 1
         s = s[:j] + f'    "{slug}": {json.dumps(m["intro"], ensure_ascii=False)},\n' + s[j:]
-        c = m["title"][0]
+        c = m["title"].lstrip("《")[0]
         k = s.index("INITIAL = {")
         e = s.index("\n", k) + 1
         if f'INITIAL.setdefault("{c}"' not in s and f'"{c}": "' not in s[k:e]:

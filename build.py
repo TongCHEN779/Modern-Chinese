@@ -2458,7 +2458,8 @@ def build_poetry(bslug, spec):
 INITIAL = {"历": "L", "中": "Z", "宋": "S", "李": "L", "张": "Z", "红": "H", "蒲": "P", "二": "E", "佛": "F", "哥": "G", "献": "X", "九": "J", "聆": "L", "论": "L", "马": "M", "名": "M", "暮": "M", "人": "R", "三": "S", "肖": "X", "遇": "Y", "左": "Z", "大": "D", "劳": "L", "百": "B", "3": "S", "世": "S", "俄": "E", "托": "T", "现": "X", "那": "N", "马": "M", "国": "G", "王": "W", "吴": "W", "中": "Z", "甲": "J", "汉": "H", "红": "H"}
 INITIAL.setdefault("美", "M")
 INITIAL.setdefault("七", "Q")
-INITIAL.setdefault("《", "J")
+INITIAL.setdefault("理", "L")
+INITIAL.setdefault("金", "J")
 INITIAL.setdefault("一", "Y")
 INITIAL.setdefault("乱", "L")
 INITIAL.setdefault("光", "G")
@@ -2597,7 +2598,7 @@ def build_collection(slug):
 
 def build_home():
     def card(href, b):
-        first = b["title"][0]
+        first = b["title"].lstrip("《")[0]
         assert first in INITIAL, f"首页字母索引缺少“{first}”的拼音首字母（build.py INITIAL）"
         return (f'<li data-letter="{INITIAL[first]}"><a href="books/{href}/index.html"><strong>{esc(b["title"])}</strong>'
                 f'<span>{esc(b["author"])}</span><p>{esc(b["intro"])}</p></a></li>')
