@@ -1,0 +1,7 @@
+(function(){var D=[["l","p01.html","引言"],["l","p02.html","第一章 青少年时代"],["l","p03.html","第二章 诛灭韦后势力"],["l","p04.html","第三章 监国前后"],["l","p05.html","第四章 正式即位，铲除奸党"],["l","p06.html","第五章 安定政局，巩固皇权"],["l","p07.html","第六章 “依贞观故事”——开元前期"],["l","p08.html","第七章 好大喜功——开元中期"],["l","p09.html","第八章 “怠于政事”——开元晚期及其以后"],["l","p10.html","第九章 完善立法与行政法典"],["l","p11.html","第十章 括户之举与赋役改革"],["l","p12.html","第十一章 开天盛世，海内富实"],["l","p13.html","第十二章 杨玉环身世"],["l","p14.html","第十三章 从女道士到太真妃"],["l","p15.html","第十四章 正式立为贵妃"],["l","p16.html","第十五章 两次“出宫”风波"],["l","p17.html","第十六章 “三千宠爱在一身”"],["l","p18.html","第十七章 歌舞姻缘"],["l","p19.html","第十八章 太真“仙子”与道教"],["l","p20.html","第十九章 杨国忠与天宝乱政"],["l","p21.html","第二十章 “禄山一呼，四海震荡”"],["l","p22.html","第二十一章 杨贵妃之死"],["l","p23.html","第二十二章 蜀郡的流亡生活"],["l","p24.html","第二十三章 暮年悲凉，遗恨绵绵"],["l","p25.html","第二十四章 唐玄宗与杨贵妃传说的历史"],["l","p26.html","重印后记"]];var t=document.querySelector('.toc.side');if(!t)return;var ul=t.querySelector('ul'),cur=t.getAttribute('data-cur'),tp=t.querySelector('template');
+D.forEach(function(d){var li=document.createElement('li');
+if(d[0]==='g'){li.className='grp';li.textContent=d[1];}
+else if(d[0]==='x'){var s=document.createElement('span');s.textContent=d[1];li.appendChild(s);}
+else{var a=document.createElement('a');a.href=d[1];a.innerHTML=d[2];li.appendChild(a);
+if(d[1]===cur){li.className='cur';a.setAttribute('aria-current','page');if(tp)li.appendChild(tp.content.cloneNode(true));}}
+ul.appendChild(li);});})();
