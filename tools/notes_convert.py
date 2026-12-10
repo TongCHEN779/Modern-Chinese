@@ -1,0 +1,91 @@
+"""把暂存文件里“节末集中注释”（`小题：注释` + `原：〔1〕……`）转成站内格式：注释放在所注段落之后，`注原：词语：解释`。
+
+词语 = 注释开头在本节正文里能连续找到的最长一段（2–16 字；找不到再试 1 字）；找不到的注释（如“本篇最初发表于……”）放在最前或最后一段之后。
+用法：from notes_convert import convert_section(lines) -> lines
+"""
+import re
+
+NUM = re.compile(r"^〔(\d+)〕")
+BODY = ("原：", "引：", "诗：")
+STATS = {"notes": 0, "placed": 0}
+
+
+def _split(lines):
+    for i, l in enumerate(lines):
+        if l == "小题：注释":
+            return lines[:i], lines[i + 1:]
+    return lines, []
+
+
+def _entries(note_lines):
+    """注释行 → 条目文本列表。〔n〕起头的各为一条；其前（作者页脚原注）与后续无编号行：前者各自成条，后者并入上一条。"""
+    out, pre = [], []
+    for l in note_lines:
+        t = l[2:] if l.startswith("原：") else l
+        if NUM.match(t):
+            out.append(NUM.sub("", t, 1).strip())
+        elif out:
+            out[-1] += t
+        else:
+            pre.append(t.strip())
+    return pre + out
+
+
+def convert_section(lines):
+    body, note_lines = _split(lines)
+    if not note_lines:
+        return lines
+    entries = _entries(note_lines)
+    texts = [(i, l[2:]) for i, l in enumerate(body) if l.startswith(BODY)]
+    att = {}          # body 行号 -> [注原行]
+    cur = (0, 0)      # (texts 下标, 位置)
+    placed = []
+    for e in entries:
+        STATS["notes"] += 1
+        hit = None
+        for k in range(min(len(e), 16), 0, -1):
+            cand = e[:k]
+            if k == 1 and (not re.match(r"[一-鿿]", cand) or cand in "指即此本这该按见据参"):
+                break
+            found = None
+            for start in (cur, (0, 0)):
+                for ti in range(start[0], len(texts)):
+                    p = texts[ti][1].find(cand, start[1] if ti == start[0] else 0)
+                    if p >= 0:
+                        found = (ti, p + k)
+                        break
+                if found:
+                    break
+            if found:
+                hit = (found, k)
+                break
+        if hit and (hit[1] >= 2 or len(e) > 1):
+            (ti, pos), k = hit
+            cur = (ti, pos)
+            STATS["placed"] += 1
+            term, rest = e[:k], e[k:].lstrip("：:，, 　")
+            att.setdefault(texts[ti][0], []).append(f"注原：{term}：{rest}" if rest else f"注原：{term}：")
+        else:
+            if not texts:
+                continue
+            anchor = None
+            for q in re.findall(r"《[^》]+》|“[^”]+”|‘[^’]+’", e):
+                for ti in range(len(texts)):
+                    if q in texts[ti][1]:
+                        anchor = (ti, q)
+                        break
+                if anchor:
+                    break
+            if anchor:
+                STATS["placed"] += 1
+                att.setdefault(texts[anchor[0]][0], []).append(f"注原：{anchor[1]}：{e}")
+                continue
+            first = bool(re.match(r"本(篇|文|书|集|卷)|此(篇|文|信)", e))
+            ti = 0 if first else len(texts) - 1
+            term = e[:2] if first else e[:4]
+            att.setdefault(texts[ti][0], []).append(f"注原：{term}：{e[len(term):].lstrip('：:，, 　')}")
+    out = []
+    for i, l in enumerate(body):
+        out.append(l)
+        out.extend(att.get(i, []))
+    return out

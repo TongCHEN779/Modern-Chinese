@@ -9,7 +9,11 @@ src/luxunzuopinji/<页>/01.txt、sources/luxunzuopinji/{chapters.json,pages.json
 import json
 import re
 import shutil
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from notes_convert import STATS, convert_section
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGE = Path("/Users/tchen/Documents/Python/OCR/luxun/stage")
@@ -76,7 +80,7 @@ def main():
     for i, (_s, title, group, secs) in enumerate(pages, 1):
         slug = f"p{i:02d}"
         (out / slug).mkdir(parents=True)
-        text = "\n\n".join("# " + s["title"] + "\n" + "\n".join(s["lines"]) for s in secs) + "\n"
+        text = "\n\n".join("# " + s["title"] + "\n" + "\n".join(convert_section(s["lines"])) for s in secs) + "\n"
         (out / slug / "01.txt").write_text(text, encoding="utf8")
         chapters.append({"slug": slug, "title": title, "head": "", "url": "", "revision": "", "heads": [],
                          "sections": [{"title": s["title"], "level": 3, "path": [], "author": "",
@@ -88,6 +92,7 @@ def main():
     (src / "pages.json").write_text(json.dumps(page_list, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
     n_sec = sum(len(c["sections"]) for c in chapters)
     n_chr = sum(len(p) for c in chapters for s in c["sections"] for p in s["paragraphs"])
+    print("注释", STATS)
     print(f"{len(chapters)} 页 {n_sec} 篇 {n_chr} 字")
 
 
