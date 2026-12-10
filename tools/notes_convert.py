@@ -40,8 +40,13 @@ def convert_section(lines):
     att = {}          # body 行号 -> [注原行]
     cur = (0, 0)      # (texts 下标, 位置)
     placed = []
+    intro = []
     for e in entries:
         STATS["notes"] += 1
+        if re.match(r"本(篇|文|书|集|卷)|此(篇|文|信)", e) and len(intro) < 1:      # 整篇的说明（出处等）：放在标题之后
+            intro.append(f"题解：{e}")
+            STATS["placed"] += 1
+            continue
         hit = None
         for k in range(min(len(e), 16), 0, -1):
             cand = e[:k]
@@ -63,6 +68,11 @@ def convert_section(lines):
             (ti, pos), k = hit
             cur = (ti, pos)
             STATS["placed"] += 1
+            for a, b in (("“", "”"), ("‘", "’"), ("《", "》"), ("（", "）"), ("〈", "〉")):
+                if e[:k].count(a) > e[:k].count(b):
+                    j = e.find(b, k)
+                    if j >= 0 and j - k <= 20:
+                        k = j + 1
             term, rest = e[:k], e[k:].lstrip("：:，, 　")
             att.setdefault(texts[ti][0], []).append(f"注原：{term}：{rest}" if rest else f"注原：{term}：")
         else:
@@ -80,11 +90,17 @@ def convert_section(lines):
                 STATS["placed"] += 1
                 att.setdefault(texts[anchor[0]][0], []).append(f"注原：{anchor[1]}：{e}")
                 continue
-            first = bool(re.match(r"本(篇|文|书|集|卷)|此(篇|文|信)", e))
-            ti = 0 if first else len(texts) - 1
-            term = e[:2] if first else e[:4]
-            att.setdefault(texts[ti][0], []).append(f"注原：{term}：{e[len(term):].lstrip('：:，, 　')}")
+            if re.search(r"篇末|落款|写作日期|写作时间", e[:60]):
+                ti = len(texts) - 1
+            else:
+                ti = cur[0]      # 注释按正文顺序排列：放在上一条注释所在段
+            m = re.match(r"[^，。；：]{2,14}", e)
+            term = m.group(0) if m else e[:4]
+            att.setdefault(texts[ti][0], []).append(f"注原：{term}：{e[len(term):].lstrip('：:，。；, 　')}")
     out = []
+    if body and body[0].startswith("# "):
+        pass
+    out.extend(intro)
     for i, l in enumerate(body):
         out.append(l)
         out.extend(att.get(i, []))
