@@ -622,7 +622,7 @@ POETRY = {
     "bnbz_100": _scan_spec("bnbz_100", "尘埃落定", "阿来 著"),
     "luxunzuopinji": {**_scan_spec("luxunzuopinji", "鲁迅作品集", "鲁迅 著"),
                       "original_footer": "据人民文学出版社 1981 年版《鲁迅全集》的扫描件识别整理（部分据 2001 年版对校），注释为该版所有，尚未逐字校对。"},
-    "sartrewenji": {**_scan_spec("sartrewenji", "萨特文集", "［法］让-保尔·萨特 著"),
+    "sartrewenji": {**_scan_spec("sartrewenji", "萨特作品集", "［法］让-保尔·萨特 著"),
                     "original_footer": "据人民文学出版社 2005 年版《萨特文集》（沈志明、艾珉 主编）的扫描件识别整理，译注为该版所有，尚未逐字校对。"},
     "yisuoyanyu": _scan_spec("yisuoyanyu", "一蓑烟雨任平生", "王充闾 著"),
     "zhenshisongmeiling": _scan_spec("zhenshisongmeiling", "美丽与哀愁——一个真实的宋美龄", "［台湾］王丰 著"),
