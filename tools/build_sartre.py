@@ -34,11 +34,30 @@ DIG = {c: str(i) for i, c in enumerate("〇一二三四五六七八九")}
 DIG["零"] = "0"
 
 
+def load_anchors(name):
+    """anchors/<暂存文件名>.txt.json：{"sec","n","para","pre"} 列表 → {(节名, 第几次出现): {n: (para, pre)}}。同名节按 n 重新从 1 起分组。"""
+    out = {}
+    f = next((x for x in (STAGE.parent / "anchors" / f"{name}.txt.json", STAGE.parent / "anchors" / f"{name}.json") if x.exists()), None)
+    if f is None:
+        return out
+    runs, last = {}, {}
+    for a in json.loads(f.read_text(encoding="utf8")):
+        t = a["sec"]
+        if t not in runs or a["n"] <= last[t]:
+            runs[t] = runs.get(t, -1) + 1
+        last[t] = a["n"]
+        out.setdefault((t, runs[t]), {})[a["n"]] = (a["para"], a["pre"])
+    return out
+
+
 def read_stage(name):
     secs, cur = [], None
+    anchors, seen = load_anchors(name), {}
     for line in (STAGE / f"{name}.txt").read_text(encoding="utf8").split("\n"):
         if line.startswith("# "):
-            cur = {"title": line[2:].strip(), "lines": []}
+            t = line[2:].strip()
+            k = seen[t] = seen.get(t, -1) + 1
+            cur = {"title": t, "lines": [], "anchors": anchors.get((t, k))}
             secs.append(cur)
         elif line.strip() and cur is not None:
             cur["lines"].append(line)
@@ -84,7 +103,7 @@ def main():
     for i, (_s, title, group, secs) in enumerate(pages, 1):
         slug = f"p{i:02d}"
         (out / slug).mkdir(parents=True)
-        text = "\n\n".join("# " + s["title"] + "\n" + "\n".join(convert_section(s["lines"])) for s in secs) + "\n"
+        text = "\n\n".join("# " + s["title"] + "\n" + "\n".join(convert_section(s["lines"], s.get("anchors"))) for s in secs) + "\n"
         (out / slug / "01.txt").write_text(text, encoding="utf8")
         chapters.append({"slug": slug, "title": title, "head": "", "url": "", "revision": "", "heads": [],
                          "sections": [{"title": s["title"], "level": 3, "path": [], "author": "",
