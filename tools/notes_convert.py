@@ -8,6 +8,7 @@ import re
 NUM = re.compile(r"^〔(\d+)〕")
 BODY = ("原：", "引：", "诗：")
 STATS = {"notes": 0, "placed": 0}
+COMMON = set("法国 德国 英国 美国 俄国 作者 指的 一个 这个 当时 以后 以前 他们 我们 他的 我的 并且 因为 所以 但是".split())
 
 
 def _split(lines):
@@ -92,10 +93,40 @@ def convert_section(lines):
                 continue
             if re.search(r"篇末|落款|写作日期|写作时间", e[:60]):
                 ti = len(texts) - 1
-            else:
-                ti = cur[0]      # 注释按正文顺序排列：放在上一条注释所在段
-            m = re.match(r"[^，。；：]{2,14}", e)
-            term = m.group(0) if m else e[:4]
+                m = re.match(r"[^，。；：]{2,14}", e)
+                term = m.group(0) if m else e[:4]
+                att.setdefault(texts[ti][0], []).append(f"注原：{term}：{e[len(term):].lstrip('：:，。；, 　')}")
+                continue
+            # 找不到开头词语：用注释题目（第一个分句）里最长的、在正文里出现的子串定位；先从上一条注释之后找，再从头找
+            m = re.match(r"[^，。；：（(]{2,24}", e)
+            subj = m.group(0) if m else e[:8]
+            found = None
+            for L in range(min(len(subj), 8), 1, -1):
+                for a in range(0, len(subj) - L + 1):
+                    cand = subj[a:a + L]
+                    if L == 2 and (len(subj) > 4 or cand in COMMON):
+                        continue
+                    for start in (cur, (0, 0)):
+                        for ti in range(start[0], len(texts)):
+                            q = texts[ti][1].find(cand, start[1] if ti == start[0] else 0)
+                            if q >= 0:
+                                found = (ti, q + L, cand)
+                                break
+                        if found:
+                            break
+                    if found:
+                        break
+                if found:
+                    break
+            if found:
+                ti, pos, cand = found
+                cur = (ti, pos)
+                STATS["placed"] += 1
+                rest = e[len(cand):] if e.startswith(cand) else e
+                att.setdefault(texts[ti][0], []).append(f"注原：{cand}：{rest.lstrip('：:，。；, 　')}")
+                continue
+            ti = cur[0]      # 实在找不到：放在上一条注释所在段
+            term = subj[:14]
             att.setdefault(texts[ti][0], []).append(f"注原：{term}：{e[len(term):].lstrip('：:，。；, 　')}")
     out = []
     if body and body[0].startswith("# "):
