@@ -29,6 +29,12 @@ GROUPS = [
     ("文论", [("文论_7a", "文学评论"), ("什么是文学", None), ("文论_7c", "序跋、人物与戏剧论述"),
              ("萨特谈萨特戏剧", "萨特谈“萨特戏剧”")]),
     ("书信", [("@书信", None)]),
+    ("哲学", [(["哲学_存在与虚无_%d" % i for i in range(1, 6)], "存在与虚无"),
+             ("哲学_存在主义是一种人道主义", "存在主义是一种人道主义"),
+             (["哲学_辩证理性批判1_%d" % i for i in range(1, 4)], "辩证理性批判　第一卷"),
+             (["哲学_辩证理性批判2_%d" % i for i in range(1, 3)], "辩证理性批判　第二卷")]),
+    ("传记研究", [(["传记_萨特传_1", "传记_萨特传_2"], "萨特传"), (["传记_萨特与阿隆_1", "传记_萨特与阿隆_1b", "传记_萨特与阿隆_2"], "20世纪的两位知识分子：萨特与阿隆"), ("传记_中外名人传记百部萨特", "萨特传（中外名人传记百部）"),
+                 ("传记_萨特其人及其人学", "萨特其人及其“人学”")]),
 ]
 DIG = {c: str(i) for i, c in enumerate("〇一二三四五六七八九")}
 DIG["零"] = "0"
@@ -92,6 +98,12 @@ def main():
                     pages.append((None, "".join("〇一二三四五六七八九"[int(c)] for c in y) + "年", group, letters[y]))
                 if extra:
                     pages.append((None, "书信其他", group, extra))
+            elif isinstance(name, list):
+                parts = [n for n in name if (STAGE / f"{n}.txt").exists()]
+                if len(parts) < len(name):
+                    print("缺暂存文件", [n for n in name if n not in parts])
+                if parts:
+                    pages.append((None, ptitle, group, [x for n in parts for x in read_stage(n)]))
             elif (STAGE / f"{name}.txt").exists():
                 pages.append((None, ptitle or name, group, read_stage(name)))
             else:
