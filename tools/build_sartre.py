@@ -33,8 +33,8 @@ GROUPS = [
              ("哲学_存在主义是一种人道主义", "存在主义是一种人道主义"),
              (["哲学_辩证理性批判1_%d" % i for i in range(1, 4)], "辩证理性批判　第一卷"),
              (["哲学_辩证理性批判2_%d" % i for i in range(1, 3)], "辩证理性批判　第二卷")]),
-    ("传记研究", [(["传记_萨特传_1", "传记_萨特传_2"], "萨特传　［法］西蒙娜·德·波伏瓦 著"), (["传记_萨特与阿隆_1", "传记_萨特与阿隆_1b", "传记_萨特与阿隆_2"], "20世纪的两位知识分子：萨特与阿隆　［法］让-弗朗索瓦·西里奈利 著"), ("传记_中外名人传记百部萨特", "萨特传（中外名人传记百部）　刘放 编著"),
-                 ("传记_萨特其人及其人学", "萨特其人及其“人学”　黄颂杰 著")]),
+    ("传记研究", [(["传记_萨特传_1", "传记_萨特传_2"], "萨特传"), (["传记_萨特与阿隆_1", "传记_萨特与阿隆_1b", "传记_萨特与阿隆_2"], "20世纪的两位知识分子：萨特与阿隆"), ("传记_中外名人传记百部萨特", "萨特传（中外名人传记百部）"),
+                 ("传记_萨特其人及其人学", "萨特其人及其“人学”")]),
 ]
 DIG = {c: str(i) for i, c in enumerate("〇一二三四五六七八九")}
 DIG["零"] = "0"
@@ -68,6 +68,10 @@ def read_stage(name):
         elif line.strip() and cur is not None:
             cur["lines"].append(line)
     return secs
+
+
+AUTHORS = {"萨特传": "［法］西蒙娜·德·波伏瓦 著", "20世纪的两位知识分子：萨特与阿隆": "［法］让-弗朗索瓦·西里奈利 著",
+           "萨特传（中外名人传记百部）": "刘放 编著", "萨特其人及其“人学”": "黄颂杰 著"}
 
 
 def year_of(title):
@@ -120,7 +124,7 @@ def main():
         chapters.append({"slug": slug, "title": title, "head": "", "url": "", "revision": "", "heads": [],
                          "sections": [{"title": s["title"], "level": 3, "path": [], "author": "",
                                        "paragraphs": paragraphs(s["lines"])} for s in secs]})
-        page_list.append([slug, title, group])
+        page_list.append([slug, title, group] + ([AUTHORS[title]] if title in AUTHORS else []))
     src = ROOT / "sources" / SLUG
     src.mkdir(parents=True, exist_ok=True)
     (src / "chapters.json").write_text(json.dumps(chapters, ensure_ascii=False, indent=1) + "\n", encoding="utf8")

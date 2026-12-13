@@ -455,7 +455,10 @@ def _orig_spec(slug, title, author):
     pages_ = json.loads((ROOT / f"sources/{slug}/pages.json").read_text(encoding="utf8"))
     catalog = json.loads((ROOT / f"sources/{slug}/chapters.json").read_text(encoding="utf8"))
     pages, last = [], None
-    for sl, tt, grp in pages_:
+    page_authors = {}
+    for sl, tt, grp, *au in pages_:
+        if au:
+            page_authors[sl] = au[0]
         if grp and grp != last:
             pages.append((None, grp))
         last = grp
@@ -466,6 +469,7 @@ def _orig_spec(slug, title, author):
         "side_toc_always": True, "no_count": True, "wide_index": True,
         "omit_source_credit": True, "reading_hint": "", "original_footer": "未据影印本逐字校勘。",
         "sub_labels": {ch["slug"]: [sec["title"] for sec in ch["sections"]] for ch in catalog},
+        "page_authors": page_authors,
         "pages": pages, "index_footer": "", "single_page": sum(1 for p in pages if p[0]) == 1,
     }
 
@@ -2420,7 +2424,7 @@ def build_poetry(bslug, spec):
             pager = ""
         else:
             head = f"""{crumbs(top_crumbs(bslug, r) + [(btitle, "index.html"), (title.replace("〈", "").replace("〉", ""), None)])}
-<h1>{title_h(title)}<small>{esc(btitle)}</small></h1>"""
+<h1>{title_h(title)}<small>{esc(btitle)}</small>{('<small>' + esc(spec["page_authors"][slug]) + '</small>') if spec.get("page_authors", {}).get(slug) else ""}</h1>"""
             pager = f'<nav class="pager">{prev_h}<a href="index.html">目录</a>{next_h}</nav>'
         body = f"""<header class="top">
 {head}

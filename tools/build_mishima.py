@@ -31,9 +31,12 @@ BOOKS = {
         ("戏剧", [("萨德侯爵夫人", None), ("近代能乐集", None), ("歌舞伎集", None)]),
         ("散文随笔", [("太阳与铁", None), ("自我画像与作品自解", None), ("残酷之美", None), ("阿波罗之杯", None),
                      ("艺术断想", None), ("小说家的假期", None), ("不道德教育讲座", None), ("叶隐入门", None)]),
-        ("传记研究", [("三岛由纪夫传", "三岛由纪夫传　唐月梅 著"), ("美与暴烈", "美与暴烈　［英］亨利·斯各特·斯托克斯 著")]),
+        ("传记研究", [("三岛由纪夫传", None), ("美与暴烈", None)]),
     ],
 }
+
+
+AUTHORS = {"三岛由纪夫传": "唐月梅 著", "美与暴烈": "［英］亨利·斯各特·斯托克斯 著"}
 
 
 def load_anchors(name):
@@ -91,7 +94,7 @@ def build(slug, groups):
         chapters.append({"slug": ps, "title": title, "head": "", "url": "", "revision": "", "heads": [],
                          "sections": [{"title": s["title"], "level": 3, "path": [], "author": "",
                                        "paragraphs": paragraphs(s["lines"])} for s in secs]})
-        page_list.append([ps, title, group])
+        page_list.append([ps, title, group] + ([AUTHORS[title]] if title in AUTHORS else []))
     src = ROOT / "sources" / slug
     src.mkdir(parents=True, exist_ok=True)
     (src / "chapters.json").write_text(json.dumps(chapters, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
