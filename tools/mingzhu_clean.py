@@ -54,6 +54,9 @@ def marks(name):
     return out
 
 
+LINENUM = {"荷马史诗·伊利亚特", "荷马史诗·奥德赛", "古希腊戏剧选"}     # 诗行/剧行的边码（行首的 1-3 位数字、独占一行的数字）
+
+
 def clean(name):
     dst = OUT / name
     dst.mkdir(parents=True, exist_ok=True)
@@ -79,6 +82,9 @@ def clean(name):
                         n += 1
                         break
             body = "\n".join(lines)
+        if name in LINENUM:
+            body = re.sub(r"(?m)^\d{1,4}\s*$\n?", "", body)
+            body = re.sub(r"(?m)^\d{1,4}(?=[^\d\s])", "", body)
         out += [parts[i], body]
     (dst / "full.txt").write_text("".join(out), encoding="utf8")
     print(name, "章序号", n)

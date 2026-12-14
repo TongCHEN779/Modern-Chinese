@@ -260,7 +260,10 @@ def main():
         for v in pb.values():
             if len([1 for t_, _ in v if len(t_) >= 6]) < 6:
                 continue
-            L_ = min(b_[0] for t_, b_ in v if (len(t_) >= 6 or b_[0] < 300) and not t_.isdigit() and not (b_[3] - b_[1] > 150 and b_[3] - b_[1] > 2.5 * (b_[2] - b_[0])))      # 页码、竖排的丛书名边栏不算正文左缘
+            _cand = [b_[0] for t_, b_ in v if (len(t_) >= 6 or b_[0] < 300) and not t_.isdigit() and not (b_[3] - b_[1] > 150 and b_[3] - b_[1] > 2.5 * (b_[2] - b_[0]))]
+            if not _cand:
+                continue
+            L_ = min(_cand)      # 页码、竖排的丛书名边栏不算正文左缘
             _Ls = sorted(b_[0] for t_, b_ in v if len(t_) >= 6 and (b_[2] - b_[0]) > 0.4 * (b_[3] - b_[1]) and not t_.isdigit() and (b_[2] - b_[0]) > 100)
             if _Ls and L_ < _Ls[0] - 60:      # 页边的零星短框（脚注号、边栏）拉低了左缘：以长行的左缘为准
                 L_ = _Ls[0]      # 各页自己的正文左缘（奇偶页版心位置不同）

@@ -16,6 +16,11 @@ from textfix import fix_lone_chars, strip_title_heads, strip_pagemark, demote_sh
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGE = Path("/Users/tchen/Documents/Python/OCR/kafka/stage")
+MZ_STAGE = Path("/Users/tchen/Documents/Python/OCR/mingzhu/stage")      # 名著名译插图本里的卡夫卡两册（tools/mingzhu_jobs.py 生成）
+
+
+def _sp(name, ext):
+    return next((d / f"{name}{ext}" for d in (STAGE, MZ_STAGE) if (d / f"{name}{ext}").exists()), STAGE / f"{name}{ext}")
 
 # 暂存文件名 → 页标题。暂存文件由 tools/kafka_jobs.py（kawabata_stage.py）从 OCR 生成；各册译者见 sources/kafuka/README.md。
 SPLIT = "*"      # 暂存文件是文集：每一节单独成页
@@ -25,13 +30,15 @@ MULTI = {
     "家书": ["家书·致奥特拉", "家书·致父母亲", "家书·跋"],
     "致菲莉斯情书": ["致菲莉斯情书·编者前言", "致菲莉斯情书（上）", "致菲莉斯情书（下）", "致菲莉斯情书·附录"],
     "致密伦娜情书": ["致密伦娜情书", "致密伦娜情书·后记"],
+    "城堡（名著名译）": ["卡夫卡城堡·前言", "卡夫卡城堡", "卡夫卡城堡·附录"],
+    "中短篇小说选（名著名译）": ["卡夫卡中短篇小说选·前言", "卡夫卡中短篇小说选"],
 }
 PARTS = {"短篇小说": [("短篇小说·生前问世之作", "公路上的孩子们"), ("短篇小说·遗作中之佳作", "一次战斗纪实"), ("短篇小说·微型小说", "桑丘·潘沙真传")]}
 BOOKS = {
     "kafuka": [
         ("总序", [("全集总序", "《卡夫卡全集》总序（叶廷芳）")]),
-        ("长篇小说", [("失踪者", "失踪者"), ("诉讼", "诉讼"), ("城堡", "城堡")]),
-        ("短篇小说", [("短篇小说", "*parts")]),
+        ("长篇小说", [("失踪者", "失踪者"), ("诉讼", "诉讼"), ("城堡", "城堡"), ("城堡（名著名译）", "城堡（名著名译插图本）")]),
+        ("短篇小说", [("短篇小说", "*parts"), ("中短篇小说选（名著名译）", "卡夫卡中短篇小说选（名著名译插图本）")]),
         ("日记", [("日记", "日记（1910—1923）")]),
         ("书信·情书", [("书信", "书信（1900—1924）"), ("家书", "家书（致奥特拉和其他亲属、致父母亲）"), ("致父亲", "致父亲"), ("致菲莉斯情书", "致菲莉斯情书"), ("致密伦娜情书", "致密伦娜情书")]),
         ("随笔·谈话录", [("随笔", "随笔"), ("谈话录", "谈话录（雅诺施）")]),
@@ -76,8 +83,8 @@ def strip_heads(name, line):
 def read_stage(name):
     secs, cur = [], None
     anchors, seen = load_anchors(name), {}
-    explicit = (STAGE / f"{name}.quote").exists()      # 暂存文件里的 引： 行是按版面缩进标出的
-    for line in (STAGE / f"{name}.txt").read_text(encoding="utf8").split("\n"):
+    explicit = _sp(name, ".quote").exists()      # 暂存文件里的 引： 行是按版面缩进标出的
+    for line in _sp(name, ".txt").read_text(encoding="utf8").split("\n"):
         line0 = line
         line = strip_heads(name, strip_pagemark(line))
         if not line.strip() and line0.strip().startswith(("原：", "引：", "诗：")) and len(line0.strip()) > 2:
@@ -94,7 +101,7 @@ def read_stage(name):
     return secs
 
 
-FICTION = {"失踪者", "诉讼", "城堡", "短篇小说"}      # 小说：以引号开头的缩进段是对白，不是引文
+FICTION = {"失踪者", "诉讼", "城堡", "短篇小说", "卡夫卡城堡", "卡夫卡中短篇小说选"}      # 小说：以引号开头的缩进段是对白，不是引文
 JOIN = set()        # 版面没有段首缩进，OCR 逐行成段：行末不是句末标点的，并入下一行
 
 
@@ -198,7 +205,7 @@ def build(slug, groups):
                 secs = finish(read_stage(name))
                 bounds = [next(i for i, c in enumerate(secs) if c["title"] == t) for _, t in PARTS[name]] + [len(secs)]
                 pages += [(pt, group, secs[bounds[k]:bounds[k + 1]]) for k, (pt, _) in enumerate(PARTS[name])]
-            elif (STAGE / f"{name}.txt").exists():
+            elif _sp(name, ".txt").exists():
                 if ptitle == SPLIT:
                     pages += [(sec["title"], group, finish([sec])) for sec in read_stage(name)]
                 else:
