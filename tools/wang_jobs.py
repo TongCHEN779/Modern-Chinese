@@ -81,7 +81,7 @@ def locate(n, titles, a, b):
 def jobs():
     letters = locate(9, LETTERS, 9, 122)
     return {
-        "思维的乐趣": (1, ["--pages", "1-270", "--first", "自序", "--sub", NUMT, *at(ESSAY1[1:])]),
+        "思维的乐趣": (1, ["--pages", "1-270", "--skip-pages", "2-4", "--first", "自序", "--sub", NUMT, *at(ESSAY1[1:])]),
         "我的精神家园": (2, ["--pages", "13-237", "--first", ESSAY2[0][1], "--sub", NUMT, *at(ESSAY2[1:])]),
         "万寿寺": (3, ["--pages", "1-214", "--skip-pages", "5-9", "--first", "序：我的师承", "--sub", NUM, *at(CH(10, 37, 61, 87, 113, 141, 167, 194))]),
         "红拂夜奔": (4, ["--pages", "1-260", "--skip-pages", "3-3", "--first", "序", "--sub", NUM, *at(CH(4, 38, 71, 89, 113, 131, 161, 186, 207, 234))]),

@@ -80,7 +80,45 @@ def split_will(secs):
     return out
 
 
+HZN = "零一二三四五六七八九"
+
+
+def _hz(n):
+    return HZN[n] if n < 10 else "十" + (HZN[n - 10] if n > 10 else "") if n < 20 else HZN[n // 10] + "十" + (HZN[n % 10] if n % 10 else "")
+
+
+FUSED = {"文艺的，过于文艺的", "续文艺的，太文艺的"}      # 小题“一 没有像样“故事”的小说”的序号与标题被 OCR 连在一起，且丢了空格
+
+
+def fix_fused_subs(c):
+    """序号紧贴标题的短行（原：二答谷崎润一郎）→ 小题；序号须递增。anchors 的段序号随之前移（小题不算正文行）。"""
+    L, last, shift, new = c["lines"], 0, [], []
+    for l in L:
+        m = re.fullmatch(r"原：((?:[二三四五六七八九]?十)?[一二三四五六七八九]?)([^，。；：]{2,18})", l)
+        if m and m.group(1):
+            n = next((k for k in range(last + 1, last + 8) if _hz(k) == m.group(1)), None)
+            if n:
+                last = n
+                new.append("小题：" + m.group(1) + " " + m.group(2))
+                continue
+        new.append(l)
+    if last and c.get("anchors"):
+        bodyidx = lambda lines: [i for i, l in enumerate(lines) if l[:2] in ("原", "引", "诗")]
+        old, mp, j = bodyidx(L), {}, 0
+        for k, i in enumerate(old):
+            if new[i].startswith("小题："):
+                continue
+            mp[k] = j
+            j += 1
+        c["anchors"] = {nn: (mp.get(p) if p is not None else None, pre) for nn, (p, pre) in c["anchors"].items()}
+    c["lines"] = new
+
+
 def finish(secs):
+    for c in secs:
+        if c["title"] in FUSED:
+            fix_fused_subs(c)
+        c["lines"] = ["原：〔1〕古希腊晚期作家朗戈斯的田园式恋爱小说。" if l.endswith("朗戈斯的川园式恋爱小说") else l for l in c["lines"]]
     """芥川的版面没有成块的缩进引文（缩进行多是对白、诗、书信），不做引文合并。"""
     return secs
 
