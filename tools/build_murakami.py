@@ -63,6 +63,7 @@ def read_stage(name):
     secs, cur = [], None
     anchors, seen = load_anchors(name), {}
     for line in (STAGE / f"{name}.txt").read_text(encoding="utf8").split("\n"):
+        line = line.replace("〈", "《").replace("〉", "》")      # 站点把〈…〉当编者夹注（小字灰体）；OCR 书里的〈〉是书名号/引号，统一成《》
         if line.startswith("# "):
             t = line[2:].strip()
             k = seen[t] = seen.get(t, -1) + 1

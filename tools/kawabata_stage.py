@@ -77,6 +77,31 @@ def main():
             pages.pop(q, None)
     if not pages:
         sys.exit("页范围内没有内容")
+    # ---- 页面级清理（OCR 通病）----
+    junk = re.compile(r"General\s*Infor|^(SS号|书名|作者|页数|出版日期|封面名)\s*[=＝]")
+    stop = False
+    for p in sorted(pages):
+        if stop:
+            pages.pop(p); continue
+        v = []
+        for l in pages[p]:
+            if junk.search(l):
+                stop = True; break      # 电子书元数据残页：此后全部丢弃
+            v.append(l)
+        if v:
+            # 页首粘着的页码（如“44伊豆……”“2的岩石上”）；纪年、数量词开头的不动
+            for k_ in range(min(3, len(v))):
+                if re.match(r"^\d{1,3}(?=[\u4e00-\u9fff“‘（(▶►·•])", v[k_]) and not re.match(r"^\d{1,3}(年|月|日|个|岁|点|分|号|时|世纪|公|米|厘|卷|篇|章|节|页|条|封|张|次|回|位|名|人|%|昭和|大正|明治)", v[k_]):
+                    v[k_] = re.sub(r"^\d{1,3}", "", v[k_])
+                    break
+            if a.name != "家书":      # 页中行首粘着的 1～2 位数字（丢了字形的脚注标记等）；短行（可能是编号标题）和量词开头的不动
+                UN = r"(年[前来后间的多代初底末中]|月|日|个|岁|点|分|号|时|世纪|公|米|厘|卷|篇|章|节|页|条|封|张|次|回|位|名|人|%|昭和|大正|明治)"
+                v = [re.sub(r"^\d{1,2}", "", l) if len(l) > 2 and re.match(r"^\d{1,2}[\u4e00-\u9fff“‘（]", l) and not re.match(r"^\d{1,2}" + UN, l) else l for l in v]
+            v[-1] = re.sub(r"(?<=[。！？”’」』…])\s*\d{1,3}$", "", v[-1])      # 页尾粘着的页码
+            v = [l for l in v if not re.fullmatch(r"[A-Za-z]|[▶►▷]\s*[^。！？，“”]{0,14}", l)]      # 单个字母（竖排标题碎片）、“▶篇名”页眉
+            v = [re.sub(r"^[a-z]{1,2}(?=[\u4e00-\u9fff“‘（])", "", l) for l in v]  # 首字下沉等造成的小写字母杂符
+        pages[p] = [l for l in v if l.strip()]
+    pages = {k: v for k, v in pages.items() if v}
     CIRC = "①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳"
     PH = re.compile("\ue000(\\d+)\ue001")
     fn_text, fn_msg, nid = {}, [], 0
@@ -224,6 +249,63 @@ def main():
             paras.append((p, t_, True))
     if a.auto_titles:
         print(f"版面标题 {n_auto} 个")
+
+    # ---- 段落级清理：页眉（“书名·章名·页码”“页码▶篇名”）、标题粘连、碎片行 ----
+    titles = {t_ for _, t_, h_ in paras if h_ is True} | {a.first, a.name}
+    hdr = Counter()
+    for _, t_, h_ in paras:
+        if not h_ and len(t_) <= 30 and re.search(r"\d", t_) and re.search(r"[·•▶►▷]", t_):
+            hdr[re.sub(r"\d+", "#", t_)] += 1
+    for k_, c_ in hdr.items():
+        if c_ >= 3 or (c_ >= 2 and len(re.findall(r"[·•]", k_)) >= 2):
+            titles |= {x for x in re.split(r"[·•▶►▷#\s—\-]+", k_) if len(x) >= 2}
+    titles = {t_ for t_ in titles if t_ and len(t_) >= 2}
+
+    def fuzz(t_):  # 允许标题里错一个字（伊豆→伊三）
+        alts = [re.escape(t_)]
+        if len(t_) >= 4:
+            alts += [re.escape(t_[:i_]) + "[\u4e00-\u9fff]" + re.escape(t_[i_ + 1:]) for i_ in range(len(t_))]
+        return "|".join(alts)
+
+    if titles:
+        T_ = "(?:" + "|".join(sorted((fuzz(t_) for t_ in titles), key=len, reverse=True)) + ")"
+        HA = re.compile(r"[•·]?\s*\d{1,3}\s*[·•▶►▷]\s*" + T_ + r"(?:\s*[·•]\s*" + T_ + r")*(?:\s*[·•]\s*\d{1,3}\s*[·•]?)?")
+        HB = re.compile(r"(?:" + T_ + r"\s*[·•]\s*)*" + T_ + r"\s*[·•]\s*\d{1,3}\s*[·•]?")
+    else:
+        HA = HB = None
+    arrow = Counter(m_.group(1) for _, t_, h_ in paras if not h_ for m_ in re.finditer(r"[▶►▷]\s*([\u4e00-\u9fff]{4,5})", t_))
+    if arrow:      # 夹在正文里的“页码▶书名”页眉（伊豆的舞女之类，OCR 偶有错字）
+        AR = re.compile(r"\d{0,3}\s*[▶►▷]\s*(?:" + fuzz(arrow.most_common(1)[0][0]) + ")")
+        paras = [(p_, AR.sub("", t_) if not h_ else t_, h_) for p_, t_, h_ in paras]
+    NUMLINE = re.compile(r"^[一二三四五六七八九十]+$")
+    short_cnt = Counter(t_ for _, t_, h_ in paras if not h_ and len(t_) <= 4 and not NUMLINE.match(t_) and not re.search(r"[，。！？“”：、…—\d]", t_))
+    run_hdr = {t_ for t_, c_ in short_cnt.items() if c_ >= 5}
+    cleaned, last_title, first_after = [], a.first, True
+    for p_, t_, h_ in paras:
+        if h_ is True:
+            last_title, first_after = t_, True
+            cleaned.append((p_, t_, h_)); continue
+        if h_ == 2:
+            cleaned.append((p_, t_, h_)); continue
+        if HA:
+            t_ = HB.sub("", HA.sub("", t_))
+        if first_after and last_title and t_.startswith(last_title) and len(t_) > len(last_title) + 2:
+            t_ = t_[len(last_title):]      # 标题与首段粘在一行（“千只鹤菊治踏入……”）
+        if re.fullmatch(r"[\u4e00-\u9fff]", t_) and not NUMLINE.match(t_) and not (sub and sub.fullmatch(t_)):
+            continue      # 竖排标题/装饰留下的单字碎片行
+        if t_ in run_hdr:
+            continue      # 反复出现的页眉（“家书”之类）
+        if re.fullmatch(r"[^。！？]{0,16}[·•]\s*\d{1,3}\s*[·•]?", t_) or re.fullmatch(r"[•·]?\s*\d{1,3}\s*[·•▶►▷]\s*[^。！？，“”]{1,14}", t_):
+            continue      # 整行页眉
+        mm = re.search(r"([。！？”’」』…])[^。！？”’」』…，、：；]{1,14}[·•]\s*\d{1,3}\s*[·•]?$", t_)
+        if mm:
+            t_ = t_[:mm.end(1)]      # 句末粘着的页眉
+        t_ = re.sub(r"^[a-z]{1,2}(?=[\u4e00-\u9fff“‘（])", "", t_).strip()
+        if not t_ or re.fullmatch(r"[\s·•▶►▷\d\-—]*", t_):
+            continue
+        first_after = False
+        cleaned.append((p_, t_, h_))
+    paras = cleaned
 
     # 跨页合并：上一段是页末、不以句末标点结尾，且下一段是下页首行
     merged, n_merge = [], 0
