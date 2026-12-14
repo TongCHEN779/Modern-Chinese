@@ -80,12 +80,19 @@ def jobs():
     }
 
 
+def qi(folder, extra):
+    from layout import auto_quote_indent
+    pg = extra[extra.index("--pages") + 1] if "--pages" in extra else "1-1"
+    a, b = (int(x) for x in pg.split("-"))
+    return auto_quote_indent(ROOT + folder, a, b)
+
+
 def main():
     J = jobs()
     for n in sys.argv[1:] or list(J):
         folder, extra = J[n]
         print("==", n, flush=True)
-        subprocess.run([sys.executable, str(STAGE), "--src", ROOT + folder, "--name", n, "--out", OUT, "--heading", NOHEAD, *extra, "--strict-term-notes", "--no-term-notes"], check=True)
+        subprocess.run([sys.executable, str(STAGE), "--src", ROOT + folder, "--name", n, "--out", OUT, "--heading", NOHEAD, "--quote-indent", str(qi(folder, extra)), *extra, "--strict-term-notes", "--no-term-notes"], check=True)
 
 
 if __name__ == "__main__":

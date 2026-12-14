@@ -12,7 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from notes_convert import STATS, convert_section
-from textfix import join_full, merge_wrapped
+from textfix import demote_short_quotes, join_full, merge_wrapped
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGE = Path("/Users/tchen/Documents/Python/OCR/mo/stage")
@@ -86,6 +86,9 @@ def _finish(secs):
     swpl = any(c["title"] == "题记" for c in secs)
     for c in secs:
         L = c["lines"]
+        for i in range(min(3, len(L))):                 # 演讲的副题、时间地点：版面上缩进，被识别成 引：，其实是小字说明
+            if L[i].startswith("引：") and len(L[i]) <= 45 and not re.search(r"[。！？]$", L[i]):
+                L[i] = "原：〈" + L[i][2:].strip("〈〉《》") + "〉" if re.search(r"(发言|演讲|致辞|讲话|感言|讲稿|谈话|答谢辞|\d年|月\d)", L[i]) else L[i]
         if L and SUBTITLE.match(L[0]):             # 演讲副题（“——在某某的演讲”）→ 小字灰体
             L[0] = "原：〈" + SUBTITLE.match(L[0]).group(1) + "〉"
         if c["title"] == "结局与开端":              # 《生死疲劳》尾声小节“一太阳颜色”：序号与标题连在一起
@@ -101,8 +104,9 @@ def finish(secs):
     """各册特有处理之后，统一把 OCR 逐行成段的缩进整块（引文、书信、剧本说明等）并成一段 引：。"""
     secs = _finish(secs)
     for c in secs:
-        c["lines"], c["anchors"] = merge_wrapped(c["lines"], c.get("anchors"))
+        c["lines"], c["anchors"] = merge_wrapped(c["lines"], c.get("anchors"), c.get("explicit", False), False)
         c["lines"], c["anchors"] = join_full(c["lines"], c.get("anchors"))
+        c["lines"] = demote_short_quotes(c["lines"])
     return secs
 
 

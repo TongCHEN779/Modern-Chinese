@@ -12,7 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from notes_convert import STATS, convert_section
-from textfix import join_full, merge_wrapped
+from textfix import demote_short_quotes, join_full, merge_wrapped
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGE = Path("/Users/tchen/Documents/Python/OCR/marquez/stage")
@@ -114,8 +114,9 @@ def finish(secs):
     """各册特有处理之后，统一把 OCR 逐行成段的缩进整块（引文、书信、剧本说明等）并成一段 引：。"""
     secs = _finish(secs)
     for c in secs:
-        c["lines"], c["anchors"] = merge_wrapped(c["lines"], c.get("anchors"))
+        c["lines"], c["anchors"] = merge_wrapped(c["lines"], c.get("anchors"), c.get("explicit", False), False)
         c["lines"], c["anchors"] = join_full(c["lines"], c.get("anchors"))
+        c["lines"] = demote_short_quotes(c["lines"])
     return secs
 
 

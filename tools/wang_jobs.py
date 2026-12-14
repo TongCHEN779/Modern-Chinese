@@ -103,6 +103,13 @@ def jobs():
     }
 
 
+def qi(v, extra):
+    from layout import auto_quote_indent
+    pg = extra[extra.index("--pages") + 1] if "--pages" in extra else "1-1"
+    a, b = (int(x) for x in pg.split("-"))
+    return auto_quote_indent(vol(v), a, b)
+
+
 def main():
     if "--locate" in sys.argv:
         for p, t in locate(9, LETTERS, 9, 122):
@@ -112,7 +119,7 @@ def main():
     for n in sys.argv[1:] or list(J):
         v, extra = J[n]
         print("==", n, flush=True)
-        subprocess.run([sys.executable, str(STAGE), "--src", vol(v), "--name", n, "--out", OUT, "--heading", NOHEAD, "--drop", PGNO, *extra, "--strict-term-notes", "--no-term-notes"], check=True)
+        subprocess.run([sys.executable, str(STAGE), "--src", vol(v), "--name", n, "--out", OUT, "--heading", NOHEAD, "--drop", PGNO, "--quote-indent", str(qi(v, extra)), *extra, "--strict-term-notes", "--no-term-notes"], check=True)
 
 
 if __name__ == "__main__":

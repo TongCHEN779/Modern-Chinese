@@ -16,15 +16,16 @@ def _ok(l):
     if not l.startswith("原："):
         return False
     t = l[2:]
-    return 10 <= len(t) <= 38 and not t.startswith("〔") and _cjk_ratio(t) >= 0.4
+    return 10 <= len(t) <= 45 and not t.startswith("〔") and _cjk_ratio(t) >= 0.4
 
 
 BODY = ("原：", "引：", "诗：")
 
 
-def merge_wrapped(lines, anchors=None, explicit=False):
+def merge_wrapped(lines, anchors=None, explicit=False, quote=True):
     """lines: 一节的暂存行；anchors: {n: (para, pre)}（para 是正文行（原/引/诗）的序号）。返回 (新 lines, 新 anchors)。
-    explicit=False：靠文字猜（连续短行、多数不以句末标点收尾）；explicit=True：暂存文件已按版面缩进标出 引： 行，只做合并。"""
+    explicit=False：靠文字猜（连续短行、多数不以句末标点收尾）；explicit=True：暂存文件已按版面缩进标出 引： 行，只做合并。
+    quote=False：靠文字猜出来的逐行成段块并成普通段 原：（小说、剧本、演讲里的折行正文，不是引文）；版面标出的 引： 不受影响。"""
     out, remap, k_old, k_new = [], {}, 0, 0
     in_notes = False
     i, n = 0, len(lines)
@@ -65,7 +66,7 @@ def merge_wrapped(lines, anchors=None, explicit=False):
                 end = min(last + 1, len(run) - 1)
                 for x in run[:first]:
                     out.append(x); remap[k_old] = k_new; k_old += 1; k_new += 1
-                emit_group(run[first:end + 1])
+                emit_group(run[first:end + 1], "引：" if quote else "原：")
                 for x in run[end + 1:]:
                     out.append(x); remap[k_old] = k_new; k_old += 1; k_new += 1
                 i = j
@@ -109,3 +110,14 @@ def join_full(lines, anchors=None):
     if anchors:
         anchors = {nn: ((remap.get(p, p) if p is not None else None), pre) for nn, (p, pre) in anchors.items()}
     return out, anchors
+
+
+def demote_short_quotes(lines, maxlen=30, minlen=12):
+    """版面上缩进的孤立短行（不足 maxlen 字、不以句末标点收尾，前后都是普通段）多半是副题、署名、机构名之类，不是引文：改回 原：。
+    不足 minlen 字的更不是整块引文；成块的引文总有句末标点或更长，不受影响。行数不变，脚注锚点不用改。"""
+    out = []
+    for i, l in enumerate(lines):
+        if l.startswith("引：") and (len(l) - 2 < minlen or (len(l) - 2 < maxlen and not l.endswith(END) and not l.endswith(("，", "、")))):
+            l = "原：" + l[2:]
+        out.append(l)
+    return out

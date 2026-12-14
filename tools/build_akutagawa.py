@@ -47,8 +47,36 @@ def load_anchors(name):
         if t not in runs or a["n"] <= last[t]:
             runs[t] = runs.get(t, -1) + 1
         last[t] = a["n"]
-        out.setdefault((t, runs[t]), {})[a["n"]] = (a["para"], a["pre"])
+        out.setdefault((t, runs[t]), {})[a["n"]] = (a["para"], PREHEAD.sub("", RUNHEAD.sub("", a["pre"])) if a["pre"] else a["pre"])
     return out
+
+
+RUNHEAD = re.compile(r"(?<!《)(?:芥川|赛翔)龙之介全集\s*(?:第?[一二三四五]\s*卷)?\s*(?:小说\s*[（(][上下][）)]|评论|散文\s*诗歌\s*游?记?|书简\s*遗书\s*年?谱?|小说)?")      # 页眉“芥川龙之介全集 第N卷 …”被 OCR 夹进正文行中
+
+
+PREHEAD = re.compile(r"\s*(?:第?[一二三四五]\s*卷)?\s*(?:散文\s*诗歌\s*游记?|书简\s*遗书\s*年?谱?)")      # 脚注锚点的前文里被截断的页眉尾巴
+
+
+def _verse(l):
+    t = l[2:]
+    i = t.find("，")
+    return l.startswith("原：") and not t.startswith("〔") and 8 <= len(t) <= 16 and t.count("，") == 1 and 0.35 <= i / len(t) <= 0.65
+
+
+def poemize(c):
+    """连续两行以上、每行一个“，”居中的短行（汉诗、俳句译文）：诗：，居中显示。行数不变，脚注锚点不用改。"""
+    L, i = c["lines"], 0
+    while i < len(L):
+        if _verse(L[i]):
+            j = i
+            while j < len(L) and _verse(L[j]):
+                j += 1
+            if j - i >= 2:
+                for q in range(i, j):
+                    L[q] = "诗：" + L[q][2:]
+            i = j
+        else:
+            i += 1
 
 
 def read_stage(name):
@@ -56,6 +84,7 @@ def read_stage(name):
     anchors, seen = load_anchors(name), {}
     explicit = (STAGE / f"{name}.quote").exists()      # 暂存文件里的 引： 行是按版面缩进标出的
     for line in (STAGE / f"{name}.txt").read_text(encoding="utf8").split("\n"):
+        line = RUNHEAD.sub("", line)
         line = line.replace("〈", "《").replace("〉", "》")      # 站点把〈…〉当编者夹注（小字灰体）；OCR 书里的〈〉是书名号/引号，统一成《》
         if line.startswith("# "):
             t = line[2:].strip()
@@ -64,6 +93,21 @@ def read_stage(name):
             secs.append(cur)
         elif line.strip() and cur is not None:
             cur["lines"].append(line)
+    for c in secs:      # 整行都是页眉的行：删掉，脚注锚点的段序号随之前移
+        L = c["lines"]
+        keep = [l.strip() not in ("原：", "引：", "诗：") for l in L]
+        if all(keep):
+            continue
+        mp, j, k = {}, 0, 0
+        for i, l in enumerate(L):
+            if l[:2] in ("原", "引", "诗"):
+                mp[k] = j
+                k += 1
+                if keep[i]:
+                    j += 1
+        if c["anchors"]:
+            c["anchors"] = {n: (mp.get(p, p) if p is not None else None, pre) for n, (p, pre) in c["anchors"].items()}
+        c["lines"] = [l for l, kp in zip(L, keep) if kp]
     return secs
 
 
@@ -119,6 +163,7 @@ def _finish(secs):
     for c in secs:
         if c["title"] in FUSED:
             fix_fused_subs(c)
+        poemize(c)
         c["lines"] = ["原：〔1〕古希腊晚期作家朗戈斯的田园式恋爱小说。" if l.endswith("朗戈斯的川园式恋爱小说") else l for l in c["lines"]]
     """芥川的版面没有成块的缩进引文（缩进行多是对白、诗、书信），不做引文合并。"""
     return secs
