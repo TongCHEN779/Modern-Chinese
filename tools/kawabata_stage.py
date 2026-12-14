@@ -41,6 +41,15 @@ def read_pages(src, lo, hi):
                 pages[cur].append(m.group(2).strip())  # 页眉写在标记同一行的情形，交给页眉检测
         elif cur is not None and line.strip():
             pages[cur].append(line.strip())
+    for p in range(lo, hi + 1):      # full.txt 里整页丢了的（低置信被滤掉）：退回读 json 里的文字
+        if not pages.get(p):
+            try:
+                jj = json.load(open(Path(src) / "json" / f"p{p:04d}.json"))
+            except Exception:
+                continue
+            v = [t.strip() for t in jj.get("texts", []) if t.strip() and not re.fullmatch(r"[\d\s\-—·.]*", t.strip())]
+            if v:
+                pages[p] = v
     return {p: v for p, v in pages.items() if lo <= p <= hi}
 
 
@@ -67,6 +76,10 @@ def main():
     ap.add_argument("--skip-pages", default="", help="页范围内要跳过的页段，如 55-90,207-265")
     ap.add_argument("--ignore-title", action="append", default=[], help="版面标题候选里要忽略的文字")
     ap.add_argument("--mid-sub", action="store_true", help="按版面把居中、字号略大于正文的短行（≤18 字、无句读）当作小题（随笔里的小节标题）")
+    ap.add_argument("--run-head", action="append", default=[], help="页眉原文（可多次）：页首行以它开头（容忍 OCR 错字）就删掉，页眉与首行粘在一起时只删页眉部分；--tfix 里“第…”开头的篇名也当作页眉")
+    ap.add_argument("--no-term-notes", action="store_true", help="不把页末“词语：解释。”形的短行当作脚注（对话体、书信体的书里这类行是正文）")
+    ap.add_argument("--drop-at", action="append", default=[], help="页码|正则：只在该页丢掉整行匹配的行，如 250|^十$")
+    ap.add_argument("--strict-term-notes", action="store_true", help="只把带“译者注/译注”或括注外文名的“词语：解释”页末行当作脚注（附到所在节的注释里，位置由词语匹配定）")
     ap.add_argument("--fold", default=None, help="标题匹配此正则的节并入前一节，作为“小题”（随笔里的 一、二、（一） 或分段小标题）")
     ap.add_argument("--out", default=str(OUT))
     a = ap.parse_args()
@@ -81,6 +94,22 @@ def main():
     # ---- 页面级清理（OCR 通病）----
     junk = re.compile(r"General\s*Infor|^(SS号|书名|作者|页数|出版日期|封面名)\s*[=＝]")
     stop = False
+    import difflib
+    heads_ = [re.sub(r"\s", "", x) for x in a.run_head] + [re.sub(r"\s", "", f.split("=>", 1)[1]) for f in a.tfix if f.split("=>", 1)[1].startswith("第")]
+
+    def strip_head(l):
+        idx = [i for i, ch in enumerate(l) if not ch.isspace()]
+        ln = "".join(l[i] for i in idx)
+        best = (0, 0)
+        for H in heads_:
+            for n in range(max(2, len(H) - 3), min(len(ln), len(H) + 3) + 1):
+                r = difflib.SequenceMatcher(None, ln[:n], H).ratio()
+                if r > best[0]:
+                    best = (r, n)
+        if best[0] >= 0.72 and best[1] >= 3:
+            return l[idx[best[1] - 1] + 1:].lstrip()
+        return l
+
     for p in sorted(pages):
         if stop:
             pages.pop(p); continue
@@ -89,6 +118,12 @@ def main():
             if junk.search(l):
                 stop = True; break      # 电子书元数据残页：此后全部丢弃
             v.append(l)
+        if v and heads_:
+            for _ in range(2):
+                if v:
+                    v[0] = strip_head(v[0])
+                    if not v[0].strip():
+                        v.pop(0)
         if v:
             # 页首粘着的页码（如“44伊豆……”“2的岩石上”）；纪年、数量词开头的不动
             for k_ in range(min(3, len(v))):
@@ -99,6 +134,7 @@ def main():
                 UN = r"(年[前来后间的多代初底末中]|月|日|个|岁|点|分|号|时|世纪|公|米|厘|卷|篇|章|节|页|条|封|张|次|回|位|名|人|%|昭和|大正|明治)"
                 v = [re.sub(r"^\d{1,2}", "", l) if len(l) > 2 and re.match(r"^\d{1,2}[\u4e00-\u9fff“‘（]", l) and not re.match(r"^\d{1,2}" + UN, l) else l for l in v]
             v[-1] = re.sub(r"(?<=[。！？”’」』…])\s*\d{1,3}$", "", v[-1])      # 页尾粘着的页码
+            v = [l for l in v if not re.fullmatch(r"[A-Za-z0-9]{1,3}", l) or l.isdigit()]
             v = [l for l in v if not re.fullmatch(r"[A-Za-z]|[▶►▷]\s*[^。！？，“”]{0,14}", l)]      # 单个字母（竖排标题碎片）、“▶篇名”页眉
             v = [re.sub(r"^[a-z]{1,2}(?=[\u4e00-\u9fff“‘（])", "", l) for l in v]  # 首字下沉等造成的小写字母杂符
         pages[p] = [l for l in v if l.strip()]
@@ -246,13 +282,15 @@ def main():
                 continue
             if re.fullmatch(r"[\d\s\-—·.]*", l) or any(d.match(l) for d in drops):
                 continue
+            if any(int(x.split("|", 1)[0]) == p and re.fullmatch(x.split("|", 1)[1], l) for x in a.drop_at):
+                continue
             if heading.match(l):
                 paras.append((p, l, True))
             elif sub and sub.fullmatch(l):
                 paras.append((p, l, 2))
             elif re.sub(r"[①-⑳〔〕\d\s\ue000\ue001]", "", l) in mids.get(p, ()) and len(l) <= 20 or re.sub(r"[①-⑳〔〕\d\s\ue000\ue001]", "", l) in {re.sub(r"[①-⑳〔〕\d\s\ue000\ue001]", "", x) for x in a.ignore_title}:      # 被排除出标题的大字短行（节内小标题）也写成小题
                 paras.append((p, re.sub("\ue000\\d+\ue001", "", l), 2))
-            elif i >= len(pages[p]) - 3 and NOTE_RE.match(l) and len(l) < 80:
+            elif not a.no_term_notes and i >= len(pages[p]) - 3 and NOTE_RE.match(l) and len(l) < 80 and (not a.strict_term_notes or re.search(r"译者注|译注|[（(][A-Za-z][A-Za-z .,'\-]*[)）]", l)):
                 notes.append(f"{p}\t{l}")
             else:
                 paras.append((p, l, False))
@@ -379,6 +417,13 @@ def main():
             cur["np"] += 1
             cur["n"] += 1
             cur["c"] += len(txt)
+    if a.strict_term_notes:
+        for nt in notes:
+            np_, _, tx_ = nt.partition("\t")
+            tgt = [c for c in secs if c["p"] <= int(np_)]
+            if tgt:
+                c = tgt[-1]
+                c["notes"].append((len(c["notes"]) + 1, tx_, None, ""))
     if a.fold:
         fr, out_secs = re.compile(a.fold), []
         for c in secs:
