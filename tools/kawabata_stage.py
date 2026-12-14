@@ -255,7 +255,7 @@ def main():
     qkeys = set()
     _qcarry = False
     _figcarry = False
-    wrapkeys, capkeys = set(), set()      # 绕图排的窄栏行（须连成一段）、图旁说明文字
+    wrapkeys, capkeys, _rid = {}, set(), [0]      # 绕图排的窄栏行（须连成一段）、图旁说明文字
     _k8 = lambda t_: re.sub(r"[①-⑳\s\ue000\ue001\d]", "", _t2s(t_))[:8]
     if a.quote_indent:
         pb = {}
@@ -301,6 +301,8 @@ def main():
                     q_ = j0
                     while q_ in body_ and 50 < ind_(q_) <= 135 and pf_:
                         nxt_ = q_ + 1
+                        if q_ - 2 >= 0 and q_ - 1 in body_ and q_ - 2 in body_ and v[q_ - 1][1][2] < v[q_ - 2][1][2] - 25 and nxt_ in body_ and ind_(nxt_) <= 50:
+                            break      # 上一行是段末短行，本行缩进、下一行顶格：本行是新一段的首行（窄栏里没有“写满版心”可比）
                         if not (not full_(q_) or q_ == body_[-1] or (nxt_ in body_ and 50 < ind_(nxt_) <= 135)):
                             break      # 缩进行后面接顶格行：是正文段首行
                         flag[q_] = True
@@ -316,16 +318,19 @@ def main():
                 _nr = [k_ for k_ in range(len(v)) if 300 < v[k_][1][1] < 2000 and len(v[k_][0]) >= 2 and v[k_][1][0] - L_ < 160 and v[k_][1][2] < R_ - 250]
                 _run = []
                 for k_ in _nr + [None]:
-                    if k_ is not None and _run and abs(v[k_][1][2] - v[_run[-1]][1][2]) <= 25 and all(not (v[m_][1][0] - L_ >= 400) for m_ in range(_run[-1] + 1, k_)):
+                    if k_ is not None and _run and abs(v[k_][1][2] - v[_run[-1]][1][2]) <= 25 and flag[k_] == flag[_run[-1]] and all(not (v[m_][1][0] - L_ >= 400) and flag[m_] == flag[k_] for m_ in range(_run[-1] + 1, k_)):
                         _run.append(k_); continue
+                    _term = k_ is not None and len(_run) >= 3 and flag[k_] == flag[_run[-1]] and v[k_][1][2] < v[_run[-1]][1][2] - 25 and all(not (v[m_][1][0] - L_ >= 400) and flag[m_] == flag[k_] for m_ in range(_run[-1] + 1, k_))
+                    if _term:      # 窄栏的末行写不满：本段到此为止
+                        _run.append(k_)
                     if len(_run) >= 3:
+                        _rid[0] += 1
                         for m_ in _run:
-                            flag[m_] = False
-                            wrapkeys.add(_k8(v[m_][0]))
+                            wrapkeys[_k8(v[m_][0])] = (_rid[0], flag[m_])
                         for m_ in range(_run[0], _run[-1] + 1):
                             if v[m_][1][0] - L_ >= 400:
                                 capkeys.add(_k8(v[m_][0]))
-                    _run = [k_] if k_ is not None else []
+                    _run = [] if _term else ([k_] if k_ is not None else [])
             groups, cur_g = [], []
             for k_, (t_, b_) in enumerate(v):
                 if flag[k_]:
@@ -498,14 +503,23 @@ def main():
             _p, _l, _f = paras[_i]
             if _f is False and _k8(_l) in wrapkeys:
                 _buf, _caps, _j = _l, [], _i + 1
+                _r0 = wrapkeys[_k8(_l)]
                 while _j < len(paras) and paras[_j][2] is False and paras[_j][0] == _p:
                     _kj = _k8(paras[_j][1])
                     if _kj in capkeys:
                         _caps.append(paras[_j]); _j += 1; continue
+                    if _kj in wrapkeys and wrapkeys[_kj][0] != _r0[0]:
+                        break      # 另一组窄栏（如引文块之后接正文）
+                    if _kj not in wrapkeys and _r0[1]:
+                        break      # 引文块到此为止，不并进后面的正文
                     _buf += paras[_j][1]; _j += 1
                     if _kj not in wrapkeys:
                         break
-                _o.append((_p, _buf, False)); _o.extend(_caps); _i = _j
+                if _r0[1] and _o and _o[-1][2] is False and _o[-1][0] in (_p, _p - 1) and not _o[-1][1].endswith(END) and (_k8(_o[-1][1]) in qkeys or (len(_o) > 1 and _o[-1][0] == _p and _o[-2][0] == _p - 1 and _k8(_o[-2][1]) in qkeys)):
+                    _o[-1] = (_p, _o[-1][1] + _buf, False)      # 引文块的前半（上页末行，或粘着页眉的首行）与窄栏里的后半连成一段
+                else:
+                    _o.append((_p, _buf, False))
+                _o.extend(_caps); _i = _j
             else:
                 _o.append(paras[_i]); _i += 1
         paras = _o
