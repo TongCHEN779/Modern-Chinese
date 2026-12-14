@@ -12,7 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from notes_convert import STATS, convert_section
-from textfix import join_full, merge_wrapped
+from textfix import join_full, join_open, merge_wrapped
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGE = Path("/Users/tchen/Documents/Python/OCR/beauvoir/stage")
@@ -69,6 +69,7 @@ def finish(secs):
     for c in secs:
         c["lines"], c["anchors"] = merge_wrapped(c["lines"], c["anchors"], c.get("explicit", False))
         c["lines"], c["anchors"] = join_full(c["lines"], c["anchors"])
+        c["lines"], c["anchors"] = join_open(c["lines"], c["anchors"])
     return secs
 
 

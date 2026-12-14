@@ -109,6 +109,7 @@ def finish(secs):
         c["lines"], c["anchors"] = join_full(c["lines"], c.get("anchors"))
         c["lines"], c["anchors"] = join_open(c["lines"], c.get("anchors"))
         c["lines"] = [l.replace("栽到地国上", "栽到地上") for l in c["lines"]]      # 页边断开处混入的杂字
+        c["lines"] = [("原：姑姑气哄哄地说：真是奇怪，女人生了女孩，男人就耷拉脸；牛生" + l[2:]) if l == "原：了小母牛，男人就咧嘴乐！" else l for l in c["lines"]]      # OCR 丢了这句的前半（据用户提供的原文补）
         c["lines"] = demote_short_quotes(c["lines"])
     return secs
 
