@@ -11,19 +11,19 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_mingzhu as B
 
-MULTI = {
-    "临床医学的诞生": ["临床医学的诞生·前言", "临床医学的诞生"],
-    "过去与未来之间": ["过去与未来之间·前言", "过去与未来之间"],
-}
-# 按丛书文件夹编号排序，不分作者组；作者写在页表第四列
-BOOKS = {
-    "renwenyushehui": [
-        ("", [("现代性的后果", "现代性的后果"), ("后形而上学思想", "后形而上学思想"),
-              ("临床医学的诞生", "临床医学的诞生"), ("过去与未来之间", "过去与未来之间")]),
-    ],
-}
-AUTHORS = {"现代性的后果": "吉登斯（Anthony Giddens）", "后形而上学思想": "哈贝马斯（Jürgen Habermas）",
-           "临床医学的诞生": "福柯（Michel Foucault）", "过去与未来之间": "阿伦特（Hannah Arendt）"}
+# 按丛书文件夹编号排序，不分作者组；页标题带文件夹序号，作者写在页表第四列
+_BOOKS = [
+    {"num": 6, "title": "现代性的后果", "parts": ["现代性的后果"], "author": "吉登斯（Anthony Giddens）"},
+    {"num": 12, "title": "后形而上学思想", "parts": ["后形而上学思想"], "author": "哈贝马斯（Jürgen Habermas）"},
+    {"num": 14, "title": "临床医学的诞生", "parts": ["临床医学的诞生·前言", "临床医学的诞生"], "author": "福柯（Michel Foucault）"},
+    {"num": 87, "title": "过去与未来之间", "parts": ["过去与未来之间·前言", "过去与未来之间"], "author": "阿伦特（Hannah Arendt）"},
+]
+import mingzhu_jobs as _J      # 其余各册由 renwen_jobs_*.py 登记
+_BOOKS += _J.RENWEN
+_BOOKS.sort(key=lambda b: b["num"])
+MULTI = {b["parts"][-1]: b["parts"] for b in _BOOKS if len(b["parts"]) > 1}
+BOOKS = {"renwenyushehui": [("", [(b["parts"][-1], f"{b['num']}、{b['title']}") for b in _BOOKS])]}
+AUTHORS = {f"{b['num']}、{b['title']}": b["author"] for b in _BOOKS}
 VOLNAMES = set()
 
 _finish0 = B.finish

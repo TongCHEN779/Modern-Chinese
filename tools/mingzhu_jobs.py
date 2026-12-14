@@ -404,6 +404,13 @@ def qi(folder, extra):
     return auto_quote_indent(ROOT + folder, a, b)
 
 
+# 《人文与社会译丛》各册的任务分在 tools/renwen_jobs_*.py（每个文件 exec 在本模块的命名空间里，可用 at()、ONE、SUBARAB 等；
+# 往 JOBS 加任务，往 RENWEN 加书目：{"num": 序号, "title": "书名", "parts": [任务名…], "author": "作者（Name）"}）
+RENWEN = []
+for _f in sorted(Path(__file__).resolve().parent.glob("renwen_jobs_*.py")):
+    exec(compile(_f.read_text(encoding="utf8"), str(_f), "exec"), globals())
+
+
 def main():
     for n in sys.argv[1:] or list(JOBS):
         folder, extra = JOBS[n]
