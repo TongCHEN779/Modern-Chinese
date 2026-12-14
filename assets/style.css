@@ -196,5 +196,5 @@ h4.tcap{margin:18px 0 4px;font-size:15px;color:var(--muted)}
 .br{display:none}
 .s b.yr{margin-right:.9em}
 
-.v.quote{color:var(--muted);text-align:left!important;text-indent:0!important;margin:.7em 0;max-width:none}      /* 引文与正文同宽，只用灰色区分 */
+.v.quote{color:var(--muted);text-align:left!important;text-indent:0!important;margin:.7em 2em;max-width:none}      /* 引文：灰色，左右各缩进 2em，比正文窄 */
 .note-btn:has(+ ul.notes),.note-btn:has(+ ol.notes),ul.notes,ol.notes{display:none!important}
