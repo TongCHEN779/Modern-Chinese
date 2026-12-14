@@ -19,11 +19,16 @@ STAGE = Path("/Users/tchen/Documents/Python/OCR/bronte/stage")
 
 # 暂存文件名 → 页标题。暂存文件由 tools/bronte_jobs.py（kawabata_stage.py）从 OCR 生成；各册译本见 sources/bolangtesanjiemei/README.md。
 SPLIT = "*"      # 暂存文件是文集：每一节单独成页
+EARLY = ["一八二九年纪事", "传奇故事", "当代名人素描", "欧内斯特·阿历伯特历险记", "阿尔皮奥和玛丽娜", "婚礼", "绿色小矮人", "秘密", "莉莉·哈特", "魔力", "我的安格里亚和安格里亚人", "米娜·劳里", "附录"]
+POEMS = {"夏洛蒂诗全编（上）", "夏洛蒂诗全编（下）", "艾米莉诗全编"}
 BOOKS = {
     "bolangtesanjiemei": [
-        ("夏洛蒂·勃朗特（Charlotte Brontë）", [("简·爱", "简·爱"), ("谢利", "谢利"), ("维莱特", "维莱特"), ("教师", "教师")]),
-        ("艾米莉·勃朗特（Emily Brontë）", [("呼啸山庄", "呼啸山庄")]),
+        ("夏洛蒂·勃朗特（Charlotte Brontë）", [("简·爱", "简·爱"), ("谢利", "谢利"), ("维莱特", "维莱特"), ("教师", "教师"),
+                                       *[("早期·" + n, "早期作品·" + n if n != "附录" else "早期作品·附录") for n in EARLY],
+                                       ("夏洛蒂诗全编（上）", "夏洛蒂诗全编（上）"), ("夏洛蒂诗全编（下）", "夏洛蒂诗全编（下）"), ("书信集", "勃朗特两姐妹书信集")]),
+        ("艾米莉·勃朗特（Emily Brontë）", [("呼啸山庄", "呼啸山庄"), ("艾米莉诗全编", "艾米莉诗全编")]),
         ("安妮·勃朗特（Anne Brontë）", [("艾格妮丝·格雷", "艾格妮丝·格雷"), ("女房客", "女房客")]),
+        ("传记", [("夏洛蒂·勃朗特传", "夏洛蒂·勃朗特传（盖斯凯尔夫人）")]),
     ],
 }
 AUTHORS = {}
@@ -41,11 +46,18 @@ def load_anchors(name):
         if t not in runs or a["n"] <= last[t]:
             runs[t] = runs.get(t, -1) + 1
         last[t] = a["n"]
-        out.setdefault((t, runs[t]), {})[a["n"]] = (a["para"], strip_pagemark(a["pre"]) if a["pre"] else a["pre"])
+        out.setdefault((t, runs[t]), {})[a["n"]] = (a["para"], strip_heads("", strip_pagemark(a["pre"])) if a["pre"] else a["pre"])
     return out
 
 
+# 页边竖排的丛书名“勃朗特三姐妹文集”被 OCR 成乱字（幼的骑三妹文集、勃初号三俎妹丈集……），嵌在正文、注释行的任意位置：删。
+SIDE = re.compile(r"秦?[勃幼劫][^\s，。；：！？“”、（）]{0,3}三[^\s，。；：！？“”、（）]{0,2}妹[文丈攵]?[集丈]|[三彡][俎组颂]?妹[文丈攵][集丈]")
+
+
 def strip_heads(name, line):
+    line = SIDE.sub("", line)
+    if line.startswith(("原：〔", "注原：")):      # 页脚注释行尾被接上了页边的章名
+        line = re.sub(r"第\s*[0-9一二三四五六七八九十]{1,3}\s*章$", "", line)
     return line
 
 
@@ -55,7 +67,8 @@ def read_stage(name):
     explicit = (STAGE / f"{name}.quote").exists()      # 暂存文件里的 引： 行是按版面缩进标出的
     for line in (STAGE / f"{name}.txt").read_text(encoding="utf8").split("\n"):
         line = strip_heads(name, strip_pagemark(line))
-        line = line.replace("〈", "《").replace("〉", "》")      # 站点把〈…〉当编者夹注（小字灰体）；OCR 书里的〈〉是书名号/引号，统一成《》
+        if name not in POEMS:
+            line = line.replace("〈", "《").replace("〉", "》")      # 站点把〈…〉当编者夹注（小字灰体）；OCR 书里的〈〉是书名号/引号，统一成《》
         if line.startswith("# "):
             t = line[2:].strip()
             k = seen[t] = seen.get(t, -1) + 1
@@ -66,7 +79,7 @@ def read_stage(name):
     return secs
 
 
-FICTION = {"简·爱", "谢利", "维莱特", "教师", "呼啸山庄", "艾格妮丝·格雷", "女房客"}      # 小说：以引号开头的缩进段是对白，不是引文
+FICTION = {"简·爱", "谢利", "维莱特", "教师", "呼啸山庄", "艾格妮丝·格雷", "女房客"} | {"早期·" + n for n in EARLY if n != "附录"}      # 小说：以引号开头的缩进段是对白，不是引文
 JOIN = set()        # 版面没有段首缩进，OCR 逐行成段：行末不是句末标点的，并入下一行
 
 
@@ -126,9 +139,14 @@ def finish(secs):
     """各册特有处理之后，统一把 OCR 逐行成段的缩进整块（引文、书信、剧本说明等）并成一段 引：。"""
     secs = _finish(secs)
     for c in secs:
+        c["title"] = re.sub(r"[\ue000\ue001①-⑳]\d*", "", c["title"]).strip()      # 题里的脚注标记
+        if c["name"] in POEMS:
+            continue
         L = c["lines"]      # 章名：章首版面把章名排成大字短行，OCR 有的识别成了第一段、有的丢了；目次的 OCR 又不可靠，章名一律不收，只留“第N章”
         if (c["title"].startswith("第") and c["title"].endswith("章") and c.get("name") != "简·爱" and len(L) > 3 and L[0].startswith("原：")
                 and 2 <= len(L[0]) - 2 <= 14 and not re.search(r"[，。！？“”：；、…—（(\d]", L[0][2:]) and not any(p == 0 for p, _ in (c.get("anchors") or {}).values())):
+            if c["name"].startswith("早期·"):      # 早期作品的章名 OCR 得干净：并进标题
+                c["title"] += " " + L[0][2:]
             c["lines"] = L[1:]
             if c.get("anchors"):
                 c["anchors"] = {n: (max(p - 1, 0), pre) for n, (p, pre) in c["anchors"].items()}
