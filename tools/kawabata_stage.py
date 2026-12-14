@@ -161,6 +161,20 @@ def main():
                     if len(v[i]) == 1 and v[i] in CIRC and v[i - 1][:8] in box and v[i][:8] in box:
                         if abs(box[v[i - 1][:8]][1] - box[v[i][:8]][1]) <= 40 and len(v[i - 1]) > 1 and v[i - 1][0] not in CIRC:
                             v[i - 1], v[i] = v[i], v[i - 1]
+            try:      # OCR 偶尔把页脚注的首个版面框并进上一行（并且丢了序号）：按版面里以序号开头的底部框把它劈出来
+                jj_ = json.load(open(Path(a.src) / "json" / f"p{p:04d}.json"))
+                bot_ = max(b_[3] for b_ in jj_["boxes"])
+                for t_, b_ in zip(jj_["texts"], jj_["boxes"]):
+                    t_ = t_.strip()
+                    if len(t_) > 6 and t_[0] in CIRC and b_[1] > 0.6 * bot_ and not any(l.startswith(t_[0]) and t_[1:6] in l[:8] for l in v):
+                        key = t_[1:7]
+                        for ix, l in enumerate(v):
+                            pos = l.rfind(key)
+                            if pos > 6 and l[0] not in CIRC:
+                                v[ix:ix + 1] = [l[:pos], t_[0] + l[pos:]]
+                                break
+            except Exception:
+                pass
             k = next((i for i, l in enumerate(v) if l and l[0] in CIRC), None)
             block = []
             if k:

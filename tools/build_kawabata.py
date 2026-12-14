@@ -12,6 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from notes_convert import STATS, convert_section
+from textfix import merge_wrapped
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGE = Path("/Users/tchen/Documents/Python/OCR/kawabata/stage")
@@ -79,6 +80,13 @@ def read_stage(name):
     return secs
 
 
+def finish(secs):
+    """各节的通用后处理：把没合并的缩进引文行并成 引： 块（要在去署名行之后做）。"""
+    for c in secs:
+        c["lines"], c["anchors"] = merge_wrapped(c["lines"], c["anchors"])
+    return secs
+
+
 def paragraphs(lines):
     """src 行 → chapters.json 的段落（原/诗/小题 去掉前缀）。"""
     return [re.sub(r"^(原|诗|引|小题)：", "", l) for l in lines]
@@ -117,12 +125,12 @@ def build(slug, groups):
         for name, ptitle in names:
             if (STAGE / f"{name}.txt").exists():
                 if ptitle == SPLIT:
-                    pages += [(sec["title"], group, [sec]) for sec in read_stage(name)]
+                    pages += [(sec["title"], group, finish([sec])) for sec in read_stage(name)]
                 else:
                     secs = read_stage(name)
                     if name == "不灭之美":
                         secs = research_sections(secs)
-                    pages.append((ptitle or name, group, secs))
+                    pages.append((ptitle or name, group, finish(secs)))
             else:
                 print("缺暂存文件", name)
     out = ROOT / "src" / slug
