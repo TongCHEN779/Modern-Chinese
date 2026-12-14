@@ -22,8 +22,7 @@ SPLIT = "*"      # 暂存文件是文集：每一节单独成页
 BOOKS = {
     "taizaizhizuopinji": [
         ("长篇与中篇", [("人间失格", "人间失格"), ("斜阳", SPLIT), ("惜别", "惜别"), ("津轻", "津轻"), ("潘多拉的盒子", "潘多拉的盒子"), ("正义与微笑", "正义与微笑")]),
-        ("短篇小说", [("樱桃", "樱桃"), ("奔跑吧", SPLIT), ("女生徒", SPLIT), ("小丑之花", SPLIT), ("阴火", SPLIT)]),
-        ("小说灯笼与御伽草纸", [("小说灯笼", SPLIT), ("御伽草纸", SPLIT)]),
+        ("短篇小说", [("樱桃", "樱桃"), ("奔跑吧", SPLIT), ("女生徒", SPLIT), ("小丑之花", SPLIT), ("阴火", SPLIT), ("小说灯笼", "小说灯笼"), ("御伽草纸", "御伽草纸")]),
     ],
 }
 AUTHORS = {}
@@ -107,8 +106,21 @@ def reclass(lines):
     return out
 
 
+SOURCE = re.compile(r"^原：[（(]?《[^》]+》[^，。；]{0,14}。?$")
+
+
+def merge_epigraph(c):
+    """篇首引文 + 单独一行的出处（《诗篇》第一百二十一篇。）→ 一行居中的“引文——出处”。第 1 段并入第 0 段，anchors 的段序号随之前移。"""
+    L = c["lines"]
+    if len(L) > 2 and L[0].startswith("原：") and len(L[0]) <= 200 and SOURCE.match(L[1]) and not c["title"].startswith("第"):
+        c["lines"] = ["诗：" + L[0][2:] + "——" + re.sub(r"^原：[（(]?", "", L[1]).rstrip("）)")] + L[2:]
+        if c.get("anchors"):
+            c["anchors"] = {n: ((p - 1 if p is not None and p >= 1 else p), pre) for n, (p, pre) in c["anchors"].items()}
+
+
 def finish(secs):
     for c in secs:
+        merge_epigraph(c)
         if c.get("explicit"):
             c["lines"] = reclass(epigraph(c["title"], c["lines"]))
             c["lines"], c["anchors"] = merge_wrapped(c["lines"], c["anchors"], True)
