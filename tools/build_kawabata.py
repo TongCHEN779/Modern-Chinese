@@ -28,7 +28,7 @@ BOOKS = {
         ("短篇与掌小说", [("掌小说全集", None), ("短篇小说选（一）", None), ("短篇小说选（二）", None), ("报告小说", None)]),
         ("随笔与评论", [("游记散文", None), ("风物小品", None), ("人生随想", None), ("人物素描", None), ("谈艺随笔", None), ("文学自传", None),
                        ("文艺评论", None), ("自作解说", None), ("独影自命", None)]),
-        ("研究", [("不灭之美", SPLIT)]),
+        ("研究", [("不灭之美", "不灭之美：川端康成研究")]),
         ("书信与日记", [("家书", None), ("日记", None)]),
     ],
 }
@@ -43,12 +43,7 @@ AUTHORS = {
     "日兮月兮": "金海曙、郭伟 等译", "浅草红团": "金海曙、郭伟 等译", "自传体小说：少年、故园、天授之子": "林怀秋、李正伦、李长嘉 译",
     "掌小说全集": YE, "短篇小说选（一）": YE, "短篇小说选（二）": "叶渭渠、郑民钦 等译", "报告小说": "何乃英 译",
     "游记散文": YE, "风物小品": YE, "人生随想": YE, "人物素描": YE, "谈艺随笔": YE, "文艺评论": YE, "文学自传": YE, "自作解说": YE,
-    "认识川端康成文学（代序）": "［日］千叶宣一 著　涂明真 译", "现代文学史上的川端康成": "［美］唐纳德·金 著　许金龙 译",
-    "川端文学的魅力——幻想异彩、虚实微异": "［日］长谷川泉 著　唐月梅 译", "川端对传统美的现代探索": "叶渭渠",
-    "川端康成和卡夫卡": "余华", "川端文学美的构图": "［日］林武志 著　孔宪科 译", "川端康成的虚空与实在——有感于川端康成的一句自白": "魏大海",
-    "川端康成和易学——以《南方的火》为中心": "张石", "美的佛界与魔界": "汪正球", "川端康成之魂的轨迹（对谈录）": "［日］羽鸟彻哉、［韩］李在圣 著　张义素 译",
-    "论川端康成小说的艺术特征": "何乃英", "川端文学之美": "止庵", "《伊豆的舞女》论": "李德纯", "传统与永恒之美——《伊豆的舞女》论": "邱雅芬",
-    "《雪国》": "［日］鹤田欣也 著　陈敦华 译", "川端文学的性爱模式及其本质": "［日］千叶宣一 著　陈晖 译", "川端康成年谱": "［日］川端香男里 编　唐月梅 译",
+    "不灭之美：川端康成研究": "［日］千叶宣一、［美］唐纳德·金、叶渭渠 主编",
     "独影自命": "金海曙、郭伟、张跃华 译", "家书": "杨炳辰 译", "日记": "刘建辉 译",
 }
 
@@ -89,6 +84,33 @@ def paragraphs(lines):
     return [re.sub(r"^(原|诗|引|小题)：", "", l) for l in lines]
 
 
+def research_sections(secs):
+    """《不灭之美》各篇开头的“某某著／某某译”署名行、重复的副标题不留在正文里；作者名放进篇名后面的小注（〈…〉 显示为小字灰体）。"""
+    for sec in secs:
+        t, lines, author = sec["title"], sec["lines"], None
+        sub1 = False
+        if lines and lines[0] == "小题：一":
+            lines.pop(0)      # 署名行常排在“小题一”之后；没有“二”时它是版面碎片，直接丢
+            sub1 = "小题：二" in lines
+        while lines and lines[0].startswith("原："):
+            x = lines[0][2:].strip()
+            plain = re.sub(r"[\s、，：:—]", "", x)
+            if len(x) <= 26 and not re.search(r"[。！？”]$", x) and (re.search(r"[著译编]$", x) or (plain and plain in re.sub(r"[\s、，：:—]", "", t)) or (author is None and re.fullmatch(r"[\u4e00-\u9fff·]{2,5}", x))):
+                if author is None and (x.endswith(("著", "编")) or re.fullmatch(r"[\u4e00-\u9fff·]{2,5}", x)):
+                    names = re.findall(r"[\u4e00-\u9fff·]+", re.sub(r"[著编]$", "", re.sub(r"\[[^\]]*\]|［[^］]*］", " ", x)))
+                    author = "、".join(names)
+                lines.pop(0)
+            else:
+                break
+        sec["lines"] = lines = [l for l in lines if l != "原：川端康成的"]      # 页眉“川端康成的不灭之美·页码”剪剩的残片
+        if sub1:
+            lines.insert(0, "小题：一")
+        author = author or {"川端对传统美的现代探索": "叶渭渠"}.get(t)
+        if author:
+            sec["title"] = f"{t}〈{author}〉"
+    return secs
+
+
 def build(slug, groups):
     pages = []
     for group, names in groups:
@@ -97,7 +119,10 @@ def build(slug, groups):
                 if ptitle == SPLIT:
                     pages += [(sec["title"], group, [sec]) for sec in read_stage(name)]
                 else:
-                    pages.append((ptitle or name, group, read_stage(name)))
+                    secs = read_stage(name)
+                    if name == "不灭之美":
+                        secs = research_sections(secs)
+                    pages.append((ptitle or name, group, secs))
             else:
                 print("缺暂存文件", name)
     out = ROOT / "src" / slug

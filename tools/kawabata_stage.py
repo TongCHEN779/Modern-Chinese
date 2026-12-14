@@ -133,6 +133,10 @@ def main():
             if a.name != "家书":      # 页中行首粘着的 1～2 位数字（丢了字形的脚注标记等）；短行（可能是编号标题）和量词开头的不动
                 UN = r"(年[前来后间的多代初底末中]|月|日|个|岁|点|分|号|时|世纪|公|米|厘|卷|篇|章|节|页|条|封|张|次|回|位|名|人|%|昭和|大正|明治)"
                 v = [re.sub(r"^\d{1,2}", "", l) if len(l) > 2 and re.match(r"^\d{1,2}[\u4e00-\u9fff“‘（]", l) and not re.match(r"^\d{1,2}" + UN, l) else l for l in v]
+            if a.circled_notes and v and not re.match(r"^[①-⑳]", v[-1]):      # OCR 把页末脚注并进了正文末行：“…论及了《美好的旅①②均见于……。”
+                mm = re.search(r"([①-⑳]{1,3})(?=[\u4e00-\u9fff《“])([^①-⑳]{3,140})$", v[-1])
+                if mm and mm.start() >= 8 and v[-1][mm.start() - 1] not in "。！？”’」』…，、；：":
+                    v[-1:] = [v[-1][:mm.start()], v[-1][mm.start():]]
             v[-1] = re.sub(r"(?<=[。！？”’」』…])\s*\d{1,3}$", "", v[-1])      # 页尾粘着的页码
             v = [l for l in v if not re.fullmatch(r"[A-Za-z0-9]{1,3}", l) or l.isdigit()]
             v = [l for l in v if not re.fullmatch(r"[A-Za-z]|[▶►▷]\s*[^。！？，“”]{0,14}", l)]      # 单个字母（竖排标题碎片）、“▶篇名”页眉
