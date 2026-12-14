@@ -12,7 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from notes_convert import STATS, convert_section
-from textfix import join_full, merge_wrapped
+from textfix import join_full, join_open, merge_wrapped
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGE = Path("/Users/tchen/Documents/Python/OCR/akutagawa/stage")
@@ -169,12 +169,38 @@ def _finish(secs):
     return secs
 
 
+ATTRIB = re.compile(r"(这是[^。《]{0,20}《[^》]+》[^。]{0,12}(?:结尾|开头|开篇|开场|一节|一段|片段)。)")      # 引文后面的出处句，是作者自己的话
+
+
+def split_attrib(c):
+    """合并后的 引： 块里夹着“这是某某《某》的结尾。”：出处句改回 原：，前后各自是引文。段序号随之重映射。"""
+    out, mp, k, j = [], {}, 0, 0
+    for l in c["lines"]:
+        isb = l[:2] in ("原", "引", "诗")
+        if isb:
+            mp[k] = j
+            k += 1
+        if l.startswith("引：") and ATTRIB.search(l):
+            parts = [x for x in ATTRIB.split(l[2:]) if x]
+            for x in parts:
+                out.append(("原：" if ATTRIB.fullmatch(x) else "引：") + x)
+                j += 1
+        else:
+            out.append(l)
+            j += isb
+    if c.get("anchors"):
+        c["anchors"] = {n: (mp.get(p, p) if p is not None else None, pre) for n, (p, pre) in c["anchors"].items()}
+    c["lines"] = out
+
+
 def finish(secs):
     """各册特有处理之后，统一把 OCR 逐行成段的缩进整块（引文、书信、剧本说明等）并成一段 引：。"""
     secs = _finish(secs)
     for c in secs:
         c["lines"], c["anchors"] = merge_wrapped(c["lines"], c.get("anchors"))
         c["lines"], c["anchors"] = join_full(c["lines"], c.get("anchors"))
+        c["lines"], c["anchors"] = join_open(c["lines"], c.get("anchors"))
+        split_attrib(c)
     return secs
 
 

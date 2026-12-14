@@ -12,7 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from notes_convert import STATS, convert_section
-from textfix import demote_short_quotes, join_full, merge_wrapped
+from textfix import demote_short_quotes, join_full, join_open, merge_wrapped
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGE = Path("/Users/tchen/Documents/Python/OCR/mo/stage")
@@ -69,6 +69,7 @@ FROG = re.compile(r"^(原：)(PDG|旋[卒乎].)")                              #
 
 
 def clean(line):
+    line = line.replace("栽到地国上", "栽到地上")      # 页边断开处混入的杂字
     return FROG.sub(r"\1", HEAD_B.sub("", HEAD_A.sub("", line)))
 
 
@@ -106,6 +107,8 @@ def finish(secs):
     for c in secs:
         c["lines"], c["anchors"] = merge_wrapped(c["lines"], c.get("anchors"), c.get("explicit", False), False)
         c["lines"], c["anchors"] = join_full(c["lines"], c.get("anchors"))
+        c["lines"], c["anchors"] = join_open(c["lines"], c.get("anchors"))
+        c["lines"] = [l.replace("栽到地国上", "栽到地上") for l in c["lines"]]      # 页边断开处混入的杂字
         c["lines"] = demote_short_quotes(c["lines"])
     return secs
 

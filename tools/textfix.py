@@ -121,3 +121,26 @@ def demote_short_quotes(lines, maxlen=30, minlen=12):
             l = "原：" + l[2:]
         out.append(l)
     return out
+
+
+def join_open(lines, anchors=None, minlen=18):
+    """跨页（或跨栏）断开的段落：上一行写了不少字（≥minlen）却没有句末标点（逗号、顿号、无标点），下一行又是普通段，
+    说明是同一句话被页边切开，并回去。短行（标题、条目）、冒号结尾的引导句不动。返回 (新 lines, 新 anchors)。"""
+    out, remap, k_old, k_new, in_notes = [], {}, 0, 0, False
+    for l in lines:
+        if l == "小题：注释":
+            in_notes = True
+        merge = (not in_notes and out and out[-1].startswith("原：") and l.startswith("原：") and not l.startswith("原：〔")
+                 and not out[-1].startswith("原：〔") and len(out[-1]) - 2 >= minlen and not out[-1].endswith(END))
+        if l.startswith(BODY):
+            remap[k_old] = k_new - 1 if merge else k_new
+            k_old += 1
+            if not merge:
+                k_new += 1
+        if merge:
+            out[-1] += l[2:]
+        else:
+            out.append(l)
+    if anchors:
+        anchors = {nn: ((remap.get(p, p) if p is not None else None), pre) for nn, (p, pre) in anchors.items()}
+    return out, anchors
