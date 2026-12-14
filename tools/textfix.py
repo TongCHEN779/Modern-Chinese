@@ -144,3 +144,21 @@ def join_open(lines, anchors=None, minlen=18):
     if anchors:
         anchors = {nn: ((remap.get(p, p) if p is not None else None), pre) for nn, (p, pre) in anchors.items()}
     return out, anchors
+
+
+def verse_groups(lines, maxlen=20, minlines=2):
+    """版面缩进的连续短行（每行 ≤maxlen 字、至少 minlines 行）是诗、歌谣、歌词：改成 诗：一行一句，居中显示；
+    长行的缩进块仍是引文（之后由 merge_wrapped 合并）。行数不变，脚注锚点不用改。"""
+    out, i, n = list(lines), 0, len(lines)
+    while i < n:
+        if out[i].startswith("引："):
+            j = i
+            while j < n and out[j].startswith("引："):
+                j += 1
+            if j - i >= minlines and all(len(out[q]) - 2 <= maxlen for q in range(i, j)):
+                for q in range(i, j):
+                    out[q] = "诗：" + out[q][2:]
+            i = j
+        else:
+            i += 1
+    return out
