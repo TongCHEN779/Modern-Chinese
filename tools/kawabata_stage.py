@@ -77,6 +77,7 @@ def main():
     ap.add_argument("--ignore-title", action="append", default=[], help="版面标题候选里要忽略的文字")
     ap.add_argument("--mid-sub", action="store_true", help="按版面把居中、字号略大于正文的短行（≤18 字、无句读）当作小题（随笔里的小节标题）")
     ap.add_argument("--run-head", action="append", default=[], help="页眉原文（可多次）：页首行以它开头（容忍 OCR 错字）就删掉，页眉与首行粘在一起时只删页眉部分；--tfix 里“第…”开头的篇名也当作页眉")
+    ap.add_argument("--quote-block", action="store_true", help="引文块：首行缩进很深（>150）、其后各行统一缩进约一个字号（60~130）时，整块算引文（块的末行写不满版心）")
     ap.add_argument("--quote-indent", type=int, default=0, help="版面里左缘比正文左缘缩进超过这么多像素（且不居中、不靠右）的行是引文，暂存成 引： 行")
     ap.add_argument("--endnotes", action="store_true", help="篇末尾注：每篇（按 --at 划分）末尾以 (1)/[1]/〔1〕 起首、依次编号的注释行，正文里相应的 (n)/[n] 标记挂成注释")
     ap.add_argument("--no-term-notes", action="store_true", help="不把页末“词语：解释。”形的短行当作脚注（对话体、书信体的书里这类行是正文）")
@@ -249,6 +250,7 @@ def main():
         if en_msg:
             fn_msg.extend(en_msg)
     qkeys = set()
+    _qcarry = False
     if a.quote_indent:
         pb = {}
         for p in pages:
@@ -268,11 +270,41 @@ def main():
             if _Ls and L_ < _Ls[0] - 60:      # 页边的零星短框（脚注号、边栏）拉低了左缘：以长行的左缘为准
                 L_ = _Ls[0]      # 各页自己的正文左缘（奇偶页版心位置不同）
             R_ = max(b_[2] for t_, b_ in v if len(t_) >= 6)
+            if a.quote_block:      # 页眉（上缘）、页码（下缘）会拉偏左右缘：只用正文里的宽行定版心
+                _w = [b_ for t_, b_ in v if 300 < b_[1] < 2000 and b_[2] - b_[0] > 700 and len(t_) >= 6]
+                if len(_w) >= 5:
+                    _hs = sorted(b_[3] - b_[1] for b_ in _w)
+                    _mh = _hs[len(_hs) // 2]
+                    _nw = [b_ for b_ in _w if abs((b_[3] - b_[1]) - _mh) <= 0.18 * _mh] or _w      # 标题（大字）不算
+                    _ls = sorted(b_[0] for b_ in _nw)
+                    L_ = next((_x for _x in _ls if sum(1 for _y in _ls if _x - 12 <= _y <= _x + 24) >= 4), _ls[0])      # 最靠左且至少 4 行的一簇：正文左缘（零星偏左的框不算）
+                    R_ = sorted(b_[2] for b_ in _nw)[len(_nw) // 2]
             med_ = sorted(b_[3] - b_[1] for _, b_ in v)[len(v) // 2]
             v = sorted(v, key=lambda x: x[1][1])
             flag = [a.quote_indent < b_[0] - L_ < 400 and (abs((b_[0] + b_[2]) / 2 - (L_ + R_) / 2) > 0.08 * (R_ - L_) or b_[2] - b_[0] > 0.6 * (R_ - L_)) and b_[3] - b_[1] >= 0.9 * med_ and len(t_) >= 6 for t_, b_ in v]
             if sum(flag) >= 0.7 * len(v) and any(b_[3] - b_[1] >= 1.15 * med_ for _, b_ in v):      # 整页都缩进且有大字标题：章首页（正文整块内收），不是引文
                 continue
+            if a.quote_block:      # 首行深缩进的引文块：后续行缩进浅（约一个字号），靠“上一行写满版心”接续；可跨页
+                body_ = [k_ for k_ in range(len(v)) if 300 < v[k_][1][1] < 2000 and len(v[k_][0]) >= 3]
+                ind_ = lambda k_: v[k_][1][0] - L_
+                full_ = lambda k_: v[k_][1][2] >= R_ - 70
+                def _ext(j0, prev_full):
+                    p_ = j0 - 1
+                    pf_ = prev_full
+                    q_ = j0
+                    while q_ in body_ and 50 < ind_(q_) <= 135 and pf_:
+                        nxt_ = q_ + 1
+                        if not (not full_(q_) or q_ == body_[-1] or (nxt_ in body_ and 50 < ind_(nxt_) <= 135)):
+                            break      # 缩进行后面接顶格行：是正文段首行
+                        flag[q_] = True
+                        pf_ = True      # 块里的短行（诗行、块末行）后面仍可接缩进行；缩进行后面接顶格行才收尾
+                        q_ += 1
+                for k_ in body_:
+                    if flag[k_] and ind_(k_) > 150:
+                        _ext(k_ + 1, full_(k_))
+                if _qcarry and body_:
+                    _ext(body_[0], True)
+                _qcarry = bool(body_ and flag[body_[-1]] and full_(body_[-1]))
             groups, cur_g = [], []
             for k_, (t_, b_) in enumerate(v):
                 if flag[k_]:
@@ -282,7 +314,7 @@ def main():
             if cur_g:
                 groups.append(cur_g)
             for g_ in groups:
-                while len(g_) >= 2 and g_[-1][1][2] >= R_ - 30 and g_[-1][1][0] - L_ < 130:      # 末行写满了版心：是紧随其后的正文段首行缩进
+                while not a.quote_block and len(g_) >= 2 and g_[-1][1][2] >= R_ - 30 and g_[-1][1][0] - L_ < 130:      # 末行写满了版心：是紧随其后的正文段首行缩进
                     g_ = g_[:-1]
                 if len(g_) >= 2 or g_[0][1][0] - L_ > 150:      # 缩进一行的多半是正文段首行；缩进很深的才算
                     for t_, _ in g_:
@@ -381,11 +413,11 @@ def main():
                 paras.append((p, t_, True))
                 if one:
                     paras.append((p, "一", 2))
-            if i in dropidx:
-                continue
-            if p in bef and bef[p][0].search(l):
+            if p in bef and bef[p][0].search(l):      # 标题行本身被当杂符丢掉时也要插（章序号 OCR 成“I”“TE”）
                 paras.append((p, bef[p][1], True))
                 del bef[p]
+            if i in dropidx:
+                continue
             if (i in (0, len(pages[p]) - 1)) and re.sub(r"\d+", "#", l) in headers:
                 continue
             if re.fullmatch(r"[\d\s\-—·.]*", l) or any(d.match(l) for d in drops):

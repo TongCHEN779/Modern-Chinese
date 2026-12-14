@@ -351,6 +351,10 @@ def _finish(secs):
             out.append(l)
         if c.get("anchors"):
             c["anchors"] = {n: (mp.get(p, p), pre) for n, (p, pre) in c["anchors"].items()}
+        if c["name"] in ("童年", "在人间", "我的大学") and out and not out[0].startswith("小题："):
+            out.insert(0, "小题：前言")      # 第一章之前的题词、序文
+            if c.get("anchors"):
+                c["anchors"] = {n: (p + 1, pre) for n, (p, pre) in c["anchors"].items()}
         first = next((l for l in out if l.startswith("小题：")), None)
         if first == "小题：二" and out and not out[0].startswith("小题："):
             out.insert(0, "小题：一")      # 章首的“一”常被版式吞掉
