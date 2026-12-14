@@ -162,3 +162,66 @@ def verse_groups(lines, maxlen=20, minlines=2):
         else:
             i += 1
     return out
+
+
+def strip_pagemark(s, titles=()):
+    """OCR 把页码（“• 6 •”“·12·”“• 3 .”）连同页眉书名（titles）粘进正文行中间：删掉。"""
+    pat = r"\s?[•·]\s?\d{1,3}\s?[•·.]\s?" + (("(?:" + "|".join(titles) + ")?") if titles else "")
+    return re.sub(pat, "", s)
+
+
+def strip_title_heads(lines, anchors, title, min_count=6):
+    """页眉（篇名，常连着页码）被 OCR 粘进正文行中间：本节里篇名在行中间（非书名号/引号内）出现 ≥min_count 次，就当页眉删掉。
+    整行就是篇名的、标题行、小题行不动。脚注锚点的前文同样处理。返回 (新 lines, 新 anchors)。"""
+    t = title.strip()
+    if len(t) < 3:
+        return lines, anchors
+    pat = re.compile(r"(?<![《“「‘])" + re.escape(t) + r"\d{0,3}(?![》”」’])")
+    cut = lines.index("小题：注释") if "小题：注释" in lines else len(lines)      # 脚注区不动
+    ok = lambda q, l: q < cut and l.startswith(BODY) and l[2:].strip() != t and not l.startswith("原：〔")
+    hits = sum(len(pat.findall(l[2:])) for q, l in enumerate(lines) if ok(q, l))
+    if hits < min_count:
+        return lines, anchors
+    out = [(l[:2] + pat.sub("", l[2:])) if ok(q, l) else l for q, l in enumerate(lines)]
+    if anchors:
+        anchors = {n: (p, pat.sub("", pre) if pre else pre) for n, (p, pre) in anchors.items()}
+    return out, anchors
+
+
+_HZN = {c: i for i, c in enumerate("零一二三四五六七八九十")}
+
+
+def fix_lone_chars(lines, anchors=None):
+    """单独成行的一个汉字：
+    1) “二”后面紧跟“四年十一月……”：是首字下沉的“二〇〇四年”，补回“〇〇”并并入下一行；
+    2) 其余的单字数字（一…十）按递增顺序当章序号，改成 小题：。
+    段序号随之重映射（小题不算正文行）。"""
+    out, mp, k, j, last = [], {}, 0, 0, 0
+    i, n = 0, len(lines)
+    while i < n:
+        l = lines[i]
+        body = l[:2] in ("原", "引", "诗")
+        m = re.fullmatch(r"原：([一二三四五六七八九十])", l)
+        if m and i + 1 < n and lines[i + 1].startswith("原：") and m.group(1) == "二" and re.match(r"原：[一二三四五六七八九〇]年", lines[i + 1]):
+            mp[k] = mp[k + 1] = j
+            k += 2
+            j += 1
+            out.append("原：二〇〇" + lines[i + 1][2:])
+            i += 2
+            continue
+        if m and _HZN[m.group(1)] > last:
+            last = _HZN[m.group(1)]
+            mp[k] = j
+            k += 1
+            out.append("小题：" + m.group(1))
+            i += 1
+            continue
+        if body:
+            mp[k] = j
+            k += 1
+            j += 1
+        out.append(l)
+        i += 1
+    if anchors:
+        anchors = {nn: ((mp.get(p, p) if p is not None else None), pre) for nn, (p, pre) in anchors.items()}
+    return out, anchors

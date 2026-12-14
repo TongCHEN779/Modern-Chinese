@@ -12,7 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from notes_convert import STATS, convert_section
-from textfix import demote_short_quotes, join_full, join_open, merge_wrapped, verse_groups
+from textfix import fix_lone_chars, strip_title_heads, strip_pagemark, demote_short_quotes, join_full, join_open, merge_wrapped, verse_groups
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGE = Path("/Users/tchen/Documents/Python/OCR/yuhua/stage")
@@ -41,8 +41,26 @@ def load_anchors(name):
         if t not in runs or a["n"] <= last[t]:
             runs[t] = runs.get(t, -1) + 1
         last[t] = a["n"]
-        out.setdefault((t, runs[t]), {})[a["n"]] = (a["para"], a["pre"])
+        out.setdefault((t, runs[t]), {})[a["n"]] = (a["para"], strip_pagemark(a["pre"]) if a["pre"] else a["pre"])
     return out
+
+
+# 页眉（书名、丛书名）被 OCR 粘进正文行中间：按册删除。书名号里的、整行就是篇名的不删。
+HEADS = {
+    "在细雨中呼喊": ["在细雨中呼喊", "余华作品"], "活着": [r"余华·《活着》"], "许三观卖血记": ["许三观卖血记", "许观卖血记"], "兄弟": ["余华长篇小说"],
+    "世事如烟": ["余华作品"], "现实一种": ["余华作品"], "战栗": ["余华作品"], "我胆小如鼠": ["余华作品"], "鲜血梅花": ["余华作品"], "黄昏里的男孩": ["黄昏里的男孩", "余华作品"],
+    "没有一条道路是重复的": ["没有一条道路是重复的", "余华作品"], "温暖和百感交集的旅程": ["温暖和百感交集的旅程", "余华作品"], "音乐影响了我的写作": ["音乐影响了我的写作", "余华作品"],
+}
+
+
+def strip_heads(name, line):
+    if not line.startswith("原："):
+        return line
+    for h in HEADS.get(name, []):
+        if line[2:].strip() == h:
+            continue
+        line = re.sub(r"(?<![《“「])" + h + r"(?![》”」集])", "", line)
+    return line
 
 
 def read_stage(name):
@@ -50,6 +68,7 @@ def read_stage(name):
     anchors, seen = load_anchors(name), {}
     explicit = (STAGE / f"{name}.quote").exists()      # 暂存文件里的 引： 行是按版面缩进标出的
     for line in (STAGE / f"{name}.txt").read_text(encoding="utf8").split("\n"):
+        line = strip_heads(name, strip_pagemark(line))
         line = line.replace("〈", "《").replace("〉", "》")      # 站点把〈…〉当编者夹注（小字灰体）；OCR 书里的〈〉是书名号/引号，统一成《》
         if line.startswith("# "):
             t = line[2:].strip()
@@ -109,12 +128,23 @@ def _finish(secs):
     return secs
 
 
+HEADFUSED = set()      # 页眉（篇名）被粘进正文行中间、需要去掉的篇
+
+
 def finish(secs):
     """各册特有处理之后，统一把 OCR 逐行成段的缩进整块（引文、书信、剧本说明等）并成一段 引：。"""
     secs = _finish(secs)
     for c in secs:
         if c["fiction"]:      # 小说里以引号开头的缩进段是对白（版面上缩进更深），不是引文
             c["lines"] = [("原：" + l[2:]) if l.startswith("引：“") or l.startswith("引：「") else l for l in c["lines"]]
+        c["lines"], c["anchors"] = fix_lone_chars(c["lines"], c.get("anchors"))
+        L = c["lines"]
+        for q in range(len(L) - 2):      # 《没有一条道路是重复的》第三部的部题被 OCR 拆成两行
+            if L[q] == "小题：三" and L[q + 1] == "原：生活阅读" and L[q + 2] == "原：和写作":
+                c["lines"] = L[:q] + ["小题：三 生活、阅读和写作"] + L[q + 3:]
+                break
+        if c["title"] in HEADFUSED:
+            c["lines"], c["anchors"] = strip_title_heads(c["lines"], c.get("anchors"), c["title"])
         c["lines"] = verse_groups(c["lines"])      # 缩进的连续短行是诗、歌谣：诗：居中，不合并
         c["lines"], c["anchors"] = merge_wrapped(c["lines"], c.get("anchors"), c.get("explicit", False), False)
         c["lines"], c["anchors"] = join_full(c["lines"], c.get("anchors"))

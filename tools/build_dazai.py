@@ -12,7 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from notes_convert import STATS, convert_section
-from textfix import join_full, join_open, merge_wrapped
+from textfix import fix_lone_chars, strip_title_heads, join_full, join_open, merge_wrapped
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGE = Path("/Users/tchen/Documents/Python/OCR/dazai/stage")
@@ -118,8 +118,14 @@ def merge_epigraph(c):
             c["anchors"] = {n: ((p - 1 if p is not None and p >= 1 else p), pre) for n, (p, pre) in c["anchors"].items()}
 
 
+HEADFUSED = set()      # 页眉（篇名）被粘进正文行中间、需要去掉的篇
+
+
 def finish(secs):
     for c in secs:
+        c["lines"], c["anchors"] = fix_lone_chars(c["lines"], c.get("anchors"))
+        if c["title"] in HEADFUSED:
+            c["lines"], c["anchors"] = strip_title_heads(c["lines"], c["anchors"], c["title"])
         merge_epigraph(c)
         if c.get("explicit"):
             c["lines"] = reclass(epigraph(c["title"], c["lines"]))

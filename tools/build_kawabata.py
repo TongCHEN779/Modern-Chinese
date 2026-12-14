@@ -12,7 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from notes_convert import STATS, convert_section
-from textfix import join_full, join_open, merge_wrapped
+from textfix import fix_lone_chars, strip_title_heads, strip_pagemark, join_full, join_open, merge_wrapped
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGE = Path("/Users/tchen/Documents/Python/OCR/kawabata/stage")
@@ -61,8 +61,11 @@ def load_anchors(name):
         if t not in runs or a["n"] <= last[t]:
             runs[t] = runs.get(t, -1) + 1
         last[t] = a["n"]
-        out.setdefault((t, runs[t]), {})[a["n"]] = (a["para"], a["pre"])
+        out.setdefault((t, runs[t]), {})[a["n"]] = (a["para"], strip_pagemark(a["pre"], HEADT) if a["pre"] else a["pre"])
     return out
+
+
+HEADT = ("天授之子", "彩虹几度", "邻居失火", "奔向天空和海洋")      # 页眉里的书名，连同页码被 OCR 粘进正文行
 
 
 def read_stage(name):
@@ -70,6 +73,7 @@ def read_stage(name):
     anchors, seen = load_anchors(name), {}
     explicit = (STAGE / f"{name}.quote").exists()      # 暂存文件里的 引： 行是按版面缩进标出的
     for line in (STAGE / f"{name}.txt").read_text(encoding="utf8").split("\n"):
+        line = strip_pagemark(line, HEADT)
         line = line.replace("〈", "《").replace("〉", "》")      # 站点把〈…〉当编者夹注（小字灰体）；OCR 书里的〈〉是书名号/引号，统一成《》
         if line.startswith("# "):
             t = line[2:].strip()
@@ -81,9 +85,15 @@ def read_stage(name):
     return secs
 
 
+HEADFUSED = {"花的圆舞曲"}      # 页眉（篇名）被粘进正文行中间、需要去掉的篇
+
+
 def finish(secs):
     """各节的通用后处理：把没合并的缩进引文行并成 引： 块（要在去署名行之后做）。"""
     for c in secs:
+        c["lines"], c["anchors"] = fix_lone_chars(c["lines"], c.get("anchors"))
+        if c["title"] in HEADFUSED:
+            c["lines"], c["anchors"] = strip_title_heads(c["lines"], c["anchors"], c["title"])
         c["lines"], c["anchors"] = merge_wrapped(c["lines"], c["anchors"], c.get("explicit", False))
         c["lines"], c["anchors"] = join_full(c["lines"], c["anchors"])
         c["lines"], c["anchors"] = join_open(c["lines"], c["anchors"])

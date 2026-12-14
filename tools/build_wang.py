@@ -12,7 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from notes_convert import STATS, convert_section
-from textfix import demote_short_quotes, join_full, join_open, merge_wrapped, verse_groups
+from textfix import fix_lone_chars, strip_title_heads, demote_short_quotes, join_full, join_open, merge_wrapped, verse_groups
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGE = Path("/Users/tchen/Documents/Python/OCR/wang/stage")
@@ -89,10 +89,16 @@ def _finish(secs):
     return secs
 
 
+HEADFUSED = set()      # 页眉（篇名）被粘进正文行中间、需要去掉的篇
+
+
 def finish(secs):
     """各册特有处理之后，统一把 OCR 逐行成段的缩进整块（引文、书信、剧本说明等）并成一段 引：。"""
     secs = _finish(secs)
     for c in secs:
+        c["lines"], c["anchors"] = fix_lone_chars(c["lines"], c.get("anchors"))
+        if c["title"] in HEADFUSED:
+            c["lines"], c["anchors"] = strip_title_heads(c["lines"], c.get("anchors"), c["title"])
         c["lines"] = verse_groups(c["lines"])      # 缩进的连续短行是诗、歌谣：诗：居中，不合并
         c["lines"], c["anchors"] = merge_wrapped(c["lines"], c.get("anchors"), c.get("explicit", False), False)
         c["lines"], c["anchors"] = join_full(c["lines"], c.get("anchors"))

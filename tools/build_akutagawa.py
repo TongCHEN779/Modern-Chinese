@@ -12,7 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from notes_convert import STATS, convert_section
-from textfix import join_full, join_open, merge_wrapped
+from textfix import fix_lone_chars, strip_title_heads, join_full, join_open, merge_wrapped
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGE = Path("/Users/tchen/Documents/Python/OCR/akutagawa/stage")
@@ -193,10 +193,16 @@ def split_attrib(c):
     c["lines"] = out
 
 
+HEADFUSED = {"文艺的，过于文艺的", "阿律和孩子们"}      # 页眉（篇名）被粘进正文行中间、需要去掉的篇
+
+
 def finish(secs):
     """各册特有处理之后，统一把 OCR 逐行成段的缩进整块（引文、书信、剧本说明等）并成一段 引：。"""
     secs = _finish(secs)
     for c in secs:
+        c["lines"], c["anchors"] = fix_lone_chars(c["lines"], c.get("anchors"))
+        if c["title"] in HEADFUSED:
+            c["lines"], c["anchors"] = strip_title_heads(c["lines"], c.get("anchors"), c["title"])
         c["lines"], c["anchors"] = merge_wrapped(c["lines"], c.get("anchors"))
         c["lines"], c["anchors"] = join_full(c["lines"], c.get("anchors"))
         c["lines"], c["anchors"] = join_open(c["lines"], c.get("anchors"))
