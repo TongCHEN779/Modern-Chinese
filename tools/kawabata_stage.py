@@ -84,6 +84,9 @@ def main():
     ap.add_argument("--drop-at", action="append", default=[], help="页码|正则：只在该页丢掉整行匹配的行，如 250|^十$")
     ap.add_argument("--strict-term-notes", action="store_true", help="只把带“译者注/译注”或括注外文名的“词语：解释”页末行当作脚注（附到所在节的注释里，位置由词语匹配定）")
     ap.add_argument("--fold", default=None, help="标题匹配此正则的节并入前一节，作为“小题”（随笔里的 一、二、（一） 或分段小标题）")
+    ap.add_argument("--drop-figs", default=None, help="图表题的正则：该行及其后的图中文字碎片（窄行，直到出现写满版心的正文行）整体丢弃——扫描件里图表只剩零散文字")
+    ap.add_argument("--mid-rel", action="store_true", help="--mid-sub 的左缘门槛按版心比例算（不同分辨率的扫描件通用）")
+    ap.add_argument("--sub-at", action="append", default=[], help="页|正则|小题：该页整行匹配的行写成小题（孤立的阿拉伯数字小节号等）")
     ap.add_argument("--out", default=str(OUT))
     a = ap.parse_args()
     lo, hi = map(int, a.pages.split("-"))
@@ -130,12 +133,12 @@ def main():
         if v:
             # 页首粘着的页码（如“44伊豆……”“2的岩石上”）；纪年、数量词开头的不动
             for k_ in range(min(3, len(v))):
-                if re.match(r"^\d{1,3}(?=[\u4e00-\u9fff“‘（(▶►·•])", v[k_]) and not re.match(r"^\d{1,3}(年|月|日|个|岁|点|分|号|时|世纪|公|米|厘|卷|篇|章|节|页|条|封|张|次|回|位|名|人|%|昭和|大正|明治)", v[k_]):
+                if re.match(r"^\d{1,3}(?=[\u4e00-\u9fff“‘（(▶►·•])", v[k_]) and not (a.sub and re.fullmatch(a.sub, v[k_])) and not re.match(r"^\d{1,3}(年|月|日|个|岁|点|分|号|时|世纪|公|米|厘|卷|篇|章|节|页|条|封|张|次|回|位|名|人|%|昭和|大正|明治)", v[k_]):
                     v[k_] = re.sub(r"^\d{1,3}", "", v[k_])
                     break
             if a.name != "家书":      # 页中行首粘着的 1～2 位数字（丢了字形的脚注标记等）；短行（可能是编号标题）和量词开头的不动
                 UN = r"(年[前来后间的多代初底末中]|月|日|个|岁|点|分|号|时|世纪|公|米|厘|卷|篇|章|节|页|条|封|张|次|回|位|名|人|%|昭和|大正|明治)"
-                v = [re.sub(r"^\d{1,2}", "", l) if len(l) > 2 and re.match(r"^\d{1,2}[\u4e00-\u9fff“‘（]", l) and not re.match(r"^\d{1,2}" + UN, l) else l for l in v]
+                v = [re.sub(r"^\d{1,2}", "", l) if len(l) > 2 and re.match(r"^\d{1,2}[\u4e00-\u9fff“‘（]", l) and not (a.sub and re.fullmatch(a.sub, l)) and not re.match(r"^\d{1,2}" + UN, l) else l for l in v]
             if a.circled_notes and v and not re.match(r"^[①-⑳]", v[-1]):      # OCR 把页末脚注并进了正文末行：“…论及了《美好的旅①②均见于……。”
                 mm = re.search(r"([①-⑳]{1,3})(?=[\u4e00-\u9fff《“])([^①-⑳]{3,140})$", v[-1])
                 if mm and mm.start() >= 8 and v[-1][mm.start() - 1] not in "。！？”’」』…，、；：":
@@ -251,6 +254,9 @@ def main():
             fn_msg.extend(en_msg)
     qkeys = set()
     _qcarry = False
+    _figcarry = False
+    wrapkeys, capkeys = set(), set()      # 绕图排的窄栏行（须连成一段）、图旁说明文字
+    _k8 = lambda t_: re.sub(r"[①-⑳\s\ue000\ue001\d]", "", _t2s(t_))[:8]
     if a.quote_indent:
         pb = {}
         for p in pages:
@@ -287,6 +293,7 @@ def main():
             if a.quote_block:      # 首行深缩进的引文块：后续行缩进浅（约一个字号），靠“上一行写满版心”接续；可跨页
                 body_ = [k_ for k_ in range(len(v)) if 300 < v[k_][1][1] < 2000 and len(v[k_][0]) >= 3]
                 ind_ = lambda k_: v[k_][1][0] - L_
+                flag = [150 < ind_(k_) < 400 and len(v[k_][0]) >= 6 and (v[k_][1][3] - v[k_][1][1]) >= 0.8 * med_ and (v[k_][1][2] - v[k_][1][0] > 0.6 * (R_ - L_) or abs((v[k_][1][0] + v[k_][1][2]) / 2 - (L_ + R_) / 2) > 0.08 * (R_ - L_)) and k_ in body_ for k_ in range(len(v))]      # 只认深缩进的首行；浅缩进的行是段首，除非紧接在引文块里（下面 _ext 接续）
                 full_ = lambda k_: v[k_][1][2] >= R_ - 70
                 def _ext(j0, prev_full):
                     p_ = j0 - 1
@@ -305,6 +312,20 @@ def main():
                 if _qcarry and body_:
                     _ext(body_[0], True)
                 _qcarry = bool(body_ and flag[body_[-1]] and full_(body_[-1]))
+            if a.quote_block:      # 文字绕着右侧的图排：连续 ≥3 行右缘对齐且远小于版心右缘 = 窄栏，是正文的折行，不是引文也不是分段
+                _nr = [k_ for k_ in range(len(v)) if 300 < v[k_][1][1] < 2000 and len(v[k_][0]) >= 2 and v[k_][1][0] - L_ < 160 and v[k_][1][2] < R_ - 250]
+                _run = []
+                for k_ in _nr + [None]:
+                    if k_ is not None and _run and abs(v[k_][1][2] - v[_run[-1]][1][2]) <= 25 and all(not (v[m_][1][0] - L_ >= 400) for m_ in range(_run[-1] + 1, k_)):
+                        _run.append(k_); continue
+                    if len(_run) >= 3:
+                        for m_ in _run:
+                            flag[m_] = False
+                            wrapkeys.add(_k8(v[m_][0]))
+                        for m_ in range(_run[0], _run[-1] + 1):
+                            if v[m_][1][0] - L_ >= 400:
+                                capkeys.add(_k8(v[m_][0]))
+                    _run = [k_] if k_ is not None else []
             groups, cur_g = [], []
             for k_, (t_, b_) in enumerate(v):
                 if flag[k_]:
@@ -327,7 +348,7 @@ def main():
     cnt = Counter()
     for v in pages.values():
         for l in {v[0], v[-1]} if v else ():
-            if len(l) <= 24:
+            if len(l) <= 24 and not re.fullmatch(r"[一二三四五六七八九十]{1,3}", l):      # 章内小节序号不是页眉
                 cnt[re.sub(r"\d+", "#", l)] += 1
     headers = {k for k, c in cnt.items() if c >= a.header_min and not heading.match(k)}
 
@@ -349,6 +370,27 @@ def main():
     for p in sorted(pages):
         ls = pages[p]
         ins, dropidx = {}, set()   # ins: 行号 → [(标题, 是否补“小题一”)]
+        if a.drop_figs:
+            try:
+                jf = json.load(open(Path(a.src) / "json" / f"p{p:04d}.json"))
+                fb = sorted(((t_.strip(), b_) for t_, b_ in zip(jf["texts"], jf["boxes"]) if t_.strip()), key=lambda x: x[1][1])
+            except Exception:
+                fb = []
+            _fn = lambda t_: re.sub(r"[\s\d]", "", _t2s(t_))
+            _wide = [b_[2] - b_[0] for t_, b_ in fb if len(t_) >= 20]
+            _W = sorted(_wide)[len(_wide) // 2] if _wide else 700
+            _fd, _in = set(), _figcarry      # 图表跨页时，下一页开头仍在图表里，直到出现写满版心的正文行
+            for t_, b_ in fb:
+                if re.match(a.drop_figs, t_):
+                    _in = True
+                elif _in and (b_[2] - b_[0] > 0.6 * _W and len(t_) >= 18):
+                    _in = False
+                if _in:
+                    _fd.add(_fn(t_))
+            _figcarry = _in and bool(fb)
+            for i_, l_ in enumerate(ls):
+                if _fn(l_) in _fd:
+                    dropidx.add(i_)
         if p in at or a.auto_titles or a.mid_sub:
             try:
                 jj = json.load(open(Path(a.src) / "json" / f"p{p:04d}.json"))
@@ -359,8 +401,17 @@ def main():
             if a.mid_sub and bx:
                 med = sorted(b_[3] - b_[1] for _, b_ in bx)[len(bx) // 2]
                 L_, R_ = min(b_[0] for _, b_ in bx), max(b_[2] for _, b_ in bx)
-                midset = {re.sub(r"[①-⑳〔〕\d\s\ue000\ue001]", "", t_) for t_, b_ in bx if 2 <= len(t_) <= 18 and b_[3] - b_[1] >= 1.07 * med and abs((b_[0] + b_[2]) / 2 - (L_ + R_) / 2) < 0.1 * (R_ - L_) and b_[3] - b_[1] < (a.auto_titles or 999)
-                          and b_[0] > 440 and not re.search(r"[，。！？”“：；、…—]", t_) and not re.fullmatch(r"[\d\s\-—·.年月日]*", t_)}
+                _w_ = R_ - L_
+                _cen = lambda b_: abs((b_[0] + b_[2]) / 2 - (L_ + R_) / 2)
+                def _midok(t_, b_):
+                    h_ = b_[3] - b_[1]
+                    if a.mid_rel:      # 大一点的字居中；或与正文同号但严格居中且明显内缩
+                        pos = (h_ >= 1.03 * med and _cen(b_) < 0.1 * _w_ and b_[0] > L_ + 0.1 * _w_) or (h_ >= 0.95 * med and _cen(b_) < 0.05 * _w_ and b_[0] > L_ + 0.2 * _w_ - 40)
+                    else:
+                        pos = h_ >= 1.07 * med and _cen(b_) < 0.1 * _w_ and b_[0] > 440
+                    return pos and h_ < (a.auto_titles or 999)
+                midset = {re.sub(r"[①-⑳〔〕\d\s\ue000\ue001]", "", t_) for t_, b_ in bx if 2 <= len(t_) <= 18 and _midok(t_, b_)
+                          and not re.search(r"[，。！？”“：；、…—]", t_) and not re.fullmatch(r"[\d\s\-—·.年月日]*", t_)}
             mids[p] = midset
             ymap = {}
             for t_, b_ in bx:
@@ -372,14 +423,15 @@ def main():
                 if big:
                     titles.append((at[p], max(b_[3] for _, b_ in big), {t_ for t_, _ in big}, False))
                 elif exact:
-                    titles.append((at[p], exact[0][3], {at[p]}, False))
+                    _lone = len(ls) > 1 and ls[0] == at[p] and re.fullmatch(r"[1lI|一]", ls[1])      # 标题下面紧跟的孤立“1/一”是第一小节的序号
+                    titles.append((at[p], exact[0][3], {at[p]} | ({ls[1]} if _lone else set()), bool(_lone)))
                 else:  # 没有版面信息：标题在页首，丢掉开头的碎片短行
                     skip = 0
-                    while skip < 3 and skip < len(ls) and (len(ls[skip]) <= 8 or ls[skip].startswith(at[p][:5]) or at[p].startswith(ls[skip][:5])) and not re.search(r"[，。！？”“]", ls[skip]):
+                    while skip < 3 and skip < len(ls) and not re.fullmatch(r"[1lI|一]", ls[skip]) and not re.match(r"^[一二三四五六七八九十]、", ls[skip]) and (len(ls[skip]) <= 8 or ls[skip].startswith(at[p].replace(' ', '')[:5]) or at[p].replace(' ', '').startswith(ls[skip][:5])) and not re.search(r"[，。！？”“]", ls[skip]):
                         skip += 1
-                    if skip and re.fullmatch(r"[1lI|]", ls[skip - 1]):
+                    if skip and re.fullmatch(r"[1lI|一]", ls[skip - 1]):
                         skip -= 1
-                    one = skip < len(ls) and bool(re.fullmatch(r"[1lI|]", ls[skip]))
+                    one = skip < len(ls) and bool(re.fullmatch(r"[1lI|一]", ls[skip]))
                     dropidx |= set(range(skip + (1 if one else 0)))
                     ins.setdefault(0, []).append((at[p], one))
             if a.auto_titles:
@@ -420,6 +472,10 @@ def main():
                 continue
             if (i in (0, len(pages[p]) - 1)) and re.sub(r"\d+", "#", l) in headers:
                 continue
+            _sa = next((x.split("|", 2) for x in a.sub_at if int(x.split("|", 1)[0]) == p and re.fullmatch(x.split("|", 2)[1], l)), None)
+            if _sa:
+                paras.append((p, _sa[2], 2))
+                continue
             if re.fullmatch(r"[\d\s\-—·.]*", l) or any(d.match(l) for d in drops):
                 continue
             if any(int(x.split("|", 1)[0]) == p and re.fullmatch(x.split("|", 1)[1], l) for x in a.drop_at):
@@ -427,7 +483,7 @@ def main():
             if heading.match(l):
                 paras.append((p, l, True))
             elif sub and sub.fullmatch(l):
-                paras.append((p, l, 2))
+                paras.append((p, re.sub(r"^(\d{1,2}(?:\.\d{1,2})?)\s*(?=\S)", r"\1 ", l), 2))
             elif re.sub(r"[①-⑳〔〕\d\s\ue000\ue001]", "", l) in mids.get(p, ()) and len(l) <= 20 or re.sub(r"[①-⑳〔〕\d\s\ue000\ue001]", "", l) in {re.sub(r"[①-⑳〔〕\d\s\ue000\ue001]", "", x) for x in a.ignore_title}:      # 被排除出标题的大字短行（节内小标题）也写成小题
                 paras.append((p, re.sub("\ue000\\d+\ue001", "", l), 2))
             elif not a.no_term_notes and i >= len(pages[p]) - 3 and NOTE_RE.match(l) and len(l) < 80 and (not a.strict_term_notes or re.search(r"译者注|译注|[（(][A-Za-z][A-Za-z .,'\-]*[)）]", l)):
@@ -436,6 +492,23 @@ def main():
                 paras.append((p, l, False))
         for t_, one in ins.get(len(ls), []):
             paras.append((p, t_, True))
+    if wrapkeys:      # 窄栏折行：并入下一行，夹在中间的图注挪到整段之后
+        _o, _i = [], 0
+        while _i < len(paras):
+            _p, _l, _f = paras[_i]
+            if _f is False and _k8(_l) in wrapkeys:
+                _buf, _caps, _j = _l, [], _i + 1
+                while _j < len(paras) and paras[_j][2] is False and paras[_j][0] == _p:
+                    _kj = _k8(paras[_j][1])
+                    if _kj in capkeys:
+                        _caps.append(paras[_j]); _j += 1; continue
+                    _buf += paras[_j][1]; _j += 1
+                    if _kj not in wrapkeys:
+                        break
+                _o.append((_p, _buf, False)); _o.extend(_caps); _i = _j
+            else:
+                _o.append(paras[_i]); _i += 1
+        paras = _o
     if a.auto_titles:
         print(f"版面标题 {n_auto} 个")
 
@@ -503,7 +576,7 @@ def main():
     # 跨页合并：上一段是页末、不以句末标点结尾，且下一段是下页首行
     merged, n_merge = [], 0
     for p, t, h in paras:
-        if (not a.no_merge and merged and not h and not merged[-1][2]
+        if (not a.no_merge and merged and not h and not merged[-1][2] and not NUMLINE.match(t)
                 and merged[-1][3] == p - 1 and not merged[-1][1].endswith(END)):
             merged[-1][1] += t
             merged[-1][3] = p
