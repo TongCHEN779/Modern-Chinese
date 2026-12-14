@@ -78,6 +78,7 @@ def main():
     ap.add_argument("--mid-sub", action="store_true", help="按版面把居中、字号略大于正文的短行（≤18 字、无句读）当作小题（随笔里的小节标题）")
     ap.add_argument("--run-head", action="append", default=[], help="页眉原文（可多次）：页首行以它开头（容忍 OCR 错字）就删掉，页眉与首行粘在一起时只删页眉部分；--tfix 里“第…”开头的篇名也当作页眉")
     ap.add_argument("--quote-indent", type=int, default=0, help="版面里左缘比正文左缘缩进超过这么多像素（且不居中、不靠右）的行是引文，暂存成 引： 行")
+    ap.add_argument("--endnotes", action="store_true", help="篇末尾注：每篇（按 --at 划分）末尾以 (1)/[1]/〔1〕 起首、依次编号的注释行，正文里相应的 (n)/[n] 标记挂成注释")
     ap.add_argument("--no-term-notes", action="store_true", help="不把页末“词语：解释。”形的短行当作脚注（对话体、书信体的书里这类行是正文）")
     ap.add_argument("--drop-at", action="append", default=[], help="页码|正则：只在该页丢掉整行匹配的行，如 250|^十$")
     ap.add_argument("--strict-term-notes", action="store_true", help="只把带“译者注/译注”或括注外文名的“词语：解释”页末行当作脚注（附到所在节的注释里，位置由词语匹配定）")
@@ -201,6 +202,52 @@ def main():
                 fn_text[i] = t
             if len(ids) != len(nts):
                 fn_msg.append(f"p{p} 标记{len(ids)}≠注{len(nts)}")
+    if a.endnotes:      # 篇末尾注：每篇末尾的 (1)… 行是注释，正文里的 (n) 是标记；编号每篇重新从 1 起
+        NP = re.compile(r"^[\(（\[〔]\s*(\d{1,3})\s*[\)）\]〕]\s*(.*)$")
+        MK = re.compile(r"[\(（\[〔]\s*(\d{1,3})\s*[\)）\]〕]")
+        starts = sorted(int(kv.split(":", 1)[0]) for kv in a.at.split(",")) if a.at else []
+        ps_ = sorted(pages)
+        bounds = [x for x in starts if x in pages] or [ps_[0]]
+        if bounds[0] != ps_[0]:
+            bounds.insert(0, ps_[0])
+        en_msg = []
+        for bi, b0 in enumerate(bounds):
+            b1 = bounds[bi + 1] if bi + 1 < len(bounds) else ps_[-1] + 1
+            sec_ps = [q for q in ps_ if b0 <= q < b1]
+            flat = [(q, i, l) for q in sec_ps for i, l in enumerate(pages[q])]
+            st_ = None
+            for k, (q, i, l) in enumerate(flat):
+                m = NP.match(l)
+                if m and int(m.group(1)) == 1 and any(NP.match(x[2]) and NP.match(x[2]).group(1) == "2" for x in flat[k + 1:k + 40]):
+                    st_ = k      # 取最后一个“(1) … 后面接着(2)”的位置
+            if st_ is None:
+                continue
+            notes_, last = {}, None
+            for q, i, l in flat[st_:]:
+                m = NP.match(l)
+                if m and (last is None or int(m.group(1)) == last + 1):
+                    last = int(m.group(1)); notes_[last] = m.group(2).strip()
+                elif last is not None:
+                    notes_[last] += l
+            gone = {(q, i) for q, i, _ in flat[st_:]}
+            for q in sec_ps:
+                pages[q] = [l for i, l in enumerate(pages[q]) if (q, i) not in gone]
+            ids_ = {}
+            def rep_en(m, ids_=ids_, notes_=notes_):
+                global_n = int(m.group(1))
+                if global_n not in notes_ or global_n in ids_:
+                    return m.group(0)
+                nonlocal nid
+                nid += 1
+                ids_[global_n] = nid
+                fn_text[nid] = notes_[global_n]
+                return f"\ue000{nid}\ue001"
+            for q in sec_ps:
+                pages[q] = [MK.sub(rep_en, l) for l in pages[q]]
+            if len(ids_) != len(notes_):
+                en_msg.append(f"p{b0} 标记{len(ids_)}≠注{len(notes_)}")
+        if en_msg:
+            fn_msg.extend(en_msg)
     qkeys = set()
     if a.quote_indent:
         pb = {}
