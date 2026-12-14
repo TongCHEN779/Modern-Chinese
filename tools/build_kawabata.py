@@ -68,12 +68,13 @@ def load_anchors(name):
 def read_stage(name):
     secs, cur = [], None
     anchors, seen = load_anchors(name), {}
+    explicit = (STAGE / f"{name}.quote").exists()      # 暂存文件里的 引： 行是按版面缩进标出的
     for line in (STAGE / f"{name}.txt").read_text(encoding="utf8").split("\n"):
         line = line.replace("〈", "《").replace("〉", "》")      # 站点把〈…〉当编者夹注（小字灰体）；OCR 书里的〈〉是书名号/引号，统一成《》
         if line.startswith("# "):
             t = line[2:].strip()
             k = seen[t] = seen.get(t, -1) + 1
-            cur = {"title": t, "lines": [], "anchors": anchors.get((t, k))}
+            cur = {"title": t, "lines": [], "anchors": anchors.get((t, k)), "explicit": explicit}
             secs.append(cur)
         elif line.strip() and cur is not None:
             cur["lines"].append(line)
@@ -83,7 +84,7 @@ def read_stage(name):
 def finish(secs):
     """各节的通用后处理：把没合并的缩进引文行并成 引： 块（要在去署名行之后做）。"""
     for c in secs:
-        c["lines"], c["anchors"] = merge_wrapped(c["lines"], c["anchors"])
+        c["lines"], c["anchors"] = merge_wrapped(c["lines"], c["anchors"], c.get("explicit", False))
     return secs
 
 
@@ -111,6 +112,12 @@ def research_sections(secs):
             else:
                 break
         sec["lines"] = lines = [l for l in lines if l != "原：川端康成的"]      # 页眉“川端康成的不灭之美·页码”剪剩的残片
+        if (len(lines) > 2 and lines[0].startswith("原：") and lines[0].endswith("。") and len(lines[0]) <= 44
+                and re.fullmatch(r"原：[\u4e00-\u9fff·]{2,6}", lines[1]) and re.match(r"原：[一二三四五六七八九十]+、", lines[2])):
+            # 题词（引文 + 作者名两行）：并成一行“引文——作者”，居中
+            lines[0:2] = ["诗：" + lines[0][2:] + "——" + lines[1][2:]]
+            if sec.get("anchors"):
+                sec["anchors"] = {n_: ((q - 1 if q is not None and q >= 2 else q), pre) for n_, (q, pre) in sec["anchors"].items()}
         if sub1:
             lines.insert(0, "小题：一")
         author = author or {"川端对传统美的现代探索": "叶渭渠"}.get(t)

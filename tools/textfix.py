@@ -19,17 +19,39 @@ def _ok(l):
     return 10 <= len(t) <= 38 and not t.startswith("〔") and _cjk_ratio(t) >= 0.4
 
 
-def merge_wrapped(lines, anchors=None):
-    """lines: 一节的暂存行；anchors: {n: (para, pre)}（para 是 原： 行的序号）。返回 (新 lines, 新 anchors)。"""
+BODY = ("原：", "引：", "诗：")
+
+
+def merge_wrapped(lines, anchors=None, explicit=False):
+    """lines: 一节的暂存行；anchors: {n: (para, pre)}（para 是正文行（原/引/诗）的序号）。返回 (新 lines, 新 anchors)。
+    explicit=False：靠文字猜（连续短行、多数不以句末标点收尾）；explicit=True：暂存文件已按版面缩进标出 引： 行，只做合并。"""
     out, remap, k_old, k_new = [], {}, 0, 0
     in_notes = False
-    i = 0
-    n = len(lines)
+    i, n = 0, len(lines)
+
+    def emit_group(group, joiner_prefix="引："):
+        nonlocal k_old, k_new
+        for q in range(len(group)):
+            remap[k_old + q] = k_new
+        k_old += len(group)
+        k_new += 1
+        out.append(joiner_prefix + "".join(x[2:] for x in group))
+
     while i < n:
         l = lines[i]
         if l == "小题：注释":
             in_notes = True
-        if not in_notes and _ok(l):
+        if not in_notes and explicit and l.startswith("引："):
+            j = i + 1
+            while j < n and lines[j].startswith("引："):
+                # 上一行以句末标点收尾且比再上一行短得多：上一段在这里结束，另起一段
+                if lines[j - 1].endswith(END) and len(lines[j - 1]) < 0.8 * (len(lines[j - 2]) if j - 2 >= i else len(lines[j - 1]) + 1) :
+                    break
+                j += 1
+            emit_group(lines[i:j])
+            i = j
+            continue
+        if not in_notes and not explicit and _ok(l):
             j = i
             while j < n and _ok(lines[j]):
                 j += 1
@@ -40,25 +62,18 @@ def merge_wrapped(lines, anchors=None):
             if len(wrapped) >= 2 and len(wrapped) * 2 >= len(run):
                 first = next(q for q, x in enumerate(run) if not x.endswith(END))
                 last = max(q for q, x in enumerate(run) if not x.endswith(END))
-                end = min(last + 1, len(run) - 1)      # 块的最后一行：最后一个未收尾行之后的那一行
+                end = min(last + 1, len(run) - 1)
                 for x in run[:first]:
                     out.append(x); remap[k_old] = k_new; k_old += 1; k_new += 1
-                block = run[first:end + 1]
-                for q in range(len(block)):
-                    remap[k_old + q] = k_new
-                k_old += len(block)
-                k_new += 1
-                out.append("引：" + "".join(x[2:] for x in block))
+                emit_group(run[first:end + 1])
                 for x in run[end + 1:]:
                     out.append(x); remap[k_old] = k_new; k_old += 1; k_new += 1
                 i = j
                 continue
-        if l.startswith("原："):
+        if l.startswith(BODY):
             remap[k_old] = k_new
             k_old += 1
             k_new += 1
-        elif l.startswith("引："):
-            pass
         out.append(l)
         i += 1
     if anchors:

@@ -58,7 +58,7 @@ def main():
     names = sys.argv[1:] or list(JOBS)
     for n in names:
         folder, extra = JOBS[n]
-        extra = [x for x in extra] + ["--strict-term-notes"]
+        extra = [x for x in extra] + ["--strict-term-notes", "--quote-indent", "55"]
         print("==", n, flush=True)
         subprocess.run([sys.executable, str(STAGE), "--src", R + folder, "--name", n, "--out", OUT, *extra], check=True)
 

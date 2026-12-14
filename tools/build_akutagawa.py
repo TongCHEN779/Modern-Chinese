@@ -12,7 +12,6 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from notes_convert import STATS, convert_section
-from textfix import merge_wrapped
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGE = Path("/Users/tchen/Documents/Python/OCR/akutagawa/stage")
@@ -54,12 +53,13 @@ def load_anchors(name):
 def read_stage(name):
     secs, cur = [], None
     anchors, seen = load_anchors(name), {}
+    explicit = (STAGE / f"{name}.quote").exists()      # 暂存文件里的 引： 行是按版面缩进标出的
     for line in (STAGE / f"{name}.txt").read_text(encoding="utf8").split("\n"):
         line = line.replace("〈", "《").replace("〉", "》")      # 站点把〈…〉当编者夹注（小字灰体）；OCR 书里的〈〉是书名号/引号，统一成《》
         if line.startswith("# "):
             t = line[2:].strip()
             k = seen[t] = seen.get(t, -1) + 1
-            cur = {"title": t, "lines": [], "anchors": anchors.get((t, k))}
+            cur = {"title": t, "lines": [], "anchors": anchors.get((t, k)), "explicit": explicit}
             secs.append(cur)
         elif line.strip() and cur is not None:
             cur["lines"].append(line)
@@ -81,9 +81,7 @@ def split_will(secs):
 
 
 def finish(secs):
-    """各节的通用后处理：把没合并的缩进引文行并成 引： 块（要在去署名行之后做）。"""
-    for c in secs:
-        c["lines"], c["anchors"] = merge_wrapped(c["lines"], c["anchors"])
+    """芥川的版面没有成块的缩进引文（缩进行多是对白、诗、书信），不做引文合并。"""
     return secs
 
 

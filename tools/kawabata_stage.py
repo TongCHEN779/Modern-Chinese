@@ -77,6 +77,7 @@ def main():
     ap.add_argument("--ignore-title", action="append", default=[], help="版面标题候选里要忽略的文字")
     ap.add_argument("--mid-sub", action="store_true", help="按版面把居中、字号略大于正文的短行（≤18 字、无句读）当作小题（随笔里的小节标题）")
     ap.add_argument("--run-head", action="append", default=[], help="页眉原文（可多次）：页首行以它开头（容忍 OCR 错字）就删掉，页眉与首行粘在一起时只删页眉部分；--tfix 里“第…”开头的篇名也当作页眉")
+    ap.add_argument("--quote-indent", type=int, default=0, help="版面里左缘比正文左缘缩进超过这么多像素（且不居中、不靠右）的行是引文，暂存成 引： 行")
     ap.add_argument("--no-term-notes", action="store_true", help="不把页末“词语：解释。”形的短行当作脚注（对话体、书信体的书里这类行是正文）")
     ap.add_argument("--drop-at", action="append", default=[], help="页码|正则：只在该页丢掉整行匹配的行，如 250|^十$")
     ap.add_argument("--strict-term-notes", action="store_true", help="只把带“译者注/译注”或括注外文名的“词语：解释”页末行当作脚注（附到所在节的注释里，位置由词语匹配定）")
@@ -200,6 +201,39 @@ def main():
                 fn_text[i] = t
             if len(ids) != len(nts):
                 fn_msg.append(f"p{p} 标记{len(ids)}≠注{len(nts)}")
+    qkeys = set()
+    if a.quote_indent:
+        pb = {}
+        for p in pages:
+            try:
+                jj = json.load(open(Path(a.src) / "json" / f"p{p:04d}.json"))
+            except Exception:
+                continue
+            pb[p] = [(t_.strip(), b_) for t_, b_ in zip(jj["texts"], jj["boxes"]) if t_.strip()]
+        for v in pb.values():
+            if len([1 for t_, _ in v if len(t_) >= 6]) < 6:
+                continue
+            L_ = min(b_[0] for t_, b_ in v if len(t_) >= 6 or b_[0] < 300)      # 各页自己的正文左缘（奇偶页版心位置不同）
+            R_ = max(b_[2] for t_, b_ in v if len(t_) >= 6)
+            med_ = sorted(b_[3] - b_[1] for _, b_ in v)[len(v) // 2]
+            v = sorted(v, key=lambda x: x[1][1])
+            flag = [a.quote_indent < b_[0] - L_ < 400 and (abs((b_[0] + b_[2]) / 2 - (L_ + R_) / 2) > 0.08 * (R_ - L_) or b_[2] - b_[0] > 0.6 * (R_ - L_)) and b_[3] - b_[1] >= 0.9 * med_ and len(t_) >= 6 for t_, b_ in v]
+            if sum(flag) >= 0.7 * len(v) and any(b_[3] - b_[1] >= 1.15 * med_ for _, b_ in v):      # 整页都缩进且有大字标题：章首页（正文整块内收），不是引文
+                continue
+            groups, cur_g = [], []
+            for k_, (t_, b_) in enumerate(v):
+                if flag[k_]:
+                    cur_g.append((t_, b_))
+                elif cur_g:
+                    groups.append(cur_g); cur_g = []
+            if cur_g:
+                groups.append(cur_g)
+            for g_ in groups:
+                while len(g_) >= 2 and g_[-1][1][2] >= R_ - 30 and g_[-1][1][0] - L_ < 130:      # 末行写满了版心：是紧随其后的正文段首行缩进
+                    g_ = g_[:-1]
+                if len(g_) >= 2 or g_[0][1][0] - L_ > 150:      # 缩进一行的多半是正文段首行；缩进很深的才算
+                    for t_, _ in g_:
+                        qkeys.add(re.sub(r"[①-⑳\s\ue000\ue001\d]", "", _t2s(t_))[:8])
     mids = {}
     heading, drops = re.compile(a.heading), [re.compile(d) for d in a.drop]
     sub = re.compile(a.sub) if a.sub else None
@@ -480,13 +514,17 @@ def main():
     lines = []
     for c in secs:
         lines.append(f"# {c['title']}")
-        lines += [f"{k}：{x}" for k, x in c["items"]]
+        lines += [("引" if (qkeys and k == "原" and re.sub(r"[①-⑳\s\ue000\ue001\d]", "", x)[:8] in qkeys and len(x) >= 6) else k) + f"：{x}" for k, x in c["items"]]
         if c["notes"]:
             lines.append("小题：注释")
             lines += [f"原：〔{n}〕{x}" for n, x, _, _ in c["notes"]]
             anchors += [{"sec": c["title"], "n": n, "para": q, "pre": pre} for n, _, q, pre in c["notes"]]
     secs = [[c["title"], c["p"], c["n"], c["c"]] for c in secs]
     (out / f"{a.name}.txt").write_text("\n".join(lines) + "\n", encoding="utf8")
+    if a.quote_indent:
+        (out / f"{a.name}.quote").write_text("引：行按版面缩进标出\n", encoding="utf8")
+    elif (out / f"{a.name}.quote").exists():
+        (out / f"{a.name}.quote").unlink()
     if anchors:
         ad = out.parent / "anchors"
         ad.mkdir(exist_ok=True)
