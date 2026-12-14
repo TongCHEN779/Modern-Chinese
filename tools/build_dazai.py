@@ -12,6 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from notes_convert import STATS, convert_section
+from textfix import merge_wrapped
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGE = Path("/Users/tchen/Documents/Python/OCR/dazai/stage")
@@ -49,6 +50,7 @@ def read_stage(name):
     anchors, seen = load_anchors(name), {}
     explicit = (STAGE / f"{name}.quote").exists()      # 暂存文件里的 引： 行是按版面缩进标出的
     for line in (STAGE / f"{name}.txt").read_text(encoding="utf8").split("\n"):
+        line = clean(line)
         line = line.replace("〈", "《").replace("〉", "》")      # 站点把〈…〉当编者夹注（小字灰体）；OCR 书里的〈〉是书名号/引号，统一成《》
         if line.startswith("# "):
             t = line[2:].strip()
@@ -60,8 +62,56 @@ def read_stage(name):
     return secs
 
 
+RUNHEAD = re.compile(r"(人间失格|阴火|女生徒|斜阳|小丑之花)・[ぁ-ゖァ-ヶー]+")      # 偶数页页眉“书名・假名”被 OCR 混进正文
+GARBLE = re.compile(r"[ŁłĿŀ]")
+
+
+def clean(line):
+    return GARBLE.sub("", RUNHEAD.sub("", line))
+
+
+# 《御伽草纸》各篇开头的引文（绘本原文等）：[每条合并的行数]，合并成一行居中的 诗：
+EPIGRAPH = {"肉瘤公公": [1, 2, 1], "喀嗤喀嗤山": [1, 1], "舌切雀": [1, 3], "清贫谭": [1], "竹青·新曲聊斋志异": [3]}
+
+
+def epigraph(title, lines):
+    plan = EPIGRAPH.get(title)
+    if not plan or len(lines) < sum(plan) or not all(l.startswith("原：") for l in lines[:sum(plan)]):
+        return lines
+    out, i = [], 0
+    for k in plan:
+        out.append("诗：" + "".join(l[2:] for l in lines[i:i + k]))
+        i += k
+    return out + lines[i:]
+
+
+def reclass(lines):
+    """版面标出的缩进行：成组的短句且不含引号的是绘本诗歌→居中的 诗：；带引号的是对白→还原成正文；其余（长段）留作 引："""
+    out, i = [], 0
+    while i < len(lines):
+        if not lines[i].startswith("引："):
+            out.append(lines[i])
+            i += 1
+            continue
+        j = i
+        while j < len(lines) and lines[j].startswith("引："):
+            j += 1
+        g = lines[i:j]
+        if any(re.search("[“”「」]", l) for l in g):
+            out += ["原：" + l[2:] for l in g]
+        elif all(len(l) <= 42 for l in g):
+            out += ["诗：" + l[2:] for l in g]
+        else:
+            out += g
+        i = j
+    return out
+
+
 def finish(secs):
-    """太宰的版面没有成块的缩进引文，不做引文合并。"""
+    for c in secs:
+        if c.get("explicit"):
+            c["lines"] = reclass(epigraph(c["title"], c["lines"]))
+            c["lines"], c["anchors"] = merge_wrapped(c["lines"], c["anchors"], True)
     return secs
 
 
