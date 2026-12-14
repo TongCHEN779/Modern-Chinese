@@ -14,8 +14,11 @@ OUT = Path("/Users/tchen/Documents/Python/OCR/mingzhu/src")
 ALT = ROOT.parent / "托尔斯泰选集"      # 同属丛书、但放在另一个文件夹里的册（安娜·卡列尼娜）
 
 
+ALT2 = ROOT.parent / "人文与社会译丛"
+
+
 def _R(name):
-    return ALT if (ALT / name / "full.txt").exists() else ROOT
+    return next((d for d in (ALT, ALT2) if (d / name / "full.txt").exists()), ROOT)
 NUM = re.compile(r"^[\dIl|一二三四五六七八九十]{1,3}\.?$")
 PART = re.compile(r"^第\s*[一二三四五六七八九十]?\s*部\s*[一二三四五六七八九十]?$|^尾声$|^序幕$|^结语$")
 D = "零一二三四五六七八九"
