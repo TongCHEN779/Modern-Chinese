@@ -1,0 +1,120 @@
+#!/usr/bin/env python3
+"""由 OCR 暂存文件（/Users/tchen/Documents/Python/OCR/kawabata/stage/<作品>.txt，格式见 tools/）生成
+《川端康成（Yasunari Kawabata）》（src/kawabatayasunarizuopinji）。幂等。
+
+  python3 tools/build_kawabata.py
+"""
+import json
+import re
+import shutil
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from notes_convert import STATS, convert_section
+
+ROOT = Path(__file__).resolve().parents[1]
+STAGE = Path("/Users/tchen/Documents/Python/OCR/kawabata/stage")
+
+# 暂存文件名 → 页标题。暂存文件由 tools/kawabata_jobs.py（kawabata_stage.py）从 OCR 生成；译本取舍见 tools/川端康成_盘点.md。
+BOOKS = {
+    "kawabatayasunarizuopinji": [
+        ("中长篇小说", [("雪国", None), ("古都", None), ("千只鹤", None), ("睡美人", None), ("名人", None), ("舞姬", None),
+                       ("山音", None), ("湖", None), ("伊豆的舞女", None), ("花的圆舞曲", None), ("少女开眼", None),
+                       ("彩虹几度", None), ("青春追忆", None), ("玉响", None), ("美丽与悲哀", None), ("蒲公英", None),
+                       ("生为女人", None), ("东京人（上）", None), ("东京人（下）", None), ("河边小镇的故事", None),
+                       ("风中之路", None), ("日兮月兮", None), ("浅草红团", None), ("自传体小说", "自传体小说：少年、故园、天授之子")]),
+        ("短篇与掌小说", [("掌小说全集", None), ("短篇小说选（一）", None), ("短篇小说选（二）", None), ("报告小说", None)]),
+        ("随笔与评论", [("游记散文", None), ("风物小品", None), ("人生随想", None), ("人物素描", None), ("谈艺随笔", None),
+                       ("文艺评论", None), ("自作解说", None), ("独影自命", None)]),
+        ("书信与日记", [("家书", None), ("日记", None)]),
+    ],
+}
+
+# 页标题 → 译者（pages.json 第四项）
+YE, TANG = "叶渭渠 译", "唐月梅 译"
+AUTHORS = {
+    "雪国": YE, "古都": TANG, "千只鹤": YE, "睡美人": YE, "名人": YE, "舞姬": TANG, "山音": YE, "湖": TANG,
+    "伊豆的舞女": YE, "花的圆舞曲": YE, "少女开眼": "刘宗和、王禹、贾玉芹 译，刘光宇 校译", "彩虹几度": "孔宪科 译",
+    "青春追忆": "杨炳辰 译", "玉响": "杨炳辰 译", "美丽与悲哀": "孔宪科 译", "蒲公英": "朱春育 译", "生为女人": "朱春育 译",
+    "东京人（上）": "郑民钦 译", "东京人（下）": "郑民钦 译", "河边小镇的故事": "于荣胜 译", "风中之路": "于荣胜 译",
+    "日兮月兮": "金海曙、郭伟 等译", "浅草红团": "金海曙、郭伟 等译", "自传体小说：少年、故园、天授之子": "林怀秋、李正伦、李长嘉 译",
+    "掌小说全集": YE, "短篇小说选（一）": YE, "短篇小说选（二）": "叶渭渠、郑民钦 等译", "报告小说": "何乃英 译",
+    "游记散文": YE, "风物小品": YE, "人生随想": YE, "人物素描": YE, "谈艺随笔": YE, "文艺评论": YE, "自作解说": YE,
+    "独影自命": "金海曙、郭伟、张跃华 译", "家书": "杨炳辰 译", "日记": "刘建辉 译",
+}
+
+
+def load_anchors(name):
+    """anchors/<暂存文件名>.txt.json：{"sec","n","para","pre"} 列表 → {(节名, 第几次出现): {n: (para, pre)}}。同名节按 n 重新从 1 起分组。"""
+    out = {}
+    f = next((x for x in (STAGE.parent / "anchors" / f"{name}.txt.json", STAGE.parent / "anchors" / f"{name}.json") if x.exists()), None)
+    if f is None:
+        return out
+    runs, last = {}, {}
+    for a in json.loads(f.read_text(encoding="utf8")):
+        t = a["sec"]
+        if t not in runs or a["n"] <= last[t]:
+            runs[t] = runs.get(t, -1) + 1
+        last[t] = a["n"]
+        out.setdefault((t, runs[t]), {})[a["n"]] = (a["para"], a["pre"])
+    return out
+
+
+def read_stage(name):
+    secs, cur = [], None
+    anchors, seen = load_anchors(name), {}
+    for line in (STAGE / f"{name}.txt").read_text(encoding="utf8").split("\n"):
+        if line.startswith("# "):
+            t = line[2:].strip()
+            k = seen[t] = seen.get(t, -1) + 1
+            cur = {"title": t, "lines": [], "anchors": anchors.get((t, k))}
+            secs.append(cur)
+        elif line.strip() and cur is not None:
+            cur["lines"].append(line)
+    return secs
+
+
+def paragraphs(lines):
+    """src 行 → chapters.json 的段落（原/诗/小题 去掉前缀）。"""
+    return [re.sub(r"^(原|诗|引|小题)：", "", l) for l in lines]
+
+
+def build(slug, groups):
+    pages = []
+    for group, names in groups:
+        for name, ptitle in names:
+            if (STAGE / f"{name}.txt").exists():
+                pages.append((ptitle or name, group, read_stage(name)))
+            else:
+                print("缺暂存文件", name)
+    out = ROOT / "src" / slug
+    if out.exists():
+        shutil.rmtree(out)
+    chapters, page_list = [], []
+    for i, (title, group, secs) in enumerate(pages, 1):
+        ps = f"p{i:02d}"
+        (out / ps).mkdir(parents=True)
+        text = "\n\n".join("# " + s["title"] + "\n" + "\n".join(convert_section(s["lines"], s.get("anchors"))) for s in secs) + "\n"
+        (out / ps / "01.txt").write_text(text, encoding="utf8")
+        chapters.append({"slug": ps, "title": title, "head": "", "url": "", "revision": "", "heads": [],
+                         "sections": [{"title": s["title"], "level": 3, "path": [], "author": "",
+                                       "paragraphs": paragraphs(s["lines"])} for s in secs]})
+        page_list.append([ps, title, group] + ([AUTHORS[title]] if title in AUTHORS else []))
+    src = ROOT / "sources" / slug
+    src.mkdir(parents=True, exist_ok=True)
+    (src / "chapters.json").write_text(json.dumps(chapters, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
+    (src / "pages.json").write_text(json.dumps(page_list, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
+    n_sec = sum(len(c["sections"]) for c in chapters)
+    n_chr = sum(len(p) for c in chapters for s in c["sections"] for p in s["paragraphs"])
+    print(slug, f"{len(chapters)} 页 {n_sec} 篇 {n_chr} 字")
+
+
+def main():
+    for slug, groups in BOOKS.items():
+        build(slug, groups)
+    print("注释", STATS)
+
+
+if __name__ == "__main__":
+    main()

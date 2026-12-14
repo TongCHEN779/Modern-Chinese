@@ -1,0 +1,360 @@
+#!/usr/bin/env python3
+"""本地整理脚本：把 OCR 的 full.txt（含 [pNNNN] 页标记）某个页范围，整理成暂存文件
+（# 节 / 原： 行），供 build_kawabata.py 使用。只在你自己的电脑上运行；文本不经过 Claude。
+
+用法：
+  python3 tools/kawabata_stage.py --src "<含 full.txt 的文件夹>" --pages 17-107 --name 雪国 \
+      [--heading REGEX] [--header-min 3] [--drop REGEX ...] [--no-merge]
+
+输出（默认 /Users/tchen/Documents/Python/OCR/kawabata/stage/）：
+  <name>.txt         # 章节 + 原：段落
+  <name>.notes.txt   疑似页脚注释行（页码\t行），需人工核对后另行转成 注原：
+  <name>.report.txt  统计与异常行位置（只含行号/页码/字数，可单独发给 Claude 审阅）
+"""
+import argparse
+import json
+import re
+import sys
+from collections import Counter
+from pathlib import Path
+
+try:
+    import opencc
+    _t2s = opencc.OpenCC("t2s").convert
+except Exception:  # 没装 opencc 就不转换
+    _t2s = lambda x: x
+
+OUT = Path("/Users/tchen/Documents/Python/OCR/kawabata/stage")
+END = tuple("。！？”’）」』…—；：.!?\"")
+DEFAULT_HEADING = r"^(第?[一二三四五六七八九十百零〇]+[章节回]?|[０-９0-9]{1,3}|[一二三四五六七八九十]+[、．.])$"
+NOTE_RE = re.compile(r"^[^，。！？“”：]{1,14}：[^“”]{2,}。?$")
+
+
+def read_pages(src, lo, hi):
+    pages, cur = {}, None
+    for line in (Path(src) / "full.txt").read_text(encoding="utf8").split("\n"):
+        m = re.match(r"^\[p(\d+)\]\s*(.*)$", line)
+        if m:
+            cur = int(m.group(1))
+            pages[cur] = []
+            if m.group(2).strip():
+                pages[cur].append(m.group(2).strip())  # 页眉写在标记同一行的情形，交给页眉检测
+        elif cur is not None and line.strip():
+            pages[cur].append(line.strip())
+    return {p: v for p, v in pages.items() if lo <= p <= hi}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--src", required=True)
+    ap.add_argument("--pages", required=True, help="如 17-107")
+    ap.add_argument("--name", required=True)
+    ap.add_argument("--heading", default=DEFAULT_HEADING)
+    ap.add_argument("--header-min", type=int, default=3, help="页首/页尾短行重复至少几次视为页眉页脚")
+    ap.add_argument("--drop", action="append", default=[], help="整行匹配则丢弃的正则，可多次")
+    ap.add_argument("--no-merge", action="store_true", help="不合并跨页断开的段落")
+    ap.add_argument("--sub", default=None, help="整行匹配则写成 小题：…（节内的一、二、三）的正则")
+    ap.add_argument("--first", default="序", help="第一个标题之前内容的节名")
+    ap.add_argument("--renumber", action="store_true", help="纯汉字数字的标题/小题按出现顺序重编（修 OCR 把一认成八等），每个标题内小题从一起")
+    ap.add_argument("--circled-notes", action="store_true", help="页脚注释以①②…起头：抽出注释、去掉正文标记，并导出注释锚点")
+    ap.add_argument("--at", default=None, help="按页指定章标题（标题字被竖排识别成碎片时用）：'31:蝉翼,50:云焰'；该页开头的碎片短行（≤3 行、≤8 字）丢弃，紧随的 1/l/I 视为小题“一”")
+    ap.add_argument("--bef", action="append", default=[], help="在某页第一个匹配行之前插入标题：'页|正则|标题'（OCR 丢了标题行时用）")
+    ap.add_argument("--fix", action="append", default=[], help="逐行替换 'pattern=>replacement'（只用于已确认的 OCR 错字）")
+    ap.add_argument("--drop-bad-subs", action="store_true", help="小题序号不是一、二、三…连续的节，去掉该节全部小题（OCR 丢了序号时，宁缺勿错）")
+    ap.add_argument("--auto-titles", type=int, default=0, help="按版面把高度≥N 的 3~16 字大字框当作标题（掌小说等篇名大字号的书）；1~2 字的竖排标题用 --at")
+    ap.add_argument("--tfix", action="append", default=[], help="标题 OCR 错字订正 '旧=>新'（整段标题匹配）")
+    ap.add_argument("--drop-sec", action="append", default=[], help="整节丢弃（按标题）")
+    ap.add_argument("--skip-pages", default="", help="页范围内要跳过的页段，如 55-90,207-265")
+    ap.add_argument("--ignore-title", action="append", default=[], help="版面标题候选里要忽略的文字")
+    ap.add_argument("--fold", default=None, help="标题匹配此正则的节并入前一节，作为“小题”（随笔里的 一、二、（一） 或分段小标题）")
+    ap.add_argument("--out", default=str(OUT))
+    a = ap.parse_args()
+    lo, hi = map(int, a.pages.split("-"))
+    pages = read_pages(a.src, lo, hi)
+    for seg in filter(None, a.skip_pages.split(",")):
+        x, y = map(int, seg.split("-"))
+        for q in range(x, y + 1):
+            pages.pop(q, None)
+    if not pages:
+        sys.exit("页范围内没有内容")
+    CIRC = "①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳"
+    PH = re.compile("\ue000(\\d+)\ue001")
+    fn_text, fn_msg, nid = {}, [], 0
+    if a.circled_notes:
+        for p in sorted(pages):
+            v = pages[p]
+            if any(len(l) == 1 and l in CIRC for l in v):  # OCR 把“注首行”排到孤立的序号之前：按版面 y 坐标判断并调回
+                try:
+                    jj = json.load(open(Path(a.src) / "json" / f"p{p:04d}.json"))
+                    box = {}
+                    for t_, b_ in zip(jj["texts"], jj["boxes"]):
+                        box.setdefault(t_.strip()[:8], b_)
+                except Exception:
+                    box = {}
+                for i in range(1, len(v)):
+                    if len(v[i]) == 1 and v[i] in CIRC and v[i - 1][:8] in box and v[i][:8] in box:
+                        if abs(box[v[i - 1][:8]][1] - box[v[i][:8]][1]) <= 40 and len(v[i - 1]) > 1 and v[i - 1][0] not in CIRC:
+                            v[i - 1], v[i] = v[i], v[i - 1]
+            k = next((i for i, l in enumerate(v) if l and l[0] in CIRC), None)
+            block = []
+            if k:
+                block, v = v[k:], v[:k]
+            nts = []
+            for l in block:
+                if l[0] in CIRC:
+                    nts.append(l[1:].strip())
+                elif nts and not re.fullmatch(r"[\d\s]*", l):
+                    nts[-1] += l
+            ids = []
+            def rep_(m):
+                nonlocal nid
+                nid += 1
+                ids.append(nid)
+                return f"\ue000{nid}\ue001"
+            v = [re.sub(f"[{CIRC}]", rep_, l) for l in v]
+            pages[p] = v
+            for i, t in zip(ids, nts):
+                fn_text[i] = t
+            if len(ids) != len(nts):
+                fn_msg.append(f"p{p} 标记{len(ids)}≠注{len(nts)}")
+    heading, drops = re.compile(a.heading), [re.compile(d) for d in a.drop]
+    sub = re.compile(a.sub) if a.sub else None
+
+    # 页眉页脚：每页首/末行里，短(≤24字)且（去数字后）重复出现多次的
+    cnt = Counter()
+    for v in pages.values():
+        for l in {v[0], v[-1]} if v else ():
+            if len(l) <= 24:
+                cnt[re.sub(r"\d+", "#", l)] += 1
+    headers = {k for k, c in cnt.items() if c >= a.header_min and not heading.match(k)}
+
+    bef = {}
+    for b_ in a.bef:
+        pg, rx, ti = b_.split("|", 2)
+        bef[int(pg)] = (re.compile(rx), ti)
+    fixes = [tuple(f.split("=>", 1)) for f in a.fix]
+    for p in pages:
+        for x, y in fixes:
+            pages[p] = [re.sub(x, y, l) for l in pages[p]]
+    at = {}
+    if a.at:
+        for kv in a.at.split(","):
+            k_, v_ = kv.split(":", 1)
+            at[int(k_)] = v_
+    report, notes, paras = [], [], []  # paras: (页, 文本, 是否标题)
+    n_auto = 0
+    for p in sorted(pages):
+        ls = pages[p]
+        ins, dropidx = {}, set()   # ins: 行号 → [(标题, 是否补“小题一”)]
+        if p in at or a.auto_titles:
+            try:
+                jj = json.load(open(Path(a.src) / "json" / f"p{p:04d}.json"))
+                bx = [(_t2s(t_.strip()), b_) for t_, b_ in zip(jj["texts"], jj["boxes"])]
+            except Exception:
+                bx = []
+            ymap = {}
+            for t_, b_ in bx:
+                ymap.setdefault(t_[:6], b_[1])
+            titles = []  # (标题, 标题框下沿 y, 要丢掉的碎片行, 补小题一)
+            if p in at:
+                big = [(t_, b_) for t_, b_ in bx if b_[3] - b_[1] >= 68 and len(t_) <= 2 and not t_.isdigit() and "说：" not in t_]
+                exact = [b_ for t_, b_ in bx if t_ == at[p] and b_[3] - b_[1] >= 60]
+                if big:
+                    titles.append((at[p], max(b_[3] for _, b_ in big), {t_ for t_, _ in big}, False))
+                elif exact:
+                    titles.append((at[p], exact[0][3], {at[p]}, False))
+                else:  # 没有版面信息：标题在页首，丢掉开头的碎片短行
+                    skip = 0
+                    while skip < 3 and skip < len(ls) and (len(ls[skip]) <= 8 or ls[skip].startswith(at[p][:5]) or at[p].startswith(ls[skip][:5])) and not re.search(r"[，。！？”“]", ls[skip]):
+                        skip += 1
+                    if skip and re.fullmatch(r"[1lI|]", ls[skip - 1]):
+                        skip -= 1
+                    one = skip < len(ls) and bool(re.fullmatch(r"[1lI|]", ls[skip]))
+                    dropidx |= set(range(skip + (1 if one else 0)))
+                    ins.setdefault(0, []).append((at[p], one))
+            if a.auto_titles:
+                for t_, b_ in bx:
+                    if b_[3] - b_[1] >= a.auto_titles and 3 <= len(t_) <= 16 and not re.search(r"[，。！？”“：·]", t_) and not t_.isdigit() and t_ not in a.ignore_title and not (p in at and t_ == at[p]):
+                        titles.append((t_, b_[3], {t_}, False)); n_auto += 1
+                sh = sorted([(t_, b_) for t_, b_ in bx if b_[3] - b_[1] >= a.auto_titles and len(t_) <= 2 and not t_.isdigit() and "说：" not in t_ and not re.search(r"[，。！？”“：]", t_)],
+                            key=lambda x: (round(x[1][1] / 70), x[1][0]))
+                grp = []
+                for t_, b_ in sh:
+                    if grp and abs(grp[-1][1][1] - b_[1]) < 45 and b_[0] - grp[-1][1][2] < 3 * (b_[3] - b_[1]):
+                        grp[-1][0].append(t_); grp[-1][1] = b_
+                    else:
+                        grp.append([[t_], b_])
+                for ts, b_ in grp:
+                    tt = "".join(ts)
+                    if len(tt) >= 2 and not (p in at) and tt not in a.ignore_title:
+                        titles.append((tt, b_[3], set(ts) | {tt}, False)); n_auto += 1
+            for t_, ty, frag, one in sorted(titles, key=lambda x: x[1]):
+                hk = None
+                for k_, l in enumerate(ls):
+                    if k_ in dropidx:
+                        continue
+                    if l in frag and (len(l) <= 2 or l == t_):
+                        dropidx.add(k_)
+                    elif hk is None and ymap.get(l[:6], -1) > ty - 5:
+                        hk = k_
+                ins.setdefault(len(ls) if hk is None else hk, []).append((t_, one))
+        for i, l in enumerate(ls):
+            for t_, one in ins.get(i, []):
+                paras.append((p, t_, True))
+                if one:
+                    paras.append((p, "一", 2))
+            if i in dropidx:
+                continue
+            if p in bef and bef[p][0].search(l):
+                paras.append((p, bef[p][1], True))
+                del bef[p]
+            if (i in (0, len(pages[p]) - 1)) and re.sub(r"\d+", "#", l) in headers:
+                continue
+            if re.fullmatch(r"[\d\s\-—·.]*", l) or any(d.match(l) for d in drops):
+                continue
+            if heading.match(l):
+                paras.append((p, l, True))
+            elif sub and sub.fullmatch(l):
+                paras.append((p, l, 2))
+            elif i >= len(pages[p]) - 3 and NOTE_RE.match(l) and len(l) < 80:
+                notes.append(f"{p}\t{l}")
+            else:
+                paras.append((p, l, False))
+        for t_, one in ins.get(len(ls), []):
+            paras.append((p, t_, True))
+    if a.auto_titles:
+        print(f"版面标题 {n_auto} 个")
+
+    # 跨页合并：上一段是页末、不以句末标点结尾，且下一段是下页首行
+    merged, n_merge = [], 0
+    for p, t, h in paras:
+        if (not a.no_merge and merged and not h and not merged[-1][2]
+                and merged[-1][3] == p - 1 and not merged[-1][1].endswith(END)):
+            merged[-1][1] += t
+            merged[-1][3] = p
+            n_merge += 1
+        else:
+            merged.append([p, t, h, p])
+
+    out = Path(a.out)
+    out.mkdir(parents=True, exist_ok=True)
+    lines, secs, cur = [], [], None
+    NUM = re.compile(r"^[一二三四五六七八九十百]+$")
+    def cn(n):
+        d = "零一二三四五六七八九"
+        if n < 10: return d[n]
+        if n < 20: return "十" + (d[n % 10] if n % 10 else "")
+        if n < 100: return d[n // 10] + "十" + (d[n % 10] if n % 10 else "")
+        return str(n)
+    ren = []
+    if a.renumber:
+        hn, sn, fixed = 0, 0, []
+        for m in merged:
+            if m[2] == 1 and NUM.match(m[1]):
+                hn += 1; new = cn(hn)
+                if new != m[1]: fixed.append(f"p{m[0]} 标题 {m[1]}→{new}")
+                m[1] = new
+            elif m[2] is True and not NUM.match(m[1]):
+                sn = 0
+        ren = fixed
+    secs, cur, anchors, subwarn = [], None, [], []
+    for p, t, h, _ in merged:
+        if h == 2:
+            cur["items"].append(("小题", t))
+        elif h:
+            cur = {"title": t, "p": p, "items": [], "n": 0, "c": 0, "notes": [], "np": 0}
+            secs.append(cur)
+        else:
+            if cur is None:
+                cur = {"title": a.first, "p": p, "items": [], "n": 0, "c": 0, "notes": [], "np": 0}
+                secs.append(cur)
+            txt, pos = "", []
+            for part in re.split("(\ue000\\d+\ue001)", t):
+                m = PH.fullmatch(part)
+                if m:
+                    pos.append((int(m.group(1)), txt[-12:]))
+                else:
+                    txt += part
+            for i, pre in pos:
+                if i in fn_text:
+                    cur["notes"].append((len(cur["notes"]) + 1, fn_text[i], cur["np"], pre))
+            cur["items"].append(("原", txt))
+            cur["np"] += 1
+            cur["n"] += 1
+            cur["c"] += len(txt)
+    if a.fold:
+        fr, out_secs = re.compile(a.fold), []
+        for c in secs:
+            if fr.match(c["title"]) and out_secs:
+                q_ = out_secs[-1]
+                q_["items"].append(("小题", c["title"]))
+                q_["items"] += c["items"]
+                for n_, x_, qq, pre in c["notes"]:
+                    q_["notes"].append((len(q_["notes"]) + 1, x_, qq + q_["np"], pre))
+                q_["np"] += c["np"]; q_["n"] += c["n"]; q_["c"] += c["c"]
+            else:
+                out_secs.append(c)
+        secs = out_secs
+    tf = dict(x.split("=>", 1) for x in a.tfix)
+    for c in secs:
+        c["title"] = tf.get(c["title"], c["title"])
+    secs = [c for c in secs if c["title"] not in a.drop_sec]
+    for c in secs:
+        sq = [x for k, x in c["items"] if k == "小题" and x != "注释"]
+        if sq and sq[0] == "二" and sq == [cn(i) for i in range(2, len(sq) + 2)]:
+            c["items"].insert(0, ("小题", "一"))  # 第一个序号常被 OCR 吞掉（与标题或首段粘连）
+            sq.insert(0, "一")
+            subwarn.append(f"{c['title']}：补回小题一")
+        if sq:
+            exp = [cn(i) for i in range(1, len(sq) + 1)]
+            if sq != exp:
+                subwarn.append(f"{c['title']}：小题 {'/'.join(sq)}" + ("（已去掉）" if a.drop_bad_subs else ""))
+                if a.drop_bad_subs:
+                    c["items"] = [(k, x) for k, x in c["items"] if k != "小题" or x == "注释"]
+    lines = []
+    for c in secs:
+        lines.append(f"# {c['title']}")
+        lines += [f"{k}：{x}" for k, x in c["items"]]
+        if c["notes"]:
+            lines.append("小题：注释")
+            lines += [f"原：〔{n}〕{x}" for n, x, _, _ in c["notes"]]
+            anchors += [{"sec": c["title"], "n": n, "para": q, "pre": pre} for n, _, q, pre in c["notes"]]
+    secs = [[c["title"], c["p"], c["n"], c["c"]] for c in secs]
+    (out / f"{a.name}.txt").write_text("\n".join(lines) + "\n", encoding="utf8")
+    if anchors:
+        ad = out.parent / "anchors"
+        ad.mkdir(exist_ok=True)
+        (ad / f"{a.name}.txt.json").write_text(json.dumps(anchors, ensure_ascii=False, indent=0), encoding="utf8")
+    (out / f"{a.name}.notes.txt").write_text("\n".join(notes) + ("\n" if notes else ""), encoding="utf8")
+
+    rep = [f"页 {lo}-{hi}，实有 {len(pages)} 页；页眉页脚模式 {sorted(headers)}",
+           f"节数 {len(secs)}，合并跨页段 {n_merge}，疑似页脚注释 {len(notes)} 条"]
+    miss = sorted(set(range(lo, hi + 1)) - set(pages))
+    if miss:
+        rep.append(f"缺页：{miss}")
+    for t, p, n, c in secs:
+        flag = "  ←过短" if c < 300 else ("  ←过长" if c > 30000 else "")
+        rep.append(f"节 {t}（起 p{p}）：{n} 段，{c} 字{flag}")
+    nums = [t for t, *_ in secs if t.isdigit()]
+    if nums and [int(x) for x in nums] != list(range(int(nums[0]), int(nums[0]) + len(nums))):
+        rep.append("警告：阿拉伯数字章号不连续")
+    odd = Counter()
+    for p, t, h, _ in merged:
+        if not h:
+            if len(t) < 6:
+                odd[f"p{p} 极短段"] += 1
+            if re.search(r"[A-Za-z]{4,}|[\\|~^]|\.{3,}", t):
+                odd[f"p{p} 疑似OCR杂符"] += 1
+            if t.count("“") != t.count("”"):
+                odd[f"p{p} 引号不成对"] += 1
+    rep += [f"{k}：{v}" for k, v in sorted(odd.items())]
+    if a.circled_notes:
+        rep.append(f"页脚注 {len(fn_text)} 条，锚点 {len(anchors)}；标记与注数不符：{fn_msg}")
+    if subwarn: rep.append("小题不连续：" + "；".join(subwarn))
+    if ren: rep.append("重编：" + "；".join(ren))
+    (out / f"{a.name}.report.txt").write_text("\n".join(rep) + "\n", encoding="utf8")
+    print("\n".join(rep[:12]), f"\n……完整报告：{out / (a.name + '.report.txt')}")
+
+
+if __name__ == "__main__":
+    main()
