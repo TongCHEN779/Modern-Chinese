@@ -12,7 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from notes_convert import STATS, convert_section
-from textfix import merge_wrapped
+from textfix import join_full, merge_wrapped
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGE = Path("/Users/tchen/Documents/Python/OCR/dazai/stage")
@@ -124,6 +124,9 @@ def finish(secs):
         if c.get("explicit"):
             c["lines"] = reclass(epigraph(c["title"], c["lines"]))
             c["lines"], c["anchors"] = merge_wrapped(c["lines"], c["anchors"], True)
+        else:      # 暂存文件没有按版面标出引文：靠文字猜，把逐行成段的缩进块并成一段
+            c["lines"], c["anchors"] = merge_wrapped(c["lines"], c["anchors"])
+        c["lines"], c["anchors"] = join_full(c["lines"], c["anchors"])
     return secs
 
 

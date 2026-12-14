@@ -51,7 +51,7 @@ def merge_wrapped(lines, anchors=None, explicit=False):
             emit_group(lines[i:j])
             i = j
             continue
-        if not in_notes and not explicit and _ok(l):
+        if not in_notes and _ok(l):
             j = i
             while j < n and _ok(lines[j]):
                 j += 1
@@ -76,6 +76,36 @@ def merge_wrapped(lines, anchors=None, explicit=False):
             k_new += 1
         out.append(l)
         i += 1
+    if anchors:
+        anchors = {nn: ((remap.get(p, p) if p is not None else None), pre) for nn, (p, pre) in anchors.items()}
+    return out, anchors
+
+
+def join_full(lines, anchors=None):
+    """版面行宽几乎一致（话剧、书信等整段按版面行折行）的节：一行写满了行宽、又不以句末标点收尾，就并入下一行。
+    行宽 W 取本节 18–45 字之间最常见的行长（要求足够多）。返回 (新 lines, 新 anchors)。"""
+    import collections
+    body = [l for l in lines if l.startswith("原：") and not l.startswith("原：〔")]
+    cnt = collections.Counter(len(l) - 2 for l in body)
+    best = max(range(18, 46), key=lambda w: cnt[w] + cnt[w - 1], default=None)
+    if best is None or cnt[best] + cnt[best - 1] < max(8, 0.05 * len(body)):
+        return lines, anchors
+    W = best
+    out, remap, k_old, k_new, in_notes = [], {}, 0, 0, False
+    for l in lines:
+        if l == "小题：注释":
+            in_notes = True
+        merge = (not in_notes and out and out[-1].startswith("原：") and l.startswith("原：") and not l.startswith("原：〔")
+                 and W - 4 <= len(out[-1]) - 2 <= W + 2 and not out[-1].endswith(END))
+        if l.startswith(BODY):
+            remap[k_old] = k_new - 1 if merge else k_new
+            k_old += 1
+            if not merge:
+                k_new += 1
+        if merge:
+            out[-1] += l[2:]
+        else:
+            out.append(l)
     if anchors:
         anchors = {nn: ((remap.get(p, p) if p is not None else None), pre) for nn, (p, pre) in anchors.items()}
     return out, anchors

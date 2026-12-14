@@ -12,7 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from notes_convert import STATS, convert_section
-from textfix import merge_wrapped
+from textfix import join_full, merge_wrapped
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGE = Path("/Users/tchen/Documents/Python/OCR/beauvoir/stage")
@@ -68,6 +68,7 @@ def finish(secs):
     """各节的通用后处理：把没合并的缩进引文行并成 引： 块（要在去署名行之后做）。"""
     for c in secs:
         c["lines"], c["anchors"] = merge_wrapped(c["lines"], c["anchors"], c.get("explicit", False))
+        c["lines"], c["anchors"] = join_full(c["lines"], c["anchors"])
     return secs
 
 

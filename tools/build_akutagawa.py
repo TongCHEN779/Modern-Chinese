@@ -12,6 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from notes_convert import STATS, convert_section
+from textfix import join_full, merge_wrapped
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGE = Path("/Users/tchen/Documents/Python/OCR/akutagawa/stage")
@@ -114,12 +115,21 @@ def fix_fused_subs(c):
     c["lines"] = new
 
 
-def finish(secs):
+def _finish(secs):
     for c in secs:
         if c["title"] in FUSED:
             fix_fused_subs(c)
         c["lines"] = ["原：〔1〕古希腊晚期作家朗戈斯的田园式恋爱小说。" if l.endswith("朗戈斯的川园式恋爱小说") else l for l in c["lines"]]
     """芥川的版面没有成块的缩进引文（缩进行多是对白、诗、书信），不做引文合并。"""
+    return secs
+
+
+def finish(secs):
+    """各册特有处理之后，统一把 OCR 逐行成段的缩进整块（引文、书信、剧本说明等）并成一段 引：。"""
+    secs = _finish(secs)
+    for c in secs:
+        c["lines"], c["anchors"] = merge_wrapped(c["lines"], c.get("anchors"))
+        c["lines"], c["anchors"] = join_full(c["lines"], c.get("anchors"))
     return secs
 
 

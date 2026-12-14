@@ -12,6 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from notes_convert import STATS, convert_section
+from textfix import join_full, merge_wrapped
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGE = Path("/Users/tchen/Documents/Python/OCR/mo/stage")
@@ -80,7 +81,7 @@ def hz(n):
     return d[n] if n < 10 else "十" + (d[n - 10] if n > 10 else "") if n < 20 else d[n // 10] + "十" + (d[n % 10] if n % 10 else "")
 
 
-def finish(secs):
+def _finish(secs):
     chap = 0
     swpl = any(c["title"] == "题记" for c in secs)
     for c in secs:
@@ -93,6 +94,15 @@ def finish(secs):
             chap += 1
             t = c["title"]
             c["title"] = f"第{hz(chap)}章 {t[:len(t) // 2]}　{t[len(t) // 2:]}"
+    return secs
+
+
+def finish(secs):
+    """各册特有处理之后，统一把 OCR 逐行成段的缩进整块（引文、书信、剧本说明等）并成一段 引：。"""
+    secs = _finish(secs)
+    for c in secs:
+        c["lines"], c["anchors"] = merge_wrapped(c["lines"], c.get("anchors"))
+        c["lines"], c["anchors"] = join_full(c["lines"], c.get("anchors"))
     return secs
 
 
