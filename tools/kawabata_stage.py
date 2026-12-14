@@ -66,6 +66,7 @@ def main():
     ap.add_argument("--drop-sec", action="append", default=[], help="整节丢弃（按标题）")
     ap.add_argument("--skip-pages", default="", help="页范围内要跳过的页段，如 55-90,207-265")
     ap.add_argument("--ignore-title", action="append", default=[], help="版面标题候选里要忽略的文字")
+    ap.add_argument("--mid-sub", action="store_true", help="按版面把居中、字号略大于正文的短行（≤18 字、无句读）当作小题（随笔里的小节标题）")
     ap.add_argument("--fold", default=None, help="标题匹配此正则的节并入前一节，作为“小题”（随笔里的 一、二、（一） 或分段小标题）")
     ap.add_argument("--out", default=str(OUT))
     a = ap.parse_args()
@@ -142,6 +143,7 @@ def main():
                 fn_text[i] = t
             if len(ids) != len(nts):
                 fn_msg.append(f"p{p} 标记{len(ids)}≠注{len(nts)}")
+    mids = {}
     heading, drops = re.compile(a.heading), [re.compile(d) for d in a.drop]
     sub = re.compile(a.sub) if a.sub else None
 
@@ -171,12 +173,19 @@ def main():
     for p in sorted(pages):
         ls = pages[p]
         ins, dropidx = {}, set()   # ins: 行号 → [(标题, 是否补“小题一”)]
-        if p in at or a.auto_titles:
+        if p in at or a.auto_titles or a.mid_sub:
             try:
                 jj = json.load(open(Path(a.src) / "json" / f"p{p:04d}.json"))
                 bx = [(_t2s(t_.strip()), b_) for t_, b_ in zip(jj["texts"], jj["boxes"])]
             except Exception:
                 bx = []
+            midset = set()
+            if a.mid_sub and bx:
+                med = sorted(b_[3] - b_[1] for _, b_ in bx)[len(bx) // 2]
+                L_, R_ = min(b_[0] for _, b_ in bx), max(b_[2] for _, b_ in bx)
+                midset = {re.sub(r"[①-⑳〔〕\d\s\ue000\ue001]", "", t_) for t_, b_ in bx if 2 <= len(t_) <= 18 and b_[3] - b_[1] >= 1.07 * med and abs((b_[0] + b_[2]) / 2 - (L_ + R_) / 2) < 0.1 * (R_ - L_) and b_[3] - b_[1] < (a.auto_titles or 999)
+                          and b_[0] > 440 and not re.search(r"[，。！？”“：；、…—]", t_) and not re.fullmatch(r"[\d\s\-—·.年月日]*", t_)}
+            mids[p] = midset
             ymap = {}
             for t_, b_ in bx:
                 ymap.setdefault(t_[:6], b_[1])
@@ -241,6 +250,8 @@ def main():
                 paras.append((p, l, True))
             elif sub and sub.fullmatch(l):
                 paras.append((p, l, 2))
+            elif re.sub(r"[①-⑳〔〕\d\s\ue000\ue001]", "", l) in mids.get(p, ()) and len(l) <= 20 or re.sub(r"[①-⑳〔〕\d\s\ue000\ue001]", "", l) in {re.sub(r"[①-⑳〔〕\d\s\ue000\ue001]", "", x) for x in a.ignore_title}:      # 被排除出标题的大字短行（节内小标题）也写成小题
+                paras.append((p, re.sub("\ue000\\d+\ue001", "", l), 2))
             elif i >= len(pages[p]) - 3 and NOTE_RE.match(l) and len(l) < 80:
                 notes.append(f"{p}\t{l}")
             else:
@@ -251,7 +262,7 @@ def main():
         print(f"版面标题 {n_auto} 个")
 
     # ---- 段落级清理：页眉（“书名·章名·页码”“页码▶篇名”）、标题粘连、碎片行 ----
-    titles = {t_ for _, t_, h_ in paras if h_ is True} | {a.first, a.name}
+    titles = {t_ for _, t_, h_ in paras if h_ is True} | {a.first, a.name} | set(at.values())
     hdr = Counter()
     for _, t_, h_ in paras:
         if not h_ and len(t_) <= 30 and re.search(r"\d", t_) and re.search(r"[·•▶►▷]", t_):
@@ -259,6 +270,7 @@ def main():
     for k_, c_ in hdr.items():
         if c_ >= 3 or (c_ >= 2 and len(re.findall(r"[·•]", k_)) >= 2):
             titles |= {x for x in re.split(r"[·•▶►▷#\s—\-]+", k_) if len(x) >= 2}
+    titles |= {x for t_ in titles for x in re.split(r"——+", t_)}      # 带副标题的篇名，页眉常只印正题
     titles = {t_ for t_ in titles if t_ and len(t_) >= 2}
 
     def fuzz(t_):  # 允许标题里错一个字（伊豆→伊三）
@@ -291,6 +303,9 @@ def main():
             t_ = HB.sub("", HA.sub("", t_))
         if first_after and last_title and t_.startswith(last_title) and len(t_) > len(last_title) + 2:
             t_ = t_[len(last_title):]      # 标题与首段粘在一行（“千只鹤菊治踏入……”）
+        nz = lambda x: re.sub(r"[《》（）()：·\s]", "", x)
+        if first_after and last_title and t_ and nz(t_) == nz(last_title):
+            continue      # 正文首行又把标题印了一遍（扉页式题名）
         if re.fullmatch(r"[\u4e00-\u9fff]", t_) and not NUMLINE.match(t_) and not (sub and sub.fullmatch(t_)):
             continue      # 竖排标题/装饰留下的单字碎片行
         if t_ in run_hdr:
