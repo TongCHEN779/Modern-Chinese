@@ -11,6 +11,11 @@ from pathlib import Path
 
 ROOT = Path("/Users/tchen/Documents/Python/OCR/cluster/名著名译插图本")
 OUT = Path("/Users/tchen/Documents/Python/OCR/mingzhu/src")
+ALT = ROOT.parent / "托尔斯泰选集"      # 同属丛书、但放在另一个文件夹里的册（安娜·卡列尼娜）
+
+
+def _R(name):
+    return ALT if (ALT / name / "full.txt").exists() else ROOT
 NUM = re.compile(r"^[\dIl|一二三四五六七八九十]{1,3}\.?$")
 PART = re.compile(r"^第\s*[一二三四五六七八九十]?\s*部\s*[一二三四五六七八九十]?$|^尾声$|^序幕$|^结语$")
 D = "零一二三四五六七八九"
@@ -38,7 +43,7 @@ def to_cn(t):
 def marks(name):
     """[(页, 类型, 文字, y)]：类型 num/part"""
     out = []
-    for f in sorted((ROOT / name / "json").glob("p*.json")):
+    for f in sorted((_R(name) / name / "json").glob("p*.json")):
         p = int(f.stem[1:])
         j = json.load(open(f))
         W, H = j["W"], j["H"]
@@ -63,12 +68,12 @@ def clean(name):
     if (dst / "json").is_symlink():
         os.unlink(dst / "json")
     if not (dst / "json").exists():
-        os.symlink(ROOT / name / "json", dst / "json")
+        os.symlink(_R(name) / name / "json", dst / "json")
     by = {}
     for p, k, t, y in marks(name):
         if k == "num" and to_cn(t):
             by.setdefault(p, []).append(t)
-    parts = re.split(r"(?m)^(\[p\d+\])", (ROOT / name / "full.txt").read_text(encoding="utf8"))
+    parts = re.split(r"(?m)^(\[p\d+\])", (_R(name) / name / "full.txt").read_text(encoding="utf8"))
     out, n = [parts[0]], 0
     for i in range(1, len(parts), 2):
         p = int(parts[i][2:-1])

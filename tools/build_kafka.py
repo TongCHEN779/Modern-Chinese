@@ -30,18 +30,19 @@ MULTI = {
     "家书": ["家书·致奥特拉", "家书·致父母亲", "家书·跋"],
     "致菲莉斯情书": ["致菲莉斯情书·编者前言", "致菲莉斯情书（上）", "致菲莉斯情书（下）", "致菲莉斯情书·附录"],
     "致密伦娜情书": ["致密伦娜情书", "致密伦娜情书·后记"],
+    "身体的位相": ["身体的位相", "身体的位相·译者后记"],
     "城堡（名著名译）": ["卡夫卡城堡·前言", "卡夫卡城堡", "卡夫卡城堡·附录"],
-    "中短篇小说选（名著名译）": ["卡夫卡中短篇小说选·前言", "卡夫卡中短篇小说选"],
 }
-PARTS = {"短篇小说": [("短篇小说·生前问世之作", "公路上的孩子们"), ("短篇小说·遗作中之佳作", "一次战斗纪实"), ("短篇小说·微型小说", "桑丘·潘沙真传")]}
+PARTS = {"短篇小说": [("生前问世之作", "公路上的孩子们"), ("遗作中之佳作", "一次战斗纪实"), ("微型小说", "桑丘·潘沙真传")]}
 BOOKS = {
     "kafuka": [
         ("总序", [("全集总序", "《卡夫卡全集》总序（叶廷芳）")]),
-        ("长篇小说", [("失踪者", "失踪者"), ("诉讼", "诉讼"), ("城堡", "城堡"), ("城堡（名著名译）", "城堡（名著名译插图本）")]),
-        ("短篇小说", [("短篇小说", "*parts"), ("中短篇小说选（名著名译）", "卡夫卡中短篇小说选（名著名译插图本）")]),
+        ("长篇小说", [("失踪者", "失踪者"), ("诉讼", "诉讼"), ("城堡（名著名译）", "城堡")]),
+        ("短篇小说", [("短篇小说", "*parts"), ("卡夫卡中短篇小说选", "*pick:布鲁姆费尔德，一个上了年纪的单身汉")]),
         ("日记", [("日记", "日记（1910—1923）")]),
         ("书信·情书", [("书信", "书信（1900—1924）"), ("家书", "家书（致奥特拉和其他亲属、致父母亲）"), ("致父亲", "致父亲"), ("致菲莉斯情书", "致菲莉斯情书"), ("致密伦娜情书", "致密伦娜情书")]),
         ("随笔·谈话录", [("随笔", "随笔"), ("谈话录", "谈话录（雅诺施）")]),
+        ("传记研究", [("身体的位相", "卡夫卡：身体的位相（平野嘉彦）")]),
     ],
 }
 AUTHORS = {}
@@ -69,12 +70,15 @@ RH = re.compile(r"卡夫[卡]?[全主]集\s*[·：:．.一]?\s*[第集]?\s*[\dBb
 TRANS = re.compile(r"^(?:[叶廷芳黎奇洪天富张荣昌王建政卢永华赵登荣赵干龙等校译泽、\s]{2,14})$")
 
 
+PH = re.compile(r"^(?:第[一二三四五六七]章|序章|终章)\s*(?:显现的自然\s*[（(]?\s*physis\s*[)）]?|儿子们|小动物|肉食与音乐|报告书|在法律和规定的夹缝中|测[量童]语言|作为空白的中心|死后的卡夫卡)|^卡夫卡\s*身体的位相\s*")
+
+
 def strip_heads(name, line):
     m = re.match(r"^(原|引|诗)：", line)
     if name and (not m or line.startswith("原：〈")):
         return line
     pre, text = (m.group(0), line[2:]) if m else ("", line)
-    body = RH.sub("", text)
+    body = PH.sub("", RH.sub("", text))
     if body.strip() and TRANS.fullmatch(body.strip()) and body.strip()[-1] in "译泽":
         body = ""      # 页眉后剩下的译者署名
     return pre + body if body.strip() else ""
@@ -102,7 +106,7 @@ def read_stage(name):
 
 
 FICTION = {"失踪者", "诉讼", "城堡", "短篇小说", "卡夫卡城堡", "卡夫卡中短篇小说选"}      # 小说：以引号开头的缩进段是对白，不是引文
-JOIN = set()        # 版面没有段首缩进，OCR 逐行成段：行末不是句末标点的，并入下一行
+JOIN = {"身体的位相", "身体的位相·译者后记"}        # 版面没有段首缩进，OCR 逐行成段：行末不是句末标点的，并入下一行
 
 
 def join_lines(c):
@@ -134,6 +138,15 @@ def drop_title_dup(c):
         c["lines"] = L[k:]
         if c.get("anchors"):
             c["anchors"] = {n: (max(p - k, 0), pre) for n, (p, pre) in c["anchors"].items()}
+    if True:       # 篇名前面夹着序号“一”：“原：一 / 原：变形记*”，重复的篇名行删掉
+        L = c["lines"]
+        for i in range(0, min(3, len(L))):
+            if L[i][:2] in ("原：", "引：") and _NORM.sub("", L[i][2:].replace("*", "").replace("＊", "")) == tn and all(len(x) <= 12 for x in L[:i]):
+                c["lines"] = L[:i] + L[i + 1:]
+                c["dup"] = True
+                if c.get("anchors"):
+                    c["anchors"] = {n: (p - 1 if p > i else p, pre) for n, (p, pre) in c["anchors"].items()}
+                break
 
 HZV = {c: i for i, c in enumerate("零一二三四五六七八九十")}
 SCENE = re.compile(r"^原：((?:内景|外景)[^。！？]{0,60})$")
@@ -201,6 +214,9 @@ def build(slug, groups):
         for name, ptitle in names:
             if name in MULTI:
                 pages.append((ptitle, group, [c for n in MULTI[name] for c in finish(read_stage(n))]))
+            elif ptitle.startswith("*pick:"):      # 只取某一篇成页（名著名译里全集没有的篇目）
+                t = ptitle[6:]
+                pages.append((t, group, [c for c in finish(read_stage(name)) if c["title"] == t]))
             elif ptitle == "*parts":
                 secs = finish(read_stage(name))
                 bounds = [next(i for i, c in enumerate(secs) if c["title"] == t) for _, t in PARTS[name]] + [len(secs)]
