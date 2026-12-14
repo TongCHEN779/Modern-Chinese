@@ -16,7 +16,7 @@ def auto_quote_indent(src, a, b, default=55):
         if not f.exists():
             continue
         j = json.load(open(f))
-        v = [bx for t, bx in zip(j["texts"], j["boxes"]) if len(t.strip()) >= 6]
+        v = [bx for t, bx in zip(j["texts"], j["boxes"]) if len(t.strip()) >= 6 and not (bx[3] - bx[1] > 150 and bx[3] - bx[1] > 2.5 * (bx[2] - bx[0]))]
         if len(v) < 6:
             continue
         L = min(bx[0] for bx in v)
