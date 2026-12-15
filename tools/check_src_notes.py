@@ -11,7 +11,7 @@ import build
 slug = sys.argv[1]
 secs = chunks = notes = unplaced = 0
 bad = []
-for d in sorted((ROOT / "src" / slug).iterdir()):
+for d in sorted((ROOT / "sources" / slug / "text").iterdir()):
     s = build.parse_poems(sorted(d.glob("*.txt")))
     secs += len(s)
     for sec in s:
@@ -27,7 +27,7 @@ for d in sorted((ROOT / "src" / slug).iterdir()):
                 unplaced += miss
                 if miss:
                     bad.append((d.name, sec["title"], ch["o"][:20], miss))
-print(f"{slug}: {len(list((ROOT/'src'/slug).iterdir()))} 页，{secs} 节，{chunks} 段，注释 {notes} 条，其中 {unplaced} 条的词语不在所属段原文里")
+print(f"{slug}: {len(list((ROOT/'sources'/slug/'text').iterdir()))} 页，{secs} 节，{chunks} 段，注释 {notes} 条，其中 {unplaced} 条的词语不在所属段原文里")
 if "--show" in sys.argv:
     for b in bad[:30]:
         print("  ", b)

@@ -113,7 +113,7 @@ def main():
                 pages.append((None, ptitle or name, group, read_stage(name)))
             else:
                 print("缺暂存文件", name)
-    out = ROOT / "src" / SLUG
+    out = ROOT / "sources" / SLUG / "text"
     if out.exists():
         shutil.rmtree(out)
     chapters, page_list = [], []
@@ -128,7 +128,6 @@ def main():
         page_list.append([slug, title, group] + ([AUTHORS[title]] if title in AUTHORS else []))
     src = ROOT / "sources" / SLUG
     src.mkdir(parents=True, exist_ok=True)
-    (src / "chapters.json").write_text(json.dumps(chapters, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
     (src / "pages.json").write_text(json.dumps(page_list, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
     n_sec = sum(len(c["sections"]) for c in chapters)
     n_chr = sum(len(p) for c in chapters for s in c["sections"] for p in s["paragraphs"])

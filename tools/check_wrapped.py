@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """检查 src/<slug> 里有没有“逐版面行成段”的断行（宽度不一的短段）。新书构建后必跑：
 
-  python3 tools/check_wrapped.py [slug ...]     # 缺省检查 git 里有改动的 src/ 下的书，无改动则全部
+  python3 tools/check_wrapped.py [slug ...]     # 缺省检查 git 里有改动的 sources/ 下的书，无改动则全部
 
 判据：连续 3 行以上、12–45 字、不以句末标点收尾的 原： 行。
 诗、表格、目录也会命中，需人工判断；非诗文的命中应在 build_*.py 里调用 textfix.merge_wrapped / join_full。
@@ -17,8 +17,8 @@ END = re.compile(r"[。！？”’」』…）)；：.!?\"》—]$")
 
 def check(slug):
     hits = []
-    for f in sorted(glob.glob(f"src/{slug}/*/*.txt")):
-        page = f.split("/")[2]
+    for f in sorted(glob.glob(f"sources/{slug}/text/*/*.txt")):
+        page = f.split("/")[3]
         L = [l.rstrip("\n") for l in open(f, encoding="utf8")]
         run = 0
         for i, l in enumerate(L + ["#"]):
@@ -34,9 +34,9 @@ def check(slug):
 def main():
     slugs = sys.argv[1:]
     if not slugs:
-        out = subprocess.run(["git", "status", "--short", "src"], capture_output=True, text=True).stdout
+        out = subprocess.run(["git", "status", "--short", "sources"], capture_output=True, text=True).stdout
         slugs = sorted({l.split("/")[1] for l in out.splitlines() if "/" in l})
-        slugs = slugs or sorted(x.split("/")[1] for x in glob.glob("src/*/"))
+        slugs = slugs or sorted(x.split("/")[1] for x in glob.glob("sources/*/text/"))
     bad = 0
     for s in slugs:
         h = check(s)

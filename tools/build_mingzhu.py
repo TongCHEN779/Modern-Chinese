@@ -460,7 +460,7 @@ def build(slug, groups):
                     pages.append((ptitle or name, group, finish(read_stage(name))))
             else:
                 print("缺暂存文件", name)
-    out = ROOT / "src" / slug
+    out = ROOT / "sources" / slug / "text"
     if out.exists():
         shutil.rmtree(out)
     chapters, page_list = [], []
@@ -476,22 +476,8 @@ def build(slug, groups):
         page_list.append([ps, title, group] + ([AUTHORS[title]] if title in AUTHORS else []))
     src = ROOT / "sources" / slug
     src.mkdir(parents=True, exist_ok=True)
-    # GitHub 单文件上限 100MB：太大时按页拆成 chapters.01.json、chapters.02.json…（build.py 读时合并）
-    for old in list(src.glob("chapters.json")) + list(src.glob("chapters.[0-9]*.json")):
-        old.unlink()
-    blob = json.dumps(chapters, ensure_ascii=False, indent=1) + "\n"
-    if len(blob.encode("utf8")) < 60_000_000:
-        (src / "chapters.json").write_text(blob, encoding="utf8")
-    else:
-        part, size, k = [], 0, 1
-        for c in chapters + [None]:
-            if c is None or (part and size + len(json.dumps(c, ensure_ascii=False).encode("utf8")) > 30_000_000):
-                (src / f"chapters.{k:02d}.json").write_text(
-                    json.dumps(part, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
-                part, size, k = [], 0, k + 1
-            if c is not None:
-                part.append(c)
-                size += len(json.dumps(c, ensure_ascii=False).encode("utf8"))
+    for old in list(src.glob("chapters.json")) + list(src.glob("chapters.[0-9]*.json")) + list(src.glob("sections.json")):
+        old.unlink()   # 正文只存 sources/<书>/text；目录里的节名由 build.py 直接从正文取
     (src / "pages.json").write_text(json.dumps(page_list, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
     n_sec = sum(len(c["sections"]) for c in chapters)
     n_chr = sum(len(p) for c in chapters for s in c["sections"] for p in s["paragraphs"])

@@ -21,7 +21,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
-      # books/ 与根目录 index.html 不进仓库，每次发布时由 build.py 从 src/、sources/ 现场生成（本机约 1 分钟，只用标准库）
+      # books/ 与根目录 index.html 不进仓库，每次发布时由 build.py 从 sources/ 现场生成（本机约 1 分钟，只用标准库）
       - name: Build site
         run: python3 build.py
       - name: Stage site

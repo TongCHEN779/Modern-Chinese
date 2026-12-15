@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""把 src/ 下的标注文本生成静态网页。用法：python3 build.py"""
+"""把 sources/<书>/text/ 下的标注文本生成静态网页。用法：python3 build.py"""
 import collections
 import hashlib
 import html
@@ -9,7 +9,13 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).parent
-SRC = ROOT / "src"
+
+
+def text_dir(slug):
+    """标注文本：sources/<书>/text/<页>/*.txt（每页一个或几个 .txt，格式见 README）。"""
+    return ROOT / "sources" / slug / "text"
+
+
 BOOKS_OUT = ROOT / "books"  # 生成的各书页面统一放在 books/<slug>/ 下
 
 NUM = "零一二三四五六七八九十"
@@ -419,7 +425,7 @@ def build_juan(book, part, vol, src_path, avail):
 def build_book(book):
     done = {}
     for part in book["parts"]:
-        d = SRC / book["slug"] / part[0]
+        d = text_dir(book["slug"]) / part[0]
         files = sorted(d.glob("juan*.txt")) if d.exists() else []
         avail = {int(f.stem[4:]) for f in files}
         for f in files:
@@ -454,15 +460,14 @@ def _orig_spec(slug, title, author):
     """tools/prepare_orig.py 生成的只录原文的大书：页表与分组读自 sources/<slug>/pages.json，节名作页内小目录。"""
     pages_ = json.loads((ROOT / f"sources/{slug}/pages.json").read_text(encoding="utf8"))
     sdir = ROOT / f"sources/{slug}"
-    if (sdir / "sections.json").exists():   # 正文已与 src/ 重复而去掉的书：只留各页的节标题表
-        catalog = [{"slug": k, "sections": [{"title": t} for t in v]}
-                   for k, v in json.loads((sdir / "sections.json").read_text(encoding="utf8")).items()]
-    elif (sdir / "chapters.json").exists():
-        catalog = json.loads((sdir / "chapters.json").read_text(encoding="utf8"))
-    else:   # 超过 GitHub 单文件上限的大书拆成 chapters.NN.json
-        catalog = []
-        for f in sorted(sdir.glob("chapters.[0-9]*.json")):
-            catalog += json.loads(f.read_text(encoding="utf8"))
+    # 页内小目录的节名：默认直接取正文里的“# 节名”行；个别书的小目录与正文不一致，在 sections.json 里单列
+    sub_labels = {}
+    for sl, *_ in pages_:
+        d = text_dir(slug) / sl
+        if d.is_dir():
+            sub_labels[sl] = [ln[2:] for f in sorted(d.glob("*.txt")) for ln in f.read_text(encoding="utf8").split("\n") if ln.startswith("# ")]
+    if (sdir / "sections.json").exists():
+        sub_labels.update(json.loads((sdir / "sections.json").read_text(encoding="utf8")))
     pages, last = [], None
     page_authors = {}
     for sl, tt, grp, *au in pages_:
@@ -477,7 +482,7 @@ def _orig_spec(slug, title, author):
         "no_tip": True, "original_only": True, "ed_notes": True, "side_toc": True,
         "side_toc_always": True, "no_count": True, "wide_index": True,
         "omit_source_credit": True, "reading_hint": "", "original_footer": "未据影印本逐字校勘。",
-        "sub_labels": {ch["slug"]: [sec["title"] for sec in ch["sections"]] for ch in catalog},
+        "sub_labels": sub_labels,
         "page_authors": page_authors,
         "pages": pages, "index_footer": "", "single_page": sum(1 for p in pages if p[0]) == 1,
     }
@@ -817,37 +822,9 @@ POETRY = {
     "zw100_11": _scan_spec("zw100_11", "寒夜", "巴金 著"),
     "zw100_100_3": _scan_spec("zw100_100_3", "雍正皇帝·第三卷 恨水东逝", "二月河 著"),
     "zw100_100_2": _scan_spec("zw100_100_2", "雍正皇帝·第二卷 雕弓天狼", "二月河 著"),
-    "zw100_01": _scan_spec("zw100_01", "呐喊", "鲁迅 著"),
-    "zw100_02": _scan_spec("zw100_02", "边城", "沈从文 著"),
-    "zw100_03": _scan_spec("zw100_03", "骆驼祥子", "老舍 著"),
-    "zw100_04": _scan_spec("zw100_04", "传奇", "张爱玲 著"),
-    "zw100_05": _scan_spec("zw100_05", "围城", "钱钟书 著"),
-    "zw100_06": _scan_spec("zw100_06", "子夜", "茅盾 著"),
-    "zw100_07": _scan_spec("zw100_07", "家", "巴金 著"),
-    "zw100_08": _scan_spec("zw100_08", "台北人", "白先勇 著"),
-    "zw100_09": _scan_spec("zw100_09", "呼兰河传", "萧红 著"),
-    "zw100_10": _scan_spec("zw100_10", "老残游记", "刘鹗 著"),
-    "zw100_12": _scan_spec("zw100_12", "彷徨", "鲁迅 著"),
-    "zw100_13": _scan_spec("zw100_13", "官场现形记", "李宝嘉 著"),
-    "zw100_14": _scan_spec("zw100_14", "财主底儿女们", "路翎 著"),
-    "zw100_15": _scan_spec("zw100_15", "将军族", "陈映真 著"),
-    "zw100_16": _scan_spec("zw100_16", "沉沦", "郁达夫 著"),
-    "zw100_17": _scan_spec("zw100_17", "死水微澜", "李劼人 著"),
-    "zw100_18": _scan_spec("zw100_18", "红高粱家族", "莫言 著"),
-    "zw100_19": _scan_spec("zw100_19", "小二黑结婚", "赵树理 著"),
-    "zw100_20": _scan_spec("zw100_20", "棋王", "阿城 著"),
-    "zw100_21": _scan_spec("zw100_21", "家变", "王文兴 著"),
-    "zw100_25": _scan_spec("zw100_25", "四世同堂", "老舍 著"),
-    "zw100_27": _scan_spec("zw100_27", "啼笑因缘", "张恨水 著"),
-    "zw100_32": _scan_spec("zw100_32", "孽海花", "曾朴 著"),
-    "zw100_38": _scan_spec("zw100_38", "白鹿原", "陈忠实 著"),
-    "zw100_62": _scan_spec("zw100_62", "倪焕之", "叶圣陶 著"),
-    "zw100_68": _scan_spec("zw100_68", "芙蓉镇", "古华 著"),
     "zw100_70": _scan_spec("zw100_70", "城南旧事", "林海音 著"),
     "zw100_71": _scan_spec("zw100_71", "古船", "张炜 著"),
     "zw100_75": _scan_spec("zw100_75", "果园城记", "师陀 著"),
-    "zw100_92": _scan_spec("zw100_92", "男人的一半是女人", "张贤亮 著"),
-    "zw100_95": _scan_spec("zw100_95", "二十年目睹之怪现状", "吴趼人 著"),
     "qsyy_qianhan": _scan_spec("qsyy_qianhan", "前汉历史演义全书", "蔡东藩 著"),
     "qsyy_houhan": _scan_spec("qsyy_houhan", "后汉历史演义全书", "蔡东藩 著"),
     "qsyy_liangjin": _scan_spec("qsyy_liangjin", "两晋历史演义全书", "蔡东藩 著"),
@@ -1387,37 +1364,9 @@ BOOK_INTRO = {
     "zw100_11": "长篇小说。抗战末期重庆，小公务员汪文宣、妻曾树生与母亲同处一室，婆媳失和，家庭在贫病与离散中走向破灭。",
     "zw100_100_3": "长篇历史小说《雍正皇帝》第三卷，写雍正四年至十三年：年羹尧、隆科多事败后，雍正惩治诸弟、整饬吏治，弘时、弘历皇子相争，终至雍正暴亡。",
     "zw100_100_2": "长篇历史小说《雍正皇帝》第二卷。雍正继位之初，整肃吏治，对付八爷党与十四弟，处置年羹尧、隆科多，君臣、兄弟之间波谲云诡。",
-    "zw100_01": "鲁迅的第一部短篇小说集，收《狂人日记》《孔乙己》《药》《阿Q正传》《故乡》《社戏》等十四篇，另有自序。",
-    "zw100_02": "中篇小说。以二十年代湘西边境小镇茶峒为背景，写摆渡老人与孙女翠翠的生活，及翠翠与船总两个儿子之间未能圆满的爱情。",
-    "zw100_03": "长篇小说。旧北平洋车夫祥子三起三落，买车、丢车、娶虎妞、失去小福子，终在城市底层的压榨下沦为行尸走肉。",
-    "zw100_04": "张爱玲小说集，1944年初版、1946年增订，收《金锁记》《倾城之恋》《红玫瑰与白玫瑰》等中短篇小说十五篇，并附散文《中国的日夜》及作者序跋。",
-    "zw100_05": "长篇小说。留学归国的方鸿渐在上海、三闾大学与婚姻之间辗转，写抗战初期一批知识分子的处境，以讽刺见长。",
-    "zw100_06": "长篇小说。以一九三〇年春夏的上海为背景，写民族资本家吴荪甫在买办资本、外国势力与工潮、农村破产的夹击下由图强走向失败的经过。",
-    "zw100_07": "长篇小说，“激流三部曲”第一部。以成都高公馆为背景，写觉新、觉民、觉慧三兄弟及梅、鸣凤等人在封建大家庭中的爱情、挣扎与反抗。",
-    "zw100_08": "白先勇的短篇小说集，收《永远的尹雪艳》《游园惊梦》《国葬》等十四篇，写随国民党迁台的各色人物的今昔沉浮；附欧阳子、夏志清、于梨华三篇评论。",
-    "zw100_09": "萧红的长篇小说，以回忆笔触写东北小城呼兰河的风土人情、市井民俗，以及祖父、后园、团圆媳妇、有二伯、冯歪嘴子等人事。",
-    "zw100_10": "清末章回体小说，二十回，附《二集》九回。写江湖郎中老残游历山东，见闻酷吏民瘼与黄河水患，兼谈世道人心。",
-    "zw100_12": "鲁迅的第二部小说集，收1924至1925年所作《祝福》《在酒楼上》《肥皂》《孤独者》《伤逝》《离婚》等短篇十一篇，写辛亥前后知识者与乡镇民众的生活。",
-    "zw100_13": "晚清谴责小说，现存六十回。以串联式结构描写清末从中央到地方各级官吏的钻营、贪赃、倾轧与丑态，是晚清官场的群像。作者李宝嘉，号南亭亭长。",
-    "zw100_14": "长篇小说。以苏州蒋家兄妹姐弟的命运为线，写1930至40年代知识青年在战争与社会动荡中的追求、幻灭与精神搏斗。卷首有胡风序与作者题记。",
-    "zw100_15": "台湾作家陈映真的短篇小说集，收《我的弟弟康雄》《将军族》《唐倩的喜剧》《第一件差事》《夜行货车》《山路》《赵南栋》等十一篇，另附作者序言与写作年表。",
-    "zw100_16": "郁达夫早期短篇小说集，收《沉沦》《南迁》《银灰色的死》三篇，写留日青年的孤独、性苦闷与漂泊，卷首有作者自序。",
-    "zw100_17": "长篇小说，以清末甲午至庚子年间成都近郊天回镇为背景，写蔡大嫂（邓幺姑）与罗歪嘴、顾天成等人的爱恨纠葛，及教案风潮下的乡镇世态。",
-    "zw100_18": "长篇小说。以“我”追述祖辈在山东高密东北乡的抗日与生活传奇，写爷爷余占鳌、奶奶戴凤莲等人的爱恨与厮杀，分五章。",
-    "zw100_19": "赵树理小说集，收《小二黑结婚》《李有才板话》《孟祥英翻身》《地板》《福贵》五篇，写抗日根据地农村的婚姻、斗争与翻身。",
-    "zw100_20": "阿城中篇小说集，收《棋王》《树王》《孩子王》及短篇系列“遍地风流”七篇，写知青在乡野的生活、棋艺与民间世相，附作者自序。",
-    "zw100_21": "台湾现代派小说。范晔不堪忍受衰老的父亲，父亲离家出走后，他登报寻父，在寻找中回溯自己的成长与父子冲突，文字刻意求新。",
-    "zw100_25": "长篇小说，共一百段，分《惶惑》《偷生》《饥荒》三部。写抗战时期北平小羊圈胡同祁家四世同堂及邻里在日军占领下的遭遇与抉择。",
-    "zw100_27": "张恨水章回体长篇小说，写青年学生樊家树与鼓书艺人沈凤喜、侠女关秀姑、富家女何丽娜的情感纠葛，并附作者序跋、创作谈及续集十回。",
-    "zw100_32": "清末章回小说，借状元金雯青与名妓傅彩云的故事，写同治至甲午、维新前后三十年的官场士林与时局。现存三十五回，宇文校注。",
-    "zw100_38": "长篇小说。以关中白鹿原上白、鹿两家三代人的恩怨纠葛为主线，写清末至一九四九年间原上的宗族生活与社会变迁。",
-    "zw100_62": "长篇小说。写小学教员倪焕之从辛亥革命前后到大革命失败的理想追求、教育实践、爱情婚姻与幻灭，反映知识分子的时代历程。",
-    "zw100_68": "长篇小说。以湘南山镇芙蓉镇为背景，写米豆腐摊主胡玉音一家在1963至1979年间随政治运动沉浮的遭遇，兼及镇上众人的悲欢。",
     "zw100_70": "林海音的自传体短篇小说集，由《惠安馆传奇》《我们看海去》《兰姨娘》《驴打滚儿》《爸爸的花儿落了》五篇组成，以小女孩英子的眼光回忆二十年代北京城南的童年。",
     "zw100_71": "长篇小说。以胶东洼狸镇隋、赵、李三大家族和粉丝工业的兴衰为线索，写土改以来数十年的历史变迁与人物命运。",
     "zw100_75": "短篇小说集，收《果园城》《“鬼爷”》《葛天民》《桃红》等十七篇，以假想的中原小城“果园城”为背景，写其中小人物的命运。",
-    "zw100_92": "中篇小说，写右派知识分子章永璘在西北劳改农场与农妇黄香久相识、结婚，经历爱情与婚姻的波折。",
-    "zw100_95": "清末谴责小说。以“九死一生”二十年间的见闻为线索，写官场、商场、洋场中种种怪现状，共一百零八回。",
     "qsyy_qianhan": "章回体历史演义，叙西汉二百余年史事，自秦始皇出世、楚汉相争、汉高祖建国，经文景武昭宣诸朝，至外戚擅政、王莽篡汉，共一百回。",
     "qsyy_houhan": "章回体历史演义，叙东汉史事，自王莽篡汉、光武中兴，历宦官外戚专权、党锢、黄巾、董卓之乱，至三国鼎立、司马氏代魏，共一百回。",
     "qsyy_liangjin": "章回体历史演义，叙西晋武帝代魏至东晋覆亡、刘裕代晋，兼述五胡十六国兴替，共一百回。",
@@ -1665,6 +1614,10 @@ for _k, _v in POETRY.items():
 
 TIJIE_LINKS = {}
 
+# 两个榜单共有的书只建一个页面：键是被合并的书名（不再单独生成），值是保留的那一本；合集页里的卡片链到保留的那本
+DUP_OF = {"zw100_01": "bnbz_09", "zw100_02": "bnbz_29", "zw100_03": "bnbz_38", "zw100_04": "bnbz_46", "zw100_05": "bnbz_55", "zw100_06": "bnbz_27", "zw100_07": "bnbz_28", "zw100_08": "bnbz_73", "zw100_09": "bnbz_40", "zw100_10": "bnbz_04", "zw100_12": "bnbz_15", "zw100_13": "bnbz_01", "zw100_14": "bnbz_51", "zw100_15": "bnbz_75", "zw100_16": "bnbz_08", "zw100_17": "bnbz_31", "zw100_18": "bnbz_93", "zw100_19": "bnbz_45", "zw100_20": "bnbz_88", "zw100_21": "bnbz_74", "zw100_25": "bnbz_79", "zw100_27": "bnbz_21", "zw100_32": "bnbz_02", "zw100_38": "bnbz_98", "zw100_62": "bnbz_20", "zw100_68": "bnbz_84", "zw100_92": "bnbz_90", "zw100_95": "bnbz_03"}
+
+
 COLLECTIONS = {
     "ltlq": {
         "title": "劳特利奇哲学史", "author": "［英］帕金森、［加］杉克尔 总主编", "children": ["ltlq_v1", "ltlq_v2", "ltlq_v3", "ltlq_v4", "ltlq_v5", "ltlq_v6", "ltlq_v7", "ltlq_v8", "ltlq_v9", "ltlq_v10"],
@@ -1890,8 +1843,8 @@ def intro_html(slug):
         base = fmt
         fmt = lambda h: re.sub(r"( 案：.*)$", r'<span class="ed">\1</span>', base(h))
     out = "".join(f'<p class="intro">{fmt(esc(x))}</p>' for x in text.split("\n") if x.strip())
-    # 全书题解（src/<slug>/tijie）不另立页面，接在简介之后，每段以“主题。”领起
-    path = ROOT / "src" / slug / "tijie" / "01.txt"
+    # 全书题解（sources/<slug>/text/tijie）不另立页面，接在简介之后，每段以“主题。”领起
+    path = text_dir(slug) / "tijie" / "01.txt"
     if path.exists():
         for para in parse_poems([path])[0]["intro"][:2]:       # 只留前两段，去掉“主题。”标题，并入简介
             head, sep, rest = para.partition("。")
@@ -2277,7 +2230,7 @@ def overlay_gloss(bslug, slug, secs):
 
 def build_poetry(bslug, spec):
     r = "../../"
-    base = SRC / bslug
+    base = text_dir(bslug)
     btitle = spec["title"]
     pages = []
     for slug, title in spec["pages"]:
@@ -2730,7 +2683,8 @@ def build_collection(slug):
     """多级目录页（三言二拍 → 三言/二拍 → 各书）：简介 + 下一级条目的卡片。"""
     c = COLLECTIONS[slug]
     cards = []
-    for k in c["children"]:
+    for k0 in c["children"]:
+        k = DUP_OF.get(k0, k0) if not isinstance(k0, dict) else k0
         if isinstance(k, dict):              # 占位条目：目录里列出，但还没有内容，不带链接
             tag = f'<span class="vol">{esc(k["label"])}</span>' if k.get("label") else ""
             cards.append(f'<li class="pending"><div>{tag}<strong>{esc(k["title"])}</strong><span>{esc(k["author"])}</span><p>{esc(k["intro"])}</p></div></li>')
@@ -2744,7 +2698,7 @@ def build_collection(slug):
                     title = title[len(c["title"]) + len(sep):]
             if title.endswith("（" + c["title"] + "）"):
                 title = title[:-len(c["title"]) - 2]
-        vol = c.get("labels", {}).get(k)
+        vol = c.get("labels", {}).get(k0)
         tag = f'<span class="vol">{esc(vol)}</span>' if vol else ""
         cards.append(f'<li><a href="../{k}/index.html">{tag}<strong>{esc(title)}</strong><span>{esc(author)}</span><p>{esc(intro)}</p></a></li>')
     body = f"""<header class="top">
