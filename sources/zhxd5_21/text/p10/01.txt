@@ -1,0 +1,47 @@
+# 几个上古声母问题
+原：在《上古音研究》里（本书页24），我认为上古声母尤其是复声母是个很复杂的问题，有许多谐声字还没有解释的办法。对于上古声母所拟的音也许有修正的必要。因此我想从另外的一个观点去看我们所拟测的几个上古声母。
+原：大凡我们拟定一个或一套音，总希望他不仅出现在一种特殊情形之下。比方说高本汉所拟定的上古舌面前音,*^-,*th-,*âh-等，只出现在三等韵介音j的前面，后来演变成舌面的塞擦音ts-, tsh-,dzh-，即《切韵》的照三、穿三、床三等母。因为一个或一套音只出现在某种特殊情形之下，往往是受那种特殊情形的影响变来的，所以我们认为高氏所拟的那一套舌面前音原是舌尖前音的*t-,*th-,*d-等受介音j的颚化作用变来的，这在语音演变的理论上也是合乎音理的。这不过是《切韵》时代的照三、穿三、床三等的来源的一部分。另外有来源的就是董同龢所指出的照三、穿三、床三等跟舌根音谐声的字（《上古音韵表稿》1944，第5—7页）。我们现在就利用董氏所搜集的材料，重新作一次检讨。
+原：如果我们看看我们所拟定的上古声母中有没有类似很孤立的声母，就可以发现有*grj-(*gwrj-）是专为《切韵》时代的喻四等跟舌根音谐声的字而设的。这类的字虽然不太多，但是我们不得不重新把这类的声母从整个儿的系统上考察一下。从下列的表可以看出我们的缺点来：
+原：舌尖音：a.　t-　th-　d-　n-
+原：b.　tr-　thr-　dr-　nr-
+原：C.　trj　thrj　drj　nrj-
+原：齿　音：a.　ts-　tsh-　dz-　S-
+原：b.　tsr-　tshr-　dzr-　sr-
+原：C.　tsrj-tshrj-dzrj-　srj-
+原：舌根音：　k-　kh-　g-　ng-　h-
+原：b.　kr- khr-　gr-　ngr-　hr-
+原：C.　grj-　一
+原：圆唇舌根音：a.　kw- khw-　gw-　ngw- hw-
+原：b.　kwr- khwr-　gwr-　ngwr- hwr-
+原：C.　gwrj-
+原：唇　音：a.　p⁻　ph-　b-　m-
+原：b.　pr-　phr-　mr-
+原：C.　brj-(?)—
+原：我们暂时先把圆唇舌根音跟唇音两项除外，就可以看出舌尖音、齿音两项各有a、b、c三类，而舌根音除去*grj-外只有a、b两类。如果上古音中有*grj-,那么似乎也应当有*krj-,*khrj-等音。
+原：《广韵》术韵有一些喻四等的字是跟舌根音谐声的，例如鹬（鸟名），骄（黑马白髀），蛹（蠕蟥也），橘（鸟鸣），潏（水流貌），𫔎（小鱼名）皆读jiuět，但是他们又都读床三等dzjuět。它们的注释除去潏（《尔雅》曰小沚曰坻，人所为为潏），潏（《尔雅》曰危）之外都是相同的。因此可以认为这种两读的字，应当代表方言的现象。换言之如果我们保持所拟的*gwrj-(这些字都是从上古圆唇舌根音变来的，参看橘，*kwjit > kjuet),我们可以说上古的*gwrjit在方言上有两种变化，一种变为jiuět，一种变为dzjuet。
+原：细察这类喻四等与床三等及禅母字，很少有冲突的地方（除去前面所提到的又读字），换言之一韵中有喻四等的很少有禅床三母的字。不过这只是指跟舌根音谐声的喻四等字而言，跟舌尖音谐声的喻四等字不在内。如果我们认为上古的*grj-(*gwrj-),不论是方音上或者别的原故一方面变成喻四ji-,一方面变成禅z-或床三dz-,似乎无大妨碍。上古之、幽、宵、侯、东、鱼、阳、耕、元、微、谈等韵部里的字，似乎都变成喻四，而蒸、佳（仅开口字、合口字仍是喻四）、脂、真（仅开口字、合口字仍是喻四）这四韵部变成禅，少数变床三。在音理上为什么这四部里的字如此演变，我们还不能十分圆满的解释。依我们的拟测其中佳、脂、真三部字是有上古*i元音的，也许元音的性质可能有影响，但是蒸部是有*ə元音的。
+原：至于《切韵》的床三与禅母的关系，我们也曾经认为是方音的现象。一韵中往往有禅母字而无床母字，或有床母字而无禅母字。很少数的韵两类声母都有。总计《切韵》《广韵》所收的字禅母字要比床母字多的多。这也表示《切韵》主要代表一个有禅母的方言，少数的床三母字大约是从别的方言渗入的。这也许可以解释原来守温字母为什么没有床三，也可以解释为什么唐代已经有人说《切韵》是吴音，因为吴音是禅床不分的。
+原：如果认为跟舌根音谐声的喻四、禅以及床三都是从*grj-变来的，我们就得重新考虑跟舌根音谐声的照三、穿三、及审三等母的字。我曾经认为这些字是从有s词头的舌根音变来的，例如*skj->tsj-,*skhj->tshj-或s-等。现在我想不如把他们认为是*krj-,*khrj-，*hrj-等母变来的。这在演变的规律上也似乎合理，例如：
+原：* krj-> ts-。
+原：* khrj > tsh-。
+原：grj->dź-,ź-,或ji-。
+原：* hrj- > s-。
+原：总起来说有三个理由使我改变我从前的拟音。
+原：第一：就一般语音的分配情形看起来，不应当只有浊音的*grj-而没有清音的*krj-，*khrj-等。汉语更是往往清浊音相配的。我们如果只有*grj-而没有*krj-,Khrj-等似乎是一个不可解释的现象。
+原：第二：在语音演变的原理上也比较容易解释。我们认为r介音有央化作用（centralization），可以把舌面后音（即舌根音）向前移动，更受j介音的影响，就变舌面前音ts-,tsh-,dz-等音了。这是央化作用的一个例子，跟把舌尖前音t-,th-,d-等向后移动成为舌尖后音t-,th-,d-一样。
+原：第三：我们曾经拟了一个s词头来解释《切韵》的心母字跟各种声母谐声的字。同时也把些照三穿三床三审三等的字牵连在内。现在我觉得实在这些字跟s词头无关。从s词头来的字只有《切韵》的齿音字,s-,tsh-(少数）,dz-（少数）,z-等母的字。现在我们可以举些例子来说明有s词头的字。
+原：*st- > s-
+原：扫*stəgwx > sâu犀*stid> siei*stiap > siep筱* stiəgwx > sieu赐*stjigh> sjě虒*stjig> sjě修*stjəgw> sjǒu𦈕*stjug > sju髓*stjuarx > sjwě邃*stjədh > sjwi泄*stjat > sjät绥*stjəd > sjwi虽*stjəd > sjwi* sth- > tsh-催*sthəd > tshuâi邨*sthən > tshuən戚*sthiəkw > tshiek帨*sthjuadh> tshjwäi揣*sthrjuar >*tshrjuar>thjwě* sd > dz-寂*sdiəkw > dziek*sdəngw > dzuong摧*sdəd > dzuâi* sdj- > zj-词*sdjəg > zjǐ袖*sdjəguh > zju续*sdjuk > zjwok诵*sdjungh > zjwong随*sdjuar > zjwě徐*sdjog >zjwo遂*sdjədh > zjwi循*sdjən > zjuěn*sk->s-,*skw->sw-(su-)汲*skəp >sâp楔*skiat >siet狱*skjəg > si秀*skjəgwh > sju蚣*skjung > sjwong所*skrjagx > *srjagx > sjwo损*skwənx > suən岁*skwjadh > sjwäi宣*skwjan > sjwän恤*skwjit > sjuět恂*skwjin > sjuěn*skh->tsh-(?)
+原：造*skhəgwh > tshâu sg- > dz , * sgj- > zj-
+原：造*sgəgwh > dzâu*sgəm >dzam邪*sgjiag > zja(?)俗*sgjuk > zjwok松*sgjung > zjwong sgwj- > zjw-彗 sgwjadh > zjwäi穗*sgwjidh > zjwi旬*sgwjin > zjuěn至于s词头在鼻音声母前的那类字也都变成《切韵》时代的s-,已见《上古音研究》（本书页25）,不必再举例了。s词头跟唇音声母相配的例子很少，瑟jět是否从上古sprjit来的，不能肯定，也许sprjit先变成srjit，再成《切韵》的jět。鼻字原与自字通，是否自字是*sbjidh>dzji?辠字是否是*sbədx>dzui?这都是很有趣味的问题，一时不易解决。
+原：总之，s词头对于各类声母的影响大多数都是变成《切韵》时代的齿音s-,z-,少数tsh-,dz-。可以说与《切韵》时代的照三、穿三、床三、审三、禅母等无涉。因此我们不应当认为照三等母是有s词头的。
+原：有了上面的三种理由，我们暂把跟舌根音谐声的照三、穿三、床三、审三、禅、日等母的字认为是从上古的*krj-,*khrj-,*grj-,*hrj-,*ngrj-来的。下面再举些例子来说明它。
+原：* krj- > tśj-
+原：枝* krjig > tśjě只* krjig, -x > tsjě蒸*krjəng > tśjəng箴*krjəm > tśjəm抵 krjigx > tśjě旨*krjidx > tśji
+原：* khrj- > tśhj-
+原：*khrjəgh > tśhji枢* khrjug > tshju杵*khrjag > tśhjwo处*khrjagh >tśhjwo赤*khrjak > tśhjāk车*khrjiag > tśhja臭*khrjəgwh> tśhju*grj->ż-,dż（少）,ji-丞*grjəng > żjəng豉*grjigh > zjě氏* grjigx > zjě视*grjidx, -h > zji示*grjidh > dzji肾*grjinx > zjěn颐*grjəg > jii诱*grjəgwx > jiǒu摇*grjagw >jiäu药*grjakw >jiak裕*grjugh > jiu欲*grjuk > jiwok邪* grjiag > jia盐*grjam > jiäm* ngrj- > ńźj-饶ngrjagw > nzjäu肉*ngrjəkw > ńźjuk儿*ngrjig > nzjěhrj- > śj-收* hrjəgw > śjěu守* hrjəgwx> śju烧*hrjagw( < * hngrjagw?) > śjäu赦hrjigh > śja声*hrjing >śjäng蓍*hrjid > sji歙*hrjiep > śjäp湿* hrjəp > sjəp
+原：如果这样办，我们可以有一整套的*krj-,*khrj-,*grj-,*ngrj-,* hrj-来跟* trj-, * thrj-, * drj-, * nrj-, * tsrj-, * tshrj-, * dzrj-, * srj-等相当。现在我们再回头看看上古圆唇舌根音及唇音声母的字是否也可以有完整的一套。
+原：我们先看圆唇舌根音那一套，我们只发现有*gwrj-一类，举例如下：
+原：昱*gwrjək > jiuk役*gwrjik > jiwäk营*gwrjing > jiwäng捐*gwrjan > jiwän匀*gwrjən > jiuěn
+原：除去这类字以外，别无*kwrj-,*khwrj-等的痕迹可寻。再看唇音声母的字除去聿*brjət >jiuět 这类字外，也没有*prj-*phrj-等的痕迹。显然圆唇成分在很早期就把-rj-的-r-成分排斥掉而变*kwj-,*pj-等。我们知道-r-介音在汉语里是个很不稳定的语音，除去对声母或元音偶有影响，仍有痕迹可寻，到了《切韵》时代都已消失了。
+原：以上的假设与推论，似乎可以解释更多的谐声现象，可以使上古音有个更完整的系统。在语言演变的理论也没有不合理的地方。因此我愿意提出这个修正的意见来向读者请教。

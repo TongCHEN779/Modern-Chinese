@@ -1,0 +1,411 @@
+# 上古韵部的各别讨论
+原：以上我们把上古的声母、介音、元音、韵尾等问题分别讨论，现在我们把这些系统综合起来按照中国古韵学家所分的韵部，一部一部的讨论，先讨论有*ə元音的韵部。
+
+# （一）之部
+原：这一部有阴声韵与入声韵两类，元音*仍保存在《切韵》的入声韵里，如德-ək，职-jək等，中古时代阴声韵里的韵尾已失去，也影响到元音的变化，一等韵的*-əg变-ai，二等韵的*-rəg变-ǎi，三等韵的*-jəg变-ǐ等，至于这一部的合口字只有舌根音声母分开合，其他不分开合，所以合口字都是受唇音或圆唇舌根音的影响来的，现在按着中古的等呼每类举几个例子。
+原：入声一等开口：克*khək > khək，德*tək > tək,
+原：墨mək > mək，黑 hmək > xək。
+原：一等合口：国*kwək>kwək，或*gwək>ywək。
+原：二等开口：革krək > kek，麦mrək > mek。
+原：二等合口：馘*kwrək >kwek。
+原：三等开口：极*gjək > gjək，真* drjək >  jək，弋rək > jiək,
+原：织tjək > ts jək，识sthjək > s jək，色srjək >șjək,pjiək > pjək。
+原：三等合口：福* pjək > pjuk，服* bjək > bjuk ,
+原：淢* hwjiək > xjwək，囿* gwjək > juk。
+原：以上需要指明的是*ə受介音r的影响降低为ε,在三等字里r后有j-所以不再使*ə变ε。又三等字受唇音及圆唇舌根音声母的影响使ə变成u，但是iə不变u。
+原：唇音声母受*j的影响后来变轻唇。可能在《切韵》时代已然是圆唇的唇音或唇齿塞音，不过是语音上的分别，系统上大体不另成音位，但是如果韵母中有i（如*iək）则不变轻唇，元音仍保存ə,而不变u。
+原：阴声一等开口：来*ləg(mləg?)>li，载tsəgx,-h>tsi,
+原：海 hməgx > xi，态hnəgh > thi。
+原：又有母*məgx > mu，剖* phəgx > phu。合口：背*pəgh > pui，悔*hməgx > xui,
+原：倍 bəgx > bui( bi),贿* hwəgx > xui。二等开合：戒*krəgh > kǎi，埋mrəg > mǎi。
+原：合口：怪*kwrəgh > kwǎi,*brəgh> bwǎi(唇音实不分
+原：开合）。
+原：三等开口：期*gjəg > gjī,之* tjəg > tsī,
+原：耻* hnrjəgx >  hī , 以* rəgx > jii,似* rjəgx > zǐ ,耳* njəgx > nzī,市djəgx > zī,± dzrjəgx > dzī,治drjəgh > i。
+原：又有否*pjəgx > piu，富pjəgh > pju,谋 mjəg > mju，又 gwjəgh > ju,有gwjəgx > ju，旧gwjəgh > gju,矣gwjəg>*jwjəg >*jəg(例外失去圆唇，因为是语助词轻声的原故)>jǐ。
+原：又有丕phjiəg > phji，备bjiəgh > bji。
+原：合口：龟*kwjiəg> kjwi, * kwjəg>kju,
+原：洧* gwjiəgx > * gwji > jwi( ?）。
+原：以上一等开口合口在唇音声母后实不能分，一律都认为是从*-əg来的，但是唇音声母后又有-u韵字，这显然是受唇音声母的影响来的。高本汉拟母为məg，梅为*mwəg，董同龢拟母为mwg，都在唇音后另立合口呼。我们只存疑不能定唇声母后的*-g为什么有-(u)ai跟-u两读。
+原：二等开合口在唇音声母后也不能分，写wǎi的字也只反映《切韵》反切下字的开合。其实唇音字的反切下字的开合往往混用，不足为据。二等韵的元音受介音*r的影响下降成《切韵》时代的ǎ。ǎ与ε也许只是符号的不同，《切韵》里也可以认为是一个音位。
+原：三等开合*-jəg一律变-i（之韵）,只有唇音及圆唇舌根音声母后变-ju。这里的pj-后来也都变轻唇，mj-不变。脂韵字都是从*-jiəg在唇音及圆唇舌根音后变出来的。还有有*gwjəgx变成ju,可是旧gwjəgh变成gju。这种不同的演变似乎要看声母的圆唇成分受异化作用（dissimilation of labials）而失去的迟早，如果早，*gwj-就变成*gj->gj-（群母）,迟的话*gwj>jw-（喻三）,不过为什么有迟早之分，我们还不十分清楚，不过异化作用往往有不规则的现象。
+
+# （二）蒸部
+原：这部是跟之部相配的阳声韵，元音跟之部完全一样，只是韵尾收鼻音。
+原：一等开口：登təng >təng，崩pəng > pəng,
+原：恒 gəng > yəng，朋* bəng > bəng。
+原：一等合口：肱*kwəng > kwəng，弘*gwəng > ywəng,
+原：薨* hməng > xwəng，又有* məng > mung。
+原：二等开口：橙*drəng> deng，绷*prəng > peng。
+原：二等合口：宏*gwrəng > yweng，甍hmrəng > xweng。
+原：三等开口：兢*kjəng > kjəng，绳*djəng > dzjəng,
+原：蝇*rəng > jiəng，凝* ngjəng > ngjəng,澄* drjəng > djəng，胜*sthjəngh > sjəng,仍* njəng > ńzjəng，冰* pjiəng > pjəng,冯*bjəng,*bjiəng> bjung（合口）, bjəng（开口）。
+原：三等合口：弓kwjəng > kjung，雄*gwjəng > jung,
+原：梦mjəng > mjung。
+原：从以上的例字看起来元音ə的演变完全与之部的入声字的演变相同，如ə在介音r后变ε,可是在rj-后就不变，又在三等字裹受唇音声母及圆唇舌根音声母的影响变u，可是iə不变；后来pj-变轻唇音可是pj+iə不变。这都可以参看之部字的例子。
+
+# （三）幽部
+原：这部跟之部的距离最近，古韵中跟之部字往往有协韵的例子。谐声字中也偶有之幽两部相混的地方，如求在幽部，裘在之部，臼在幽部，旧在之部等。因此我们认为这部的元音是ə,iə与之部相同，只有韵尾辅音不同，之部是*-k,*-g，而幽部是圆唇的舌根音*-kw,*-gw。这部的入声类写作*-kw韵尾的，在《切韵》时代变成-k，圆唇成分影响元音之后，就失去了。举例如下：
+原：入声一等：告*kəkw > kuok，毒dəkw> duok,
+原：təkw, * stəkw > tuok , suok。
+原：二等：雹brəkw > båk，学grəkw > yåk。
+原：三等：腹pjəkw > pjuk，目*mjəkw > mjuk,
+原：竹trjəkw>  juk，宿sjəkw > sjuk ,缩srjəkw> sjuk，祝tjəkw >tśjuk,淑、孰djəkw>zjuk,六、陆* ljəkw( < * gljəkw?) > ljuk,叔sthjəkw > sjuk，俶thjəkw > tśhjuk,鞠*kjəkw > kjuk,畜hjəkw, *skhrjəkw > xjuk,t hjuk,育*rəkw > jiuk，愎*bjiəkw(?)> bjək。
+原：四等：迪*diəkw > diek,
+原：戚*tshiəkw( *sthiəkw?)> tshiek。
+原：从上面的例子看起来，*ə受圆唇韵尾的影响先变*o再变*uo。二等韵的演变可能是*-rəkw>*rok >åk。*iə好像不受韵尾圆唇的影响，但是很可能仍先变io再变ie。
+原：幽部阴声一类的韵尾写作*-gw，到了《切韵》时代都变成元音-u，除非因异化作用而变成-i，举例如下：
+原：阴声一等：告kəgwh(又读）>kâu，考khəgwx> khâu,
+原：道dəgwx > dâu，草*tshəgwx > tshâu,造skhəgwh(?),*sgəgwh(?)> tshâu,dzâu,宝pəgwx > pâu，冒məgwh > mâu。
+原：又有牡*məgwx > mu,矛 məgw, *mjəgw > mu, mju,戊məgwh > mu，茂məgwh > mu。
+原：这类侯韵字都是唇鼻音声母，其特殊的演变显然与之有关，也很像之部的唇音声母字，有些也变成-u（见前）。原因不详。
+原：二等：包prəgw > pau，茅mrəgw > mau,
+原：卯* mrəgwx > mau，巧* khrəgwx > khau,胶krəgw > kau,grəgwh > yau。
+原：三等：求gjəgw > gju,
+原：九* kjəgwx( < * kwjəgwx?) > kju, hjəgwx > xju，臭skhjəgwh > tśhju,首* skhjəgwx( ?) > sju，修*stjəgw > sju,酉rəgwx > jiěu，袖 rjəgwh > zju,由rəgw > jiu，丑*hnrjəgwx > t hju ,秋*tshjəgw > tshju，舟tjəgw > tsju,寿djəgwx , h > zju，羞snjəgw > sju,搜 srjəgw > sju，悠* rəgw > jiu,浮 bjəgw > bju,* jəgw > °ju。
+原：又有彪*pjiəgw > pjiu，谬*mljiəgwh > mjiu,纠*kjiəgwx > kjiěu，幼* jiəgwh > °jiu。
+原：又有轨*kwjiəgwx > kjwi逵*gwjiəgw > gjwi。
+原：四等：叫*kiəgwh > kieu，条*diəgw > dieu,
+原：萧siəgw > sieu，雕*tiəgw > tieu。
+原：上古的*ə元音在一等韵裹普通变a，如之部，但是在-u前â与a不分，同此，*ə元音受二等*r介音的影响普通变ε或ǎ,但在-u前a与ǎ,ε也不分，所以在《切韵》时期只有âu,au了。不过从入声那类的演变的情形看来似乎圆唇舌根音韵尾对元音也当有下列的演变*ə>o>â,rə>*ro>å>a这部里我们没能肯定拟有圆唇舌根声母的字，也没有喻母三等的字（喻母三等是从圆唇舌根浊音*gwj-来的）。我想这并不一定说这部没有圆唇舌根声母的字，因为凡是圆唇舌根声母的字都受圆唇韵尾异化作用的影响，变成不圆唇的舌根音了，如九*kwjəgwx(?)>*kjəgwx>kju。只有在*-iəgw前声母的圆唇成分保留。而把韵尾的圆唇成分异化为-i，而入脂韵合口了，如轨*kwjiəgwx > *kwjiəgx > kjwi。
+原：唇音三等*pj-等到后来变轻唇，只有明母不变，但是*pj-后面如果有*iə幽韵则不变轻唇，与之部字的演变相同。《切韵》时代的尤韵是从*-jəgw来的，幽韵是从*-jiəgw来的，两韵的来源可以很清楚的划分出来。高丽译音里头有些地方仍保留幽韵的i，如纠kiu，幼iu，谬iu(?),可是九变成ku，优u，否pu。
+
+# （四）中部
+原：这部也常称为冬部，因“冬部”与“东部”现在同音，说起来容易误会，因此采取中部这个名字。中部是跟幽部相配的阳声韵，韵尾是*-ngw。这部与侵部（*-əm）似乎最近似，诗韵中时常有协韵的现象，依现在的拟测，侵部与中部的主要元音都是*ə,韵尾都是有圆唇性的鼻音*-m与*-ngw，这两部不但音质近似，方言也许有*-m与*-ngw混而为一的可能。到了《切韵》的时代，圆唇舌根韵尾失去圆唇成分，而把前面的元音圆唇化了。这完全与幽部入声的演变类似，举例如下：
+原：一等：冬təngw > tuong，宗tsəngw > tsuong。
+原：二等：降*grəngw,*krəngwh > yång, kång。
+原：三等：崇*dzrjəngw > dzjung，躬*kjəngw > kjung,老
+原：穷gjəngw > gjung，中 trjəngw > t jung,终 tjəngw > tsjung，戎njəngw > ńzjung,隆gljəngw > ljung，丰*phjəngw > phjung。
+原：注意这部的字也没有拟为圆唇的舌根音声母的，与幽部同。这也不能肯定说原来没有，如果有的话也因为受韵尾*-ngw的异化作用而变成普通舌根音了。这部也没有喻母三等的字，因为喻母三等也是从圆唇的舌根音（*gwj-）来的，在这里元音的演变当如下： *ə > * o > uo , * rə > * ro > å, *jə > * jo > ju。
+
+# （五）缉部
+原：缉部是入声韵，从《诗经》的押韵看起来没有跟它相配的阴声韵，但是从谐声的系统看起来有些字似乎有失去唇塞音韵尾*-b的可能。这是谐声系统跟押韵系统的一个大分别，也表示谐声系统仍有保存唇塞音韵尾的痕迹，而在《诗经》的韵里就跟微部字（*-əd见后）相押了。换言之，唇塞音韵尾*-b已经在《诗经》时代变成舌尖塞音韵尾*-d了。因此谐声系统所保存残余的*-b的痕迹表示谐声系统所代表的时期要比《诗经》押韵系统早一点，至少一部分谐声系统是较早的。
+原：我们先看看缉部入声各种例字。
+原：一等：合 gəp > yp，纳 nəp > np，荅 təp > tâp,
+原：杂 dzəp > dzp,dəp > dp。
+原：二等：洽 grəp > yǎp，夹* krəp > kǎp。
+原：三等：及*gjəp > gjəp，邑*jəp > °jəp，揖，挹*jiəp > °jiəp,
+原：集 dzjəp > dzjəp, 入* njəp > ńzjep,+ djəp > zjəp,*rjəp > zjəp，熠 rəp > jiəp，立*gljəp > ljəp ,泣khljəp > khjəp，执* tjəp > tsjəp,湿*khjəp , * skhjəp > khjəp , sjəp,楫tsjiəp(?)> tsjäp，慴tjiəp(?)> tsjäp,烨*gwjəp > *jwəp > jəp（异化作用）。
+原：四等：叠*diəp > diep。
+原：跟以上这类字谐声的，而在《诗经》里跟*-d押韵的，可以认为上古的早期有*-b，后来*-b变*-d。一向以为*-b变*-d是受合口字的异化作用而发生的，我以为这类合口字一部分是后起的，是*-b变*-d之后才发生的，跟微部字的合口成分有类似的来源（见后）。现在把这类字列如下：
+原：内*nəbh > *nədh > * nuədh > nui,但是讷*nəp > *nət( * -p > -t 是不规则的变化)> nuət。
+原：对* təbh > * tədh > * tuədh > tui。
+原：怀gwrəb( ?) > * gwrəd > ywǎi。
+原：坏*gwrəbh(?) > *gwrədh > ywǎi。
+原：位gwjəbh(?)>*gwjədh > jwi。
+原：鸷trjiəbh > *trjiədh > t ji。
+原：挚tjiəbh > *tjiədh > tsi。
+原：上古*ə变成*uə的条件跟微部文部的字一样，如果元音是*iə则在舌尖音声母后不发生合口介音u或w（参看微文部字，见后）。
+
+# （六）侵部
+原：这部是跟缉部相配的阳声韵，韵尾是*-m。这个韵尾*-m一部分受了唇音声母的异化作用变成《切韵》时代的-ng，至于元音的演变跟缉部相似。
+原：一等：感*kəmx > km，南nəm > nm,
+原：三səm > sâm（不规则，当是sm）,*bləm > lm。又有芃* bəm > bung。
+原：二等：减 krəm > kǎm，湛drəm > dǎm。
+原：三等：今*kjəm > kjəm,jəm > jəm，忆jiəm > "jiəm,
+原：林*gljəm > ljəm，禁* kljəm > kjəm,廪 bljəmx > ljəm，禀 pljiəmx > *pjiəm > pjəm ,品* phljiəmx > *phjiəm > phjəm，深* sthjəm > sjəm, hnjəmx > sjəm，心sjəm > sjəm ,森srjəm > sjəm,tsrjəmh > tsjəm, dzjiəm( ?)> dzjäm,黔gjəm,gjiəm(?)>gjəm, gjäm。
+原：又有风pjəm > pjung，熊gwjəm(?)> jung。
+原：四等：簟*diəmx > diem，念niəmh > niem。
+原：从上面的例子看起来唇音声母或圆唇的舌根音声母使*ə变u，同时也因异化作用使韵尾-m后来变-ng，但是如果元音是*iə则仍保留ə,同时也阻止了异化作用，*-m不变-ng。不但如此，*pj-后来变轻唇，但是*pj+i-就不变轻唇，参看蒸部及之部的例子。
+
+# （七）微部
+原：自从王念孙把至部从脂部分出来以后，他的说法未被江有诰所采纳，从来王力（《清华学报》12卷3期），又把脂部的一部分分出来跟王念孙的至部合并为脂部，其余的称为微部。董同龢从之。大致微部是文部的阴声韵，脂部是真部的阴声韵。这种分法大体可以接受，高本汉的X,XI部仍照王念孙的分法（至部），他的V,VI,VII部包含有脂微两部的字。不过脂微两部的分野仍不易分清，讲韵协韵的地方仍不少，谐声也有例外。究竟那个字或那个偏旁应当入那一部仍有可商榷的余地。我们希望将来再详细的作一番研究，现在大体暂仍依王董两位的意见分出微部。
+原：微部在上古的音韵系统中是很特殊的。普通的情形是开口呼可以在唇、舌尖（包括*t-,*ts-等）、舌根音（包括*°-,*h-）等声母之后出现，而合口呼只能在唇及舌根音后出现（参看前面的之蒸两部的字），但微部字开口呼除去少数例外，几乎没有舌尖音声母的字，而合口呼反常有舌尖音声母字。这使我疑心这类合口呼是后起的，如卒tsət > tsuət，突dət > duət 等，帅*srjət,srjədh > sjuět, swi等。换言之在两个舌尖音之间的*ə变为uə或wə。这种情形也见于文部字（见后）。
+原：微部有一部分是入声韵，到了《切韵》时代仍保存韵尾-t。有一部分是阴声韵，到了《切韵》时代已把韵尾舌尖音*-d失去，而变为-i，又有一部分把*-r失去不留痕迹了。先举入声韵的例子。
+原：一等开口：龁*gət>yət。
+原：合口：骨kwət > kuət，没*mət > muət,
+原：忽 hmət > xuət，卒* tsət > tsuət,捽dzət > dzuət，咄tət > tuət。
+原：二等开口：轧*rət >ǎt。
+原：合口：滑*gwrət >ywǎt。
+原：三等开口：乞*khjət > khjət，乙jət > jět。
+原：三等合口：弗pjət > pjuət，物*mjət > mjuət,
+原：屈* khwjət > khjuət，出*thjət > tśhjuět,述* djət > dźjuět，律* bljət > * ljuət > ljuět,帅* srjət > sjuět。
+原：又有笔*pljiət > pjět。
+原：四等开口：龁*giət>yiet（见《刊谬补缺切韵》）。
+原：合口：谲*kwiət >kiwet。
+原：可注意的是*pj-后来变轻唇，正如前面之部、蒸部的字。也许经过一个稍带圆唇的唇音*p（如弗*pjuət）的阶段，可是如果后面有个i元音（iə）就不发生圆唇作用变作pj-（如笔piět）了。
+原：现在我再举微部的阴声韵的例子。
+原：一等开口：哀əd >ai，恺khədx > khai,
+原：逮dədh > di( ?）。
+原：合口：溃* gwədh > yui，嵬ngwəd > ngui,
+原：配*phədh > phui，徘*bəd > bui,妹*mədh > mui（唇音后实不能分开合）,罪*dzədx > dzui，雷*ləd > lui,队dədh > dui,sthəd(?) > tshui,从缉部来的阴声韵到《诗经》时期与此部合并，如内nəbh > *nədh > nui 等。
+原：二等开口：俙*hrəd > xǎi。
+原：合口：槐gwrəd >ywǎi。疑是从缉部来的怀gwrab>
+原：*gwrəd >ywǎi到《诗经》时期与此合并。
+原：三等开口：几*kjəd > kjěi，气*khjədh > khjěi,
+原：衣jəd > "jěi。肆* stjiədh > si,器khjiədh > khji，肄 rədh > jii,悲pjiəd > pji，寐*mjiədh > mi(?）。
+原：合口：帅*srjədh >swi，归*kwjəd >kjwěi,
+原：胃gwjədh > jwěi，飞 pjəd > pjwěi,未mjədh > mjwěi，醉tsjədh > tswi,类*ljədh > ljwi，馈* gwjiədh > gjwi。
+原：四等开口：棣*diəd > diei。
+原：注意唇音三等pj-等，仍发生圆唇作用，后来变轻唇。如果pj-后面有i元音（iə）就不发生圆唇作用，后来仍是重唇。
+原：这部还有韵尾收-r的些字如：火*hwərx(<hmərx?)>huâ,蓑*sər > suâ,* lər > luâ,缒* drjərh > dwiě,毁 hwjərx( < hmjərx?)>xjwě等。
+
+# （八）文部
+原：这部是与微部相配的阳声韵。韵尾收*-n，一直到《切韵》时代仍保存着。这部跟微部有些类似的地言就是合口字大量出现于舌尖音声母（如t,ts等）里头，舌尖音声母后开口字反倒比较少。因此我们也可把这类合口成分认为是后起的，现在把这部例字列在下面。
+原：一等开口：根*kən > kən，恩*ən >ən,
+原：吞*thən > thən（不规则）。
+原：合口：魂*gwən > yuən,*bən > buən,
+原：本pənx > puən，存dzən > dzuən, hmən > xuən，损skwənx( ?)> suən,论* lən > luən，臀*dən > duən。
+原：二等开口：艰*krən > kǎn，限grənx >yǎn,
+原：盼*phrənh > phǎn。
+原：合口：鳏*kwrən> kwǎn。
+原：三等开口：振tjiənh > tsjěn，晨djiən > dzjěn，又读 zjěn,
+原：忍njiənx > nzjěn，吝mljiənh > ljěn,巾*kjiən > kjěn，贫* bjiən > bjěn,民*mjiən > mjiěn(?),斤*kjən > kjən,勤gjən, gjiən > gjən, gjěn,近gjənx, h > gjən，诜srjiən > sjen。合口：文mjən > mjuən，君*kwjən > kjuən,云gwjən > juən，群gwjiən > gjwən(不规则，当作gjwěn，但是《广韵》，《切韵》谆韵及真韵合口无群母字），窘*gwjiənx > gjwěn，陨*gwjənx > jwěn(不规则，当作jwən),芬*phjən > phjuən,问mjənh > mjuən，春*thjən > tshjuěn,纯* djən > zjuěn，顺 djənh > dzjuěn,川 * thjiən( ?) > * tświən > tśjwän。
+原：四等开口：先*siən > sien，典*tiənx > tien,
+原：荐*dziənh > dzien，殿*diən > dien。
+原：这部里真韵（合口）,谆韵，及文韵（举平以赅上去）三类在舌根音后时有混杂现象。如文韵平去群母有群郡等字而上声无字，真韵合口群母上声有窘等字（《集韵》改入谆上声）而谆韵群母平去没有字。文韵晓母有动训等字，而谆韵晓母无字。文韵喻母三等有云云运晕等字多在平去声，而上声只有几个冷字，谆韵喻母三等无字，真韵合口喻三只上声有殒陨等字，去声无字，平声字极少。因此这三类的合口字到了《切韵》时代似乎很混乱，分韵的人有犹疑不决的态度，因此从上古到中古的演变也有不规则的现象。
+原：这部里也时常有开口合口谐声的现象。在唇音后《切韵》的开合问题原不重要。只要知道pj-发生圆唇作用后演变为轻唇，而pj后有i(iən）则不发生圆唇作用，后来仍是重唇。但是在齿音（*t-,*ts-）等字合口是后起的如存* dzən > dzuən,*djən > dzjuěn，但是如果后面有i(iən）元音则不发生圆唇作用，如荐*dziən>dzien,晨djiən>dzjěn,zjěn等。这类在《切韵》时代看起来似乎是开口合口混谐，实际在上古时代都是开口字。吞字是例外，在《切韵》里仍是开口，可是后来也渐渐赶上别的字一样的有合口的读法了。
+原：以上八部只需一个*ə元音，跟一个*iə复合元音。这在押韵上也比较高本汉的ə、ε、ǔ近乎实际，也可以解释少数协韵的现象。从上古到中古的演变上也可以解决不少困难，这里头虽然仍有些小问题，大体无甚妨碍，只能留待将来。
+原：现在我们继续讨论有*a元音的韵部。
+
+# （九）祭部
+原：这一部也有入声韵跟阴声韵两类，不过阴声韵都在去声。这很显然表示韵尾与声调的关系，我们虽然承认上古时代是有声调的，但是我们不能忘记声调仍有从不同的韵尾辅音或复辅音产生的可能，我们先看人声这类。
+原：一等开口：葛kat > kat，达* dat > dât，獭hlat > thât,
+原：曷gat > yât。
+原：合口：活*gwât > yuât,gwat > yuât,
+原：末mat > muât，戟*bat > buât(唇音后《切韵》实不分开合),夺* duat > duât，捋* luat > luât。二等开口：牵grat > yat，瞎* hrat > xat。
+原：杀sriat > ǎt，察tshriat > tǎt,介*kriat > kǎt。
+原：合口：刮*kwrat > kwat，刖* ngwrat > ngwat,
+原：鸡truat>wat(《刊谬补缺切韵》入辖）,拔*briat > bwǎt，八priat > pwǎt(唇音后《切韵》实不分开合),婠*wriat>wǎt。
+原：三等开口：揭*kjat > kjet，歇*xjat > xjet。
+原：别*pjiat > pjät，灭*mjiat > mjät,杰gjiat > gjät，竭*gjiat > gjät,舌 djat > dzjät，烈* ljat > ljät，哲 trjat > t jät,热njat > nzjät。
+原：合口：伐* bjat > bjwet，发* pjat > pjwet,
+原：月*ngwjat > ngjwet，越* gwjat > jwet,蹶*gjuat(?)> gjwet，蕨*kjuat(?) > kjwet,威* hmjiat > xjwät。
+原：四等开口：截*dziat > dziet，楔*skiat > siet,
+原：契*khiat > khiet，蔑*miat > miet。
+原：合口：缺*kwiat >kiwet。
+原：这部除有*a元音外，必须有*ia跟*ua两个复合元音。*ia不但要来分辨四等韵并且可用来分辨瞎黠两个二等韵。我们知道瞎韵与曷末月接近，而黠韵接近薛屑，所以我们认为瞎韵有a，受二等*r介音的影响变成前面或较高的a（不变a）,而黠韵有ia，这个复合元音的i也受二等r介音的影响变成ε或ǎ（见后面佳真两部字）,然后与后而的a相连成为ǎ,这与山删的演变完全相同（见后面元部字）。这个解释与高本汉的说法相反。他以为删韵的a是长的而山韵的ǎ是短的。从我们的说法看起来山韵的ǎ是从两个元音（复合元音）变来的，不应当是短的，只是元音的高低不同而已。
+原：这部跟元部歌部一样在上古舌尖音后有合口的字。中古的合口字大多数是从上古的唇音及圆唇舌根音变来，但是这三部舌尖音声母的合口字，必须暂时拟一个*ua复合元音。Yakhontov (1960）以为这类的字该是*ot，这从《诗经》的押韵的情形看起来似乎不可能，至少在《诗经》的时代已经是*uat了。
+原：这部的阴声韵都是去声，举例如下：
+原：一等开口：害 gadh > yâi大dadh > dâi,
+原：蔡 tshadh > tshâi。
+原：合口：会*gwadh > ywâi，外ngwadh > ngwâi,
+原：兑 duadh > duâi,贝padh > pwâi（唇音后实不分开合）。
+原：二等开口：thradh>hai，辖*kradh>kai,
+原：介 kriadh > kǎi，瘵 tsriadh > tșǎi,杀sriadh > șǎi。
+原：合口：夬*kwradh > kwai，话*gwradh > ywai,
+原：败*pradh , * bradh > pwai, bwai,拜priadh>pwǎi（唇音后《切韵》实不分开合）, gwriadh > ywǎi。
+原：三等开口：艾ngjadh > ngjei，揭*khjiadh > khjäi,
+原：艺ngjiadh > ngjäi，世sthjadh ( < sthjabh?) > s jäi,制tjadh > tsjäi，祭tsjadh > tsjäi,厉* ljadh > ljäi，敝*pjiadh > pjäi。
+原：合口：濊**wjadh > *jwei，肺*phjadh > phjwei,
+原：废pjadh > pjwei，刿* kwjiadh > kjwäi,卫*gwjadh >jwäi(似应当入废韵，但废韵无喻母三等合口字），岁*skwjadh> sjwäi,锐 ruad > jiwäi，说sthjuadh > sjwäi。
+原：四等开口：契* khiadh > khiei，缀*tiadh > tiei。
+原：合口：慧*gwiadh>yiwei。
+
+# （十）歌部
+原：这一部是古韵分部中唯一没有与入声相配的阴声韵，但是他仍有跟元部（韵尾*-n）谐声及押韵的痕迹，因此我们暂拟一个韵尾辅音*-r。这个辅音到了《切韵》时代早已失去不留痕迹，与微部的*-r相同。高本汉把歌部分裂为二，一部有*-r，一部没有韵尾辅音。
+原：这部跟有舌尖韵尾辅音的祭部跟元部一样在舌尖音声母的字里有合口韵，这部的例字如下：
+原：一等开口：多tar > tâ,瘅 tar > tâ,何gar > ya,
+原：左tsarx > tsâ,贺garh > yâ。
+原：合口：果*kwarx > kuâ,过*kwarh > kha,
+原：坐*dzuarx , h > dzuâ,堕 duarx > dua,颇phar > phuâ,磨mar>mua（唇音后《切韵》不分开合）。
+原：二等开口：加*krar >ka，驾*krarh> ka，沙*srar >a,
+原：差tshrar, tshrad > tha, tshai，麻mrar > ma,罢*bradx>baï（唇音后《切韵》不分开合）。
+原：合口：䯄*kwrar,kwrad >kwa,kwaï,
+原：瓦 ngwrarx > ngwa，化* hwrarh > hwa ,髦 tsruar > t wa。
+原：三等开口：蛇 djar > dzja，嗟* tsjar > tsja，奇 kjar, gjar > kjě, gjě,
+原：施* sthjiar, rarh > śjě, jiě,移* rar > jiě,离* ljiar > ljě,离*hljar >  hjě,皮* bjiar > bjě,靡*mjiar > mjě。
+原：合口：为*gwjar > jwě,亏*khwjar >khjwě,
+原：跪* gwjiarx > gjwě,危ngwjar > ngjwě,随*rjuar > zjwě,吹* thjuar > tśhjwěo
+原：四等开口：地*diarh(?)>di。
+原：这部有一个特殊的现象，就是唇音字后来没有变轻唇的，因此我们只能暂时把这些字拟为*pjiar。如果拟为pjar也未尝不可，不过为什么*pj-不变轻唇似乎难以解释。
+
+# （十一）元部
+原：这部可以算是跟歌部祭部相配的阳声韵，歌部多平上声字，祭部只有去入声字，除去少数歌部的去声字以外，歌祭两部也正好相配为一部。元部也跟歌部祭部一样在舌尖声母后有合口字，所以这部的元音除*a外，也得有*ia跟*ua，这部的例字如下：
+原：一等开口：干kan > kan，安an > an，难nan > nân,
+原：叹hnan > than，赞 tsanh > tsân。
+原：合口：冠*kwan > kuân，缓*gwanx > yuân,
+原：段*duanh > duân，钻* tsuanh > tsuân,观*kwan > kuân，满*manx > muân,泮*phanh>phuân（唇音后《切韵》实不分开合）。二等开口：营*kran > kan，雁*ngranh > ngan,删* sran > an，慢*mranh > man ,报nranx > an，板pranx > p(w) an,蛮*mran>m(w)an（唇音后《切韵》实不分开合）,闲krian > kǎn，闲*grian > yǎn，山*srian > sǎn,栈 dzriǎnx > dǎn，办* brianh > bǎn。合口：关*kwran > kwan，顽*ngwran > ngwan,篡 tshruanh > thwan,幻*gwrianh > ywǎn。
+原：三等开口：建*kjanh > kjen，轩*xjan > xjen,
+原：言ngjan > ngjen,干gjian > gjän，衍grjanx > jiän,襄赛khjian > khjän。
+原：遣*khjianx, h > khjiän，焉*gwjan > *jwan > jän(例外失去圆唇，因为是语助词轻声的缘故），连ljan > ljän，浅tshjan > tshjän,羡 ran , rjan > jiän , zjän，展 trjanx > t jän,战tjanh > tsjän，禅*djanh > zjän,勉* mjianx > mjän，弁*bjianh > bjän,便*bjianh > bjiän，面* mjianh > mjiän。合口：反*pjanx > pjwen，万*mjanh > mjwen,元ngwjan > ngjwen，援gwjan > jwen,远gwjanx > jwen，圈gjuanx, h > gjwen( ?),院* gwjanh > * jwanh > jwän( ?),权gwjian > gjwän，倦gwjianh > gjwän,卷*kwjianx,h > kjwän，绢*kwjian(?) > kjiwän,转 trjuanx, h > t jwän，全dzjuan > dzjwän,宣skwjan > sjwän，专tjuan > tsjwan。
+原：四等开口：见kianh, gianh > kien, yien，煎*dzian > dzien。
+原：合口：边*pian > piwen，片*phianh >phiwen(唇音字《切韵》
+原：实不分开合），县*gwianh >yiwen,蜎wian > °iwen。
+原：《切韵》仙韵唇及舌根音重纽分三四等。它们的上古音的来源也有混乱的现象，大约是方言混杂的缘故。
+原：删与元接近，山与仙先接近（参看董同龢1944,86-96页）,所以删是有*a而山是有ia的，跟祭部的瞎黠皆夬四韵的情形相似。
+原：复合元音*ua只在舌尖声母及少数舌根音后出现，与祭部歌部相同，上古时期他的分布也许更广，现在无从分辨了。
+
+# （十二）叶部
+原：这部韵尾收*-p，在押韵中没有跟它相配的阴声韵，不过从谐声字看起来也有少数的阴声字似乎失去韵尾，到了《诗经》时期就归入祭部里去了。举例字如下：
+原：一等开口：盍 gap > yâp，腊* lap > lâp，蹋* dap > dâp。
+原：二等开口：甲* krap > kap，狎*grap > yap，压*rap >ap,
+原：srap > sap,夹 kriap > kǎp，插 tshriap > tshǎp。
+原：三等开口：业ngjap > ngjep，怯*khjap > khjep。
+原：☑* gwjap > * jwap > jäp（异化作用）,聂 nrjap > njäp，摄 hnjap > sjäp,慑tjap(?) > tsjäp，接 tsjap > tsjäp,涉 djap > zjäp，叶 rap > jiäp。
+原：合口：法 pjap( < * kwjap?) > pjwep，乏* bjap > bjwp。四等开口：协giap > yiep，帖thiap>thiep,
+原：kiap > kiep,*stiap > siep。
+原：这部的字很少是唇音声母或圆唇的舌根声母。《切韵》的合口字完全是从唇音声母三等演变而来，后来变轻唇。二等狎洽的分别跟祭部的瞎黠，元部删山的分别一样。
+原：这部有些阴声字似乎由*-bh>*-dh>-i而来，如盖kabh>kadh > kâi，芮* njabh > * njadh > ń ż jäi，瘗 * • jiabh > * •jiadh > * jäi,荔gliabh >*gliadh > liei等。
+
+# （十三）谈部
+原：谈部是与叶部相配的阳声韵，韵尾收*-m，举例如下：
+原：一等开口：甘kam > kâm，敢kamx > kâm,
+原：蓝glam > lâm，谈dam > dâm,暂*dzamh > dzâm。
+原：二等开口：监* kram > kam，岩*ngram > ngam ,
+原：谗dzram, dzriam > dam, dǎm,斩tsriam > tǎm,kriamx > kǎm。
+原：三等开口：严ngjam > ngjem，俺jam >°jem,
+原：欠khjam > khjem，贬 pjiam > pjäm,检kljiamx > kjäm，验ngljiamh > ngjäm,淹jiam > °jäm，点tjam > tsjäm,淹*jiam > "jäm，点tjam > tsjäm,觇*trjam > t jäm，厌**jiam > "jiäm(?),盐grjam > jiäm，炎gwjam > jwam > jäm,(异化作用），纤*sjam> sjäm。
+原：合口：泛*phjamh > phjwem，凡* bjam > bjwem。
+原：四等开口：兼*kliam > kiem，恬*diam > diem。
+原：这部也跟叶部一样，很少有唇音声母字跟圆唇的舌根音声母字，二等衔咸的分别也跟叶部的狎洽，元部删山等一样。
+
+# （十四）鱼部
+原：这部分入声及阴声两类，入声韵尾收*-k，阴声收*-g，先把入声韵例字列如下：
+原：一等开口：恶ak >°ak，各*klak > kak，落glak > lâk,
+原：诺nak > nâk，度dak > dak，作tsak > tsak,博pak > pak，莫mak > mâk，索sak > sâk。合口：郭kwak > kwâk，获gwak >ywâk。
+原：二等开口：客*khrak > khek，格krak > kek,
+原：百prak > pek，宅drak > dek，哑rak > ek,索srak > ek。
+原：合口：获gwrak> ywek，虢kwrak >kwek。
+原：三等开口：却*khjak > khjak，若njak > nzjak,
+原：著trjak > t jak，略gljak > ljak,醵gjak > gjak,剧gjiak > gjek,*hjiak > xjek,逆ngjiak > ngjek,昔sjiak > sjäk，夕rjiak > zjäk,籍dzjiak > dzjäk，亦rak > jiäk,液rak > jiäk，石 djiak > zjāk,释sthjiak > sjäk，尺* thjiak > tshjäk。
+原：赤skhjiak(?)> tshjak,碧pjiak > pjäk（董入佳部入声）。
+原：合口：缚*bjak > bjwak，矍kwjak > kjwak。
+原：这部似乎没有四等字，高本汉有幂miek，珞liek两字，甚可疑。这部二等也只有一韵（陌）。其中如百字pek很可能是从*priak来的，不过到了《切韵》时已经跟*prak相混，无可分辨，不像元部、谈部等，仍可分删山，衔咸两个二等韵。
+原：跟这部入声类相配的阴声类的字，举例如下：
+原：一等开口：恶agh > uo，度 dagh > duo,
+原：莫magh > muo，古 kagx > kuo,五ngagx > nguo，姑kag > kuo，都 tag > tuo ,奴nag > nuo，祖 tsagx > tsuo ,素sagh > suo，布pagh > puo ,补*pagx > puo。
+原：合口：孤* kwag > kuo，吴ngwag > nguo,
+原：狐* gwag > yuo，污*wag > " uo,误ngwagh > nguo。
+原：二等开口：家* krag > ka，下gragx > ya，牙 ngrag > nga,
+原：诈tsragh > ta，乍dzragh > dza,怕phragh > pha，马*mragx > ma。
+原：合口：瓜*kwrag > kwa，寡*kwragx > kwa,
+原：华gwrag > ywa，获gwragh > ywa。
+原：三等开口：借*tsjiagh > tsja，写sjiagx > sja，射*djiagh,*riagh >
+原：dśja, jia，谢* rjiagh > zja,社* djiagx > zja，车*skhjiag > tśhja。合口：车* kjag > kjwo，庶*sthjagh> sjwo,如* njag > nzjwo，余* rag > jiwo ,女nrjagx > njwo，絮 hnjagh > śjwo,箸 trjagh > t jwo，许* hngjagx > xjwo,据* kjagh > kjwo，瞿*kwjagh > kju,虞 ngwjag > ngju，于*gwjag > ju,雨* gwjagx > ju，夫* pjag > pju,父 bjagx > bju，无mjag > mju,惧*gwjiagh > gju。
+
+# （十五）阳部
+原：这部是鱼部的阳声韵，韵尾是*-ng，举例如下：一等开口：冈*kang> kâng，康*khang > khâng,
+原：行gang > yâng，堂dang > dâng,藏 dzang > dzâng，丧 smang( ?)> sâng。合口：光*kwang >kwâng，皇gwang > ywâng,广 kwangx > kwâng,旁*bang>bwâng（唇音字实不分开合）,荒 hmang > xwâng
+原：二等开口：庚*krang > keng，行*grang>yeng,
+原：*drang > eng，彭* brang > bng,孟mrangh > meng（唇音后开合实不能分）。合口：黄*kwrang>kweng，横*gwrang> yweng。三等开合：姜* kjang > kjang，羊 rang > jiang,祥rjang > zjang，强gjang > gjang,长* trjangx > t jang，良* ljang > ljang,凉*gljang > ljang，相*sjang > sjang,襄 snjang > sjang，让* njang > nzjang,𫗵hnjang > sjang，霜*srjang > sjang,常djang > zjang，饷*skhjangh(?) > sjang,庄tsrjang > tsjang，章 tjang > tsjang,酱tsjangh > tsjang。
+原：庆khjiang(h) > khjeng，迎*ngjiang > ngjeng,英jiang > "jeng，鲸gjiang > gjeng,景kljiang > kjeng。
+原：合口：王gwjang> jwang，狂*gwjiang>gjwang(不规则，当
+原：入庚韵合口三等，但是庚韵合口三等无群母字），国khwjang > khjwang,方*pjang > pjwang，房* bjang > bjwang,亡mjang > mjwang。
+原：兵pjiang > pjweng，病* bjiangh > bjweng,明*mjiang> mjweng（唇音后实不分开合）,永gwjiang(?)>jweng(不规则，当作gjweng，但庚韵合口三等无群母字）。
+原：这部二等也只有一韵（庚），跟鱼部同，不像元部谈部二等有两个韵。这里也有两类字跟我们所拟定*gwj-，*gwji-的演变规则不合（狂、永），是否由于方言的混杂现象就不可知了。
+
+# （十六）宵部
+原：这部也有阴声跟入声两类。阴声类的演变到后来都收-u音的缘故，我们拟定这部的韵尾是圆唇的舌根音*-gw,* -kw。
+原：这部有一个特殊情形，就是没跟它相配的阳声韵，换言之没有*-angw。我们知道鼻音的分别不如塞音分的细密，很可能*-angw早就跟*-ang混了。先把这部的入声类举例如下：
+原：一等：熇*hakw >xuok,xuk,xâk，鹤gakw> yâk,
+原：雀*gakw > yuok，沃*akw > "uok, pakw > pâk ,puok，乐*nglakw > lâk,凿dzakw > dzak，暴* bakw > buk。
+原：二等：乐*ngrakw> ngåk，较*krakw > kåk,
+原：驳*prakw > påk，眊*mrakw > måk,卓trakw >  åk，濯drakw > åk。
+原：三等：虐*ngiakw > ngjak，𫏋*gjakw > gjak,
+原：药ngrjakw(?)> jiak，绰*thjakw> tshjak,勺*djakw > zjak，约*jakw >°jak,跃rakw > jiak，弱 njakw > ńźjak。
+原：四等：的*tiakw > tiek，翟*diakw > diek,
+原：栎*ngliakw(?)> liek，溺*niakw > niek,激*kiakw > kiek。
+原：从上面的例子看起来韵尾-kw把圆唇成分失去，在一二等里还影响元音，在三四等里似乎不发生什么影响。在一等字里对元音的影响不很一致，《切韵》时代多数是â，尤其是在舌尖音声母之后，在唇音及舌根音声母后面有变â,uo，跟u的，很多字有两读三读的，我们不愿意像高本汉、董同龢两位另外拟下同元音来解释这种不同的演变，只好认为是方言混杂的现象。
+原：这部的阴声韵，举例如下：
+原：一等：高*kagw>kâu，号gagwh> yâu,
+原：敖ngagw > ngâu，刀tagw > tâu,桃* dagw > dâu，劳* lagw > lâu,操tshagw > tshâu，暴* bagwh > bâu,毛magw > mâu。
+原：二等：教*kragwh > kau，效*gragwh > yau,
+原：爆*pragwh > pau，貌*mragwh > mau ,巢dzragw > dzau,*sragw > sau。
+原：三等：骄*kjagw> kjäu，乔*gjagw> gjäu,
+原：翘*gjiagw > gjiäu,鸮gwjagw >*jwagw > jäu（异化作用）,表pjagwx > pjäu，标*pjiagw > pjiäu,庙*mjagw > mjäu，眇*mjiagwx > mjiäu,要"jiagw > "jiäu，夭"jagw > jäu,超thrjagw >  hjäu，赵drjagwx > djäu,焦*tsjagw > tsjäu，小*sjagwx > sjäu,昭tjagw > tsjäu，姚 ragw > jiäu，韶* djagw > zjäu,烧skhjagw(?)>sjäu。
+原：四等：皦*kiagwx > kieu，尧*ngiagw > ngieu,
+原：吊* tiagwh > tieu，僚* liagw > lieu,苕diagw > dieu。
+原：这部二等只有入声觉跟阴声肴各一韵，不像元部谈部等二等各分两韵，宵韵唇音声母*pj-不变轻唇，因为后面-u的异化作用阻止pj-的圆唇作用，宵韵的重纽三四等也可以分辨的清楚。
+原：以上从（九）到（十六）是有*a元音的八部，这些部若除去*a元音外，还得有*ia复合元音，但是韵尾收舌尖音*-r,*-n,*-t,*-d等的三部仍得有*ua复合元音。
+原：现在我们讨论有*i元音的各部，这里我们没有收唇音*-m,*-p的韵部，所以只有四部，这四部都没有一等韵，显然因为i是三四等的元音。
+
+# （十七）脂部
+原：这部依王力、董同龢把王念孙至部的字跟脂部一部分的字合为脂部，因此这部除去高本汉的第X类跟第XI类外还有他的第VII类的字。这部在诗韵里也有跟微部混用的现象，这部有阴声跟入声两类，先把入声韵的例字列如下：
+原：二等开口：祜*krit > kǎt，黠*grit >yǎt。
+原：合口：副*kwrit >kwǎt。
+原：三等开口：吉*kjit > kjiět，诘* khjit > khjiět,
+原：姑gjit>gjět(《切韵》质韵无重纽四等群母字，但李荣列入四等gjiět),必*pjit> pjiět,匹*phjit > phjiět，蜜*mjit > mjiět,密mjit(?)>mjět(董同龢因为它是质韵重纽三等归入微部入声*mjiət),一*jit >jiet,逸*rit > jiet，栗* ljit > ljet，七* tshjit > tshjet,疾dzjit > dzjět，室*sthjit > sjět,日*njit > nzjět，姪* drjit > djět,实* djit > dzjět。
+原：又栉tsrjit > tsjet，瑟srjit > sjet。
+原：合口：橘* kwjit > kjiuet，恤* skwjit > sjuet。
+原：四等开口：秘* bit > biet，结*kit > kiet,*git > yiet,
+原：节* tsit > tsiet，切*tshit > tshiet。
+原：合口：血* hwit > xiwet，穴* gwit > yiwet,
+原：関*khwit > khiwet。
+原：从以上的例字看起来，合口字完全是由圆唇舌根声母来的。唇音声母三等不变轻唇也正因为后面的元音是*i，与别的韵部的规则相合。这个韵部的*i元音到了汉代（或汉代以前）就开始变为复合元音iě,因此汉代的押韵情形是脂部入声与微部入声不分的。《切韵》时代质术两韵有重纽三四等之分，大致三等是从微部入声来的，四等是从脂部入声来的，不过时常有混乱的现象，也许是*i>*iě发生的很早的原故。
+原：有些字如即《广韵》入职韵tsjək，洫恤等也入职韵xjwək，显然有*-t跟*-k相混的现象。从《诗经》的用韵看起来应当是*-t，那么《切韵》里的字音当是代表另外一种方音，换言之有些方言*-t在*i的后面有变*-k的可能。也许还有另外一个解释就是说有些方言古代*-k在*i的后面受同化作用向前移动变>*-k>*-t>-t，所以《诗经》里至少有些收*-t的字来源可能是从*-k来的，这也许是比较合理的解释。
+原：脂部的阴声韵的例字如下：
+原：二等开口：皆*krid > kǎi，谐*grid > yǎi,
+原：斋tsrid > tșǎi。
+原：三等开口：饥*kjid>kji(脂韵重纽四等无见母字）,
+原：弃khjidh > khi,祁gjid >gji（重纽四等无群母字）,煮 gjid > gji，旨* skjidx(?) > tsi,示 sgjidh( ?) > dzi，矢*sthjidx > si,至tjidh > tsi，二njidh > nzi,四sjidh > si，师*srjid > si,迟* drjid > di，利* ljidh > li,夷* rid > jii, 比* pjidx > pi,眉*mjid > mji，美*mjidx > mji,(脂韵重纽四等平上声无明母字，去声有寐字入微部），七*pjid > pi，姊* tsjidx > tsi,死sjidx > si。
+原：合口：癸*kwjidx > kwi，季*kwjidh >kwi,
+原：血* hwjidh > xwi，穗*sgwjidh > zwi。四等开口：齐*dzid > dziei，稽*kid > kiei,
+原：计*kidh > kiei，弟* didx > diei,礼* lidx > liei，西* sid > siei,迷mid > miei，泥* nid > niei,闭pidh > piei。
+原：合口：睽*khwid > khiwei，惠* gwidh > yiwel。这类的例字跟入声韵一样，合口字全是从圆唇舌根音声母来的。唇音声母三等不变轻唇。唇音及舌根声母的字归到脂韵重纽三等或四等，原因也不甚清楚。这类字到汉代就跟微部混合了。
+
+# （十八）真部
+原：这是跟脂部相配的阳声韵，韵尾收*-n，这部也没有一等韵，例字如下：
+原：二等开口：卧*khrin > khǎn。
+原：三等开口：紧*kjinx > kjiěn，因**jin > *jiěn,
+原：引rinx > jiěn，真tjin > tsjěn,神* djin > dzjěn，人*njin > nzjěn,申* sthjin > sjěn，贤*sgjinx > zjěn,慎djinh > dzjěn，进tsjin > tsjěn,信sjinh > sjěn，阵 drjinh > djěn,珍trjin > tjěn，宾*pjin > pjiěn,频* bjin > bjiěn，民mjin > mjien。
+原：又有榛* tsrjin > tsjen，莘srjin > sjen。
+原：合口：均* kwjin > kjiuěn，匀gwrjin > jiuěn,
+原：筠* gwjin > juěn(?),旬* sgwjin > zjuěn,洵* skwjin > sjuěn。
+原：四等开口：贤*gin > yien，电*dinh > dien,
+原：田* din > dien，年*nin > nien,怜* lin > lien，𧏖* bin > bien。
+原：合口：玄*gwin > yiwen，渊**win >*iwen。
+原：这部跟脂部一样的没有变轻唇的字。合口字也都从上古的圆唇的舌根声母来的。唇音及舌根声母的三等字都入真谆的重纽四等，比脂部字较有规律。
+原：这部还有令字，《诗经》用韵表示应当有韵尾*-n，可是《切韵》入清（去声劲韵）ljäng。命字也应当有-n，可是《切韵》入庚mjeng，这种在*i元音后*-n与*-ng相混的情形也与脂部入声相似。比较合理的解释是有些方言如《诗经》*-ng受*-i元音的影响变*-n再变*-n，而《切韵》的方言是保存-ng的。这部字到了汉代也与文部字混而不分了。这也表示上古*i有变为iě的现象。
+
+# （十九）佳部
+原：这一部一向都称支部，可是因有之部脂部，再来一个支部，说话的时候不免又得增加一个“干支的支部”，所以我就采用董同龢的名词管它叫佳部，这部有阴声及入声两类，先将入声例字列下：
+原：二等开口：隔*krik > kek，厄**rik >°ck,
+原：责tsrik > tsek，谪trik > ek,璧 prik > pεk,脉*mrik > mek（唇音后实不分开合）。合口：画*gwrik >ywek,*hwrik > xwek。三等开口：益jik >*jiäk，适* sthjik > sjäk,脊tsjik > tsjäk，易*rik > jiäk,辟pjik > pjiäk，僻*phjik > phjiäk。合口：役*gwrjik>jiwäk。
+原：四等开口：击*kik>kiek，阋*ngik > ngiek,
+原：甓* bik > biek，冥*mik > miek, glik > liek，狄*dik > diek,剔thik>thiek，锡*stik>siek,绩tsit > tsiek。
+原：合口：鵙*kwik >kiwek。
+原：这类的合口字也都是后圆唇舌根音声母来的，唇音声母也不变轻唇，跟脂部真部一样。
+原：这部的阴声韵例字如下：
+原：二等开口：解*krigx,*grigx > kai, yai，稗*brigh > bai,
+原：买mrigx > mai，债 tsrigh > tai,柴dzrig > dzai，晒 srigh > sai。
+原：合口：卦kwrigh > kwai，画*gwrigh > ywai。三等开口：祇*gjig > gjiě,
+原：伎gjigx>gjě,（支韵上声重纽四等无群母字）,企* khjigx , h > khjiě,芰gjigh >gjě,（支韵上声重纽四等无群母字）,知trig > t jě,易righ > jiě,此* tshjigx > tshjě,赐* stjigh > sjě,是*djigx > zjě,禔*tjig > tsjě,支*skjig > tsjě,儿ngjig( ?) > nzjě,卑* pjig > pjiě,避* bjigh > bjiě,弭*mjigx > mjiě。
+原：合口：觿* hwjig > xjwiě,规* kwjig > kjwiě。
+原：四等开口：系*kigh,*gigh > kiei,yiei，鸡*kig > kiei,
+原：睨*ngigh > ngiei，帝* tigh > tiei,提* dig > diei，丽* ligh > liei，嬖* pigh > piei,椑* big > biei。
+原：合口：* kwig > kiwei，携*gwig > yiwei。
+原：这类跟入声类的情形很相似，舌根音及唇音声母的三等都归人支韵重纽四等。有几个归入三等的似乎与声母的清浊跟调类有关。
+原：这类到周朝晚年就开始与歌部有互协的现象，这似乎指示韵尾*-r跟*-g已开始失落。至少有些方言是如此的，而佳部的元音*-i也开始分裂为复合元音*iǎ或*iě(参看脂部真部与微部文部到汉代混而不分的情形）。
+
+# （二十）耕部
+原：这部是与佳部相配的阳声韵，这部也没有一等韵，举例字如下：
+原：二等开口：耕*kring> keng，幸gringx> yeng,
+原：争tsring > teng，迸pringh > peng,生sring > eng（不合规则）,丁* tring > eng。合口：嵘*gwring > yweng。
+原：三等开口：颈* kjingx > kjäng，清tshjing > tshjäng,
+原：性*sjingh > sjäng，净* dzjingh > dzjäng,贞 trjing > t jäng，正tjingh > tsjäng,成* djing > zjäng，名*mjing > mjäng。
+原：鸣*mjing > mjeng（不合规则）,平*bjing > bjeng（不合规则）。
+原：合口：顷*khwjing> khjwäng，琼gwjing> gjwäng,
+原：荣gwjing>jweng（声母，韵母皆不合规则）。四等开口：经*king> kieng，刑*ging > yieng,
+原：青tshing > tshieng，星sing > sieng,丁* ting > tieng，宁* ning > nieng,萍* bing > bieng，冥*ming > mieng,定dingh > dieng，鼎tingx > tieng。
+原：合口：扃*kwing> kiweng，荧gwing > yiweng。
+原：这部演变为《切韵》的耕清青三韵，可是例外有几个庚韵二等跟三等的字，原因不详。
+原：这部跟脂真佳三部一样没有变轻唇的字。以上三韵也没有喻三等的字，可是例外有几个庚韵字如荣是喻母三等，不合规则。
+原：以上四部上古时代只有*i元音。因为唇音声母三等后如有*i元音，如*pj-i-就不变轻唇，圆唇的舌根音声母三等后如有*i，如gwj-i-也不变为喻三，所以以上各部都没有轻唇字跟喻母三等字（除去耕部少数例外）。
+原：以下我们讨论上古有*u元音的韵。只有两部，侯跟东部。换言之*u元音后只有*-ng跟*-k韵尾，没有收*-n,*-t,*-m或*-p的。
+
+# （二十一）侯部
+原：这部有入声跟阴声两类，先将入声韵的例字列举如下：
+原：一等：谷* kuk > kuk，屋** uk > °uk，独* duk > duk,
+原：禄* luk > luk，族* dzuk > dzuk，速* suk > suk,*puk > puk，木* muk > muk，仆* buk > buk。二等：角*kruk > kåk，渥** ruk >° åk，岳* ngruk > ngåk,朴*phruk > phåk，剥*pruk > påk，啄*truk > åk,浊druk > åk，捉tsruk > tåk，敷* sluk > åk。三等：曲* khjuk > khjwork，欲*grjuk > jiwok,玉*ngjuk > ngjwok，躅* drjuk > djwok,绿* ljuk > ljwok，足* tsjuk > tsjwok ,续*rjuk > zjwok，俗*sgjuk > zjwok,辱*njuk > nzjwok，束* sthjuk(?) > śjwok,赎*djuk > dzjwok。
+原：这类因为有个圆唇的元音，所以无从分辨上古的舌根音是否圆唇，三等字没有唇音声母也是很特殊的。
+原：跟它相配的阴声韵例字，列举如下：
+原：一等：媾* kugh > ku，口* khugx > khu,
+原：厚gugx > yu，偶ngugx > ngu.
+原：走tsugx > tsu，奏tsugh > tsu,薮sugx > su，斗 tugx > tu，豆*dugh > du,娄* lug > lu, 仆* phugh > phu,戊mugh > mu。
+原：三等：驱*khjug > khju，枢*skhjug > tshju,
+原：俞rug > jiu，主tjugx > tśju，柱 drjugx > dju ,取* tshjugx > tshju，树*djugh > zju,赴phjugh > phju，侮mjugh > mju,附*bjugh > bju，刍* tshrjug > tshju,数*sljugx, h > sju，输*sthjug > sju,孺njugh > nzju，需snjug > sju。
+原：这类到了《切韵》时代没有二等韵，这也是很特殊的。高本汉举了几个字，但是因此得弄出几个特别声母及韵母的演变条件来，我们存疑。
+原：这类三等唇音声母字后来也一律变轻唇。
+
+# （二十二）东部
+原：这部是跟侯部相配的阳声韵，例字如下：一等：工*kung > kung，孔* khung > khung,
+原：鸿gung > yung，东tung > tung,动dungx > dung，弄* lungh > lung,送sungh > sung，总tsungx > tsung,蓬bung > bung，蒙mung > mung。
+原：二等：巷grungh > yång，讲krungx > kång,
+原：双srung > ång，窗tshrung > thång,邦prung > pång，撞drungh > ång,庞brung > bång
+原：三等：恭*kjung > kjwong，共*gjungh > gjwong,
+原：hjung > xjwong, 雝* jung > °jwong,重* drjung > djwong，用* rungh > jiwong,龙* ljung > ljwong，宠*hljungx > thjwong,从*dzjung > dzjwong，讼*sgjungh > zjwong,冲*thjung > tshjwong，诵rjungh > zjwong,封 pjung > pjwong，奉* bjungx > bjwong。
+原：这部上古时代也分不出圆唇的舌根音声母的字来。唇音声母三等也都变轻唇。
+原：以上两部是上古时代有*u元音的，但这个元音是不是只限于这两个韵部是个难解决的问题。但是我们不妨先看看东部字押韵情形。关于东部江有“东每与阳通，冬每与蒸侵合，此东冬之界限也”（见《音学十书》卷首复王石臞先生书）,我们把冬部（即中部）拟为*-əngw，蒸部拟为*-əng，侵部拟为*-əm，这三部都有相同的主要元音，似乎可以解释冬与侵蒸偶尔通协的现象。但是东部有*u元音而阳部有*a元音似乎难以解释东阳通协的状况。这个大概是个古代方言现象。《诗经》里东阳互押的例子很少见，《老子》里渐多起来，到了汉朝的韵文里就更多起来，尤其《淮南子》、陆贾《新语》等书，因此有人以为这是楚语的特点。我以为上古的*i,*u元音都有分裂为复合元音的倾向，有些方言*u变成*uǎ后来变a（如闽南语的东韵字）,这个演变在韵尾*-n,*-t等舌尖韵尾前可能早已发生，到了《诗经》时代*-un已经变成*-uan，*-ut已经变成*-uat了，所以拿《诗经》的韵为根据的系统中，没有*-un,*-ut等韵部。可注意的是凡有舌尖韵尾的韵部的合口字都得拟个*ua复合元音（见上祭部，歌部，元部）这个复合元音可能是从*u分裂而来的。一般说起来，古代方言中这个演变只限于舌尖韵尾的韵部中，只有少数方言如楚方言在舌根韵尾前，尤其在鼻音韵尾前*u，也变*ua。在*-k的前面似乎有限制，因为屋*-uk与铎*-ak押韵的例子很少见，但是在*-g的前面上古的*-ag跟*-ug到了汉代就完全不可分了。换言之*-ug也变得近乎*-uag了。这个现象虽在汉代很普遍，但是我觉得仍是个方言的现象，因为到了《切韵》时代侯部的各韵仍然跟鱼部各韵不同，不能认为合并了。现在泰国语言跟汉语侯韵字有关联的多读-ua，如豆子thua，头hua，漏rua等字似乎跟这个演变很相似。
+原：跟这个元音*-u的演变并行的是上古*i元音的演变。这个高元音也分裂为复合元音，在佳部阴声韵中，大约因为韵尾*-g的变弱或失落，分裂成类似*-iǎ的音而跟歌*-a(r）的字通协。《楚辞》、《老子》已有合用的例子，到了汉代更是常见。但是入声韵似乎没有并入铎韵*-ak（鱼部的入声）,阳声韵也没并入阳部*-ang。所以入声及阳声韵的*i元音只分裂为*iě仍然独立成韵部，而收舌尖韵尾的脂部*-id,*-it，真部*-in到了汉代已完全跟微部*-əd,*-ət，文部*-ən相混。这个演变*-i->iě或i可能是一般的，不是方音上的现象。
+原：上古两个高元音*i跟*u的分裂为复合元音，因为在不同的状况之下，有的发生很早，有的发生较晚，有的很普遍，有的只是局部的，各别方言的现象。这两个高元音的分裂也可以拿中古英文的ī,ū的分裂为近代的-ai,-au，以及方言中的不同演变作参考。
