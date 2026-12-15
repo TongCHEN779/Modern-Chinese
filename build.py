@@ -2592,7 +2592,7 @@ def build_poetry(bslug, spec):
                 toc_written.add(bslug)
                 (BOOKS_OUT / bslug).mkdir(parents=True, exist_ok=True)
                 (BOOKS_OUT / bslug / "toc.js").write_text(TOC_JS.replace("__DATA__", json.dumps(data, ensure_ascii=False, separators=(",", ":"))), encoding="utf8")
-            toc = (f'<details class="toc side{" bk" if bslug in BOOK_PAGES else ""}" open data-cur="{"index" if single else slug}.html"><summary>总目录</summary><ul></ul>'
+            toc = (f'<details class="toc side bk" open data-cur="{"index" if single else slug}.html"><summary>总目录</summary><ul></ul>'
                    f'<template>{sub}</template><noscript><p><a href="index.html">全书目录</a></p></noscript></details>'
                    f'<script src="toc.js?v={toc_ver}"></script>')
             if single and not sub:      # 全书只有一页、页内又无小目录：左侧不放只有一条的总目录
