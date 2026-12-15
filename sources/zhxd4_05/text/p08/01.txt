@@ -1,0 +1,128 @@
+# 五种汉藏对音比较表
+原：c
+原：来三　1　1　E　1
+原：沈间　P.F　n　P.c c　P　n　P　n　P.Fn
+原：定　P　d　d　d　t　P
+原：全浦路房　造二　端　t　t　t　t　E　t　id　()　t　td　()
+原：微四　b　b　b　m　b　b　b
+原：奉　ib　b　b　b　b　b　b　p　a　b
+原：一　数　p　p
+原：p　p　a　p　p　p
+原：明四　b　m　b　E　b　E　b　m　b　m
+原：並b　b　b　b　b　b　p　b
+原：A　p　p　p　P
+原：精　P　P　p　Pb　()　4
+原：切　地　4　韵　类　物　阿弥陀经　金剛经　唐普会盟碑　千字文　宗见解　大乘中
+原：()　国　晓　h　h　h　h　h
+原：喻0　W.M.　h　wWY　h　A.M.　A'M　u.U　3
+原：(　影　y　（)）
+原：疑曰　0　“　n　g　5
+原：c　R　(44)　g　k　a
+原：溪　x　x　k　x　k
+原：见　k　k　Q　k　x
+原：邪12　心　1　8　4　s　s　c
+原：从也　d　d　藏　N　d　4　s　d
+原：清　巴　5　s　is　s　is
+原：精曰　13　四　2　S　s　出
+原：[zu]　日　2　2　2　-»　2
+原：娘司　¬　P
+原：申　床必中　禅二　a　3　9　5　(七)　2　康　3　5
+原：4　米　阿弥陀经　金刚经　唐蕃会盟碑　千字文　宗见解　大乘中
+原：iel　齐　[iweri]　o1　e　1.0]　ae　we　e　y　we
+原：祭　[Ttwei]　中　a　e　wei　e
+原：佳　[wa]　a　a　Ba　B　we
+原：皆　aa　e　i　i　wei　e
+原：秦司　[on]　We　e　e　we　a　wa　a　W2
+原：灰　wWe　wei　w　(房)　a　we　(产)　e
+原：哈　o　ei　ae　a　e
+原：机路品务科里　国　虞　2　u　u　u　u
+原：鱼(　u　i　ui　ài
+原：模　o u　())　0　(单)　o　(古二)　on　(房居))
+原：麻　MH　ia　r　(间)　a　日W姐　11　ae　à　a　日mg
+原：戈　BM　()　a　BM　(单接)　a　BM　(房)　B
+原：歌　a　a　8　8　a　(古二)　0
+原：藏　阿弥陀经　金刚经　唐著会盟碑　千字文　宗见解　大乘中
+原：(别))　尤　[ne 1]　(单属)　u　(单)　u　n!　u　(单)　u　u　n.!　(单)　u
+原：候　[ne!]　(原)　u　()　u　字　4　e　a　2　(房)
+原：撤　[ie]　u　yg　u　e　n.e
+原：宵　[nae1]　n!　n.à　n.a　u　ya　a　ya　3　e
+原：脊　8　u　e　u　e
+原：n.a　3　e　u　a　L　8　u　e　u　e
+原：[em]　i5　is.　u　飞　e　u　u
+原：支　[mie]　i　i　u　i　1　u　i　a
+原：之曰　i　i　i　i　i
+原：脂　（m　一　3　ii　u
+原：0　部　4　阿弥陀经　金剛经　唐著会盟碑　千字文　宗见解　大乘中
+原：[upn]　恒　uBM　wam　wem　(单度)　uam　ue　wam　uB　(准年)
+原：寒　品　an　n　a　m
+原：便　n　n　自　m　自具
+原：me　uB
+原：em　uiB　(多)　aam　uamé　yamm
+原：[iam]　良　em　em
+原：市品安机里利
+原：[i]　盐　ua　m　yam
+原：[ure ]　衔　um
+原：咸　ure
+原：谈　m　unm　ue　um
+原：息　uB　m　me　um
+原：4　阿弥陀经　金剛经　唐蕃会盟碑　千字文　中
+原：机))　文(　n　n　n　un　m
+原：欣回　in
+原：o　()　un　un　m
+原：真　i　in　in　5　m
+原：[uen]　魂　uo　am　n　m　im　m
+原：痕　in　日
+原：先　Liwen]　gm　a　en　am　ywan　am　yen　am
+原：元　[Tami]　e　an　()　uə　(程)　ue　wam　n　wan　en　am　(早星)　we
+原：仙　wan　ua　6　一　(正)　ue　wam　(正)　ue　wan
+原：[wan]　m　wam
+原：[uem]　uə　一　a　一　三　2
+原：部　4　阿弥陀经　金刚经　唐蕃会盟碑　千字文　宗见解　大乘中
+原：(别))　末　第　(房)　(单南)　r　a　()　IBM　(年)　rB
+原：曷　a　a　a　a
+原：b　ib　ib　b　ib
+原：乏　[dam]　a　a　b　a
+原：ab　apy
+原：业　a　d　b。　ed
+原：a　8　ab　(正)
+原：押甲　ab
+原：洽
+原：盍　a
+原：合(0　b　b　b　a
+原：物物务　文必卷　阿弥陀经　金剛经　唐蕃会盟碑　千字文　宗见解　大乘中
+原：())　物　当　5　当　5
+原：迄
+原：術　[Tne]　当　当
+原：质　5　台　台　台
+原：没　8　u
+原：周　y　I　a　一
+原：月　(居)　8　a　()
+原：薛　[Taer]　er　yu　AE
+原：a
+原：阿弥陀经　金刚经　唐蕃会盟碑　千字文　宗见解　大乘中
+原：鍾　[GoMI]　n　m　m　信　an
+原：冬　[Gon]　in　o　io
+原：东0　[GOI]　言　in　an　自　on　m　i言　言　oa　m
+原：蒸　m　i　一　i治　一　ea　一　i　一
+原：登00　[em]　注　一　i　i　一　ea　一　6
+原：青　[ieg]　[iwer]　yg　()　ei　(5)0　6　(名)s　e　en
+原：清　[001]　[GMI]　ea　ey　yey　ea　eh　é　e　ea　ye
+原：柳市居机安代司　耕回　[GaM]
+原：庚　[Gax][Ga]　[üemI][Gam]　i　8　ei　eye　we　eye　一
+原：江0]　wa　ai　高
+原：阳　[T]　[[ma]　ai　a　an　(林)　一　9　0　(华国)　OX　(正)　on
+原：唐　三　[00m]　a　am　UeM　an　wa　(二)　an　0　ai　o
+原：韵　韵　藏　部　音　阿弥陀经　金刚经　唐蕃会盟碑　千字文　宗见解　大乘中
+原：(房))　烛　[ywok]　age　ae　wag　))　wog　ge
+原：沃　g　g
+原：[1ok]　明　g　g　ag　oo　u　ae　u
+原：职　[iek]　[Twok]　ig　ig　一　ig　一　10　G　一
+原：德　[ke]　[wek]　ig　g　yg　ig　g　ig　一　e　g　ig　g
+原：锡　[iek]　iwek]　e　is　ig
+原：昔　[iak]　[tiwaek]　yp　ig　yg　ie
+原：麦 (k　[wek]　名
+原：陌　[ak][Tak]　[wakJ[Lwk]　ig　一　e　weg　is　e　I　一
+原：觉水　ae　yp　e　pe　g
+原：药　[Tywak]　()　g　一　e　(正)　__　g　11　geé　()　ae　ag　一
+原：锋i山　[wak]　gg　gg　一　ge　wag　4g　一　8　一
+原：阿弥陀经　金刚经　唐著会盟碑　千字文　宗见解　大乘中

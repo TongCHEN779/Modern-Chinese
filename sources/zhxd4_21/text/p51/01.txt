@@ -1,0 +1,71 @@
+# 新旧译名对照表
+原：A　新译名　旧译名　页
+注：A　新译名　旧译名　页：本表是此书收入“中华现代学术名著丛书”出版之际，为给现下读者提供参考而编制。由吴婧编制。
+原：Andorra　安道尔　安陀拉　2
+原：Albania　阿尔巴尼亚　亚尔巴尼亚　v,7
+原：Amsterdam　阿姆斯特丹　阿姆斯脱达姆　71
+原：Assumption　阿桑普申　亚桑森　163
+原：Austria　奥地利　奥地利亚　xi,189
+原：B
+原：Bulgaria　保加利亚　布加利亚　v,14
+原：Budapest　布达佩斯　部达培斯特　50
+原：Bern　伯尔尼　柏恩　101
+原：Berlgrade　贝尔格莱德　培尔格拉德　114
+原：Buenos-Aires　布宜诺斯艾利斯　布韦诺斯爱累斯　121
+原：Bogotá　波哥大　布哥答　136
+原：Basse-Autriche　下奥地利　下奥地利亚　189
+原：Burgenland　布尔根兰　白仁兰　189
+原：C　新译名　旧译名　页
+原：Czechoslovakia　捷克斯洛伐克　捷克斯拉夫　v,16
+原：Canada　加拿大　坎拿大　ix,130
+原：Colombia　哥伦比亚　可伦比亚　ix, 136,147, 160,185
+原：Colons　科郎(哥斯达黎加货币单位)　苛伦　140141
+原：Carinthia　克恩滕　加令薛　189
+原：D
+原：Dominican Re-　多米尼加　多明尼加　ix,145
+原：public　共和国　共和国
+原：F
+原：France　法国　法兰西　vi,33
+原：Ferdinand　费迪南德　腓迪南　91
+原：G
+原：Germany　德国　德意志　vi,41
+原：Gustave Adolph　古斯塔夫·阿道夫　格斯达夫亚道夫　97
+原：Grenada　格林纳达　哥伦拿大　136
+原：H
+原：Helsinki　赫尔辛基　赫尔星基　30
+原：Hitler　希特勒　希忒勒　41
+原：Havana　新译名哈瓦那　旧译名哈凡拿　页142
+原：Haute-Autriche　上奥地利　上奥地利亚　189
+原：K
+原：Kaunas　考纳斯　科那斯　67
+原：L
+原：Liechtenstein　列支敦士登　里克登斯太因　2
+原：Latvia　拉脱维亚　拉特维亚　vii,63
+原：M
+原：Managua　马那瓜　麦拉瓜　158
+原：Montevideo　蒙得维的亚　蒙特维地奥　182
+原：0
+原：Oslo　奥斯陆　俄斯路　75
+原：Ottawa　渥太华　奥大瓦　130
+原：P
+原：Pilsudski　毕苏斯基　俾尔史特斯基　78
+原：Port-au-Prince　太子港　普林士港　152
+原：R
+原：Riga　里加　黎加　63
+原：Rio de Janeiro　新译名里约热内卢　旧译名里约热内奴　页126
+原：S
+原：Saint Marin　圣马丁　圣马令　2
+原：Stockholm　斯德哥尔摩　斯托克荷尔姆　96
+原：Santiago　圣地亚哥　桑地亚谷　133,149
+原：Santo-Domingo　圣多明各　圣多明谷　145
+原：Salzburg　萨尔茨堡　沙士堡　189
+原：Styria　施蒂里亚　史地利　189
+原：T
+原：Tirana　地拉那　提拉那　7
+原：Tegucigalpa　特古西加尔巴　泰古石加尔巴　154
+原：Tyrol　蒂罗尔　地罗　189
+原：V
+原：Vatican　梵蒂冈　梵谛冈　2
+原：Vorarlberg　福拉尔贝格　伏拉卑　189
+原：W
+原：Weimar　魏玛　威玛　3,41
