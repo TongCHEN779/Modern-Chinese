@@ -6,8 +6,9 @@
 
 | 路径 | 内容 |
 | --- | --- |
-| `index.html`、`assets/` | 首页（搜索、字母索引）与样式、脚本 |
-| `books/<书>/` | 生成的各书目录页与阅读页 |
+| `assets/` | 样式与脚本 |
+| `books/`、`index.html` | 生成的首页与各书网页，不进 git；本地 `python3 build.py` 生成，发布时由 GitHub Actions（`.github/workflows/pages.yml`）生成。仓库 Settings → Pages 的发布来源须设为 “GitHub Actions” |
+| `sources/<书>/sections.json` | 正文已与 `src/` 重复的书只留各页的节标题表；名单见 `tools/derived_sources.txt`。这些书的正文以 `src/` 为准 |
 | `src/<书>/<页>/*.txt` | 标注文本：`# 标题` 开始一节，每个原文段一行 `原：…` |
 | `sources/<书>/` | 来源与整理说明（`chapters.json`、`pages.json`、`README.md`）；`sources/wiki_intros.json` 目前为空 |
 

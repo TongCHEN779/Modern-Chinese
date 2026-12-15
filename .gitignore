@@ -3,3 +3,7 @@
 **/.DS_Store
 __pycache__/
 *.pyc
+
+# 生成物：由 GitHub Actions 发布时 build.py 现场生成，不进仓库
+/books/
+/index.html

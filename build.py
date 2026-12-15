@@ -454,7 +454,10 @@ def _orig_spec(slug, title, author):
     """tools/prepare_orig.py 生成的只录原文的大书：页表与分组读自 sources/<slug>/pages.json，节名作页内小目录。"""
     pages_ = json.loads((ROOT / f"sources/{slug}/pages.json").read_text(encoding="utf8"))
     sdir = ROOT / f"sources/{slug}"
-    if (sdir / "chapters.json").exists():
+    if (sdir / "sections.json").exists():   # 正文已与 src/ 重复而去掉的书：只留各页的节标题表
+        catalog = [{"slug": k, "sections": [{"title": t} for t in v]}
+                   for k, v in json.loads((sdir / "sections.json").read_text(encoding="utf8")).items()]
+    elif (sdir / "chapters.json").exists():
         catalog = json.loads((sdir / "chapters.json").read_text(encoding="utf8"))
     else:   # 超过 GitHub 单文件上限的大书拆成 chapters.NN.json
         catalog = []
