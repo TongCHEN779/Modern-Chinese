@@ -453,7 +453,13 @@ def build_book(book):
 def _orig_spec(slug, title, author):
     """tools/prepare_orig.py 生成的只录原文的大书：页表与分组读自 sources/<slug>/pages.json，节名作页内小目录。"""
     pages_ = json.loads((ROOT / f"sources/{slug}/pages.json").read_text(encoding="utf8"))
-    catalog = json.loads((ROOT / f"sources/{slug}/chapters.json").read_text(encoding="utf8"))
+    sdir = ROOT / f"sources/{slug}"
+    if (sdir / "chapters.json").exists():
+        catalog = json.loads((sdir / "chapters.json").read_text(encoding="utf8"))
+    else:   # 超过 GitHub 单文件上限的大书拆成 chapters.NN.json
+        catalog = []
+        for f in sorted(sdir.glob("chapters.[0-9]*.json")):
+            catalog += json.loads(f.read_text(encoding="utf8"))
     pages, last = [], None
     page_authors = {}
     for sl, tt, grp, *au in pages_:
@@ -1221,7 +1227,7 @@ BOOK_INTRO = {
     "bolangtesanjiemei": "勃朗特三姐妹：夏洛蒂的《简·爱》《谢利》《维莱特》《教师》、早期作品集、诗全编与书信集，艾米莉的《呼啸山庄》（杨苡译）与诗全编，安妮的《艾格妮丝·格雷》《女房客》，另收盖斯凯尔夫人的《夏洛蒂·勃朗特传》。",
     "kafuka": "卡夫卡：长篇《失踪者》《诉讼》《城堡》，短篇小说（《判决》《变形记》《在流刑营》《乡村医生》等，分生前问世之作、遗作中之佳作、微型小说三辑），日记与旅游日记，书信、家书、《致父亲》、致菲莉斯与致密伦娜的情书，以及随笔、雅诺施《卡夫卡谈话录》，据河北教育版《卡夫卡全集》。",
     "mingzhumingyi": "人民文学出版社“名著名译插图本”丛书：荷马史诗、《十日谈》《浮士德》《巨人传》《红与黑》《复活》《飘》《雪国》《源氏物语》《瓦尔登湖》等百余种中外名著。",
-    "renwenyushehui": "译林出版社“人文与社会译丛”（刘东 主编），按丛书序号排列，目前收入 1—20 号及 87 号，其余陆续整理。",
+    "renwenyushehui": "译林出版社“人文与社会译丛”（刘东 主编），按丛书序号排列，目前收入序号 1—160 号（缺 136、147、154），尚未逐字校对。",
     "yuhuazuopinji": "余华作品集：长篇《在细雨中呼喊》《活着》《许三观卖血记》《兄弟》《文城》《第七天》《卢克明的偷偷一笑》，中短篇小说集《世事如烟》《现实一种》《战栗》《我胆小如鼠》《鲜血梅花》《黄昏里的男孩》，随笔集《没有一条道路是重复的》《温暖和百感交集的旅程》《音乐影响了我的写作》《我们生活在巨大的差距里》。",
     "moyanzuopinji": "莫言作品集：长篇《檀香刑》《生死疲劳》《蛙》，小说集《晚熟的人》，以及演讲集《讲故事的人》《我们都是被偷换的孩子》《贫富与欲望》。",
     "taizaizhizuopinji": "太宰治作品选：《人间失格》《斜阳》《惜别》《津轻》《潘多拉的盒子》《正义与微笑》等长中篇，以及《奔跑吧！梅勒斯》《女生徒》《小丑之花》《阴火》《小说灯笼》《御伽草纸》各集短篇，每篇单独成页。",

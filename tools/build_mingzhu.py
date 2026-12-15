@@ -423,7 +423,7 @@ def finish(secs):
             c["title"] = re.sub(r"(第[一二三四五六七八九十]+回)", r"\1 ", re.sub(r"[\s\d]+", "", c["title"])).strip()
         c["lines"] = [("小题：第" + re.sub(r"\s+", "", l[3:-1]) + "回" if re.fullmatch(r"小题：第[ 一二三四五六七八九十]+回", l) else l) for l in c["lines"]]
     secs = [c for c in secs if c["lines"] or c["name"] not in ("格林童话全集", "伊索寓言", "克雷洛夫寓言全集", "希腊神话和传说", "一千零一夜")]
-    secs = [c for c in secs if c["lines"] or c["title"] not in ("前言",) and not re.match(r"^(?:第[一二三四五六七八]\s*[部卷]|上卷|下卷)", c["title"])] or secs
+    secs = [c for c in secs if c["lines"] or c["title"] not in ("前言",) and not re.match(r"^(?:第[一二三四五六七八]\s*[部卷](?!分)|上卷|下卷)", c["title"])] or secs
     for c in secs:
         c["title"] = re.sub(r"(第[一二三四五六七八九十百零〇]{1,6}章)(?=[^\s…·.])", r"\1 ", c["title"])
         c["title"] = re.sub(r"[\ue000\ue001①-⑳*＊]\d*", "", c["title"]).strip()      # 题里的脚注标记
@@ -468,6 +468,7 @@ def build(slug, groups):
         ps = f"p{i:02d}"
         (out / ps).mkdir(parents=True)
         text = "\n\n".join("# " + s["title"] + "\n" + "\n".join(convert_section(s["lines"], s.get("anchors"))) for s in secs) + "\n"
+        text = text.replace("\u200b", "")   # 代理为规避匹配插入的零宽空格
         (out / ps / "01.txt").write_text(text, encoding="utf8")
         chapters.append({"slug": ps, "title": title, "head": "", "url": "", "revision": "", "heads": [],
                          "sections": [{"title": s["title"], "level": 3, "path": [], "author": "",
@@ -475,7 +476,22 @@ def build(slug, groups):
         page_list.append([ps, title, group] + ([AUTHORS[title]] if title in AUTHORS else []))
     src = ROOT / "sources" / slug
     src.mkdir(parents=True, exist_ok=True)
-    (src / "chapters.json").write_text(json.dumps(chapters, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
+    # GitHub 单文件上限 100MB：太大时按页拆成 chapters.01.json、chapters.02.json…（build.py 读时合并）
+    for old in list(src.glob("chapters.json")) + list(src.glob("chapters.[0-9]*.json")):
+        old.unlink()
+    blob = json.dumps(chapters, ensure_ascii=False, indent=1) + "\n"
+    if len(blob.encode("utf8")) < 60_000_000:
+        (src / "chapters.json").write_text(blob, encoding="utf8")
+    else:
+        part, size, k = [], 0, 1
+        for c in chapters + [None]:
+            if c is None or (part and size + len(json.dumps(c, ensure_ascii=False).encode("utf8")) > 30_000_000):
+                (src / f"chapters.{k:02d}.json").write_text(
+                    json.dumps(part, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
+                part, size, k = [], 0, k + 1
+            if c is not None:
+                part.append(c)
+                size += len(json.dumps(c, ensure_ascii=False).encode("utf8"))
     (src / "pages.json").write_text(json.dumps(page_list, ensure_ascii=False, indent=1) + "\n", encoding="utf8")
     n_sec = sum(len(c["sections"]) for c in chapters)
     n_chr = sum(len(p) for c in chapters for s in c["sections"] for p in s["paragraphs"])

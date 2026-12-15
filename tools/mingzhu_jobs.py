@@ -408,7 +408,10 @@ def qi(folder, extra):
 # 往 JOBS 加任务，往 RENWEN 加书目：{"num": 序号, "title": "书名", "parts": [任务名…], "author": "作者（Name）"}）
 RENWEN = []
 for _f in sorted(Path(__file__).resolve().parent.glob("renwen_jobs_*.py")):
-    exec(compile(_f.read_text(encoding="utf8"), str(_f), "exec"), globals())
+    try:
+        exec(compile(_f.read_text(encoding="utf8"), str(_f), "exec"), globals())
+    except Exception as _e:      # 别人正在写的任务文件有错时不拖垮其他册
+        print("跳过", _f.name, type(_e).__name__, _e, file=sys.stderr)
 
 
 def main():
