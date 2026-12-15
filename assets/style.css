@@ -213,3 +213,11 @@ h4.tcap{margin:18px 0 4px;font-size:15px;color:var(--muted)}
 .toc.side .fold::before{content:"▾"}
 .toc.side li.folded>.fold::before{content:"▸"}
 .toc.side li.folded>ul.sub{display:none}
+
+/* 目录下拉栏：一级标题前实心圆，二级空心圆（标题折行时仍看得出哪一行是新条目）；三级及以下用短横；数字格不加 */
+.toc.side>ul>li:not(.grp),.toc>ol>li{position:relative;padding-left:1.15em}
+.toc.side>ul>li:not(.grp)::before,.toc>ol>li::before{content:"●";position:absolute;left:.1em;top:.55em;font-size:.5em;line-height:1.4;color:var(--muted)}
+.toc.side ul.sub:not(.num)>li{position:relative;padding-left:1.05em}
+.toc.side ul.sub:not(.num)>li::before{content:"○";position:absolute;left:0;top:.5em;font-size:.55em;line-height:1.4;color:var(--muted)}
+.toc.side ul.sub ul.lv:not(.num)>li{position:relative;padding-left:.95em}
+.toc.side ul.sub ul.lv:not(.num)>li::before{content:"–";position:absolute;left:0;top:0;color:var(--muted)}

@@ -2126,16 +2126,25 @@ def sub_pure(t):
     return bool(re.fullmatch(rf"(?:{_N}+|[IVXLivxl]+)[、．.]?", t))
 
 
+_PART_KINDS = {"第#部", "第#编", "第#卷", "第#篇", "卷#", "部#", "编#", "篇#"}
+_TAIL_TITLE = re.compile(r"^(?:结语|结论|后记|跋|附录|尾声|致谢|余论|代跋|译后记|注释|参考文献|索引)")
+
+
 def infer_sub_depths(titles):
-    """按各节标题出现的先后推导每种样式的层级：新样式出现时，作为前一个样式的下一级；
-    出现过的样式再出现，回到它那一级。无编号标题恒为顶层（序、后记等）；
+    """按各节标题出现的先后推导每个标题的层级（返回与 titles 等长的列表）：新样式出现时，作为前一个样式的下一级；
+    出现过的样式再出现，回到它那一级。无编号标题通常是顶层（序、后记等）；
+    但出现在“第N部分”之类分部标题之后的无编号标题，是该部的下一级，直到下一个分部或结语、附录等篇末部分；
     紧跟在无编号标题后的单纯序号（一、二、三）才作它的下一级。"""
-    depth, stack = {}, []
+    depth, stack, part, out = {}, [], None, []
     for t in titles:
         k = sub_kind(t)
         if k == "u":
-            stack = ["u"]
+            if part and not _TAIL_TITLE.match(t):
+                out.append(depth[part] + 1)
+                continue
+            stack, part = ["u"], None
             depth.setdefault("u", 1)
+            out.append(1)
             continue
         if k in stack:
             del stack[stack.index(k) + 1:]
@@ -2144,7 +2153,10 @@ def infer_sub_depths(titles):
                 stack = []
             stack.append(k)
         depth.setdefault(k, len(stack))
-    return depth
+        out.append(depth[k])
+        if k in _PART_KINDS:
+            part = k
+    return out
 
 
 def sub_toc_html(items, numeric):
@@ -2152,10 +2164,9 @@ def sub_toc_html(items, numeric):
     层级由 infer_sub_depths 按本页各节标题的先后顺序推出（一个目录页常是独立的一部书，不跨页推）；每深一层缩进一级、字号再小一级；
     全是数字或没有层级的小目录仍按原来的平铺。"""
     flat = (f'<ul class="sub{" num" if numeric else ""}">' + "".join(f'<li><a href="#e{k}">{h}</a></li>' for k, h, _t in items) + "</ul>")
-    depths = infer_sub_depths([t for _k, _h, t in items])
     if numeric:
         return flat
-    ds = [depths.get(sub_kind(t), 1) for _k, _h, t in items]
+    ds = infer_sub_depths([t for _k, _h, t in items])
     rank = {d: i + 1 for i, d in enumerate(sorted(set(ds)))}      # 本页只用到的层级，压成连续的 1、2、3…
     if len(rank) < 2:
         return flat
