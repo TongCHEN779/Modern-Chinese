@@ -229,3 +229,7 @@ h4.tcap{margin:18px 0 4px;font-size:15px;color:var(--muted)}
 .toc.side.bk ul.sub ul.lv:not(.num)>li::before{content:"○";top:.5em;font-size:.55em}
 .toc.side.bk ul.sub ul.lv ul.lv:not(.num)>li{padding-left:.95em}
 .toc.side.bk ul.sub ul.lv ul.lv:not(.num)>li::before{content:"–";top:0;font-size:1em}
+/* 连续的单纯序号排成一行行的格子：这一行本身不加圆圈、不缩进 */
+.toc.side ul.sub li.numrow,.toc.side ul.sub ul li.numrow{padding-left:0}
+.toc.side ul.sub li.numrow::before,.toc.side ul.sub ul li.numrow::before,.toc.side.bk ul.sub li.numrow::before,.toc.side.bk ul.sub ul li.numrow::before{content:none}
+.toc.side ul.sub li.numrow>ul.num{margin-left:0}

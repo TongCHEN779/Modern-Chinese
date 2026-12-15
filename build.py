@@ -666,7 +666,7 @@ POETRY = {
                "original_footer": "据河北教育出版社《卡夫卡全集》（叶廷芳 主编，十卷，1996）的扫描件识别整理（各卷、各篇译者不同，见来源说明），译注为该版所有，尚未逐字校对。"},
     "mingzhumingyi": {**_scan_spec("mingzhumingyi", "名著名译插图本", "人民文学出版社 编"),
                       "original_footer": "据人民文学出版社“名著名译插图本”丛书的扫描件识别整理（各册译者不同，见来源说明），译注为各版所有，尚未逐字校对。"},
-    "renwenyushehui": {**_scan_spec("renwenyushehui", "人文与社会译丛", "刘东 主编"),
+    "renwenyushehui": {**_scan_spec("renwenyushehui", "人文与社会译丛", "刘东 主编"), "own_toc": True,
                        "original_footer": "据译林出版社“人文与社会译丛”的扫描件识别整理（各册译者见原书版权页），译注为各版所有，尚未逐字校对。"},
     "yuhuazuopinji": {**_scan_spec("yuhuazuopinji", "余华作品集", "余华 著"),
                       "original_footer": "据本人收藏的纸本扫描件识别整理，尚未逐字校对。"},
@@ -2399,7 +2399,32 @@ def sub_pure(t):
 
 
 _PART_KINDS = {"第#部", "第#编", "第#卷", "第#篇", "卷#", "部#", "编#", "篇#"}
-_TAIL_TITLE = re.compile(r"^(?:结语|结论|后记|跋|附录|尾声|致谢|余论|代跋|译后记|注释|参考文献|索引)")
+_TAIL_TITLE = re.compile(r"^(?:结语|结论|后记|跋|附录|尾声|致谢|余论|代跋|译后记|注释|参考文献|索引|关于|作者|译者|编者|出版说明|年表|年谱|附)")
+
+
+_COMPOUND = re.compile(rf"^(第{_N}+(?:部分|[部编卷篇集辑])|尾声|序幕|终曲)\s*(第{_N}+(?:部分|[部编卷篇集辑章回话讲课节幕场段]).*)$")
+
+
+def split_compound(items):
+    """“第一部 第一章”“第一卷 第一部”这类双层编号的标题拆成两级：前一半（第一部）只在首次出现时写一次，
+    其后只写后一半（第一章）。items 与 sub_toc_html 的相同，返回拆开后的新列表。"""
+    out, prev = [], None
+    for k, h, t in items:
+        m = _COMPOUND.match(t)
+        if not m or m.group(1) == m.group(2)[:len(m.group(1))]:
+            out.append((k, h, t))
+            if not sub_pure(t):      # 夹在中间的单纯序号（一、二……）不打断“同一部”
+                prev = None
+            continue
+        head, rest = m.group(1), m.group(2)
+        if head != prev:
+            out.append((k, esc(head), head))
+            prev = head
+        out.append((k, h.replace(esc(head), "", 1).lstrip(" 　") or esc(rest), rest))
+    return out
+
+
+_FRONT_TITLE = re.compile(r"(?:序|前言|引言|导言|导论|导读|说明|题记|代序|自序|译序|译者序|跋|后记)$")
 
 
 def infer_sub_depths(titles):
@@ -2407,21 +2432,21 @@ def infer_sub_depths(titles):
     出现过的样式再出现，回到它那一级。无编号标题通常是顶层（序、后记等）；
     但出现在“第N部分”之类分部标题之后的无编号标题，是该部的下一级，直到下一个分部或结语、附录等篇末部分；
     紧跟在无编号标题后的单纯序号（一、二、三）才作它的下一级。"""
-    depth, stack, part, out = {}, [], None, []
+    depth, stack, part, out, last_u = {}, [], None, [], ""
     for t in titles:
         k = sub_kind(t)
         if k == "u":
             if part and not _TAIL_TITLE.match(t):
                 out.append(depth[part] + 1)
                 continue
-            stack, part = ["u"], None
+            stack, part, last_u = ["u"], None, t
             depth.setdefault("u", 1)
             out.append(1)
             continue
         if k in stack:
             del stack[stack.index(k) + 1:]
         else:
-            if stack and stack[-1] == "u" and not sub_pure(t):
+            if stack and stack[-1] == "u" and (not sub_pure(t) or _FRONT_TITLE.search(last_u)):      # “译本序”之后的一、二、三是正文章节，不是序的下一级
                 stack = []
             stack.append(k)
         depth.setdefault(k, len(stack))
@@ -2438,10 +2463,9 @@ def sub_toc_html(items, numeric):
     flat = (f'<ul class="sub{" num" if numeric else ""}">' + "".join(f'<li><a href="#e{k}">{h}</a></li>' for k, h, _t in items) + "</ul>")
     if numeric:
         return flat
+    items = split_compound(items)
     ds = infer_sub_depths([t for _k, _h, t in items])
     rank = {d: i + 1 for i, d in enumerate(sorted(set(ds)))}      # 本页只用到的层级，压成连续的 1、2、3…
-    if len(rank) < 2:
-        return flat
     root, stack = [], []
     for (k, h, t), d in zip(items, ds):
         node = {"k": k, "h": h, "n": sub_pure(t), "d": rank[d], "c": []}
@@ -2450,10 +2474,26 @@ def sub_toc_html(items, numeric):
         (stack[-1]["c"] if stack else root).append(node)
         stack.append(node)
 
+    def li(x):
+        return f'<li><a href="#e{x["k"]}">{x["h"]}</a>' + (render(x["c"], "lv") if x["c"] else "") + "</li>"
+
     def render(nodes, cls):
         if nodes and all(x["n"] and not x["c"] for x in nodes):
-            cls = "num"
-        return f'<ul class="{cls}">' + "".join(f'<li><a href="#e{x["k"]}">{x["h"]}</a>' + (render(x["c"], "lv") if x["c"] else "") + "</li>" for x in nodes) + "</ul>"
+            return f'<ul class="{"sub num" if cls == "sub" else "num"}">' + "".join(li(x) for x in nodes) + "</ul>"
+        out, run = [], []
+
+        def flush():
+            if run:      # 连续的单纯序号（一、二、三……）排成一行行的格子，不竖排
+                out.append('<li class="numrow"><ul class="num">' + "".join(li(x) for x in run) + "</ul></li>")
+                run.clear()
+        for x in nodes:
+            if x["n"] and not x["c"]:
+                run.append(x)
+            else:
+                flush()
+                out.append(li(x))
+        flush()
+        return f'<ul class="{cls}">' + "".join(out) + "</ul>"
     return render(root, "sub")
 
 
@@ -2593,7 +2633,7 @@ def build_poetry(bslug, spec):
                     parts.append(f'<pre class="source-diagram" style="max-width:100%;overflow-x:auto">{esc(ch["o"])}</pre>')
                     continue
                 if ch.get("subh"):      # 篇内小标题：与节标题同样式，不进目录
-                    parts.append(f'<h3 class="subh">{ed_plain(esc(ch["o"]))}</h3>')
+                    parts.append(f'<h3 class="subh" id="e{si}h{ci}">{ed_plain(esc(ch["o"]))}</h3>')
                     continue
                 chunk_start = len(parts)
                 _tune = lambda c: "o" in c and bool(re.fullmatch(r"〔[^〕]*〕", c["o"].strip()))
@@ -2719,9 +2759,16 @@ def build_poetry(bslug, spec):
                         labels = spec.get("sub_labels", {}).get(slug)
                         subs = [(k, s_) for k, s_ in enumerate(secs, 1) if not (s_["title"] == title and (not s_["chunks"] or spec.get("skip_lead_toc"))) and not (bslug == "gujintangai" and s_["title"] == "正文") and not (spec.get("sub_single") and s_["title"] == title)]
                         numeric = sum(1 for _k, s_ in subs if s_["title"].isdigit()) * 2 > len(subs) and not spec.get("sub_vertical")
-                        if len(subs) >= (1 if spec.get("sub_single") else 2):
-                            sub = sub_toc_html([(k, ed_plain(esc(labels[k - 1] if labels and k - 1 < len(labels) else s_["title"])), s_["title"]) for k, s_ in subs], numeric)
+                        items = []
+                        for k, s_ in subs:
+                            items.append((k, ed_plain(esc(labels[k - 1] if labels and k - 1 < len(labels) else s_["title"])), s_["title"]))
+                            for ci_, c_ in enumerate(s_["chunks"]):      # 篇内带编号的小标题（一、二、（一）、第一章……）也进目录
+                                if c_.get("subh") and sub_kind(c_["o"]) != "u":
+                                    items.append((f"{k}h{ci_}", ed_plain(esc(c_["o"])), c_["o"]))
+                        if len(items) >= (1 if spec.get("sub_single") else 2):
+                            sub = sub_toc_html(items, numeric)
                     data.append(["l", ("index" if single else sl) + ".html", title_h(tt)])
+                    cur_entry = data[-1]
                 elif page_files:
                     data.append(["l", f"{sl}.html", title_h(tt)])
                 else:
@@ -2735,6 +2782,9 @@ def build_poetry(bslug, spec):
             toc = (f'<details class="toc side bk" open data-cur="{"index" if single else slug}.html"><summary>总目录</summary><ul></ul>'
                    f'<template>{sub}</template><noscript><p><a href="index.html">全书目录</a></p></noscript></details>'
                    f'<script src="toc.js?v={toc_ver}"></script>')
+            if spec.get("own_toc"):      # 丛书里每页是一本书：每本书单独一个目录下拉框，只列本书自己的目录（不把全丛书的书名都列进来）
+                toc = (f'<details class="toc side bk" open data-cur="{slug}.html"><summary>目录</summary>'
+                       f'<ul><li class="cur"><a href="{cur_entry[1]}" aria-current="page">{cur_entry[2]}</a>{sub}</li></ul></details>')
             if single and not sub:      # 全书只有一页、页内又无小目录：左侧不放只有一条的总目录
                 toc = ""
         elif secs:
