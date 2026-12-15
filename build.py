@@ -502,6 +502,12 @@ def _annotated_scan_spec(slug, title, author):
             "original_footer": "注释与题解均为原书所有；文字据书籍扫描件识别整理，尚未逐字校对。"}
 
 
+# 目录里每一页本身就是一本书（丛书、作品集）：页条目是书名，不加圆圈；书名下面的小目录才分一级（实心圆）、二级（空心圆）
+BOOK_PAGES = {"renwenyushehui", "mingzhumingyi", "luxunzuopinji", "sartrewenji", "kafuka", "bolangtesanjiemei"}
+BOOK_PAGES |= {k for k in ("yuhuazuopinji", "wangxiaobozuopinji", "moyanzuopinji", "maerkesizuopinji", "mishimazuopinji",
+                           "murakamizuopinji", "kawabatayasunarizuopinji", "jiechuanlongzhijiezuopinji", "natsumesosekizuopinji",
+                           "taizaizhizuopinji", "higashinozuopinji")}
+
 POETRY = {
     "wangguodiwang": _scan_spec("wangguodiwang", "中国历代亡国帝王传", "李祖德 主编"),
     "kaiguodiwang": _scan_spec("kaiguodiwang", "中国历代开国帝王传", "李祖德 主编"),
@@ -2460,7 +2466,7 @@ def build_poetry(bslug, spec):
                 toc_written.add(bslug)
                 (BOOKS_OUT / bslug).mkdir(parents=True, exist_ok=True)
                 (BOOKS_OUT / bslug / "toc.js").write_text(TOC_JS.replace("__DATA__", json.dumps(data, ensure_ascii=False, separators=(",", ":"))), encoding="utf8")
-            toc = (f'<details class="toc side" open data-cur="{"index" if single else slug}.html"><summary>总目录</summary><ul></ul>'
+            toc = (f'<details class="toc side{" bk" if bslug in BOOK_PAGES else ""}" open data-cur="{"index" if single else slug}.html"><summary>总目录</summary><ul></ul>'
                    f'<template>{sub}</template><noscript><p><a href="index.html">全书目录</a></p></noscript></details>'
                    f'<script src="toc.js?v={toc_ver}"></script>')
             if single and not sub:      # 全书只有一页、页内又无小目录：左侧不放只有一条的总目录
