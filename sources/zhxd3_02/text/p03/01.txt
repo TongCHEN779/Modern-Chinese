@@ -1,0 +1,27 @@
+# 译名表
+原：affricative 破裂摩擦的　intonation（广义）腔调
+原：alveolar 牙龈的，舌尖后音　iu-class (finals which begin
+原：apical vowels 舌尖元音　with iu-sound)撮口
+原：aspirated 吐气，次清　kaikoou (finals that do not be-
+原：“auslaut”韵尾　gin with i-, or u-, or iu-)
+原：character 汉字　开口
+原：consonant辅音　labial 唇的
+原：dental 舌尖前音　labiodental 唇齿的
+原：diphthong复合元音，两合元音　lateral边音
+原：final 韵母　liquid 次浊
+原：fricative 摩擦的　low（vowel) 低（元音）
+原：front前　manner of articulation发音方法
+原：glottal 喉的　medial 介母
+原：high（vowel)高（元音）　mixed（vowel）混（元音）
+原：i-class (finals which begin with　nasal 鼻音
+原：i-sound)齐齿　palatal颚化的，舌面的
+原：initial 声母　particles 语助词
+原：interval 音程　phonetics 语音学
+原：phonology 音韵学　with u-sound)合口
+原：pitch 音高　unaspirated 不吐气，全清
+原：place of articulation 发音部位　unrounded 不圆唇
+原：plosive 破裂的　value 音值
+原：rounded 圆唇　velar 舌根的
+原：tone 声调，四声　voiced，sonant带音，浊
+原：triphthong复合元音，三合元音　voiceless，surd 不带音，清
+原：u-class (finals which begin　vowel 元音
