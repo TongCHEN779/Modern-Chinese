@@ -3067,13 +3067,17 @@ def build_collection(slug):
 def build_home():
     def card(href, b):
         first = b["title"].lstrip("《")[0]
-        assert first in INITIAL, f"首页字母索引缺少“{first}”的拼音首字母（build.py INITIAL）"
-        return (f'<li data-letter="{INITIAL[first]}"><a href="books/{href}/index.html"><strong>{esc(b["title"])}</strong>'
+        if first.isascii() and first.isdigit():      # 书名以阿拉伯数字开头的归“0-9”
+            letter = "0-9"
+        else:
+            assert first in INITIAL, f"首页字母索引缺少“{first}”的拼音首字母（build.py INITIAL）"
+            letter = INITIAL[first]
+        return (f'<li data-letter="{letter}"><a href="books/{href}/index.html"><strong>{esc(b["title"])}</strong>'
                 f'<span>{esc(b["author"])}</span><p>{esc(b["intro"])}</p></a></li>')
     cards = ("".join(card(b["slug"], b) for b in BOOKS) + "".join(card(k, v) for k, v in POETRY.items() if k not in COLLECTION_OF)
              + "".join(card(k, dict(c, intro=c["home_intro"])) for k, c in COLLECTIONS.items() if "parent" not in c))
     letters = "".join(f'<button type="button" class="letter" data-letter="{c}" aria-pressed="false">{c}</button>'
-                      for c in "ABCDEFGHIJKLMNOPQRSTUVWXYZ")
+                      for c in ["0-9"] + list("ABCDEFGHIJKLMNOPQRSTUVWXYZ"))
     body = f"""<header class="top"><h1>现代文库<small>现代著作的整理本</small></h1></header>
 <main>
 <div class="book-search" role="search" aria-label="搜索书籍">
