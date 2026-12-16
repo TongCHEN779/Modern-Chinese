@@ -505,7 +505,12 @@ def _annotated_scan_spec(slug, title, author):
 # 目录里每一页本身就是一本书（丛书、作品集）：页条目是书名，不加圆圈；书名下面的小目录才分一级（实心圆）、二级（空心圆）
 BOOK_PAGES = {"renwenyushehui", "mingzhumingyi", "luxunzuopinji", "sartrewenji", "kafuka", "bolangtesanjiemei"}
 BOOK_PAGES |= {k for k in ("yuhuazuopinji", "wangxiaobozuopinji", "moyanzuopinji", "maerkesizuopinji", "mishimazuopinji",
-                           "murakamizuopinji", "kawabatayasunarizuopinji", "jiechuanlongzhijiezuopinji", "natsumesosekizuopinji", "daoqitengcunzuopinji",
+                           "murakamizuopinji", "kawabatayasunarizuopinji", "jiechuanlongzhijiezuopinji", "natsumesosekizuopinji", "daoqitengcunzuopinji", "anbugongfangzuopinji",
+                           "dubianchunyizuopinji",
+                           "tianshanhuadaizuopinji",
+                           "yongjinghefengzuopinji",
+                           "senouwaizuopinji",
+                           "linfumeizizuopinji",
                            "taizaizhizuopinji", "higashinozuopinji")}
 
 POETRY = {
@@ -689,6 +694,18 @@ POETRY = {
                          "original_footer": "据上海译文出版社、南海出版公司、北京十月文艺出版社等多种中文译本的扫描件识别整理（各篇译者不同，见来源说明），译注为各版所有，尚未逐字校对。"},
     "daoqitengcunzuopinji": {**_scan_spec("daoqitengcunzuopinji", "岛崎藤村（Tōson Shimazaki）", "［日］岛崎藤村 著"),
                              "original_footer": "据人民文学出版社、福建人民出版社、江苏人民出版社、河北教育出版社、百花文艺出版社的中文译本扫描件识别整理（各册译者不同，见来源说明），译注为各版所有，尚未逐字校对。"},
+    "anbugongfangzuopinji": {**_scan_spec("anbugongfangzuopinji", "安部公房（Kōbō Abe）", "［日］安部公房 著"),
+                             "original_footer": "据珠海出版社《安部公房文集》、作家出版社、台北书华出版事业有限公司的中文译本及社会科学文献出版社研究专著扫描件识别整理（各篇译者不同，见来源说明），注释为各版所有，尚未逐字校对。"},
+    "linfumeizizuopinji": {**_scan_spec("linfumeizizuopinji", "林芙美子（Fumiko Hayashi）", "［日］林芙美子 著"),
+        "original_footer": "据复旦大学出版社“林芙美子小说集”中文译本扫描件识别整理（各篇译者不同，见来源说明），译注为各版所有，尚未逐字校对。"},
+    "senouwaizuopinji": {**_scan_spec("senouwaizuopinji", "森鸥外（Ogai Mori）", "［日］森鸥外 著"),
+        "original_footer": "据北京燕山出版社《森鸥外精选集》、浙江文艺出版社《舞姬》扫描件识别整理（各篇译者不同，见来源说明），译注为各版所有，尚未逐字校对。"},
+    "yongjinghefengzuopinji": {**_scan_spec("yongjinghefengzuopinji", "永井荷风（Kafū Nagai）", "［日］永井荷风 著"),
+        "original_footer": "据上海译文出版社、南京大学出版社、四川文艺出版社、百花文艺出版社、作家出版社、河北教育出版社等中文译本扫描件识别整理（各篇译者不同，见来源说明），译注为各版所有，尚未逐字校对。"},
+    "tianshanhuadaizuopinji": {**_scan_spec("tianshanhuadaizuopinji", "田山花袋（Katai Tayama）", "［日］田山花袋 著"),
+        "original_footer": "据江苏人民出版社、四川文艺出版社的中文译本扫描件识别整理（各篇译者不同，见来源说明），译注为各版所有，尚未逐字校对。"},
+    "dubianchunyizuopinji": {**_scan_spec("dubianchunyizuopinji", "渡边淳一（Junichi Watanabe）", "［日］渡边淳一 著"),
+        "original_footer": "据青岛出版社、作家出版社、文汇出版社、上海人民出版社、文化艺术出版社等多种中文译本的扫描件与电子版整理（各书译者不同，部分无版权页，见来源说明），译注为各版所有，尚未逐字校对。"},
     "natsumesosekizuopinji": {**_scan_spec("natsumesosekizuopinji", "夏目漱石（Natsume Sōseki）", "［日］夏目漱石 著"),
                               "original_footer": "据上海译文出版社、人民文学出版社、华东师范大学出版社等多种中文译本的扫描件识别整理（各篇译者不同，见来源说明），译注为各版所有，尚未逐字校对。"},
     "yisuoyanyu": _scan_spec("yisuoyanyu", "一蓑烟雨任平生", "王充闾 著"),
@@ -1362,6 +1379,12 @@ BOOK_INTRO = {
     "bofuwazuopinji": "按小说、回忆录、论著分类整理的波伏娃作品：长篇小说《女客》《他人的血》《人都是要死的》，回忆录《她弥留之际》《向萨特告别：永别的仪式》，以及《第二性》全译本（分两卷）。",
     "murakamizuopinji": "按长篇小说、短篇小说、随笔、游记、访谈与研究分类整理的村上春树作品：《寻羊冒险记》《舞！舞！舞！》《奇鸟行状录》《1Q84》《刺杀骑士团长》等长篇，《再袭面包店》《神的孩子全跳舞》《没有女人的男人们》等短篇集，《终究悲哀的外国语》《当我谈跑步时，我谈些什么》等随笔，《远方的鼓声》等游记，以及《地下》《猫头鹰在黄昏起飞》和《村上春树小说艺术研究》；同一作品只取一个译本。",
     "daoqitengcunzuopinji": "按长篇小说、散文分类整理的岛崎藤村作品：《破戒》《春》《家》三部长篇，以及《千曲川速写》《故乡》《童年的故事》《静静的草屋及其他》等散文。",
+    "anbugongfangzuopinji": "按小说、戏剧、随笔、研究分类整理的安部公房作品：《砂女》《他人的脸》《燃烧的地图》《箱男》《樱花号方舟》《饥饿同盟》等长篇，《墙》等中短篇，剧本《幽灵在这儿》，以及李讴琳的研究专著《安部公房——都市中的文艺先锋》。",
+    "linfumeizizuopinji": "按长篇小说、中短篇小说、随笔分类整理的林芙美子作品：《放浪记》《浮云》两部长篇，以及《晚菊》《风琴与鱼町》《清贫记》等中短篇。",
+    "senouwaizuopinji": "按小说、随笔分类整理的森鸥外作品：长篇《青年》《雁》，《舞姬》《阿部家族》《山椒大夫》《高濑舟》等中短篇，另附生平及创作年表。",
+    "yongjinghefengzuopinji": "按小说、游记体短篇、随笔、日记分类整理的永井荷风作品：《地狱之花》《竞艳》《濹东绮谭》《隅田川》《法兰西物语》《美利坚物语》、散文随笔与《断肠亭日记》选；同一作品只取一个译本。",
+    "tianshanhuadaizuopinji": "田山花袋作品：《棉被》《乡村教师》《重右卫门的结局》。",
+    "dubianchunyizuopinji": "按长篇小说、中短篇小说、随笔分类整理的渡边淳一作品：《失乐园》《红花》《无影灯》《复乐园》《紫阳花日记》《麻醉》等长篇，《光与影》等中短篇，《钝感力》《男人这东西》《女人这东西》《男女有别》等随笔。",
     "natsumesosekizuopinji": "按长篇小说、短篇小说、随笔、游记分类整理的夏目漱石作品：《我是猫》《哥儿》《旅宿》，爱情三部曲《三四郎》《后来的事》《门》，后期三部曲《春分之后》《使者》《心》，以及《路边草》《明与暗》，另有短篇与随笔集和《满韩漫游》；同一作品只取一个译本。",
     "sartrewenji": "按小说、戏剧、文论、书信、哲学、传记研究分类整理的萨特作品：《恶心》《墙》《文字生涯》与长篇《自由之路》三部，《苍蝇》《隔离审讯》《脏手》《魔鬼与上帝》等九部戏剧，《什么是文学？》等文论，以及《寄语海狸》书信（据人民文学出版社《萨特文集》2005 年版）；另收《存在与虚无》《存在主义是一种人道主义》《辩证理性批判》两卷等哲学著作，以及波伏瓦《萨特传》《20世纪的两位知识分子：萨特与阿隆》等传记研究。",
     "yisuoyanyu": "王充闾散文集，分四辑，收《回归》《香冢》《情在不能醒》《西洋景》《一蓑烟雨任平生》等三十三篇，写乡土、历史人物与异域见闻，谈文论世。",
@@ -2916,6 +2939,12 @@ INITIAL.setdefault("波", "B")
 INITIAL.setdefault("芥", "J")
 INITIAL.setdefault("太", "T")
 INITIAL.setdefault("岛", "D")
+INITIAL.setdefault("安", "A")
+INITIAL.setdefault("渡", "D")
+INITIAL.setdefault("田", "T")
+INITIAL.setdefault("永", "Y")
+INITIAL.setdefault("森", "S")
+INITIAL.setdefault("林", "L")
 INITIAL.setdefault("王", "W")
 INITIAL.setdefault("莫", "M")
 INITIAL.setdefault("鲁", "L")
