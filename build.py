@@ -2468,6 +2468,7 @@ def split_compound(items):
     return out
 
 
+_BOOKEND = re.compile(r"^(?:序章|终章|楔子|尾章)(?:[\s　]|$)")
 _FRONT_TITLE = re.compile(r"(?:序|前言|引言|导言|导论|导读|说明|题记|代序|自序|译序|译者序|跋|后记)$")
 
 
@@ -2477,8 +2478,12 @@ def infer_sub_depths(titles):
     但出现在“第N部分”之类分部标题之后的无编号标题，是该部的下一级，直到下一个分部或结语、附录等篇末部分；
     紧跟在无编号标题后的单纯序号（一、二、三）才作它的下一级。"""
     depth, stack, part, out, last_u = {}, [], None, [], ""
+    kinds = {sub_kind(t) for t in titles}
+    chap = next((k for k in ("第#章", "第#回") if k in kinds), None)
     for t in titles:
         k = sub_kind(t)
+        if k == "u" and chap and _BOOKEND.match(t):      # “序章”“终章”与各章并列
+            k = chap
         if k == "u":
             if part and not _TAIL_TITLE.match(t):
                 out.append(depth[part] + 1)
@@ -2802,7 +2807,8 @@ def build_poetry(bslug, spec):
                     if spec.get("sub_toc", True):
                         labels = spec.get("sub_labels", {}).get(slug)
                         subs = [(k, s_) for k, s_ in enumerate(secs, 1) if not (s_["title"] == title and (not s_["chunks"] or spec.get("skip_lead_toc"))) and not (bslug == "gujintangai" and s_["title"] == "正文") and not (spec.get("sub_single") and s_["title"] == title)]
-                        numeric = sum(1 for _k, s_ in subs if s_["title"].isdigit()) * 2 > len(subs) and not spec.get("sub_vertical")
+                        numeric = (sum(1 for _k, s_ in subs if s_["title"].isdigit()) * 2 > len(subs) and not spec.get("sub_vertical")
+                                   and not any(s_["title"].startswith("第") for _k, s_ in subs))      # 有“第N章”时序号作下一级
                         items = []
                         for k, s_ in subs:
                             items.append((k, ed_plain(esc(labels[k - 1] if labels and k - 1 < len(labels) else s_["title"])), s_["title"]))
