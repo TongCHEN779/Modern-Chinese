@@ -16,6 +16,7 @@ def text_dir(slug):
     return ROOT / "sources" / slug / "text"
 
 
+_IMG_DONE = set()
 BOOKS_OUT = ROOT / "books"  # 生成的各书页面统一放在 books/<slug>/ 下
 
 NUM = "零一二三四五六七八九十"
@@ -2257,6 +2258,9 @@ def parse_poems(paths):
                     cur["chunks"].append({"o": o, "t": t, "verse": True, "notes": []})
                 else:
                     cur["chunks"].append({"o": ln[2:].strip(), "t": None, "verse": True, "notes": []})
+            elif ln.startswith("图片："):      # 插图：图片：文件名｜说明（文件放在 sources/<书>/img/，构建时复制到 books/<书>/img/）
+                fn, _, cap = ln[3:].partition("｜")
+                cur["chunks"].append({"img": fn.strip(), "cap": cap.strip(), "tbl": None, "notes": []})
             elif ln.startswith("图题："):
                 cur["chunks"].append({"o": ln[3:], "t": None, "diagram": True, "notes": []})
             elif ln.startswith("图行："):
@@ -2686,6 +2690,10 @@ def build_poetry(bslug, spec):
             held_cn_open = False   # 正处在“科白/曲牌 → 曲词”的连排中
             chunks_ = sec["chunks"]
             for ci, ch in enumerate(chunks_):
+                if ch.get("img"):
+                    _cap = ch.get("cap") or ""
+                    parts.append(f'<figure class="fig"><a href="img/{esc(ch["img"])}" target="_blank" rel="noopener"><img src="img/{esc(ch["img"])}" alt="{esc(_cap)}" loading="lazy" decoding="async"></a>' + (f'<figcaption>{esc(_cap)}</figcaption>' if _cap else "") + '</figure>')
+                    continue
                 if "tbl" in ch:
                     parts.append(table_html(ch["tbl"]))
                     continue
@@ -2911,6 +2919,11 @@ def build_poetry(bslug, spec):
 <footer>{source_note}{foot_text}</footer>"""
         out = BOOKS_OUT / bslug / ("index.html" if single else f"{slug}.html")
         out.parent.mkdir(parents=True, exist_ok=True)
+        _img_src = ROOT / "sources" / bslug / "img"
+        if _img_src.is_dir() and bslug not in _IMG_DONE:      # 书里的插图（图片：行）：每次构建同步一遍
+            import shutil
+            _IMG_DONE.add(bslug)
+            shutil.copytree(_img_src, BOOKS_OUT / bslug / "img", dirs_exist_ok=True)
         out.write_text(page(btitle if single else f'{title.replace("〈", "").replace("〉", "")}·{btitle}', body, r, True), encoding="utf8")
         if single and (BOOKS_OUT / bslug / f"{slug}.html").exists():
             (BOOKS_OUT / bslug / f"{slug}.html").unlink()

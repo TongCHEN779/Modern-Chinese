@@ -233,3 +233,8 @@ h4.tcap{margin:18px 0 4px;font-size:15px;color:var(--muted)}
 .toc.side ul.sub li.numrow,.toc.side ul.sub ul li.numrow{padding-left:0}
 .toc.side ul.sub li.numrow::before,.toc.side ul.sub ul li.numrow::before,.toc.side.bk ul.sub li.numrow::before,.toc.side.bk ul.sub ul li.numrow::before{content:none}
 .toc.side ul.sub li.numrow>ul.num{margin-left:0}
+
+/* 插图（图片：行） */
+figure.fig{margin:1.2em auto;text-align:center}
+figure.fig img{max-width:100%;height:auto;background:#fff;border:1px solid rgba(128,128,128,.25);border-radius:4px}
+figure.fig figcaption{margin-top:.4em;font-size:.85em;opacity:.7}
