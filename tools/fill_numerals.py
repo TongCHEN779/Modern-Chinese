@@ -226,7 +226,7 @@ class Book:
         for root, pdfroot in (("vision", None), ("cluster", OCR / "cluster" / "pdf")):
             if root == "vision" and "/vision/" in self.d:
                 stem = d.name
-                hit = list((OCR / "cluster" / "pdf").glob(f"*/{stem}.pdf"))
+                hit = list((OCR / "cluster" / "pdf").glob(f"*/{stem}.pdf")) + list((OCR / "cluster" / "pdf").glob(f"{stem}.pdf"))
                 return hit[0] if hit else None
             if root == "cluster" and self.d.startswith(str(OCR / "cluster") + "/"):
                 f = pdfroot / (str(d.relative_to(OCR / "cluster")) + ".pdf")
@@ -482,7 +482,10 @@ def page_top(book):
     for name in names[len(names) // 5: len(names) // 5 + 80]:
         if not name.endswith(".json"):
             continue
-        pg = load_page(os.path.join(book.d, name))
+        try:
+            pg = load_page(os.path.join(book.d, name))
+        except (OSError, ValueError):
+            continue
         if not pg:
             continue
         ys = [l["y0"] for l in pg["lines"] if l["x1"] - l["x0"] > 0.5 * pg["W"] and not in_margin(pg, l)]

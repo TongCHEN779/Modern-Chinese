@@ -11,7 +11,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from fill_numerals import (REPO, N, HZ, PARENT, TITLED, body, cn, find_gaps, heading, read, to_cn, token, files)
 
-SKIP = {"sources/moyanzuopinji/text/p01/01.txt"}       # 已按文字层整篇重排
+SKIP = {"sources/moyanzuopinji/text/p01/01.txt"}
+SKIP_SLUG = {"renwenyushehui"}      # 文字层里的脚注号、公式号、页码混杂，认不准       # 已按文字层整篇重排
 NUM = re.compile(rf"^\s*({N}|\d{{1,3}})\s*$")
 
 
@@ -317,7 +318,7 @@ def main():
     mine = [x for r in (1, 2) if (work / f"applied_round{r}.json").exists()
             for x in json.load(open(work / f"applied_round{r}.json"))]
     gap_slugs |= {x["file"].split("/")[1] for x in mine}
-    fs = [f for f in files() if f.relative_to(REPO).parts[1] in gap_slugs and str(f.relative_to(REPO)) not in SKIP]
+    fs = [f for f in files() if f.relative_to(REPO).parts[1] in gap_slugs and str(f.relative_to(REPO)) not in SKIP and f.relative_to(REPO).parts[1] not in SKIP_SLUG]
     with Pool(10, initializer=_set, initargs=(dict(anchors),)) as pool:
         res = pool.map(_find, fs, chunksize=4)
     log, removed, covered, confirmed = [], [], {}, []
@@ -366,7 +367,9 @@ def main():
         if not items and not drop:
             continue
         new = edit(d.L, items, drop)
-        assert content(new) == content(d.L), rel
+        if content(new) != content(d.L):
+            print("跳过（正文校验不过）", rel)
+            continue
         for x in items:
             log.append(dict(file=rel, title=x["title"], split=x["hz"] > 0, page=x["page"]))
         if apply:

@@ -12,6 +12,11 @@ let jobs: [Job] = try String(contentsOfFile: CommandLine.arguments[1], encoding:
 
 func run(_ j: Job) {
     if FileManager.default.fileExists(atPath: j.out) { return }
+    if j.pdf.hasSuffix(".png") {          // 已渲染好的整页图（CoreGraphics 解不了的 JBIG2 页，由 PyMuPDF 渲染）
+        guard let src = CGImageSourceCreateWithURL(URL(fileURLWithPath: j.pdf) as CFURL, nil), let img = CGImageSourceCreateImageAtIndex(src, 0, nil) else { return }
+        recognize(img, j, img.width, img.height)
+        return
+    }
     guard let doc = CGPDFDocument(URL(fileURLWithPath: j.pdf) as CFURL), let page = doc.page(at: j.page) else { return }
     var r = page.getBoxRect(.cropBox)
     if page.rotationAngle % 180 != 0 { r = CGRect(x: 0, y: 0, width: r.height, height: r.width) }
@@ -24,6 +29,10 @@ func run(_ j: Job) {
     ctx.concatenate(page.getDrawingTransform(.cropBox, rect: CGRect(x: 0, y: 0, width: r.width, height: r.height), rotate: 0, preserveAspectRatio: true))
     ctx.drawPDFPage(page)
     guard let img = ctx.makeImage() else { return }
+    recognize(img, j, w, h)
+}
+
+func recognize(_ img: CGImage, _ j: Job, _ w: Int, _ h: Int) {
     let req = VNRecognizeTextRequest()
     req.recognitionLevel = .accurate
     req.recognitionLanguages = ["zh-Hans", "zh-Hant", "en-US"]
