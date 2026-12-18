@@ -38,7 +38,7 @@
 原：1601　传教士利玛窦（Matueo Ricci) 前往北京
 原：1609　尼德兰联邦（United Provinces）与西班牙签订休战协定：
 原：　荷兰取得事实上的独立
-原：1611　《钦印（圣经〉研究》(King James Bible)出版
+原：1611　《钦印（圣经》研究》(King James Bible)出版
 原：1612　波墨，《曙光》(Aurora)
 原：1618　30年战争开始
 原：1618—1619　多特会议（Synod of Dort）加强了加尔文清教主义在荷兰的地位
@@ -130,7 +130,7 @@
 
 # 科学和技术
 原：1493　帕拉塞尔修斯（Paracelsus），瑞士炼金术土诞生
-原：1496　雷格蒙塔努斯（Regiomontanus），《托勒密的（大综合论〉纲要》(Epitome of Ptolemy's Almagest)
+原：1496　雷格蒙塔努斯（Regiomontanus），《托勒密的（大综合论》纲要》(Epitome of Ptolemy's Almagest)
 原：1501　卡尔丹诺（Cardano）出生
 原：1556　阿格里科拉(Agricola)，《论治金》(Dere metallica)
 原：1564　伽利略（Galileo）出生

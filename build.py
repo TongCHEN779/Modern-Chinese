@@ -2426,6 +2426,7 @@ _N = "[0-9０-９一二三四五六七八九十百零〇两]"
 _UNIT = {"部分": "部"}
 _SUB_FIRST = re.compile(rf"^第{_N}+(部分|[部编卷篇集辑章回话讲课节幕场段])")
 _SUB_LEAD = re.compile(rf"^([卷部编篇]){_N}+")
+_SUB_PAREN = re.compile(rf"^[（(]\s*(?:{_N}+|[IVXLivxl]+)\s*[）)]")
 _SUB_NUMBERED = re.compile(rf"^({_N}+|[IVXLivxl]+)(?:[、．.]|\s|$)")
 
 
@@ -2437,6 +2438,10 @@ def sub_kind(t):
     m = _SUB_LEAD.match(t)
     if m:
         return m.group(1) + "#"
+    if _SUB_PAREN.match(t):      # （一）（二）（1）（2）：各自是“一、”“1.”之下的一级
+        return "pa" if re.match(r"^[（(]\s*[0-9０-９]", t) else "pc"
+    if t[:1] in "「『":      # 「特立独行」这类带引号的小标题：归为一类，挂在前面的无编号标题之下
+        return "q"
     m = _SUB_NUMBERED.match(t)
     if m:
         c = m.group(1)[0]
@@ -2501,7 +2506,7 @@ def infer_sub_depths(titles):
         if k in stack:
             del stack[stack.index(k) + 1:]
         else:
-            if stack and stack[-1] == "u" and (not sub_pure(t) or _FRONT_TITLE.search(last_u)):      # “译本序”之后的一、二、三是正文章节，不是序的下一级
+            if stack and stack[-1] == "u" and ((not sub_pure(t) and k not in ("q", "ar")) or _FRONT_TITLE.search(last_u)):      # “译本序”之后的一、二、三是正文章节，不是序的下一级
                 stack = []
             stack.append(k)
         depth.setdefault(k, len(stack))
