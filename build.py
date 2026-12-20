@@ -505,6 +505,7 @@ def _annotated_scan_spec(slug, title, author):
 
 # 目录里每一页本身就是一本书（丛书、作品集）：页条目是书名，不加圆圈；书名下面的小目录才分一级（实心圆）、二级（空心圆）
 BOOK_PAGES = {"renwenyushehui", "mingzhumingyi", "luxunzuopinji", "sartrewenji", "kafuka", "bolangtesanjiemei"}
+BOOK_PAGES |= {"ertonghua", "dumas", "gogol", "maugham", "dickens", "wilde", "maupassant", "moliere"}
 BOOK_PAGES |= {k for k in ("yuhuazuopinji", "wangxiaobozuopinji", "moyanzuopinji", "maerkesizuopinji", "mishimazuopinji",
                            "murakamizuopinji", "kawabatayasunarizuopinji", "jiechuanlongzhijiezuopinji", "natsumesosekizuopinji", "daoqitengcunzuopinji", "anbugongfangzuopinji",
                            "dubianchunyizuopinji",
@@ -1365,13 +1366,13 @@ BOOK_INTRO = {
     "bnbz_98": "长篇小说。以关中白鹿原上白、鹿两家三代人的恩怨纠葛为主线，写清末至一九四九年间原上的宗族生活与社会变迁。",
     "bnbz_99": "当代诗人舒婷的诗选，分三辑收入《会唱歌的鸢尾花》《双桅船》《秋思》中的抒情诗，含《致橡树》《神女峰》《惠安女子》等。",
     "bnbz_100": "长篇小说。以康巴藏区麦其土司家的“傻子”二少爷的视角，讲述土司制度在罂粟种植、家族争斗与时代变革中走向崩溃的故事。",
-    "dickens": "收《圣诞颂歌》《大卫·科波菲尔（上）》等26种，含不同译本；每种为一个分组，按章（篇）阅读。",
-    "maugham": "收《书与你》《人性的枷锁》等20种，含不同译本；每种为一个分组，按章（篇）阅读。",
-    "gogol": "收《果戈理传》《果戈理全集 第1卷：狄康卡近乡夜话》等13种，含不同译本；每种为一个分组，按章（篇）阅读。",
-    "dumas": "收《三个火枪手（上）》《三个火枪手（下）》等26种，含不同译本；每种为一个分组，按章（篇）阅读。",
-    "moliere": "收《伪君子（青少年必读本）》《伪君子：莫里哀戏剧经典》等14种，含不同译本；每种为一个分组，按章（篇）阅读。",
-    "maupassant": "收《一生》《于松太太的贞洁少男》等36种，含不同译本；每种为一个分组，按章（篇）阅读。",
-    "wilde": "收《奥斯卡·王尔德传：顺流，逆流》《灵魂的毁灭》等11种，含不同译本；每种为一个分组，按章（篇）阅读。",
+    "dickens": "收《圣诞颂歌》《大卫·科波菲尔（上）》等26种，含不同译本；每种一页，书内按章（篇）分节。",
+    "maugham": "收《书与你》《人性的枷锁》等20种，含不同译本；每种一页，书内按章（篇）分节。",
+    "gogol": "收《果戈理传》《果戈理全集 第1卷：狄康卡近乡夜话》等13种，含不同译本；每种一页，书内按章（篇）分节。",
+    "dumas": "收《三个火枪手（上）》《三个火枪手（下）》等26种，含不同译本；每种一页，书内按章（篇）分节。",
+    "moliere": "收《伪君子（青少年必读本）》《伪君子：莫里哀戏剧经典》等14种，含不同译本；每种一页，书内按章（篇）分节。",
+    "maupassant": "收《一生》《于松太太的贞洁少男》等36种，含不同译本；每种一页，书内按章（篇）分节。",
+    "wilde": "收《奥斯卡·王尔德传：顺流，逆流》《灵魂的毁灭》等11种，含不同译本；每种一页，书内按章（篇）分节。",
     "ertonghua": "俄罗斯民间童话与文学童话选集十一册：普希金童话诗、阿法纳西耶夫民间故事、谢德林、迦尔洵、托尔斯泰等。",
     "ershishijideshu": "《纽约时报书评》百年精选：按年代编排1897至1997年的书评、访谈、来函与随笔，另收1972至1997年编辑选书及各年代文学轶闻。",
     "ershishijizhongguowenxuezuopinxuan": "按上、中、下三编分散文、诗歌、小说、戏剧各部分，选收鲁迅、周作人、冰心、曹禺、巴金、老舍、张爱玲，以及北岛、莫言、余华等现当代作家的作品或节选，每篇附阅读思考。",
