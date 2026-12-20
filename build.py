@@ -650,6 +650,163 @@ POETRY = {
     "bnbz_98": _scan_spec("bnbz_98", "白鹿原", "陈忠实 著"),
     "bnbz_99": _scan_spec("bnbz_99", "舒婷的诗", "舒婷 著"),
     "bnbz_100": _scan_spec("bnbz_100", "尘埃落定", "阿来 著"),
+    "wilde_11": _scan_spec("wilde_11", "道连·格雷的画像", "［爱尔兰］奥斯卡·王尔德（Oscar Wilde） 著，黄源深 译"),
+    "wilde_10": _scan_spec("wilde_10", "走向绝对：王尔德、里尔克、茨维塔耶娃", "［法］茨维坦·托多罗夫（Tzvetan Todorov） 著，朱静 译"),
+    "wilde_09": _scan_spec("wilde_09", "谎言的衰落：王尔德艺术批评文选", "［英］奥斯卡·王尔德（Oscar Wilde） 著，萧易 译"),
+    "wilde_08": _scan_spec("wilde_08", "笔杆子、画笔和毒药", "［英］奥斯卡·王尔德（Oscar Wilde） 著，杨东霞、罗汉 等译，唐濛 编"),
+    "wilde_07": _scan_spec("wilde_07", "理想丈夫与不可儿戏：王尔德的两出喜剧", "［英］奥斯卡·王尔德（Oscar Wilde） 著，余光中 译"),
+    "wilde_06": _scan_spec("wilde_06", "王尔德读书随笔", "［英］奥斯卡·王尔德（Oscar Wilde） 著，张介明 译"),
+    "wilde_05": _scan_spec("wilde_05", "王尔德诗选", "［英］奥斯卡·王尔德（Oscar Wilde） 著，袁宪军 译"),
+    "wilde_04": _scan_spec("wilde_04", "王尔德作品集", "［爱尔兰］奥斯卡·王尔德（Oscar Wilde） 著，黄源深 等译"),
+    "wilde_03": _scan_spec("wilde_03", "狱中记", "［英］奥斯卡·王尔德（Oscar Wilde） 著，孙宜学 译"),
+    "wilde_02": _scan_spec("wilde_02", "灵魂的毁灭", "［英］奥斯卡·王尔德（Oscar Wilde） 著，姜允麟 译"),
+    "wilde_01": _scan_spec("wilde_01", "奥斯卡·王尔德传：顺流，逆流", "［美］理查德·艾尔曼（Richard Ellmann） 著，萧易 译"),
+    "moliere_14": _scan_spec("moliere_14", "莫里哀戏剧全集（第4卷）", "［法］莫里哀（Molière） 著，肖熹光 译"),
+    "moliere_13": _scan_spec("moliere_13", "莫里哀戏剧全集（第3卷）", "［法］莫里哀（Molière） 著，肖熹光 译"),
+    "moliere_12": _scan_spec("moliere_12", "莫里哀戏剧全集（第2卷）", "［法］莫里哀（Molière） 著，肖熹光 译"),
+    "moliere_11": _scan_spec("moliere_11", "莫里哀戏剧全集（第1卷）", "［法］莫里哀（Molière） 著，肖熹光 译"),
+    "moliere_10": _scan_spec("moliere_10", "莫里哀喜剧选（中）", "［法］莫里哀（Molière） 著，赵少侯、王了一 等译"),
+    "moliere_09": _scan_spec("moliere_09", "莫里哀喜剧选（下）", "［法］莫里哀（Molière） 著，赵少侯、王了一 等译"),
+    "moliere_08": _scan_spec("moliere_08", "莫里哀喜剧选（上）", "［法］莫里哀（Molière） 著，赵少侯、王了一 等译"),
+    "moliere_07": _scan_spec("moliere_07", "莫里哀喜剧选", "［法］莫里哀（Molière） 著，赵少侯 等译"),
+    "moliere_06": _scan_spec("moliere_06", "莫里哀喜剧全集 第4卷", "［法］莫里哀（Molière） 著，李健吾 译"),
+    "moliere_05": _scan_spec("moliere_05", "莫里哀喜剧全集 第3卷", "［法］莫里哀（Molière） 著，李健吾 译"),
+    "moliere_04": _scan_spec("moliere_04", "莫里哀喜剧全集 第2卷", "［法］莫里哀（Molière） 著，李健吾 译"),
+    "moliere_03": _scan_spec("moliere_03", "莫里哀喜剧全集 第1卷", "［法］莫里哀（Molière） 著，李健吾 译"),
+    "moliere_02": _scan_spec("moliere_02", "伪君子：莫里哀戏剧经典", "［法］莫里哀（Molière） 著，李玉民 译"),
+    "moliere_01": _scan_spec("moliere_01", "伪君子（青少年必读本）", "［法］莫里哀（Molière） 著，谈戈 改写"),
+    "maupassant_36": _scan_spec("maupassant_36", "隆多里姐妹", "［法］莫泊桑（Guy de Maupassant） 著，赵少侯 译"),
+    "maupassant_35": _scan_spec("maupassant_35", "菲菲小姐", "［法］莫泊桑（Guy de Maupassant） 著，赵少侯 译"),
+    "maupassant_34": _scan_spec("maupassant_34", "莫泊桑短篇小说选", "［法］莫泊桑（Guy de Maupassant） 著，柳鸣九 译"),
+    "maupassant_33": _scan_spec("maupassant_33", "莫泊桑短篇小说全集 第4卷", "［法］莫泊桑（Guy de Maupassant） 著，李青崖 译"),
+    "maupassant_32": _scan_spec("maupassant_32", "莫泊桑短篇小说全集 第3卷", "［法］莫泊桑（Guy de Maupassant） 著，李青崖 译"),
+    "maupassant_31": _scan_spec("maupassant_31", "莫泊桑短篇小说全集 第2卷", "［法］莫泊桑（Guy de Maupassant） 著，李青崖 译"),
+    "maupassant_30": _scan_spec("maupassant_30", "莫泊桑短篇小说全集 第1卷", "［法］莫泊桑（Guy de Maupassant） 著，李青崖 译"),
+    "maupassant_29": _scan_spec("maupassant_29", "莫泊桑小说全集 第9卷：中短篇小说（1886.10—1891.1）", "［法］莫泊桑（Guy de Maupassant） 著，桂裕芳 主编，邵济源、赵克非、严胜男、刘自强、桂裕芳 译"),
+    "maupassant_28": _scan_spec("maupassant_28", "莫泊桑小说全集 第8卷：中短篇小说（1885.1—1886.10）", "［法］莫泊桑（Guy de Maupassant） 著，桂裕芳 主编，王庭荣、刘自强、严胜男 译"),
+    "maupassant_27": _scan_spec("maupassant_27", "莫泊桑小说全集 第7卷：中短篇小说（1884.4—1884.12）", "［法］莫泊桑（Guy de Maupassant） 著，桂裕芳 主编，王庭荣、王宜平、王尚民、桂裕芳、王肖民 译"),
+    "maupassant_26": _scan_spec("maupassant_26", "莫泊桑小说全集 第6卷：中短篇小说（1883.6—1884.3）", "［法］莫泊桑（Guy de Maupassant） 著，桂裕芳 主编，顾嘉琛、万美君、康勤 译"),
+    "maupassant_25": _scan_spec("maupassant_25", "莫泊桑小说全集 第5卷：中短篇小说（1882.3—1883.5）", "［法］莫泊桑（Guy de Maupassant） 著，桂裕芳 主编，万美君、康勤、孙伟红、刘莉、由权、杨国政、段映红 译"),
+    "maupassant_24": _scan_spec("maupassant_24", "莫泊桑小说全集 第4卷：中短篇小说（1875—1882.3）", "［法］莫泊桑（Guy de Maupassant） 著，顾微微、李玉民、黄曙、刘莉、魏柯玲 等译"),
+    "maupassant_23": _scan_spec("maupassant_23", "莫泊桑小说全集 第3卷：胜过死亡、我们的心、三钟经", "［法］莫泊桑（Guy de Maupassant） 著，桂裕芳 译"),
+    "maupassant_22": _scan_spec("maupassant_22", "莫泊桑小说全集 第2卷：长篇小说", "［法］莫泊桑（Guy de Maupassant） 著，蔡鸿滨、桂裕芳、万美君 译"),
+    "maupassant_21": _scan_spec("maupassant_21", "莫泊桑小说全集 第1卷：长篇小说", "［法］莫泊桑（Guy de Maupassant） 著，桂裕芳、袁树仁 译"),
+    "maupassant_20": _scan_spec("maupassant_20", "羊脂球", "［法］莫泊桑（Guy de Maupassant） 著，王振孙、郝运、赵少侯 译"),
+    "maupassant_19": _scan_spec("maupassant_19", "米隆老爹", "［法］莫泊桑（Guy de Maupassant） 著，郝运、赵少侯、王振孙 译"),
+    "maupassant_18": _scan_spec("maupassant_18", "米斯蒂", "［法］莫泊桑（Guy de Maupassant） 著，王振孙、郝运 译"),
+    "maupassant_17": _scan_spec("maupassant_17", "空有玉貌", "［法］莫泊桑（Guy de Maupassant） 著，王振孙、赵少侯、郝运 译"),
+    "maupassant_16": _scan_spec("maupassant_16", "白天和黑夜的故事", "［法］莫泊桑（Guy de Maupassant） 著，郝运、王振孙、赵少侯 译"),
+    "maupassant_15": _scan_spec("maupassant_15", "漂亮朋友", "［法］莫泊桑（Guy de Maupassant） 著，张冠尧 译"),
+    "maupassant_14": _scan_spec("maupassant_14", "泰利埃公馆", "［法］莫泊桑（Guy de Maupassant） 著，郝运、王振孙 译"),
+    "maupassant_13": _scan_spec("maupassant_13", "月光", "［法］莫泊桑（Guy de Maupassant） 著，赵少侯、郝运、王振孙 译"),
+    "maupassant_12": _scan_spec("maupassant_12", "新婚旅行", "［法］莫泊桑（Guy de Maupassant） 著，郝运、王振孙 译"),
+    "maupassant_11": _scan_spec("maupassant_11", "巴黎——市民的星期日", "［法］莫泊桑（Guy de Maupassant） 著，郝运、王振孙 译"),
+    "maupassant_10": _scan_spec("maupassant_10", "巴朗先生", "［法］莫泊桑（Guy de Maupassant） 著，王振孙、郝运 译"),
+    "maupassant_09": _scan_spec("maupassant_09", "左手", "［法］莫泊桑（Guy de Maupassant） 著，王振孙、郝运 译"),
+    "maupassant_08": _scan_spec("maupassant_08", "山鹬的故事", "［法］莫泊桑（Guy de Maupassant） 著，郝运、王振孙、赵少侯 译"),
+    "maupassant_07": _scan_spec("maupassant_07", "小萝克", "［法］莫泊桑（Guy de Maupassant） 著，王振孙、郝运 译"),
+    "maupassant_06": _scan_spec("maupassant_06", "密斯哈丽特", "［法］莫泊桑（Guy de Maupassant） 著，郝运、王振孙、赵少侯 译"),
+    "maupassant_05": _scan_spec("maupassant_05", "奥尔拉", "［法］莫泊桑（Guy de Maupassant） 著，郝运、王振孙、赵少侯 译"),
+    "maupassant_04": _scan_spec("maupassant_04", "图瓦", "［法］莫泊桑（Guy de Maupassant） 著，赵少侯、郝运、王振孙 译"),
+    "maupassant_03": _scan_spec("maupassant_03", "伊薇特", "［法］莫泊桑（Guy de Maupassant） 著，王振孙、郝运、赵少侯 译"),
+    "maupassant_02": _scan_spec("maupassant_02", "于松太太的贞洁少男", "［法］莫泊桑（Guy de Maupassant） 著，郝运、王振孙 译"),
+    "maupassant_01": _scan_spec("maupassant_01", "一生", "［法］莫泊桑（Guy de Maupassant） 著，盛澄华 译"),
+    "maugham_20": _scan_spec("maugham_20", "贵族夫人的梦——毛姆戏剧选", "［英］毛姆（William Somerset Maugham） 著，李珏、俞亢咏、李济 译"),
+    "maugham_19": _scan_spec("maugham_19", "西班牙主题变奏", "［英］毛姆（William Somerset Maugham） 著，李晓愚 译"),
+    "maugham_18": _scan_spec("maugham_18", "英国间谍阿兴登", "［英］毛姆（William Somerset Maugham） 著，俞亢咏 译"),
+    "maugham_17": _scan_spec("maugham_17", "毛姆随想录", "［英］毛姆（William Somerset Maugham） 著，俞亢咏 译"),
+    "maugham_16": _scan_spec("maugham_16", "毛姆读书随笔", "［英］威廉·萨默塞特·毛姆（William Somerset Maugham） 著，郑小琦 译"),
+    "maugham_15": _scan_spec("maugham_15", "毛姆读书随想录", "［英］威廉·萨默塞特·毛姆（William Somerset Maugham） 著，刘文荣 译"),
+    "maugham_14": _scan_spec("maugham_14", "毛姆读书心得", "［英］威廉·萨默塞特·毛姆（William Somerset Maugham） 著，刘文荣 译"),
+    "maugham_13": _scan_spec("maugham_13", "毛姆短篇小说集", "［英］威廉·萨默塞特·毛姆（William Somerset Maugham） 著，冯亦代 等 译"),
+    "maugham_12": _scan_spec("maugham_12", "毛姆传：毛姆的私密生活", "［英］赛琳娜·黑斯廷斯（Selina Hastings） 著，赵文伟 译"),
+    "maugham_11": _scan_spec("maugham_11", "总结", "［英］威廉·萨默塞特·毛姆（William Somerset Maugham） 著，孙戈 译"),
+    "maugham_10": _scan_spec("maugham_10", "巨匠与杰作", "［英］威廉·萨默塞特·毛姆（William Somerset Maugham） 著，李锋 译"),
+    "maugham_09": _scan_spec("maugham_09", "寻欢作乐（章含之、洪晃译）", "［英］威廉·萨默塞特·毛姆（William Somerset Maugham） 著，章含之、洪晃 译，陈琳 校"),
+    "maugham_08": _scan_spec("maugham_08", "寻欢作乐（李珏译）", "［英］威廉·萨默塞特·毛姆（William Somerset Maugham） 著，李珏 译"),
+    "maugham_07": _scan_spec("maugham_07", "天作之合：毛姆短篇小说选", "［英］威廉·萨默塞特·毛姆（William Somerset Maugham） 著，佟孝功 等 译"),
+    "maugham_06": _scan_spec("maugham_06", "在中国屏风上", "［英］威廉·萨默塞特·毛姆（William Somerset Maugham） 著，陈寿庚 译"),
+    "maugham_05": _scan_spec("maugham_05", "刀锋", "［英］威廉·萨默塞特·毛姆（William Somerset Maugham） 著，周煦良 译"),
+    "maugham_04": _scan_spec("maugham_04", "兰贝斯的丽莎·别墅之夜", "［英］威廉·萨默塞特·毛姆（William Somerset Maugham） 著，俞亢咏 译"),
+    "maugham_03": _scan_spec("maugham_03", "作家笔记", "［英］威廉·萨默塞特·毛姆（William Somerset Maugham） 著，陈星 译"),
+    "maugham_02": _scan_spec("maugham_02", "人性的枷锁", "［英］威廉·萨默塞特·毛姆（William Somerset Maugham） 著，张增健、倪俊、张柏然 译"),
+    "maugham_01": _scan_spec("maugham_01", "书与你", "［英］威廉·萨默塞特·毛姆（William Somerset Maugham） 著"),
+    "gogol_13": _scan_spec("gogol_13", "生活中的果戈理", "［俄］魏列萨耶夫（Vikenty Veresaev） 著，周启超、吴晓都 译"),
+    "gogol_12": _scan_spec("gogol_12", "果戈理选集 第二卷：彼得堡故事、钦差大臣、婚事", "［俄］尼古拉·果戈理（Nikolai Gogol） 著，满涛 译"),
+    "gogol_11": _scan_spec("gogol_11", "果戈理选集 第一卷：狄康卡近乡夜话、密尔格拉得", "［俄］尼古拉·果戈理（Nikolai Gogol） 著，满涛 译"),
+    "gogol_10": _scan_spec("gogol_10", "果戈理评论集", "袁晚禾、陈殿兴 编选"),
+    "gogol_09": _scan_spec("gogol_09", "果戈理散文选", "［俄］尼古拉·果戈理（Nikolai Gogol） 著，刘季星 译"),
+    "gogol_08": _scan_spec("gogol_08", "果戈理全集 第7卷：与友人书简选", "［俄］尼古拉·果戈理（Nikolai Gogol） 著，吴国璋 译"),
+    "gogol_07": _scan_spec("gogol_07", "果戈理全集 第6卷：文论书简", "［俄］尼古拉·果戈理（Nikolai Gogol） 著，冯玉律、冯春、吴国璋 译"),
+    "gogol_06": _scan_spec("gogol_06", "果戈理全集 第5卷：戏剧作品", "［俄］尼古拉·果戈理（Nikolai Gogol） 著，刘逢祺 译"),
+    "gogol_05": _scan_spec("gogol_05", "果戈理全集 第4卷：死魂灵", "［俄］尼古拉·果戈理（Nikolai Gogol） 著，郑海凌 译"),
+    "gogol_04": _scan_spec("gogol_04", "果戈理全集 第3卷：彼得堡故事", "［俄］尼古拉·果戈理（Nikolai Gogol） 著，徐振亚 译"),
+    "gogol_03": _scan_spec("gogol_03", "果戈理全集 第2卷：密尔格拉得", "［俄］尼古拉·果戈理（Nikolai Gogol） 著，陈恩冬、冯玉律 译"),
+    "gogol_02": _scan_spec("gogol_02", "果戈理全集 第1卷：狄康卡近乡夜话", "［俄］尼古拉·果戈理（Nikolai Gogol） 著，何茂正 译"),
+    "gogol_01": _scan_spec("gogol_01", "果戈理传", "［苏］伊·佐洛图斯基（Igor Zolotussky） 著，刘伦振、曾正平、杜嘉蓁 译"),
+    "ertonghua_11": _scan_spec("ertonghua_11", "玛莎和大黑熊", "［俄］阿·托尔斯泰（Aleksey Tolstoy）等 著，杨骅、姚龙宝 等 译"),
+    "ertonghua_10": _scan_spec("ertonghua_10", "托尔斯泰童话集", "［俄］列夫·托尔斯泰（Leo Tolstoy） 著，吴承均 译，余之介 校阅"),
+    "ertonghua_09": _scan_spec("ertonghua_09", "狐狸太太和猫先生", "［俄］涅恰耶夫（Nechaev）等 著，侯华甫、傅石球 等 译"),
+    "ertonghua_08": _scan_spec("ertonghua_08", "猎手和斑鸠姑娘", "［俄］阿·托尔斯泰（Aleksey Tolstoy）等 著，张秋瑾、吴健平 等 译"),
+    "ertonghua_07": _scan_spec("ertonghua_07", "了不起的伊凡", "［俄］普拉东诺夫（Andrei Platonov）等 著，翁文达、瞿奚 等 译"),
+    "ertonghua_06": _scan_spec("ertonghua_06", "青蛙公主", "［俄］亚·尼·阿法纳西耶夫（Aleksandr Afanasyev） 搜集整理，潘稼民 译"),
+    "ertonghua_05": _scan_spec("ertonghua_05", "小红花", "［俄］阿·托尔斯泰（Aleksey Tolstoy）等 著，陈自新、朱志顺 等 译"),
+    "ertonghua_04": _scan_spec("ertonghua_04", "鲁斯兰与柳德米拉", "［俄］亚历山大·谢尔盖耶奇·普希金（Alexander Pushkin） 著，余振 译"),
+    "ertonghua_03": _scan_spec("ertonghua_03", "蛤蟆与玫瑰", "［俄］弗·迦尔洵（Vsevolod Garshin）等 著，黄成来、金留春 等 译"),
+    "ertonghua_02": _scan_spec("ertonghua_02", "农夫和将军的故事", "［俄］萨尔蒂科夫-谢德林（Saltykov-Shchedrin） 著，张孟恢 译"),
+    "ertonghua_01": _scan_spec("ertonghua_01", "普希金童话诗　小驼马", "［俄］亚历山大·普希金（Alexander Pushkin）、彼得·叶尔肖夫（Pyotr Yershov） 著，任溶溶 译"),
+    "dumas_26": _scan_spec("dumas_26", "黑郁金香", "［法］大仲马（Alexandre Dumas） 著，郝运 译"),
+    "dumas_25": _scan_spec("dumas_25", "风雨术士——巴尔萨莫男爵", "［法］大仲马（Alexandre Dumas） 著，高临 译"),
+    "dumas_24": _scan_spec("dumas_24", "阿芒得骑士", "［法］大仲马（Alexandre Dumas） 著，李爽秋、金常政、丁履桂、郑瑶 译"),
+    "dumas_23": _scan_spec("dumas_23", "阿斯加尼奥", "［法］大仲马（Alexandre Dumas） 著，韩沪麟 译"),
+    "dumas_22": _scan_spec("dumas_22", "蒙梭罗夫人", "［法］大仲马（Alexandre Dumas） 著，陈祚敏 译"),
+    "dumas_21": _scan_spec("dumas_21", "红屋骑士", "［法］大仲马（Alexandre Dumas） 著，罗玉君 译"),
+    "dumas_20": _scan_spec("dumas_20", "玛戈王后", "［法］大仲马（Alexandre Dumas） 著，郝运、朱角、陈乐 译"),
+    "dumas_19": _scan_spec("dumas_19", "王后的项链", "［法］大仲马（Alexandre Dumas） 著，王振孙、韩沪麟 译"),
+    "dumas_18": _scan_spec("dumas_18", "浪荡天才——大仲马回忆录", "［法］大仲马（Alexandre Dumas） 著，白英瑞 编译"),
+    "dumas_17": _scan_spec("dumas_17", "暴君末日", "［法］大仲马（Alexandre Dumas） 著，全小虎 译"),
+    "dumas_16": _scan_spec("dumas_16", "昂热·皮都", "［法］大仲马（Alexandre Dumas） 著，叶尊、吴丹丽 译"),
+    "dumas_15": _scan_spec("dumas_15", "恶狼司令", "［法］大仲马（Alexandre Dumas） 著，陈训明 译"),
+    "dumas_14": _scan_spec("dumas_14", "布拉热洛纳子爵（中）", "［法］大仲马（Alexandre Dumas） 著，郝运、汪振 译"),
+    "dumas_13": _scan_spec("dumas_13", "布拉热洛纳子爵（下）", "［法］大仲马（Alexandre Dumas） 著，陈乐、郝运 译"),
+    "dumas_12": _scan_spec("dumas_12", "布拉热洛纳子爵（上）", "［法］大仲马（Alexandre Dumas） 著，谭玉培、吴丹丽 译"),
+    "dumas_11": _scan_spec("dumas_11", "基督山伯爵", "［法］大仲马（Alexandre Dumas） 著，韩沪麟、周克希 译"),
+    "dumas_10": _scan_spec("dumas_10", "四十五卫士", "［法］大仲马（Alexandre Dumas） 著，郝运、周克希 等译"),
+    "dumas_09": _scan_spec("dumas_09", "双雄记", "［法］大仲马（Alexandre Dumas） 著，王振孙 译"),
+    "dumas_08": _scan_spec("dumas_08", "加里波迪回忆录", "［法］亚历山大·大仲马（Alexandre Dumas） 编，［英］R. S. 加尼特（R. S. Garnett） 英译，黄鸿钊、邓自强、陈锌、罗家琅 译"),
+    "dumas_07": _scan_spec("dumas_07", "侠隐记", "［法］大仲马（Alexandre Dumas） 著，伍光建（君朔） 译"),
+    "dumas_06": _scan_spec("dumas_06", "侠盗罗宾汉", "［法］大仲马（Alexandre Dumas） 著，乔娟 译"),
+    "dumas_05": _scan_spec("dumas_05", "二十年后（下）", "［法］大仲马（Alexandre Dumas） 著，傅辛 译"),
+    "dumas_04": _scan_spec("dumas_04", "二十年后（上）", "［法］大仲马（Alexandre Dumas） 著，傅辛 译"),
+    "dumas_03": _scan_spec("dumas_03", "三剑客", "［法］大仲马（Alexandre Dumas） 著，王伏萍 译"),
+    "dumas_02": _scan_spec("dumas_02", "三个火枪手（下）", "［法］大仲马（Alexandre Dumas） 著，李青崖 译"),
+    "dumas_01": _scan_spec("dumas_01", "三个火枪手（上）", "［法］大仲马（Alexandre Dumas） 著，李青崖 译"),
+    "dickens_26": _scan_spec("dickens_26", "雾都孤儿", "［英］查尔斯·狄更斯（Charles Dickens） 著，黄雨石 译"),
+    "dickens_25": _scan_spec("dickens_25", "远大前程（主万、叶尊译）", "［英］查尔斯·狄更斯（Charles Dickens） 著，主万、叶尊 译"),
+    "dickens_24": _scan_spec("dickens_24", "大卫·考坡菲", "［英］查尔斯·狄更斯（Charles Dickens） 著，董秋斯 译"),
+    "dickens_23": _scan_spec("dickens_23", "董贝父子", "［英］查尔斯·狄更斯（Charles Dickens） 著，祝庆英 译"),
+    "dickens_22": _scan_spec("dickens_22", "马丁·瞿述伟（下）", "［英］查尔斯·狄更斯（Charles Dickens） 著，叶维之 译"),
+    "dickens_21": _scan_spec("dickens_21", "马丁·瞿述伟（上）", "［英］查尔斯·狄更斯（Charles Dickens） 著，叶维之 译"),
+    "dickens_20": _scan_spec("dickens_20", "巴纳比·鲁吉", "［英］查尔斯·狄更斯（Charles Dickens） 著，高清正 译"),
+    "dickens_19": _scan_spec("dickens_19", "老古玩店", "［英］查尔斯·狄更斯（Charles Dickens） 著，许君远 译"),
+    "dickens_18": _scan_spec("dickens_18", "尼古拉斯·尼克尔贝", "［英］查尔斯·狄更斯（Charles Dickens） 著，杜南星、徐文绮 译，王辛笛 校"),
+    "dickens_17": _scan_spec("dickens_17", "奥立弗·退斯特", "［英］查尔斯·狄更斯（Charles Dickens） 著，荣如德 译"),
+    "dickens_16": _scan_spec("dickens_16", "匹克威克外传", "［英］查尔斯·狄更斯（Charles Dickens） 著，蒋天佐 译"),
+    "dickens_15": _scan_spec("dickens_15", "博兹特写集", "［英］查尔斯·狄更斯（Charles Dickens） 著，陈漪、西海 译"),
+    "dickens_14": _scan_spec("dickens_14", "狄更斯中短篇小说选", "［英］查尔斯·狄更斯（Charles Dickens） 著，项星耀 译"),
+    "dickens_13": _scan_spec("dickens_13", "游美札记", "［英］查尔斯·狄更斯（Charles Dickens） 著，张谷若 译"),
+    "dickens_12": _scan_spec("dickens_12", "意大利风光", "［英］查尔斯·狄更斯（Charles Dickens） 著，金绍禹 译"),
+    "dickens_11": _scan_spec("dickens_11", "圣诞故事集", "［英］查尔斯·狄更斯（Charles Dickens） 著，汪倜然、金绍禹、邹绿芷、邹晓建、戴侃、高殿森 译"),
+    "dickens_10": _scan_spec("dickens_10", "德鲁德疑案", "［英］查尔斯·狄更斯（Charles Dickens） 著，项星耀 译"),
+    "dickens_09": _scan_spec("dickens_09", "我们共同的朋友（下）", "［英］查尔斯·狄更斯（Charles Dickens） 著，智量 译"),
+    "dickens_08": _scan_spec("dickens_08", "我们共同的朋友（上）", "［英］查尔斯·狄更斯（Charles Dickens） 著，智量 译"),
+    "dickens_07": _scan_spec("dickens_07", "远大前程（王科一译）", "［英］查尔斯·狄更斯（Charles Dickens） 著，王科一 译"),
+    "dickens_06": _scan_spec("dickens_06", "双城记", "［英］查尔斯·狄更斯（Charles Dickens） 著，石永礼、赵文娟 译"),
+    "dickens_05": _scan_spec("dickens_05", "小杜丽", "［英］查尔斯·狄更斯（Charles Dickens） 著，金绍禹 译"),
+    "dickens_04": _scan_spec("dickens_04", "艰难时世", "［英］查尔斯·狄更斯（Charles Dickens） 著，全增嘏、胡文淑 译"),
+    "dickens_03": _scan_spec("dickens_03", "荒凉山庄", "［英］查尔斯·狄更斯（Charles Dickens） 著，黄邦杰、陈少衡、张自谋 译"),
+    "dickens_02": _scan_spec("dickens_02", "大卫·科波菲尔（上）", "［英］查尔斯·狄更斯（Charles Dickens） 著，庄绎传 译"),
+    "dickens_01": _scan_spec("dickens_01", "圣诞颂歌", "［英］查尔斯·狄更斯（Charles Dickens） 著，吴钧陶、郭少波 等译"),
     "ershishijideshu": _scan_spec("ershishijideshu", "20世纪的书", "［美］查尔斯·麦格拉斯（Charles McGrath） 编，朱孟勋 等译"),
     "ershishijizhongguowenxuezuopinxuan": _scan_spec("ershishijizhongguowenxuezuopinxuan", "20世纪中国文学作品选", "李平 编"),
     "ershishijinvzuojiasanwen": _scan_spec("ershishijinvzuojiasanwen", "20世纪中国女作家散文精选", "吾人 编"),
@@ -1357,6 +1514,163 @@ BOOK_INTRO = {
     "bnbz_98": "长篇小说。以关中白鹿原上白、鹿两家三代人的恩怨纠葛为主线，写清末至一九四九年间原上的宗族生活与社会变迁。",
     "bnbz_99": "当代诗人舒婷的诗选，分三辑收入《会唱歌的鸢尾花》《双桅船》《秋思》中的抒情诗，含《致橡树》《神女峰》《惠安女子》等。",
     "bnbz_100": "长篇小说。以康巴藏区麦其土司家的“傻子”二少爷的视角，讲述土司制度在罂粟种植、家族争斗与时代变革中走向崩溃的故事。",
+    "wilde_11": "王尔德唯一的长篇小说：青年道连·格雷拥有永不衰老的美貌，而画像替他承受岁月与罪恶。含译者前言、作者序及二十章正文。",
+    "wilde_10": "托多罗夫论三位诗人：王尔德、里尔克与茨维塔耶娃，各自如何把生活与创作推向“绝对”。含译序、引言与三章人物论及终篇。",
+    "wilde_09": "王尔德艺术批评文选：《谎言的衰落》《作为艺术家的批评家》《笔杆子、画笔和毒药》《面具的真理》《社会主义制度下人的灵魂》，附译者序与后记。",
+    "wilde_08": "唐濛编选的王尔德文论图文集，收《美国印象》《惠斯勒先生的十点钟》《笔杆子、画笔和毒药》等七篇随笔与演讲，附序言和简明年谱。",
+    "wilde_07": "王尔德的两部社会喜剧《理想丈夫》与《不可儿戏》的余光中译本，附译者的两篇译后记与一篇评论。",
+    "wilde_06": "王尔德的书评与随笔集：评莎士比亚、狄更斯、惠特曼、济慈、叶芝等人的作品，兼谈艺术、服饰、美国印象，并收《来自深渊》节选。共五十七篇。",
+    "wilde_05": "王尔德诗歌的中文选译：早期短诗、《斯芬克斯》《喀尔弥德斯》《里丁监狱的歌谣》等七十余篇，附前言与大量译注。",
+    "wilde_04": "王尔德作品选：小说《道连·格雷的画像》，戏剧《温德米尔夫人的扇子》《莎乐美》等五部，论说文《自深深处》与长诗《雷丁监狱的歌》。",
+    "wilde_03": "王尔德在雷丁监狱写给情人道格拉斯的长信《自深深处》，回顾二人交往与自己的堕落，反思苦难与艺术；含导读、序、附录和译后记。",
+    "wilde_02": "王尔德《道连·格雷的画像》的另一中译本，书名译作《灵魂的毁灭》：美貌青年的画像替他承受岁月与罪恶。含译者前言和二十章正文。",
+    "wilde_01": "艾尔曼所著王尔德传记，获普利策奖。从家世、牛津、伦敦到审判、狱中与流亡，细述王尔德的一生与作品，含大量书信与同时代人的记述。",
+    "moliere_14": "莫里哀戏剧全集第四卷，收《布尔乔亚贵族》《斯卡潘的诡计》《女学究》《没病找病》等七部作品，末附《莫里哀在阴曹受审》。",
+    "moliere_13": "莫里哀戏剧全集第三卷，收《牧歌喜剧》《西西里人》《吝啬人》《达尔蒂夫》《豪华的求婚者》等九部剧作及庆典记述。",
+    "moliere_12": "莫里哀戏剧全集第二卷，收《妻子学校》《凡尔赛即兴》《唐璜》《愤世嫉俗者》《屈打行医》《梅丽塞特》等剧作及宫廷庆典记述。",
+    "moliere_11": "莫里哀戏剧全集第一卷，收译序及《嫉妒的勒巴尔布耶》《可笑的女才子》《丈夫学校》《讨厌的人们》等九部早期剧作。",
+    "moliere_10": "莫里哀喜剧选中册，收《唐璜》《恨世者》《打出来的医生》《伪君子》《悭吝人》《乔治·唐丹》六部喜剧。",
+    "moliere_09": "莫里哀喜剧选下册，收《布索那克先生》《醉心贵族的小市民》《史嘉本的诡计》《女博士》《无病呻吟》五部喜剧。",
+    "moliere_08": "人民文学出版社1959年版《莫里哀喜剧选》上册：序文及《冒失鬼》《情仇》《可笑的女才子》《斯卡纳赖尔》《丈夫学堂》《妇人学堂》《妇人学堂的批评》《强迫的婚姻》。",
+    "moliere_07": "人民文学出版社世界文学名著文库本：前言，及《太太学堂》《唐璜》《恨世者》《伪君子》《悭吝人》《乔治·唐丹》《贵人迷》《司卡潘的诡计》八部喜剧。",
+    "moliere_06": "李健吾译《莫里哀喜剧全集》第四卷：《德·浦尔叟雅克先生》《贵人迷》《司卡班的诡计》《艾斯喀尔巴雅斯伯爵夫人》《女学者》《没病找病》六部喜剧。",
+    "moliere_05": "李健吾译《莫里哀喜剧全集》第三卷：《愤世嫉俗》《屈打成医》《西西里人或者画家的爱情》《昂分垂永》《乔治·当丹或者受气丈夫》《吝啬鬼》六部喜剧。",
+    "moliere_04": "李健吾译《莫里哀喜剧全集》第二卷：《太太学堂》《太太学堂的批评》《凡尔赛宫即兴》《逼婚》《达尔杜弗或者骗子》《堂·璜或者石宴》《爱情是医生》七部喜剧。",
+    "moliere_03": "李健吾译《莫里哀喜剧全集》第一卷：序、评价与年谱，及《小丑吃醋记》《冒失鬼》《可笑的女才子》《丈夫学堂》等八部喜剧。",
+    "moliere_02": "莫里哀的《伪君子》《贵人迷》《恨世者》三部喜剧，各配主要人物表；《伪君子》附三篇陈情表与序言，书末有名家评论和莫里哀生平创作年表。",
+    "moliere_01": "“世界文学名著青少年必读丛书”本，谈戈把莫里哀的《伪君子》《吝啬鬼》《醉心于贵族的小市民》《史嘉本的诡计》改写成故事体，附主要人物介绍与思考题。",
+    "maupassant_36": "莫泊桑短篇小说集，收《隆多里姐妹》《老板娘》《小酒桶》《他？》等15篇。",
+    "maupassant_35": "莫泊桑短篇小说集，收《菲菲小姐》《巴蒂斯特太太》《衰退》《玛罗卡》等18篇。",
+    "maupassant_34": "莫泊桑短篇小说选集，收《月光》《在旅途上》《羊脂球》《我的叔叔于勒》等29篇，卷首有柳鸣九译序。",
+    "maupassant_33": "李青崖译莫泊桑短篇小说全集第四卷，收《无益的容貌》《橄榄田》《蝇子姑娘》《溺死的人》等63篇，卷末有后记。",
+    "maupassant_32": "李青崖译莫泊桑短篇小说全集第三卷，收《巴仑先生》《裴洛姆老板身上的怪物》《出售》《不知姓名的她》等63篇。",
+    "maupassant_31": "李青崖译本莫泊桑短篇小说全集第2卷，收《密斯哈列蒂》《遗产》《洪多丽家的姐妹们》《俘虏》等66篇。",
+    "maupassant_30": "李青崖译本莫泊桑短篇小说全集第1卷，含卷首序及《戴家楼》《保罗的女人》《蜚蜚小姐》《一个儿子》等61篇。",
+    "maupassant_29": "莫泊桑1886年10月至1891年1月发表的中短篇小说54篇，含《奥尔拉》《于松太太的美德少年》《橄榄园》《谁知道？》等。",
+    "maupassant_28": "莫泊桑1885年1月至1886年10月发表的中短篇小说44篇，含《帕朗先生》《小罗克》《山鹬》《珍珠小姐》等。",
+    "maupassant_27": "莫泊桑1884年4月至12月发表的中短篇小说37篇，含中篇《遗产》《伊韦特》及《隆多利姊妹》《坟墓》等。",
+    "maupassant_26": "莫泊桑1883年6月至1884年3月发表的中短篇小说62篇，含《我的叔叔于勒》《项链》《绳子》《初雪》等。",
+    "maupassant_25": "莫泊桑1882年3月至1883年5月发表的中短篇小说77篇，含《菲菲小姐》《猪猡莫兰》《米隆老爹》《月光》等。",
+    "maupassant_24": "莫泊桑1875年至1882年3月的中短篇小说，收《断手》《埃拉克利于斯·格洛博士》《在水上》《供应圣水的人》《拉雷中尉的婚礼》等33篇。",
+    "maupassant_23": "收莫泊桑长篇《胜过死亡》《我们的心》和未完成作品《三钟经》（片断）。",
+    "maupassant_22": "莫泊桑长篇小说两部：《温泉》（分两卷）与《彼埃尔和若望》，并收作者为后者所写的论小说序言《小说》。",
+    "maupassant_21": "莫泊桑长篇小说两部：《一生》写少女让娜婚后的幻灭人生；《漂亮朋友》写青年杜洛华靠女人与报馆钻营发迹；另收全集序与生平年表。",
+    "maupassant_20": "莫泊桑中短篇小说集，收《羊脂球》《从前》《在一个死人身边》《花房》《一场决斗》等17篇。",
+    "maupassant_19": "莫泊桑中短篇小说集，收《米隆老爹》《在一个春天晚上》《瞎子》《点心》《牧童跳》等22篇。",
+    "maupassant_18": "莫泊桑中短篇小说集，收《米斯蒂》《并不希罕的悲剧》《伊俄卡斯忒先生》《埃尔梅太太》《白与蓝》等20篇。",
+    "maupassant_17": "莫泊桑中短篇小说集，收《空有玉貌》《橄榄园》《苍蝇》《淹死的人》《考验》等11篇。",
+    "maupassant_16": "莫泊桑短篇小说集，收《博尼法斯老爹揭发的罪行》《父亲》《招认》等20篇。",
+    "maupassant_15": "莫泊桑长篇小说，写退伍军人杜洛瓦凭借风度与女人的相助，在巴黎报界、政界步步发迹的经过，分两部共十八章。",
+    "maupassant_14": "莫泊桑短篇小说集，收《泰利埃公馆》《公墓里的妓女》《在河上》等9篇。",
+    "maupassant_13": "莫泊桑短篇小说集，收《月光》《一次政变》《狼》等17篇。",
+    "maupassant_12": "莫泊桑短篇小说集，收《新婚旅行》《舆论》《一条狗的故事》等28篇。",
+    "maupassant_11": "莫泊桑短篇小说集，收《巴黎——市民的星期日》《埃拉克利斯格洛斯博士》《吻》等7篇。",
+    "maupassant_10": "莫泊桑短篇小说集，收《巴朗先生》《贝洛姆老板的虫子》《出售》等17篇。",
+    "maupassant_09": "莫泊桑短篇小说集，收《阿萝玛》《奥托父子》《布瓦泰尔》等11篇。",
+    "maupassant_08": "莫泊桑中短篇小说集，收《山鹬》《莫兰这只猪》《女疯子》《小步舞》《遗嘱》等17篇。",
+    "maupassant_07": "莫泊桑中短篇小说集，收《小萝克》《失事船只》《隐居者》《珍珠小姐》《关于猫》等10篇。",
+    "maupassant_06": "莫泊桑中短篇小说集，收《密斯哈丽特》《遗产》《德尼》《绳子》《我的叔叔于勒》等12篇。",
+    "maupassant_05": "莫泊桑中短篇小说集，收日记体中篇《奥尔拉》及《爱情》《魔鬼》《三王来朝节》等13篇，另附《奥尔拉》初刊本。",
+    "maupassant_04": "莫泊桑中短篇小说集，收《图瓦》《老朋友帕西昂斯》《二十九号病床》《俘虏》《怪胎之母》等18篇。",
+    "maupassant_03": "莫泊桑中短篇小说集，收中篇《伊薇特》及《归来》《上校的见解》《散步》《看守》《贝尔特》等8篇。",
+    "maupassant_02": "莫泊桑中短篇小说集，收《于松太太的贞洁少男》《一次挫折》《模特儿》《离婚》《报复》等14篇。",
+    "maupassant_01": "莫泊桑的长篇小说，写诺曼底贵族少女让娜走出修道院后的婚姻、母爱与幻灭的一生；附艾珉的译本序。",
+    "maugham_20": "毛姆戏剧四种：《恶性循环》《装聋作哑》《贵族夫人》《谢裴》，均为三幕喜剧，卷首有代序《毛姆和他的戏剧作品》。",
+    "maugham_19": "毛姆以随笔写西班牙的风土、历史、文学与艺术，共十一章，卷首有毛尖所作序。",
+    "maugham_18": "毛姆据自己在一战期间从事情报工作的经历写成的间谍小说，主人公阿兴登奉命前往欧洲各地执行秘密任务，各部分后附作者小评。",
+    "maugham_17": "毛姆谈哲学、宗教、人生与文学的随笔集：上卷论人生哲学，下卷漫谈英国文学、欧洲大陆文学、美国文学和短篇小说创作。",
+    "maugham_16": "毛姆谈读书、哲学、侦探小说、短篇小说与英国文学的随笔选集，含对伯克、康德、契诃夫、蒂乐生等人的评说，分八编。",
+    "maugham_15": "毛姆谈读书与文学的随笔选集，分书与你、书与我、书与他三编，谈读书的乐趣、自己的读书经历，并评介《红与黑》《白鲸》等世界名著及其作者。",
+    "maugham_14": "毛姆谈读书与世界文学名著的随笔选集，分怎样读书才有乐趣、怎样的人写出怎样的书、怎样的书值得一读、怎样思考就有怎样的人生四编。",
+    "maugham_13": "收毛姆《雨》《路易丝》《午餐》《万事通》《蚂蚁与蚱蜢》等十四篇短篇小说，多取材于英国人在远东与欧洲的生活，数位译者合译。",
+    "maugham_12": "英国传记作家依据毛姆的书信、日记与档案写成的传记，叙述其从少年时代到晚年的写作生涯、情感生活与隐秘的间谍经历。",
+    "maugham_11": "毛姆晚年写下的写作与生活回忆录，七十七节谈文学、戏剧、哲学与宗教，也回顾自己的人生，书末自称为对往事的“总结”。",
+    "maugham_10": "毛姆评介十部世界长篇小说名著及其作者的文集，从菲尔丁、奥斯汀到托尔斯泰，谈小说的艺术与各位巨匠的生平和作品。",
+    "maugham_09": "毛姆的长篇小说，作家受托回忆已故文坛名宿及其第一任妻子的往事，借此讽刺英国文坛的虚伪与势利。",
+    "maugham_08": "毛姆的长篇小说《寻欢作乐》（Cakes and Ale，又译《啼笑皆非》），借作家阿申登之口回忆已故文坛名人德里菲尔德及其妻子罗西的往事，讽刺英国文坛。",
+    "maugham_07": "毛姆短篇小说选，收《女佣》《逃之夭夭》等四十四篇，由佟孝功、郑举福、宋静存等多位译者分译，书前有译者的话。",
+    "maugham_06": "毛姆1919年出版的游记随笔集，写他在中国旅行时的见闻，由五十余篇短小的人物与风物速写组成，附译者前言与译注。",
+    "maugham_05": "毛姆的长篇小说，叙述美国青年拉里在一战后放弃安逸生活，远走巴黎、印度寻求人生真谛，与伊莎贝尔、苏珊、索菲等旧友的命运交织。",
+    "maugham_04": "毛姆两部中篇小说合集：《兰贝斯的丽莎》写伦敦贫民区少女的恋情与悲剧，《别墅之夜》写佛罗伦萨别墅里一个寡妇的一夜遭遇。",
+    "maugham_03": "毛姆从1892年到1944年写下的创作笔记，记录读书、观察、构思与见闻，附前言，并附译注。",
+    "maugham_02": "毛姆的半自传体长篇小说，写跛足孤儿菲利普从牧师家到巴黎学画、伦敦学医，在爱情、艺术与人生意义的追寻中摆脱种种“枷锁”。",
+    "maugham_01": "毛姆谈读书与读世界文学名著的随笔集，序论之后逐篇评介英、美、法、俄、西班牙等国的作家与作品，附译注。",
+    "gogol_13": "《果戈理全集》附卷。以书信、回忆与档案为据，按时间顺序叙述果戈理从家世、童年到病逝的一生，附有果戈理生平与创作年表。",
+    "gogol_12": "果戈理选集第二卷，收《彼得堡故事》（涅瓦大街、鼻子、肖像、外套、马车、狂人日记、罗马）及剧本《钦差大臣》《婚事》。",
+    "gogol_11": "果戈理选集第一卷：《狄康卡近乡夜话》两部八篇故事，《密尔格拉得》含《旧式地主》《塔拉斯·布尔巴》《维》等，附两篇译后记。",
+    "gogol_10": "外国文学研究资料丛书之一，选译俄国文学界1829至1930年间评论果戈理及其作品的文章，含别林斯基、赫尔岑、车尔尼雪夫斯基、卢纳察尔斯基等人的评论。",
+    "gogol_09": "外国名家散文丛书之一，选译果戈理的散文：集外散文、《小品集》、《与友人书简选》选译、书信选译，附别林斯基致果戈理的信及果戈理的回信。",
+    "gogol_08": "果戈理晚年的书信体文集《与友人书简选》，含前言与三十二篇书简，另附注释。",
+    "gogol_07": "果戈理的文论与书简：早期试作、论文随笔、《与友人书简选》中的论文、生前未发表的论文，以及六十八封书信和注释。",
+    "gogol_06": "果戈理的戏剧作品集，收《钦差大臣》《婚事》《赌徒》《公务人员的早晨》《打官司》《下房》《戏剧散场》等，另有片断、附录与译序。",
+    "gogol_05": "果戈理的长篇小说《死魂灵》，第一卷十一章，第二卷残稿四章及结尾部分残存的一章，附译序。",
+    "gogol_04": "果戈理的彼得堡系列小说，收《涅瓦大街》《鼻子》《肖像》《外套》《狂人日记》和未完成的《罗马》（片断）。",
+    "gogol_03": "果戈理的短篇小说集《密尔格拉得》，收《旧式地主》《塔拉斯·布尔巴》《维》和《伊凡·伊凡诺维奇和伊凡·尼基福罗维奇吵架的故事》四篇。",
+    "gogol_02": "果戈理第一部小说集，分两部，收《索罗庆采集市》《五月的夜》《圣诞节前夜》《可怕的复仇》等乌克兰乡村故事，另有全集的中译本总序。",
+    "gogol_01": "苏联作家佐洛图斯基所著果戈理传记，分六卷十八章，从童年、涅仁中学、彼得堡文坛写到旅居国外、《死魂灵》第二卷焚稿与逝世，附生平大事年表。",
+    "ertonghua_11": "《俄罗斯童话集》之九，收阿法纳西耶夫、阿·托尔斯泰、布拉托夫、涅恰耶夫等整理改写的俄罗斯民间童话十九篇。",
+    "ertonghua_10": "“儿童文学丛书”一种，大东书局1933年初版，收托尔斯泰的短篇童话与寓言八篇，如《幸福的人的衬衣》《兄弟和黄金》。",
+    "ertonghua_09": "《俄罗斯童话集》之七，收涅恰耶夫、阿法纳西耶夫、巴若夫等整理改写的俄罗斯民间故事与童话十五篇。",
+    "ertonghua_08": "《俄罗斯童话集》之六，收阿法纳西耶夫、阿·托尔斯泰、布拉托夫、普拉东诺夫等整理改写的俄罗斯民间童话二十篇。",
+    "ertonghua_07": "《俄罗斯童话集》之五，收普拉东诺夫、阿·托尔斯泰、涅恰耶夫等整理改写的俄罗斯童话与民间故事；扫描件缺印张页码 53–87 页，实存七篇。",
+    "ertonghua_06": "“俄罗斯民间故事精粹”之一，据阿法纳西耶夫搜集整理的《俄罗斯民间故事》译出二十九篇，含《青蛙公主》《三次迷藏》《梦兆》等。",
+    "ertonghua_05": "《俄罗斯童话集》之三，收录《小红花》《雪姑娘》《小圆面包》《按梭鱼的吩咐》等俄罗斯民间童话与文学童话十九篇。",
+    "ertonghua_04": "普希金的第一部长诗，据民间童话写成：基辅大公的女儿柳德米拉被魔法师掳走，勇士鲁斯兰历险营救。含献辞、开场白、六章与尾声。",
+    "ertonghua_03": "《俄罗斯童话集》之十三，收迦尔洵《蛤蟆与玫瑰》、托尔斯泰等俄罗斯作家的文学童话与故事二十一篇。",
+    "ertonghua_02": "《俄罗斯童话集》之十，收谢德林童话十二篇，以讽刺笔法写沙皇俄国的官僚、地主与农民。",
+    "ertonghua_01": "“世界儿童文学丛书”一种：普希金的五篇童话诗，及叶尔肖夫的童话长诗《小驼马》，均为诗体，任溶溶据1958年版译出。",
+    "dumas_26": "十七世纪荷兰，教父之子高乃里于斯因培育黑郁金香卷入政治风波，被投入监狱；狱卒之女萝莎暗中相助，并为郁金香大赛的奖金与情敌争斗。",
+    "dumas_25": "十八世纪法国路易十五朝，神秘的术士巴尔萨莫出入宫廷、贵族与民间，围绕王室、权臣与一对兄妹的命运，牵出阴谋与爱情交织的长篇故事。",
+    "dumas_24": "大仲马以路易十五摄政时期的法国为背景，写阿芒得骑士卷入反对摄政王的阴谋，以及他与布瓦老爹之女的爱情，分四部。",
+    "dumas_23": "大仲马写十六世纪四十年代巴黎的长篇历史小说，围绕金银匠及其学徒阿斯加尼奥的爱情、宫廷纷争与冒险展开，分上、下两卷。",
+    "dumas_22": "大仲马以十六世纪新旧教斗争为背景的历史小说，《玛戈王后》的续篇，写狄安娜与布西的爱情悲剧及亨利三世宫廷内的篡位阴谋。",
+    "dumas_21": "大仲马以1793年法国大革命为背景的历史小说，写神秘的“红屋骑士”营救王后玛丽·安东尼特，及穆里斯与让维也芙的爱情。",
+    "dumas_20": "大仲马历史小说，以1572年圣巴托罗缪之夜前后的法国宫廷为背景，写宗教战争、王室权谋与拉莫尔、科科纳等人的遭遇。",
+    "dumas_19": "大仲马以路易十六时期的“王后项链”事件为背景写成的历史小说，涉及雅纳·德·拉莫特、罗昂红衣主教等人，共九十七章，前有内容提要和作者前言，附译后记。",
+    "dumas_18": "白英瑞据大仲马回忆录编译的选本，从“豪门世家”的出身写到青年时代的戏剧创作与交游，共十七章，前有编译者的话和前言。",
+    "dumas_17": "大仲马的历史小说，以公元一世纪的古罗马和希腊为背景，写暴君尼禄的末日，分十九章，附译后记。",
+    "dumas_16": "大仲马“大革命三部曲”之一《昂热·皮都》，以农家少年昂热·皮都的经历，写一七八九年前后从巴黎到凡尔赛的大革命事件，分上、下卷。",
+    "dumas_15": "大仲马的长篇小说，写鞋匠蒂博与魔鬼订约、成为统领狼群的“恶狼司令”的故事，含序幕和二十四章。",
+    "dumas_14": "大仲马“达尔大尼央三部曲”第三部《布拉热洛纳子爵》的中册，收第九四章至第一七九章。",
+    "dumas_13": "大仲马“达尔大尼央三部曲”第三部《布拉热洛纳子爵》的下册，收第一八〇章至第二六六章、尾声和译后记。",
+    "dumas_12": "“三个火枪手”系列第三部的上册，写路易十四亲政前后，达尔大尼央、阿多斯、阿拉密斯与波尔朵斯重新聚首，卷入富凯与柯尔培尔的宫廷之争。",
+    "dumas_11": "水手爱德蒙·唐泰斯被人陷害入狱，越狱后得宝藏，化名基督山伯爵，回到巴黎对仇人逐一复仇。",
+    "dumas_10": "写亨利三世末年宫廷与天主教联盟的斗争，以及国王身边四十五名加斯科尼卫士与小丑希科的故事，属大仲马的瓦洛亚王朝系列。",
+    "dumas_09": "小说以拿破仑发动雾月政变为历史背景，以旺代叛乱的真人真事为基础，写两个敌对营垒中的“英雄”罗朗与摩冈屡次交锋、斗智斗勇的过程。",
+    "dumas_08": "大仲马据加里波迪口述手稿编订的回忆录，记其南美流亡、保卫罗马、阿尔卑斯山猎兵与解放西西里、那不勒斯的经历，附序言、导言与大仲马书信。",
+    "dumas_07": "大仲马《三个火枪手》的伍光建旧译本，分六十八回，四卷。外省青年达特安入巴黎投身火枪手队，与阿托士、颇图斯、阿拉密结为好友，卷入王后与红衣主教的斗争。",
+    "dumas_06": "改编自英国绿林传说的少年读物，写罗宾汉与温里奥相遇，在夏伍德森林劫富济贫、与恶领主周旋，直到理查德国王归来与罗宾汉之死，共十七章。",
+    "dumas_05": "《二十年后》下册，写巴黎投石党之乱、四位火枪手在英国营救查理一世的经历，以及回到法国后的结局。",
+    "dumas_04": "《三个火枪手》的续篇，写投石党之乱时期，达尔大尼央等四位老火枪手再度重聚，卷入法国宫廷与英国革命的风波。本册为上册。",
+    "dumas_03": "大仲马的长篇历史小说《三个火枪手》，王伏萍译本。外省青年达达尼昂进巴黎投身国王火枪手队，与阿多斯、波尔托斯、阿拉密斯结为挚友，卷入王后与红衣主教的宫廷斗争。",
+    "dumas_02": "大仲马长篇历史小说，李青崖译。加斯科尼青年达尔大尼央赴巴黎投身火枪队，与三位火枪手结为挚友，卷入宫廷阴谋。",
+    "dumas_01": "大仲马长篇历史小说，李青崖译。加斯科尼青年达尔大尼央赴巴黎投身火枪队，与三位火枪手结为挚友，卷入宫廷阴谋。",
+    "dickens_26": "狄更斯的长篇小说，写孤儿奥利弗·退斯特从济贫院出逃，流落伦敦，落入贼窝，又几经波折查明身世，全书五十三章。",
+    "dickens_25": "狄更斯的长篇小说，写孤儿匹普因一笔神秘的资助走进伦敦上流社会，又在期望落空后看清人情与自身，全书五十九章。",
+    "dickens_24": "狄更斯的自传性长篇小说，讲述大卫·考坡菲从遗腹子到成名作家的一生，历经继父虐待、伦敦做工、投奔姨婆、求学、爱情与婚姻，全书六十四章。",
+    "dickens_23": "狄更斯长篇小说，写伦敦大商人董贝一心盼望儿子继承商号，冷落女儿，终至破产败落、父女和解。",
+    "dickens_22": "狄更斯长篇小说《马丁·瞿述伟》下册（第二十六至五十四章），写马丁历尽磨难后回国，祖孙和解，伪君子的真面目被揭穿。",
+    "dickens_21": "狄更斯长篇小说《马丁·瞿述伟》上册（第一至二十五章），写瞿述伟一家人的贪婪与算计，青年马丁被祖父逐出家门，远赴美国。",
+    "dickens_20": "狄更斯历史小说，以一七八〇年伦敦反天主教的戈登暴动为背景，写傻子巴纳比卷入暴乱及几户人家的命运。",
+    "dickens_19": "狄更斯长篇小说，写少女与外祖父因债务被放高利贷的奸商逼迫，离开古玩店流浪各地的遭遇。",
+    "dickens_18": "狄更斯的长篇小说，写尼古拉斯·尼克尔贝在伯父算计下教书、演戏、供职商行的经历，共六十五章。",
+    "dickens_17": "狄更斯的长篇小说，写孤儿奥立弗·退斯特在济贫院、棺材铺与伦敦贼窝之间的遭遇，共五十三章。",
+    "dickens_16": "狄更斯的长篇小说，记匹克威克先生与会友周游英国、卷入诉讼的经历，共五十七章，附狄更斯简介与年表。",
+    "dickens_15": "狄更斯早期的特写集，分“我们的教区”“场景特写”“人物”“故事”四辑，描写伦敦市井人物与生活。",
+    "dickens_14": "狄更斯中短篇小说选，收《一个穷人谈专利权》《信号员》等十一篇与剧本体的《此路不通》，前有译本序。",
+    "dickens_13": "狄更斯 1842 年访问美国后写成的游记，按行程写波士顿、纽约、费城、华盛顿、匹兹堡、辛辛那提、尼亚加拉等地的见闻，兼论奴隶制度，附译本序。",
+    "dickens_12": "狄更斯 1844—1845 年旅居意大利后写成的游记，从法国取道热那亚、波伦亚、罗马、那不勒斯一路写来，记风物、旅店与人情，附译后记。",
+    "dickens_11": "狄更斯的五篇圣诞故事合集：《圣诞欢歌》《古教堂的钟声》《炉边蟋蟀》《人生的战斗》《着魔的人》，附译者前记。",
+    "dickens_10": "狄更斯未完成的最后一部长篇，写小镇修院城里唱诗班指挥约翰·贾斯珀与侄儿爱德温·德鲁德的失踪，全书仅成二十二章。",
+    "dickens_09": "狄更斯晚期长篇的下册（第三、四部），写遗产与身份的谜底在伦敦各色人物的纠葛中逐步揭开，附作者跋。",
+    "dickens_08": "狄更斯晚期长篇的上册（第一、二部），以泰晤士河上打捞浮尸和鲍芬先生继承垃圾堆遗产起笔，写伦敦各阶层围绕遗产与身份的交织。",
+    "dickens_07": "狄更斯的成长小说，孤儿匹普由乡村铁匠学徒一夜成为受人资助的“绅士”，在伦敦的际遇与梦想幻灭之间走向成熟。",
+    "dickens_06": "狄更斯的历史小说，以法国大革命前后的巴黎与伦敦为背景，写马奈特医生一家与诺曼底贵族厄弗里蒙德、卡尔顿的命运交织。",
+    "dickens_05": "狄更斯的长篇小说，分上卷“贫困”、下卷“富有”，以马夏尔西债务人监狱里出生的小杜丽一家的遭遇，描写债务、官僚机构与金钱对人的支配；书前有译本序和作者原序。",
+    "dickens_04": "狄更斯的长篇小说，分播种、收割、入仓三卷，以焦煤镇的功利主义教育与工厂主庞德贝为中心，批评维多利亚时代的事实崇拜；书前有《略论〈艰难时世〉》。",
+    "dickens_03": "狄更斯的长篇小说，以大法官庭久拖不决的遗产诉讼为线索，交织艾丝特的自述与全知叙述，展现伦敦上流社会与底层社会，书前有朱虹的译本序。",
+    "dickens_02": "狄更斯的自传性长篇小说上册，讲述大卫·科波菲尔从出生、寄人篱下到少年在伦敦做工，投奔姨婆并求学成长的经历，收第一至第二十九章。",
+    "dickens_01": "狄更斯圣诞故事三篇：《常青树客栈》《不明其主的行李》和《圣诞颂歌》（吝啬鬼斯克鲁奇被三个圣诞精灵点化的故事），附编后记。",
     "ershishijideshu": "《纽约时报书评》百年精选：按年代编排1897至1997年的书评、访谈、来函与随笔，另收1972至1997年编辑选书及各年代文学轶闻。",
     "ershishijizhongguowenxuezuopinxuan": "按上、中、下三编分散文、诗歌、小说、戏剧各部分，选收鲁迅、周作人、冰心、曹禺、巴金、老舍、张爱玲，以及北岛、莫言、余华等现当代作家的作品或节选，每篇附阅读思考。",
     "ershishijinvzuojiasanwen": "收录冰心、陈衡哲、林徽因、杨绛、三毛、王安忆等数十位二十世纪中国女作家散文的选本；本稿仅录入扫描件前部十篇（冰心至庐隐）。",
@@ -2961,6 +3275,78 @@ def build_poetry(bslug, spec):
 
 # 书名首字的拼音首字母，供首页字母索引使用；新增书目若首字不在表内，build 会报错提醒补充。
 INITIAL = {"历": "L", "中": "Z", "宋": "S", "李": "L", "张": "Z", "红": "H", "蒲": "P", "二": "E", "佛": "F", "哥": "G", "献": "X", "九": "J", "聆": "L", "论": "L", "马": "M", "名": "M", "暮": "M", "人": "R", "三": "S", "肖": "X", "遇": "Y", "左": "Z", "大": "D", "劳": "L", "百": "B", "3": "S", "世": "S", "俄": "E", "托": "T", "现": "X", "那": "N", "马": "M", "国": "G", "王": "W", "吴": "W", "中": "Z", "甲": "J", "汉": "H", "红": "H"}
+INITIAL.setdefault("道", "D")
+INITIAL.setdefault("走", "Z")
+INITIAL.setdefault("谎", "H")
+INITIAL.setdefault("笔", "B")
+INITIAL.setdefault("狱", "Y")
+INITIAL.setdefault("灵", "L")
+INITIAL.setdefault("伪", "W")
+INITIAL.setdefault("隆", "L")
+INITIAL.setdefault("菲", "F")
+INITIAL.setdefault("羊", "Y")
+INITIAL.setdefault("米", "M")
+INITIAL.setdefault("空", "K")
+INITIAL.setdefault("漂", "P")
+INITIAL.setdefault("泰", "T")
+INITIAL.setdefault("月", "Y")
+INITIAL.setdefault("山", "S")
+INITIAL.setdefault("密", "M")
+INITIAL.setdefault("图", "T")
+INITIAL.setdefault("伊", "Y")
+INITIAL.setdefault("于", "Y")
+INITIAL.setdefault("贵", "G")
+INITIAL.setdefault("西", "X")
+INITIAL.setdefault("英", "Y")
+INITIAL.setdefault("毛", "M")
+INITIAL.setdefault("总", "Z")
+INITIAL.setdefault("巨", "J")
+INITIAL.setdefault("寻", "X")
+INITIAL.setdefault("天", "T")
+INITIAL.setdefault("在", "Z")
+INITIAL.setdefault("刀", "D")
+INITIAL.setdefault("兰", "L")
+INITIAL.setdefault("作", "Z")
+INITIAL.setdefault("书", "S")
+INITIAL.setdefault("生", "S")
+INITIAL.setdefault("果", "G")
+INITIAL.setdefault("狐", "H")
+INITIAL.setdefault("猎", "L")
+INITIAL.setdefault("了", "L")
+INITIAL.setdefault("青", "Q")
+INITIAL.setdefault("蛤", "H")
+INITIAL.setdefault("农", "N")
+INITIAL.setdefault("普", "P")
+INITIAL.setdefault("黑", "H")
+INITIAL.setdefault("阿", "A")
+INITIAL.setdefault("蒙", "M")
+INITIAL.setdefault("玛", "M")
+INITIAL.setdefault("浪", "L")
+INITIAL.setdefault("暴", "B")
+INITIAL.setdefault("昂", "A")
+INITIAL.setdefault("恶", "E")
+INITIAL.setdefault("布", "B")
+INITIAL.setdefault("基", "J")
+INITIAL.setdefault("加", "J")
+INITIAL.setdefault("侠", "X")
+INITIAL.setdefault("雾", "W")
+INITIAL.setdefault("董", "D")
+INITIAL.setdefault("巴", "B")
+INITIAL.setdefault("老", "L")
+INITIAL.setdefault("尼", "N")
+INITIAL.setdefault("奥", "A")
+INITIAL.setdefault("匹", "P")
+INITIAL.setdefault("博", "B")
+INITIAL.setdefault("狄", "Z")
+INITIAL.setdefault("游", "Y")
+INITIAL.setdefault("意", "Y")
+INITIAL.setdefault("德", "D")
+INITIAL.setdefault("远", "Y")
+INITIAL.setdefault("双", "S")
+INITIAL.setdefault("小", "X")
+INITIAL.setdefault("艰", "J")
+INITIAL.setdefault("荒", "H")
+INITIAL.setdefault("圣", "S")
 INITIAL.setdefault("1", "Y")
 INITIAL.setdefault("美", "M")
 INITIAL.setdefault("人", "R")
