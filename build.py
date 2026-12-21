@@ -2268,6 +2268,9 @@ def parse_poems(paths):
                 if o.startswith("**") and "**：" in o:      # 剧本台词：**说话人**：台词；说话人加粗
                     spk, _, rest = o[2:].partition("**：")
                     o = spk + "：" + rest
+                elif o.startswith("**") and re.match(r"\*\*[^*]+\*\*[^：]{0,20}：", o):      # **说话人**（动作）：台词
+                    m = re.match(r"\*\*([^*]+)\*\*(.*)$", o, re.S)
+                    spk, o = m.group(1), m.group(1) + m.group(2)
                 cur["chunks"].append({"o": o, "t": t, "notes": [], **({"spk": spk} if spk else {})})
             elif ln.startswith("引："):      # 独立成段的引文：整段缩进，与正文区分
                 cur["chunks"].append({"o": ln[2:].strip(), "t": None, "quote": True, "notes": []})
