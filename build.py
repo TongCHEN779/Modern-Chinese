@@ -2276,6 +2276,8 @@ def parse_poems(paths):
                 cur["chunks"].append({"o": ln[2:].strip(), "t": None, "quote": True, "notes": []})
             elif ln.startswith("小题："):      # 篇内小标题：页内黑体显示，不进目录
                 cur["chunks"].append({"o": ln[3:].strip(), "t": None, "subh": True, "notes": []})
+            elif ln.startswith("引诗："):      # 引文里的诗行：引文的灰色，同时居中
+                cur["chunks"].append({"o": ln[3:].strip(), "t": None, "verse": True, "quote": True, "notes": []})
             elif ln.startswith("诗："):
                 if "||" in ln:      # 带白话的诗行：居中显示，逐句悬浮白话
                     o, t = (x.strip() for x in ln[2:].split("||", 1))
