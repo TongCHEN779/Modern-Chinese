@@ -653,7 +653,7 @@ POETRY = {
     "bnbz_100": _scan_spec("bnbz_100", "尘埃落定", "阿来 著"),
     "dickens": _scan_spec("dickens", "狄更斯（Charles Dickens）", "［英］查尔斯·狄更斯（Charles Dickens） 著"),
     "maugham": _scan_spec("maugham", "毛姆（William Somerset Maugham）", "［英］毛姆（William Somerset Maugham） 著"),
-    "gogol": {**_scan_spec("gogol", "果戈理（Nikolai Gogol）", "［俄］果戈理（Nikolai Gogol） 著"), "subh_toc": ("p03", "p17")},
+    "gogol": {**_scan_spec("gogol", "果戈理（Nikolai Gogol）", "［俄］果戈理（Nikolai Gogol） 著"), "subh_toc": ("p03", "p04", "p17")},
     "dumas": _scan_spec("dumas", "大仲马（Alexandre Dumas）", "［法］大仲马（Alexandre Dumas） 著"),
     "moliere": _scan_spec("moliere", "莫里哀（Molière）", "［法］莫里哀（Molière） 著"),
     "maupassant": _scan_spec("maupassant", "莫泊桑（Guy de Maupassant）", "［法］莫泊桑（Guy de Maupassant） 著"),
@@ -2558,14 +2558,18 @@ def sub_toc_html(items, numeric, force_child=False):
     if numeric:
         return flat
     items = split_compound(items)
-    ds = infer_sub_depths([t for _k, _h, t in items])
-    if force_child:      # 篇内小标题（k 形如 “3h12”）一律作前一个“节”标题的下一级
-        top = 1
-        for i_, (k_, _h, _t) in enumerate(items):
-            if isinstance(k_, str) and "h" in k_:
-                ds[i_] = top + 1
+    if force_child:      # 篇内小标题（k 形如 “3h12”）一律作前一个“节”标题的下一级；节标题的层级不受小标题影响
+        inner = [isinstance(k_, str) and "h" in k_ for k_, _h, _t in items]
+        sec_ds = iter(infer_sub_depths([t for (_k, _h, t), x in zip(items, inner) if not x]))
+        ds, top = [], 1
+        for x in inner:
+            if x:
+                ds.append(top + 1)
             else:
-                top = ds[i_]
+                top = next(sec_ds)
+                ds.append(top)
+    else:
+        ds = infer_sub_depths([t for _k, _h, t in items])
     rank = {d: i + 1 for i, d in enumerate(sorted(set(ds)))}      # 本页只用到的层级，压成连续的 1、2、3…
     root, stack = [], []
     for (k, h, t), d in zip(items, ds):
