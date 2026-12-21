@@ -653,7 +653,7 @@ POETRY = {
     "bnbz_100": _scan_spec("bnbz_100", "尘埃落定", "阿来 著"),
     "dickens": _scan_spec("dickens", "狄更斯（Charles Dickens）", "［英］查尔斯·狄更斯（Charles Dickens） 著"),
     "maugham": _scan_spec("maugham", "毛姆（William Somerset Maugham）", "［英］毛姆（William Somerset Maugham） 著"),
-    "gogol": _scan_spec("gogol", "果戈理（Nikolai Gogol）", "［俄］果戈理（Nikolai Gogol） 著"),
+    "gogol": {**_scan_spec("gogol", "果戈理（Nikolai Gogol）", "［俄］果戈理（Nikolai Gogol） 著"), "subh_toc": ("p03", "p17")},
     "dumas": _scan_spec("dumas", "大仲马（Alexandre Dumas）", "［法］大仲马（Alexandre Dumas） 著"),
     "moliere": _scan_spec("moliere", "莫里哀（Molière）", "［法］莫里哀（Molière） 著"),
     "maupassant": _scan_spec("maupassant", "莫泊桑（Guy de Maupassant）", "［法］莫泊桑（Guy de Maupassant） 著"),
@@ -2530,6 +2530,8 @@ def infer_sub_depths(titles):
         if k == "u":
             if part and not _TAIL_TITLE.match(t):
                 out.append(depth[part] + 1)
+                stack = [part, "u2"]      # 部下的无编号标题（篇名）：其后的“一　标题”“二　标题”是它的下一级
+                depth.setdefault("u2", depth[part] + 1)
                 continue
             stack, part, last_u = ["u"], None, t
             depth.setdefault("u", 1)
