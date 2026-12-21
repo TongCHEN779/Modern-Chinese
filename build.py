@@ -2462,6 +2462,8 @@ _SUB_NUMBERED = re.compile(rf"^({_N}+|[IVXLivxl]+)(?:[、．.]|\s|$)")
 
 def sub_kind(t):
     """标题的“样式”：第#章、第#部、一（中文序号）、1（阿拉伯序号）……；没有编号的标题归为 u。"""
+    if re.fullmatch(r"[上中下][册卷部篇]", t):      # 上册/下册、上卷/下卷：与“第#卷”同为分部层，其下的章作下一级
+        return "第#卷"
     m = _SUB_FIRST.match(t)
     if m:
         return "第#" + _UNIT.get(m.group(1), m.group(1))
@@ -2536,7 +2538,7 @@ def infer_sub_depths(titles):
         if k in stack:
             del stack[stack.index(k) + 1:]
         else:
-            if stack and stack[-1] == "u" and ((not sub_pure(t) and k not in ("q", "ar")) or _FRONT_TITLE.search(last_u)):      # “译本序”之后的一、二、三是正文章节，不是序的下一级
+            if stack and stack[-1] == "u" and ((not sub_pure(t) and k not in ("q", "ar", "pa", "pc")) or _FRONT_TITLE.search(last_u)):      # “译本序”之后的一、二、三是正文章节，不是序的下一级
                 stack = []
             stack.append(k)
         depth.setdefault(k, len(stack))
@@ -2867,7 +2869,7 @@ def build_poetry(bslug, spec):
                         for k, s_ in subs:
                             items.append((k, ed_plain(esc(labels[k - 1] if labels and k - 1 < len(labels) else s_["title"])), s_["title"]))
                             for ci_, c_ in enumerate(s_["chunks"]):      # 篇内带编号的小标题（一、二、（一）、第一章……）也进目录
-                                if c_.get("subh") and (sub_kind(c_["o"]) != "u" or slug in spec.get("subh_toc", ())):
+                                if c_.get("subh") and (sub_kind(c_["o"]) != "u" or slug in spec.get("subh_toc", ())) and not (_FRONT_TITLE.search(s_["title"]) and sub_pure(c_["o"])):      # 序、前言里的“一、二、三”不进目录，免得后面的章被当成它们的下一级
                                     items.append((f"{k}h{ci_}", ed_plain(esc(c_["o"])), c_["o"]))
                         if len(items) >= (1 if spec.get("sub_single") else 2):
                             sub = sub_toc_html(items, numeric, force_child=slug in spec.get("subh_toc", ()))
