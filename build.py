@@ -2264,7 +2264,11 @@ def parse_poems(paths):
                     o, t = (x.strip() for x in ln[2:].split("||", 1))
                 else:
                     o, t = ln[2:].strip(), None
-                cur["chunks"].append({"o": o, "t": t, "notes": []})
+                spk = None
+                if o.startswith("**") and "**：" in o:      # 剧本台词：**说话人**：台词；说话人加粗
+                    spk, _, rest = o[2:].partition("**：")
+                    o = spk + "：" + rest
+                cur["chunks"].append({"o": o, "t": t, "notes": [], **({"spk": spk} if spk else {})})
             elif ln.startswith("引："):      # 独立成段的引文：整段缩进，与正文区分
                 cur["chunks"].append({"o": ln[2:].strip(), "t": None, "quote": True, "notes": []})
             elif ln.startswith("小题："):      # 篇内小标题：页内黑体显示，不进目录
@@ -2754,6 +2758,8 @@ def build_poetry(bslug, spec):
                             pos = end + 1
                     else:
                         body = drama_html(mark_text(ch["o"], at), dstyle)
+                        if ch.get("spk") and body.startswith(esc(ch["spk"])):
+                            body = f'<strong class="spk">{esc(ch["spk"])}</strong>' + body[len(esc(ch["spk"])):]
                         if spec.get("ed_notes"):
                             body = ed_html(body, ed_state)
                         body += NOTE_MARK * tail
