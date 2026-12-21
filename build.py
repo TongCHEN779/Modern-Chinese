@@ -651,7 +651,7 @@ POETRY = {
     "bnbz_98": _scan_spec("bnbz_98", "白鹿原", "陈忠实 著"),
     "bnbz_99": _scan_spec("bnbz_99", "舒婷的诗", "舒婷 著"),
     "bnbz_100": _scan_spec("bnbz_100", "尘埃落定", "阿来 著"),
-    "dickens": _scan_spec("dickens", "狄更斯（Charles Dickens）", "［英］查尔斯·狄更斯（Charles Dickens） 著"),
+    "dickens": {**_scan_spec("dickens", "狄更斯（Charles Dickens）", "［英］查尔斯·狄更斯（Charles Dickens） 著"), "subh_toc": ("p26", "p27", "p28", "p29", "p30", "p33"), "toc_parts": {"p34": ("我们的教区", "场景特写", "人物", "故事")}},
     "maugham": _scan_spec("maugham", "毛姆（William Somerset Maugham）", "［英］毛姆（William Somerset Maugham） 著"),
     "gogol": {**_scan_spec("gogol", "果戈理（Nikolai Gogol）", "［俄］果戈理（Nikolai Gogol） 著"), "subh_toc": ("p03", "p04", "p17")},
     "dumas": _scan_spec("dumas", "大仲马（Alexandre Dumas）", "［法］大仲马（Alexandre Dumas） 著"),
@@ -2868,12 +2868,13 @@ def build_poetry(bslug, spec):
                 elif sl == slug:
                     if spec.get("sub_toc", True):
                         labels = spec.get("sub_labels", {}).get(slug)
-                        subs = [(k, s_) for k, s_ in enumerate(secs, 1) if not (s_["title"] == title and (not s_["chunks"] or spec.get("skip_lead_toc"))) and not (bslug == "gujintangai" and s_["title"] == "正文") and not (spec.get("sub_single") and s_["title"] == title)]
+                        subs = [(k, s_) for k, s_ in enumerate(secs, 1) if not (s_["title"] == title and (not s_["chunks"] or (spec.get("skip_lead_toc") and not (slug in spec.get("subh_toc", ()) and any(c_.get("subh") for c_ in s_["chunks"]))))) and not (bslug == "gujintangai" and s_["title"] == "正文") and not (spec.get("sub_single") and s_["title"] == title)]
                         numeric = (sum(1 for _k, s_ in subs if s_["title"].isdigit()) * 2 > len(subs) and not spec.get("sub_vertical")
                                    and not any(s_["title"].startswith("第") for _k, s_ in subs))      # 有“第N章”时序号作下一级
                         items = []
                         for k, s_ in subs:
-                            items.append((k, ed_plain(esc(labels[k - 1] if labels and k - 1 < len(labels) else s_["title"])), s_["title"]))
+                            if not (s_["title"] == title and spec.get("skip_lead_toc")):      # 与页名相同的首节不重复列出，但它里面的小标题照列
+                                items.append((k, ed_plain(esc(labels[k - 1] if labels and k - 1 < len(labels) else s_["title"])), "上卷" if s_["title"] in spec.get("toc_parts", {}).get(slug, ()) else s_["title"]))      # toc_parts：没有“卷/部”字样的分组标题，按分部层处理
                             for ci_, c_ in enumerate(s_["chunks"]):      # 篇内带编号的小标题（一、二、（一）、第一章……）也进目录
                                 if c_.get("subh") and (sub_kind(c_["o"]) != "u" or slug in spec.get("subh_toc", ())) and not (_FRONT_TITLE.search(s_["title"]) and sub_pure(c_["o"])):      # 序、前言里的“一、二、三”不进目录，免得后面的章被当成它们的下一级
                                     items.append((f"{k}h{ci_}", ed_plain(esc(c_["o"])), c_["o"]))
