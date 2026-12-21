@@ -657,7 +657,7 @@ POETRY = {
     "dumas": _scan_spec("dumas", "大仲马（Alexandre Dumas）", "［法］大仲马（Alexandre Dumas） 著"),
     "moliere": _scan_spec("moliere", "莫里哀（Molière）", "［法］莫里哀（Molière） 著"),
     "maupassant": _scan_spec("maupassant", "莫泊桑（Guy de Maupassant）", "［法］莫泊桑（Guy de Maupassant） 著"),
-    "wilde": _scan_spec("wilde", "王尔德（Oscar Wilde）", "［英］奥斯卡·王尔德（Oscar Wilde） 著"),
+    "wilde": {**_scan_spec("wilde", "王尔德（Oscar Wilde）", "［英］奥斯卡·王尔德（Oscar Wilde） 著"), "subh_toc": ("p29",)},
     "ertonghua": _scan_spec("ertonghua", "俄罗斯童话集", "［俄］普希金（Alexander Pushkin）、阿法纳西耶夫（Aleksandr Afanasyev）、托尔斯泰（Leo Tolstoy）等 著，任溶溶、潘稼民、吴承均、余振等 译"),
     "ershishijideshu": _scan_spec("ershishijideshu", "20世纪的书", "［美］查尔斯·麦格拉斯（Charles McGrath） 编，朱孟勋 等译"),
     "ershishijizhongguowenxuezuopinxuan": _scan_spec("ershishijizhongguowenxuezuopinxuan", "20世纪中国文学作品选", "李平 编"),
@@ -2544,7 +2544,7 @@ def infer_sub_depths(titles):
     return out
 
 
-def sub_toc_html(items, numeric):
+def sub_toc_html(items, numeric, force_child=False):
     """左侧目录里当前页的小目录。items=[(节序号, 显示html, 原标题)]。
     层级由 infer_sub_depths 按本页各节标题的先后顺序推出（一个目录页常是独立的一部书，不跨页推）；每深一层缩进一级、字号再小一级；
     全是数字或没有层级的小目录仍按原来的平铺。"""
@@ -2553,6 +2553,13 @@ def sub_toc_html(items, numeric):
         return flat
     items = split_compound(items)
     ds = infer_sub_depths([t for _k, _h, t in items])
+    if force_child:      # 篇内小标题（k 形如 “3h12”）一律作前一个“节”标题的下一级
+        top = 1
+        for i_, (k_, _h, _t) in enumerate(items):
+            if isinstance(k_, str) and "h" in k_:
+                ds[i_] = top + 1
+            else:
+                top = ds[i_]
     rank = {d: i + 1 for i, d in enumerate(sorted(set(ds)))}      # 本页只用到的层级，压成连续的 1、2、3…
     root, stack = [], []
     for (k, h, t), d in zip(items, ds):
@@ -2858,10 +2865,10 @@ def build_poetry(bslug, spec):
                         for k, s_ in subs:
                             items.append((k, ed_plain(esc(labels[k - 1] if labels and k - 1 < len(labels) else s_["title"])), s_["title"]))
                             for ci_, c_ in enumerate(s_["chunks"]):      # 篇内带编号的小标题（一、二、（一）、第一章……）也进目录
-                                if c_.get("subh") and sub_kind(c_["o"]) != "u":
+                                if c_.get("subh") and (sub_kind(c_["o"]) != "u" or slug in spec.get("subh_toc", ())):
                                     items.append((f"{k}h{ci_}", ed_plain(esc(c_["o"])), c_["o"]))
                         if len(items) >= (1 if spec.get("sub_single") else 2):
-                            sub = sub_toc_html(items, numeric)
+                            sub = sub_toc_html(items, numeric, force_child=slug in spec.get("subh_toc", ()))
                     data.append(["l", ("index" if single else sl) + ".html", title_h(tt)])
                     cur_entry = data[-1]
                 elif page_files:
