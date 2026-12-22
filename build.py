@@ -2334,7 +2334,7 @@ def parse_poems(paths):
                 if o.startswith("**") and "**：" in o:      # 剧本台词：**说话人**：台词；说话人加粗
                     spk, _, rest = o[2:].partition("**：")
                     o = spk + "：" + rest
-                elif o.startswith("**") and re.match(r"\*\*[^*]+\*\*[^：]{0,20}：", o):      # **说话人**（动作）：台词
+                elif o.startswith("**") and re.match(r"\*\*[^*]+\*\*(?:[^：]{0,20}：|[　（〔])", o):      # **说话人**（动作）：台词，或 **说话人**　台词
                     m = re.match(r"\*\*([^*]+)\*\*(.*)$", o, re.S)
                     spk, o = m.group(1), m.group(1) + m.group(2)
                 cur["chunks"].append({"o": o, "t": t, "notes": [], **({"spk": spk} if spk else {})})
@@ -2616,11 +2616,6 @@ def infer_sub_depths(titles):
     return out
 
 
-for _k in POETRY:
-    if _k.startswith("nobel_"):
-        POETRY[_k]["nest_groups"] = True
-
-
 def sub_toc_html(items, numeric, force_child=False):
     """左侧目录里当前页的小目录。items=[(节序号, 显示html, 原标题)]。
     层级由 infer_sub_depths 按本页各节标题的先后顺序推出（一个目录页常是独立的一部书，不跨页推）；每深一层缩进一级、字号再小一级；
@@ -2741,12 +2736,29 @@ def build_poetry(bslug, spec):
         files = sorted((base / slug).glob("*.txt")) if (base / slug).exists() else []
         pages.append((slug, title, files))
     avail = [i for i, (_, _, f) in enumerate(pages) if f]
-    # nest_groups：分部的书，目录里部名作上一级、章缩进一级，章名前重复的部名省去
-    gmap = {p_[0]: p_[2] for p_ in json.loads((ROOT / f"sources/{bslug}/pages.json").read_text(encoding="utf8"))} if spec.get("nest_groups") else {}
+    # 有分组的书，目录里组名作上一级、组内各页缩进一级，页名前重复的组名（或“卷一”“第一部”）省去。
+    # 归属以 pages.json 的分组为准（组后面不属于该组的页不缩进）；没有 pages.json 的书，组名之后的页都算组内
+    gmap = {}
+    if any(sl_ is None for sl_, _t in spec["pages"]):
+        pj = ROOT / f"sources/{bslug}/pages.json"
+        if pj.exists():
+            gmap = {p_[0]: p_[2] for p_ in json.loads(pj.read_text(encoding="utf8")) if len(p_) > 2}
+        if not gmap:
+            g_ = None
+            for sl_, tt_ in spec["pages"]:
+                if sl_ is None:
+                    g_ = tt_
+                else:
+                    gmap[sl_] = g_
 
     def short(sl_, tt_):
         g_ = gmap.get(sl_)
-        return tt_[len(g_):].lstrip("　 ") if g_ and tt_ != g_ and tt_.startswith(g_ + "　") else tt_
+        if g_ and tt_ != g_:
+            m_ = re.match(r"((?:卷|第)[一二三四五六七八九十百\d上中下]+[卷部编篇集辑]?)[　 ]", g_)
+            for pre in (g_, g_.split("　")[-1], m_.group(1) if m_ else None):
+                if pre and tt_.startswith((pre + "　", pre + " ")) and tt_[len(pre):].strip("　 "):
+                    return tt_[len(pre):].lstrip("　 ")
+        return tt_
 
     cells, total = [], 0
     skip_dup = None
