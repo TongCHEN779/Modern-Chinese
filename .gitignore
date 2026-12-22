@@ -7,3 +7,7 @@ __pycache__/
 # 生成物：由 GitHub Actions 发布时 build.py 现场生成，不进仓库
 /books/
 /index.html
+
+# 版权期内作品只在本地阅读，不进公开仓库
+sources/nobel_19[5-9]*/
+sources/nobel_2*/

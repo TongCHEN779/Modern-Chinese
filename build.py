@@ -2038,6 +2038,16 @@ WIKI_INTRO = json.loads((ROOT / "sources/wiki_intros.json").read_text(encoding="
 assert set(BOOK_INTRO) == set(POETRY) | {b["slug"] for b in BOOKS}, set(BOOK_INTRO) ^ (set(POETRY) | {b["slug"] for b in BOOKS})
 for _b in BOOKS:
     _b["intro"] = BOOK_INTRO[_b["slug"]]
+# 版权期内的书只在本地阅读：源目录在 .gitignore 里，公开仓库构建时不存在，这里按 meta.json 的 local 项自动登记
+LOCAL_BOOKS = {}
+for _p in sorted((ROOT / "sources").glob("*/meta.json")):
+    _m = json.loads(_p.read_text(encoding="utf8"))
+    if _m.get("local"):
+        _slug = _p.parent.name
+        LOCAL_BOOKS[_slug] = _m
+        POETRY[_slug] = _scan_spec(_slug, _m["title"], _m["author"])
+        BOOK_INTRO[_slug] = _m["intro"]
+
 for _k, _v in POETRY.items():
     _v["intro"] = WIKI_INTRO[_k]["text"] if WIKI_INTRO.get(_k, {}).get("verbatim") and not _v.get("home_intro_own") else BOOK_INTRO[_k]
 
@@ -2265,6 +2275,14 @@ COLLECTIONS = {
     },
 }
 COLLECTION_OF = {}
+for _k in LOCAL_BOOKS:
+    if _k.startswith("nobel_"):
+        _c = next(c for c in COLLECTIONS.values() if c["title"] == "诺贝尔文学奖")
+        _c["children"].append(_k)
+        _c["intro"] = re.sub(r"1901—\d{4}", "1901—" + _k[6:10], _c["intro"])
+        if "labels" in _c:
+            _c["labels"][_k] = _k[6:10] + " 年"
+
 for _k, _c in COLLECTIONS.items():
     for _child in _c["children"]:
         if isinstance(_child, str):          # 条目也可以是 dict：尚未收入、只在目录里占位的卷册（见 build_collection）
@@ -3179,6 +3197,8 @@ INITIAL.setdefault("约", "Y")
 INITIAL.setdefault("戈", "G")
 INITIAL.setdefault("豪", "H")
 INITIAL.setdefault("诺", "N")
+for _m in LOCAL_BOOKS.values():
+    INITIAL.setdefault(_m["title"].lstrip("《")[0], _m["initial"])
 INITIAL.setdefault("花", "H")
 INITIAL.setdefault("特", "T")
 INITIAL.setdefault("第", "D")
