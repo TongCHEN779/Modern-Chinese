@@ -667,7 +667,7 @@ POETRY = {
     "nobel_1933": _scan_spec("nobel_1933", "米嘉之恋", "［俄］蒲宁 著，王虹霓 译"),
     "nobel_1932": _scan_spec("nobel_1932", "福尔赛世家", "［英］约翰·高尔斯华绥 著，周煦良 译"),
     "nobel_1931": _scan_spec("nobel_1931", "荒原与爱情", "［瑞典］卡尔费尔德 著，董铮铮 译"),
-    "nobel_1930": _scan_spec("nobel_1930", "巴比特", "［美］辛克莱·路易斯 著，潘庆舲 译"),
+    "nobel_1930": _scan_spec("nobel_1930", "巴比特", "［美］辛克莱·路易斯 著，丰海利 译"),
     "nobel_1929": _scan_spec("nobel_1929", "魔山", "［德］托马斯·曼 著，钱鸿嘉 译"),
     "nobel_1928": _scan_spec("nobel_1928", "克里斯汀的一生", "［挪］西格丽德·温塞特 著，谢幕娟、王玲楠 译"),
     "nobel_1927": _scan_spec("nobel_1927", "创造进化论", "［法］昂利·柏格森 著，肖聿 译"),
@@ -1445,7 +1445,7 @@ BOOK_INTRO = {
     "nobel_1927": "从生命进化出发，考察机械论与目的论、本能与智力，提出以“绵延”和生命冲动理解创造性进化。",
     "nobel_1926": "撒丁岛佣工彼特罗爱上主家女儿玛丽亚，情欲与嫉恨把他一步步引向歧途的长篇小说。",
     "nobel_1925": "萧伯纳历史剧《圣女贞德》，附喜剧《卖花女》与作者年表。",
-    "nobel_1924": "波兰农村史诗，按四季分为四部；本书为上册，收第一部《秋》、第二部《冬》。",
+    "nobel_1924": "波兰农村史诗，按秋、冬、春、夏四季分为四部，写丽卜卡村农民的土地、劳作与爱欲。",
     "nobel_1922": "收《不该爱的女人》《利害关系》两部剧作，附诺贝尔奖颁奖辞与作者年表。",
     "nobel_1919": "诺贝尔文学奖得主施皮特勒的长篇小说：诗人维德返乡，在现实与幻想中的女神伊玛果之间挣扎。",
     "nobel_1916": "以瑞典国王查理十二世及其部下在大北方战争中的命运为线索的历史小说。",
@@ -2282,6 +2282,9 @@ for _k in LOCAL_BOOKS:
         _c["intro"] = re.sub(r"1901—\d{4}", "1901—" + _k[6:10], _c["intro"])
         if "labels" in _c:
             _c["labels"][_k] = _k[6:10] + " 年"
+for _c in COLLECTIONS.values():      # 本地登记的书按年份插回原位
+    if _c["title"] == "诺贝尔文学奖":
+        _c["children"].sort()
 
 for _k, _c in COLLECTIONS.items():
     for _child in _c["children"]:
@@ -2742,11 +2745,11 @@ def sub_toc_html(items, numeric, force_child=False):
 
 TOC_JS = """(function(){var D=__DATA__;var t=document.querySelector('.toc.side');if(!t)return;var ul=t.querySelector('ul'),cur=t.getAttribute('data-cur'),tp=t.querySelector('template');
 D.forEach(function(d){var li=document.createElement('li');
-if(d[0]==='g'){li.className='grp'+(d[2]?' link':'');if(d[2]){var h=document.createElement('a');h.href=d[2];h.textContent=d[1];li.appendChild(h);if(d[2]===cur){li.className+=' cur';h.setAttribute('aria-current','page');if(tp)li.appendChild(tp.content.cloneNode(true));}}else li.textContent=d[1];
-if(D.some(function(e){return e[3]===2}))li.className+=' top';}
+if(d[0]==='g'){li.className='grp'+(d[3]===2?' sub':'');li.textContent=d[1];
+if(d[3]!==2&&D.some(function(e){return e[3]>1}))li.className+=' top';}
 else if(d[0]==='x'){var s=document.createElement('span');s.textContent=d[1];li.appendChild(s);}
 else{var a=document.createElement('a');a.href=d[1];a.innerHTML=d[2];li.appendChild(a);
-if(d[3]===2)li.className='lv2';
+if(d[3]>1)li.className='lv'+d[3];
 if(d[1]===cur){li.className+=' cur';a.setAttribute('aria-current','page');if(tp)li.appendChild(tp.content.cloneNode(true));}}
 ul.appendChild(li);});})();
 """
@@ -2807,7 +2810,6 @@ def build_poetry(bslug, spec):
             continue
         files = sorted((base / slug).glob("*.txt")) if (base / slug).exists() else []
         pages.append((slug, title, files))
-    avail = [i for i, (_, _, f) in enumerate(pages) if f]
     # 有分组的书，目录里组名作上一级、组内各页缩进一级，页名前重复的组名（或“卷一”“第一部”）省去。
     # 归属以 pages.json 的分组为准（组后面不属于该组的页不缩进）；没有 pages.json 的书，组名之后的页都算组内
     gmap = {}
@@ -2822,6 +2824,15 @@ def build_poetry(bslug, spec):
                     g_ = tt_
                 else:
                     gmap[sl_] = g_
+    # 每个分组都只有一篇同名页时，分组没有意义，目录直接平排
+    members = collections.defaultdict(list)
+    for sl_, tt_, _f in pages:
+        if sl_ is not None and gmap.get(sl_):
+            members[gmap[sl_]].append(tt_)
+    if members and all(v_ == [g_] for g_, v_ in members.items()):
+        pages = [p_ for p_ in pages if p_[0] is not None]
+        gmap = {}
+    avail = [i for i, (_, _, f) in enumerate(pages) if f]
 
     def short(sl_, tt_):
         g_ = gmap.get(sl_)
@@ -2832,18 +2843,31 @@ def build_poetry(bslug, spec):
                     return tt_[len(pre):].lstrip("　 ")
         return tt_
 
+    # 页名是“卷一第三章”这类的，再按卷分一级
+    num_ = "[一二三四五六七八九十百零〇\\d]+"
+    subof = {}
+    for sl_, tt_, _f in pages:
+        m_ = sl_ is not None and re.match(rf"((?:卷{num_}|第{num_}卷))[　 ]?(?=第{num_}[章节回])", short(sl_, tt_))
+        if m_:
+            subof[sl_] = (gmap.get(sl_), m_.group(1), m_.end())
+    cnt_ = collections.Counter(v_[:2] for v_ in subof.values())
+    subof = {k_: v_ for k_, v_ in subof.items() if cnt_[v_[:2]] > 1}
+
+    def toc_name(sl_, tt_):
+        return short(sl_, tt_)[subof[sl_][2]:] if sl_ in subof else short(sl_, tt_)
+
     cells, total = [], 0
-    skip_dup = None
+    last_sub, in_grp = None, False
     for i, (slug, title, files) in enumerate(pages):
         if slug is None:
             wide = ' style="grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))"' if spec.get("wide_index") else ""
-            nxt = pages[i + 1] if i + 1 < len(pages) else None
-            if nxt and nxt[0] and nxt[1] == title and nxt[2]:       # 编名页与分组标题同名：分组标题本身链到该页，不再重复一条目录
-                cells.append(f'</ul><h3 class="grp"><a href="{nxt[0]}.html">{esc(title)}</a></h3><ul class="vols"{wide}>')
-                skip_dup = nxt[0]
-            else:
-                cells.append(f'</ul><h3 class="grp">{esc(title)}</h3><ul class="vols"{wide}>')
+            cells.append(f'</ul><h3 class="grp">{esc(title)}</h3><ul class="vols"{wide}>')
+            last_sub, in_grp = None, True
             continue
+        if in_grp and gmap and not gmap.get(slug):      # 分组之后不属于任何组的页（附录等）另起一栏，免得看着像末组的
+            wide = ' style="margin-top:2.2em;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))"' if spec.get("wide_index") else ' style="margin-top:2.2em"'
+            cells.append(f'</ul><ul class="vols"{wide}>')
+            last_sub, in_grp = None, False
         if not files:
             status = "阙" if slug in spec.get("missing_slugs", ()) else "亡" if slug in spec.get("lost_slugs", ()) else "待整理"
             cells.append(f'<li class="todo"><span>{esc(title)}<small>{status}</small></span></li>')
@@ -2864,10 +2888,12 @@ def build_poetry(bslug, spec):
         index_label = spec.get("page_options", {}).get(slug, {}).get("index_label")
         if index_label:
             small = f"<small>{esc(index_label)}</small>"
-        if slug == skip_dup:
-            skip_dup = None
-        else:
-            cells.append(f'<li class="ok"><a href="{slug}.html">{title_h(short(slug, title))}{small}</a></li>')
+        sub_ = subof.get(slug, (None, None))[:2]
+        if sub_ != (last_sub or (None, None)):
+            wide = ' style="grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))"' if spec.get("wide_index") else ""
+            cells.append((f'</ul><h4 class="grp">{esc(sub_[1])}</h4>' if sub_[1] else "</ul>") + f'<ul class="vols"{wide}>')
+        last_sub = sub_
+        cells.append(f'<li class="ok"><a href="{slug}.html">{title_h(toc_name(slug, title))}{small}</a></li>')
         uid = 0
         body_secs = []
         for si, sec in enumerate(secs, 1):
@@ -3025,15 +3051,19 @@ def build_poetry(bslug, spec):
         toc = ""
         if spec.get("side_toc", True):
             # 全书总目录每本书只存一份 toc.js，页面里只留空位、本页的小目录和当前页文件名，由 toc.js 在页面里填入（省下每页重复的整份目录）
-            data, sub, head_of = [], "", None
+            data, sub, side_sub = [], "", (None, None)
             for pi, (sl, tt, page_files) in enumerate(pages):
                 if sl is None:
                     data.append(["g", tt])
-                    nxt_ = pages[pi + 1] if pi + 1 < len(pages) else None
-                    if gmap and nxt_ and nxt_[1] == tt and nxt_[2]:      # 部名页与分部同名：部名本身链到该页
-                        data[-1].append(f"{nxt_[0]}.html")
-                        head_of = nxt_[0]
-                elif sl == slug:
+                    side_sub = (None, None)
+                    continue
+                if (sl == slug or page_files) and subof.get(sl, (None, None))[:2] != side_sub:
+                    side_sub = subof.get(sl, (None, None))[:2]
+                    if side_sub[1]:
+                        data.append(["g", side_sub[1]] + (["", 2] if side_sub[0] else []))
+                depth = [1 + bool(gmap.get(sl)) + (sl in subof)]
+                depth = depth if depth[0] > 1 else []
+                if sl == slug:
                     if spec.get("sub_toc", True):
                         labels = spec.get("sub_labels", {}).get(slug)
                         subs = [(k, s_) for k, s_ in enumerate(secs, 1) if not (s_["title"] == title and (not s_["chunks"] or (spec.get("skip_lead_toc") and not (slug in spec.get("subh_toc", ()) and any(c_.get("subh") for c_ in s_["chunks"]))))) and not (bslug == "gujintangai" and s_["title"] == "正文") and not (spec.get("sub_single") and s_["title"] == title)]
@@ -3048,12 +3078,10 @@ def build_poetry(bslug, spec):
                                     items.append((f"{k}h{ci_}", ed_plain(esc(c_["o"])), c_["o"]))
                         if len(items) >= (1 if spec.get("sub_single") else 2):
                             sub = sub_toc_html(items, numeric, force_child=slug in spec.get("subh_toc", ()))
-                    cur_entry = ["l", ("index" if single else sl) + ".html", title_h(short(sl, tt))]
-                    if sl != head_of:
-                        data.append(cur_entry + ([2] if gmap.get(sl) else []))
+                    cur_entry = ["l", ("index" if single else sl) + ".html", title_h(toc_name(sl, tt))]
+                    data.append(cur_entry + depth)
                 elif page_files:
-                    if sl != head_of:
-                        data.append(["l", f"{sl}.html", title_h(short(sl, tt))] + ([2] if gmap.get(sl) else []))
+                    data.append(["l", f"{sl}.html", title_h(toc_name(sl, tt))] + depth)
                 else:
                     status = "阙" if sl in spec.get("missing_slugs", ()) else "亡" if sl in spec.get("lost_slugs", ()) else "待整理"
                     data.append(["x", f"{tt}（{status}）"])

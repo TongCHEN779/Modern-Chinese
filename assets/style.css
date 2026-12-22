@@ -136,6 +136,7 @@ sup.n{font-size:.74em;line-height:0;color:var(--accent);font-weight:600;margin:0
 sup.n::after{content:'注';display:inline-block;width:1.4em;height:1.4em;line-height:1.3em;border:1px solid currentColor;border-radius:50%;text-align:center;font-size:1em;font-weight:500;box-sizing:border-box;vertical-align:.15em;text-indent:0}
 .intro-box p{text-indent:2em;margin:.4em 0;font-size:14.5px;line-height:1.8}
 h3.grp{font-size:18px;letter-spacing:.2em;margin:1.4em 0 .4em;color:var(--muted)}
+h4.grp{font-size:15px;letter-spacing:.15em;margin:.9em 0 .3em;color:var(--muted)}
 
 /* 十表：网页表格 */
 .biao-wrap{overflow-x:auto;margin:12px 0 20px;border:1px solid var(--grid);border-radius:4px}
@@ -173,6 +174,8 @@ h4.tcap{margin:18px 0 4px;font-size:15px;color:var(--muted)}
 .toc.side li.grp.top{font-size:1em;font-weight:600;letter-spacing:0;color:inherit}
 .toc.side li.grp.top>ul{font-weight:400}
 .toc.side>ul>li.lv2{margin-left:1.1em}
+.toc.side>ul>li.lv3{margin-left:2.2em}
+.toc.side>ul>li.grp.sub{margin-left:1.1em}
 .toc.side li.cur a{color:var(--accent);font-weight:600}
 .toc.side li a{color:var(--fg)}
 .toc.side li a:hover{color:var(--accent)}
