@@ -170,6 +170,9 @@ h4.tcap{margin:18px 0 4px;font-size:15px;color:var(--muted)}
 .toc.side ul{list-style:none;margin:8px 0;padding-left:0;line-height:1.75}
 .toc.side li{padding:2px 0}
 .toc.side li.grp{margin-top:.7em;font-size:.85em;letter-spacing:.1em;color:var(--muted)}
+.toc.side li.grp.top{font-size:1em;font-weight:600;letter-spacing:0;color:inherit}
+.toc.side li.grp.top>ul{font-weight:400}
+.toc.side>ul>li.lv2{margin-left:1.1em}
 .toc.side li.cur a{color:var(--accent);font-weight:600}
 .toc.side li a{color:var(--fg)}
 .toc.side li a:hover{color:var(--accent)}

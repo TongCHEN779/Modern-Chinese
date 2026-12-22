@@ -667,7 +667,7 @@ POETRY = {
     "nobel_1912": _scan_spec("nobel_1912", "豪普特曼戏剧三种", "［德］豪普特曼 著，韩世钟、章鹏高、章国锋 译"),
     "nobel_1911": _scan_spec("nobel_1911", "花的智慧", "［比］梅特林克（Maurice Maeterlinck） 著，谭立德、周国强 译"),
     "nobel_1910": _scan_spec("nobel_1910", "特雷庇姑娘", "［德］保尔·海泽 著，杨武能 译"),
-    "nobel_1909b": _scan_spec("nobel_1909b", "尼尔斯骑鹅历险记", "［瑞典］拉格洛夫（Selma Lagerlöf） 原著，编委会 编"),
+    "nobel_1909b": _scan_spec("nobel_1909b", "尼尔斯骑鹅历险记", "［瑞典］塞尔玛·拉格洛芙（Selma Lagerlöf） 著，石琴娥 译"),
     "nobel_1909a": _scan_spec("nobel_1909a", "阿尔奈先生的钱", "［瑞典］拉格洛夫（Selma Lagerlöf） 著，杨永范 译"),
     "nobel_1908": _scan_spec("nobel_1908", "生活的意义与价值", "［德］鲁道夫·奥伊肯（Rudolf Eucken） 著，万以 译"),
     "nobel_1907": _scan_spec("nobel_1907", "吉卜林短篇小说选", "［英］吉卜林（Rudyard Kipling） 著，文美惠 译"),
@@ -677,7 +677,7 @@ POETRY = {
     "nobel_1905b": _scan_spec("nobel_1905b", "十字军骑士", "［波兰］亨利克·显克微支 著，陈冠商 译"),
     "nobel_1905a": _scan_spec("nobel_1905a", "你往何处去", "［波］显克维奇 著，张振辉 译"),
     "nobel_1904b": _scan_spec("nobel_1904b", "米赫尔", "［法］弗雷德里克·米斯特拉尔 著，王连文 译"),
-    "nobel_1904a": _scan_spec("nobel_1904a", "伟大的牵线人", "［西班牙］何塞·埃切加赖 著，沈石岩 译"),
+    "nobel_1904a": _scan_spec("nobel_1904a", "伟大的牵线人", "［西班牙］何塞·埃切加赖 著，沈石岩 等译"),
     "nobel_1903": _scan_spec("nobel_1903", "挑战的手套", "［挪威］比昂松 著，常力、裴显亚 译"),
     "nobel_1902": _scan_spec("nobel_1902", "罗马风云", "［德］特奥多尔·蒙森 著，王建、王炳钧 等译"),
     "nobel_1901": _scan_spec("nobel_1901", "孤独与沉思", "［法］苏利·普吕多姆 著，胡小跃 译"),
@@ -1412,7 +1412,7 @@ BOOK_INTRO = {
     "nobel_1912": "德国剧作家豪普特曼的三部代表剧作：《织工》《海狸皮大衣》《群鼠》。",
     "nobel_1911": "梅特林克的随笔集，从植物传种的机巧谈到时间、道德、战争与死亡。",
     "nobel_1910": "1910年诺贝尔文学奖得主保尔·海泽的中短篇小说集，收九篇。",
-    "nobel_1909b": "男孩尼尔斯变成小人儿，骑着家鹅随雁群漫游瑞典的童话，此为青少年缩写本。",
+    "nobel_1909b": "顽皮男孩尼尔斯变成拇指大的小人儿，骑着家鹅随大雁周游瑞典的长篇童话，全书五十五章。",
     "nobel_1909a": "收《阿尔奈先生的钱》《一个庄园的故事》《普初加里的皇帝》三部中长篇小说。",
     "nobel_1908": "生命哲学家奥伊肯检讨宗教、唯心主义与自然主义等人生解答，主张独立的精神生活。",
     "nobel_1907": "收《丛林之书》与印度题材小说等短篇十九篇，附译本前言和诺贝尔文学奖授奖词。",
@@ -1422,7 +1422,7 @@ BOOK_INTRO = {
     "nobel_1905b": "以波兰、立陶宛与十字军条顿骑士团的冲突为背景、以格隆瓦尔德大战收束的历史长篇小说。",
     "nobel_1905a": "以尼禄时代的罗马为背景，写贵族青年维尼茨尤斯与基督徒少女莉吉亚的爱情和早期基督徒遭受迫害的长篇历史小说。",
     "nobel_1904b": "普罗旺斯语长篇叙事诗，十二章，讲述富家少女米赫尔与编筐青年文森的爱情悲剧。",
-    "nobel_1904a": "三幕诗剧：流言蜚语如无形的牵线人，把清白的人一步步推向悲剧。",
+    "nobel_1904a": "收《不是精神失常就是品德圣洁》《伟大的牵线人》《溅血濯耻》三部剧作。",
     "nobel_1903": "挪威作家比昂松的剧本与小说选集，收《挑战的手套》《超越人力》等三部剧本和四篇小说。",
     "nobel_1902": "蒙森《罗马史》第三卷第五部：从苏拉之死到塔普苏斯之战，恺撒军事君主制的建立。",
     "nobel_1901": "首届诺贝尔文学奖得主苏利·普吕多姆的诗选与《沉思集》。",
@@ -2616,6 +2616,11 @@ def infer_sub_depths(titles):
     return out
 
 
+for _k in POETRY:
+    if _k.startswith("nobel_"):
+        POETRY[_k]["nest_groups"] = True
+
+
 def sub_toc_html(items, numeric, force_child=False):
     """左侧目录里当前页的小目录。items=[(节序号, 显示html, 原标题)]。
     层级由 infer_sub_depths 按本页各节标题的先后顺序推出（一个目录页常是独立的一部书，不跨页推）；每深一层缩进一级、字号再小一级；
@@ -2670,10 +2675,12 @@ def sub_toc_html(items, numeric, force_child=False):
 
 TOC_JS = """(function(){var D=__DATA__;var t=document.querySelector('.toc.side');if(!t)return;var ul=t.querySelector('ul'),cur=t.getAttribute('data-cur'),tp=t.querySelector('template');
 D.forEach(function(d){var li=document.createElement('li');
-if(d[0]==='g'){li.className='grp';li.textContent=d[1];}
+if(d[0]==='g'){li.className='grp'+(d[2]?' link':'');if(d[2]){var h=document.createElement('a');h.href=d[2];h.textContent=d[1];li.appendChild(h);if(d[2]===cur){li.className+=' cur';h.setAttribute('aria-current','page');if(tp)li.appendChild(tp.content.cloneNode(true));}}else li.textContent=d[1];
+if(D.some(function(e){return e[3]===2}))li.className+=' top';}
 else if(d[0]==='x'){var s=document.createElement('span');s.textContent=d[1];li.appendChild(s);}
 else{var a=document.createElement('a');a.href=d[1];a.innerHTML=d[2];li.appendChild(a);
-if(d[1]===cur){li.className='cur';a.setAttribute('aria-current','page');if(tp)li.appendChild(tp.content.cloneNode(true));}}
+if(d[3]===2)li.className='lv2';
+if(d[1]===cur){li.className+=' cur';a.setAttribute('aria-current','page');if(tp)li.appendChild(tp.content.cloneNode(true));}}
 ul.appendChild(li);});})();
 """
 
@@ -2734,6 +2741,13 @@ def build_poetry(bslug, spec):
         files = sorted((base / slug).glob("*.txt")) if (base / slug).exists() else []
         pages.append((slug, title, files))
     avail = [i for i, (_, _, f) in enumerate(pages) if f]
+    # nest_groups：分部的书，目录里部名作上一级、章缩进一级，章名前重复的部名省去
+    gmap = {p_[0]: p_[2] for p_ in json.loads((ROOT / f"sources/{bslug}/pages.json").read_text(encoding="utf8"))} if spec.get("nest_groups") else {}
+
+    def short(sl_, tt_):
+        g_ = gmap.get(sl_)
+        return tt_[len(g_):].lstrip("　 ") if g_ and tt_ != g_ and tt_.startswith(g_ + "　") else tt_
+
     cells, total = [], 0
     skip_dup = None
     for i, (slug, title, files) in enumerate(pages):
@@ -2769,7 +2783,7 @@ def build_poetry(bslug, spec):
         if slug == skip_dup:
             skip_dup = None
         else:
-            cells.append(f'<li class="ok"><a href="{slug}.html">{title_h(title)}{small}</a></li>')
+            cells.append(f'<li class="ok"><a href="{slug}.html">{title_h(short(slug, title))}{small}</a></li>')
         uid = 0
         body_secs = []
         for si, sec in enumerate(secs, 1):
@@ -2927,10 +2941,14 @@ def build_poetry(bslug, spec):
         toc = ""
         if spec.get("side_toc", True):
             # 全书总目录每本书只存一份 toc.js，页面里只留空位、本页的小目录和当前页文件名，由 toc.js 在页面里填入（省下每页重复的整份目录）
-            data, sub = [], ""
-            for sl, tt, page_files in pages:
+            data, sub, head_of = [], "", None
+            for pi, (sl, tt, page_files) in enumerate(pages):
                 if sl is None:
                     data.append(["g", tt])
+                    nxt_ = pages[pi + 1] if pi + 1 < len(pages) else None
+                    if gmap and nxt_ and nxt_[1] == tt and nxt_[2]:      # 部名页与分部同名：部名本身链到该页
+                        data[-1].append(f"{nxt_[0]}.html")
+                        head_of = nxt_[0]
                 elif sl == slug:
                     if spec.get("sub_toc", True):
                         labels = spec.get("sub_labels", {}).get(slug)
@@ -2946,10 +2964,12 @@ def build_poetry(bslug, spec):
                                     items.append((f"{k}h{ci_}", ed_plain(esc(c_["o"])), c_["o"]))
                         if len(items) >= (1 if spec.get("sub_single") else 2):
                             sub = sub_toc_html(items, numeric, force_child=slug in spec.get("subh_toc", ()))
-                    data.append(["l", ("index" if single else sl) + ".html", title_h(tt)])
-                    cur_entry = data[-1]
+                    cur_entry = ["l", ("index" if single else sl) + ".html", title_h(short(sl, tt))]
+                    if sl != head_of:
+                        data.append(cur_entry + ([2] if gmap.get(sl) else []))
                 elif page_files:
-                    data.append(["l", f"{sl}.html", title_h(tt)])
+                    if sl != head_of:
+                        data.append(["l", f"{sl}.html", title_h(short(sl, tt))] + ([2] if gmap.get(sl) else []))
                 else:
                     status = "阙" if sl in spec.get("missing_slugs", ()) else "亡" if sl in spec.get("lost_slugs", ()) else "待整理"
                     data.append(["x", f"{tt}（{status}）"])
