@@ -516,6 +516,7 @@ BOOK_PAGES |= {k for k in ("yuhuazuopinji", "wangxiaobozuopinji", "moyanzuopinji
                            "taizaizhizuopinji", "higashinozuopinji")}
 
 POETRY = {
+    "sanxiajian": _scan_spec("sanxiajian", "三侠剑", "张杰鑫 著"),
     "wangguodiwang": _scan_spec("wangguodiwang", "中国历代亡国帝王传", "李祖德 主编"),
     "kaiguodiwang": _scan_spec("kaiguodiwang", "中国历代开国帝王传", "李祖德 主编"),
     "lihongzhang": _scan_spec("lihongzhang", "李鸿章传（全译本）", "梁启超 著"),
@@ -1288,6 +1289,7 @@ POETRY = {
 }
 # 首页卡片上的书籍简介：只写书本身。
 BOOK_INTRO = {
+    "sanxiajian": "清末民初评书武侠小说，讲金镖胜英立镖局、率群侠除寇的故事。",
     "wangguodiwang": "李祖德主编，黄山书社1993年出版。选编夏桀至清宣统帝溥仪共二十一位亡国之君，各立一传，写其即位、失政与覆亡的经过，是《中国历代开国帝王传》的姊妹篇。",
     "kaiguodiwang": "李祖德主编，黄山书社1987年出版。选编从大禹、夏启到皇太极共二十八位开国帝王，分章述其出身、创业、建制与得失，并附前言。",
     "lihongzhang": "梁启超著，中国城市出版社2010年出版的现代汉语全译本（“20世纪四大传记”之一）。评述李鸿章平定太平天国与捻军、办洋务、甲午战败、外交与晚年，兼论其人其时。",
