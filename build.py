@@ -2885,6 +2885,14 @@ def build_poetry(bslug, spec):
             subof[sl_] = (gmap.get(sl_), m_.group(1), m_.end())
     cnt_ = collections.Counter(v_[:2] for v_ in subof.values())
     subof = {k_: v_ for k_, v_ in subof.items() if cnt_[v_[:2]] > 1}
+    # sources/<slug>/subgroups.json：{页: 中间一级的名字}（卷、部等）；页名以它开头的，目录里省去
+    sj_ = ROOT / f"sources/{bslug}/subgroups.json"
+    if sj_.exists():
+        for sl_, name_ in json.loads(sj_.read_text(encoding="utf8")).items():
+            tt_ = next(t_ for s_, t_, _f in pages if s_ == sl_)
+            sh_ = short(sl_, tt_)
+            cut_ = len(sh_) - len(sh_[len(name_):].lstrip("　 ")) if sh_.startswith(name_) else (len(sh_) - len(sh_.split(name_, 1)[1]) if name_ in sh_ else 0)
+            subof[sl_] = (gmap.get(sl_), name_, cut_)
 
     def toc_name(sl_, tt_):
         return short(sl_, tt_)[subof[sl_][2]:] if sl_ in subof else short(sl_, tt_)
