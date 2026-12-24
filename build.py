@@ -2282,6 +2282,27 @@ COLLECTIONS = {
         "home_intro": "中共中央党校出版社 2000 年版人物传记丛书，从苏格拉底、孔子到比尔·盖茨，全套六十四卷。",
         "intro": "《世界名人名家名传》由宋长琨、张志军、安增龙主编，中共中央党校出版社 2000 年 4 月出版，全套六十四卷，按哲学家、政治家、文学家、艺术家、科学家、企业家等分卷收录中外名人传记。据扫描件识别整理，尚未逐字校对。",
     },
+    "kierkegaardwenji": {
+        "title": "克尔凯郭尔文集", "author": "［丹麦］索伦·克尔凯郭尔 著",
+        "children": [f"kekg_{n:02d}" for n in range(1, 11)],
+        "labels": {f"kekg_{n:02d}": f"第{n}卷" for n in range(1, 11)},
+        "home_intro": "中国社会科学出版社版克尔凯郭尔著作中译：《论反讽概念》《非此即彼》《哲学片断》《畏惧与颤栗》等十卷。",
+        "intro": "《克尔凯郭尔文集》，中国社会科学出版社出版。这里收全部十卷。据扫描件与电子版整理，尚未逐字校对，希腊文识别错误较多。",
+    },
+    "zhonghuaguben": {
+        "title": "中华孤本", "author": "金锋 主编",
+        "children": [f"zhgb_{n:02d}" for n in range(1, 17)],
+        "labels": {f"zhgb_{n:02d}": f"第{n}卷" for n in range(1, 17)},
+        "home_intro": "内蒙古人民出版社版古籍丛刊十六卷，宋元明清各书，多附白话译文。",
+        "intro": "《中华孤本》丛刊由金锋主编，内蒙古人民出版社出版，十六卷，按宋、元、明、清分卷收古籍（所收多为传世通行之书）。个别书整部未收或有删节，见各卷说明。据扫描件识别整理，尚未逐字校对。",
+    },
+    "lieningquanji": {
+        "title": "列宁全集", "author": "［苏］列宁 著",
+        "children": [f"lnqj_{n:02d}" for n in range(1, 40)],
+        "labels": {f"lnqj_{n:02d}": f"第{n}卷" for n in range(1, 40)},
+        "home_intro": "人民出版社中文第一版，全三十九卷。",
+        "intro": "《列宁全集》中文第一版，中共中央马克思恩格斯列宁斯大林著作编译局译，人民出版社出版，共三十九卷。原书繁简混排，这里统一为简体；部分表格和图式保留原书页图。据扫描件识别整理，尚未逐字校对。",
+    },
 }
 COLLECTION_OF = {}
 for _k in LOCAL_BOOKS:
@@ -2418,7 +2439,7 @@ def parse_poems(paths):
                 if o.startswith("**") and "**：" in o:      # 剧本台词：**说话人**：台词；说话人加粗
                     spk, _, rest = o[2:].partition("**：")
                     o = spk + "：" + rest
-                elif o.startswith("**") and re.match(r"\*\*[^*]+\*\*(?:[^：]{0,20}：|[　（〔])", o):      # **说话人**（动作）：台词，或 **说话人**　台词
+                elif o.startswith("**") and re.match(r"\*\*[^*]+\*\*(?:[^：]{0,20}：|[　（〔/])", o):      # **说话人**（动作）：台词，或 **说话人**　台词
                     m = re.match(r"\*\*([^*]+)\*\*(.*)$", o, re.S)
                     spk, o = m.group(1), m.group(1) + m.group(2)
                 cur["chunks"].append({"o": o, "t": t, "notes": [], **({"spk": spk} if spk else {})})
@@ -2471,6 +2492,9 @@ NOTES_ONLY = set()
 STAGE_BOOKS = set()
 # 科白、脚色用圆括号标注的剧本（桃花扇，以及维基文库上一批元杂剧、六十种曲）：括号内同样显示为小字灰体
 PAREN_STAGE_BOOKS = set()
+# 剧本：只在剧本正文页把（…）舞台提示显示为小字灰体（序言、导读里的括号不动）
+PLAY_PAGES = {"nobel_2023c": ("p03", "p04", "p05", "p06"), "nobel_2023d": ("p05", "p06", "p07", "p08", "p09")}
+PAREN_STAGE_BOOKS.update(PLAY_PAGES)
 # 姑妄言：行内批语【…】
 GUJIN_COMMENT = re.compile(r"(〔[^〕]*〕)")      # 古今笑（原名古今谭概）：各部小序“〔子犹曰：……〕”
 GUWANG_BATCH = re.compile(r"(【[^】]*】)")
@@ -2886,6 +2910,8 @@ def build_poetry(bslug, spec):
         overlay_gloss(bslug, slug, secs)
         stage_book = bslug if bslug in STAGE_BOOKS and (bslug != "taohuashan" or slug.startswith("p")) else None
         if (bslug, slug) == ("erke", "040"):
+            stage_book = bslug
+        if slug in PLAY_PAGES.get(bslug, ()):
             stage_book = bslug
         paragraph_style = "dr" if stage_book or not spec.get("prose") else ({"huayuehen": "nv sdi", "guwangyan": "nv gwy", "gujintangai": "nv sdi"}.get(bslug, "nv"))
         dstyle = stage_book or (bslug if bslug in ("huayuehen", "guwangyan", "gujintangai") else None)      # 花月痕：正文里穿插的曲牌、科白也显示为小字灰体
