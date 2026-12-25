@@ -2346,10 +2346,10 @@ COLLECTIONS = {
         "intro": "钱玄同论文学革命、汉字改革与国语运动、文字音韵、古史经学的文章及随感录，据中国人民大学出版社1999年版整理。注音字母识别多误，整表处保留原书页图。尚未逐字校对。",
     },
     "liuheng": {
-        "title": "刘恒自选集", "author": "刘恒 著", "children": ["liuheng_heidexue", "liuheng_xuzheng", "liuheng_gourideliangshi", "liuheng_judou"],
+        "title": "刘恒自选集", "author": "刘恒 著", "children": ["liuheng_heidexue", "liuheng_canghebairimeng", "liuheng_xuzheng", "liuheng_gourideliangshi", "liuheng_judou"],
         "home_intro": "刘恒的长篇、中短篇小说与电影剧本。",
         "card_intro": "刘恒的长篇、中短篇小说与电影剧本。",
-        "intro": "刘恒的长篇小说、中短篇小说与电影剧本，据《刘恒自选集》整理。《苍河白日梦》《逍遥颂》未收，部分作品有删节。据扫描件识别整理，尚未逐字校对。",
+        "intro": "刘恒的长篇小说、中短篇小说与电影剧本，据《刘恒自选集》整理。《逍遥颂》未收，部分作品有删节。据扫描件识别整理，尚未逐字校对。",
     },
     "wenyiduo": {
         "title": "闻一多全集", "author": "闻一多 著", "children": ["wenyiduo_hongzhu", "wenyiduo_jiwaishi", "wenyiduo_yishi", "wenyiduo_shipiping", "wenyiduo_lvshi", "wenyiduo_shenhua", "wenyiduo_tangshi", "wenyiduo_zawen", "wenyiduo_qinghua", "wenyiduo_jiwaiwen", "wenyiduo_shuxin"],
@@ -2406,7 +2406,7 @@ COLLECTIONS = {
         "intro": "周勋初的《九歌》《韩非子》研究、文论史、唐代诗人与笔记小说研究及随笔，据《周勋初文集》七卷整理。据扫描件识别整理，尚未逐字校对。",
     },
     "yudafu": {
-        "title": "郁达夫全集", "author": "郁达夫 著", "children": ["ydf_duanpian", "ydf_miyang", "ydf_gudu", "ydf_sanwen", "ydf_youji", "ydf_zizhuan", "ydf_zawen1", "ydf_zawen2", "ydf_wenlun1", "ydf_wenlun2", "ydf_xiaoshuolun", "ydf_xijulun", "ydf_wenxuegaishuo", "ydf_shici", "ydf_yiwen", "ydf_shuxin", "ydf_riji"],
+        "title": "郁达夫全集", "author": "郁达夫 著", "children": ["ydf_duanpian", "ydf_miyang", "ydf_ruonvzi", "ydf_gudu", "ydf_sanwen", "ydf_youji", "ydf_zizhuan", "ydf_zawen1", "ydf_zawen2", "ydf_wenlun1", "ydf_wenlun2", "ydf_xiaoshuolun", "ydf_xijulun", "ydf_wenxuegaishuo", "ydf_shici", "ydf_yiwen", "ydf_shuxin", "ydf_riji"],
         "home_intro": "郁达夫的小说、散文、游记、杂文、文论、诗词、译作、书信与日记。",
         "card_intro": "郁达夫的小说、散文、游记、杂文、文论、诗词、译作、书信与日记。",
         "intro": "郁达夫的小说、散文、游记、杂文、文论、诗词、译作、书信与日记，据《郁达夫全集》十二卷整理。部分作品有删节或未收。据扫描件识别整理，尚未逐字校对。",
