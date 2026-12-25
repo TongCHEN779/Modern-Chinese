@@ -2346,10 +2346,10 @@ COLLECTIONS = {
         "intro": "钱玄同论文学革命、汉字改革与国语运动、文字音韵、古史经学的文章及随感录，据中国人民大学出版社1999年版整理。注音字母识别多误，整表处保留原书页图。尚未逐字校对。",
     },
     "liuheng": {
-        "title": "刘恒自选集", "author": "刘恒 著", "children": ["liuheng_heidexue", "liuheng_canghebairimeng", "liuheng_xuzheng", "liuheng_gourideliangshi", "liuheng_judou"],
+        "title": "刘恒自选集", "author": "刘恒 著", "children": ["liuheng_heidexue", "liuheng_xiaoyaosong", "liuheng_canghebairimeng", "liuheng_xuzheng", "liuheng_gourideliangshi", "liuheng_judou"],
         "home_intro": "刘恒的长篇、中短篇小说与电影剧本。",
         "card_intro": "刘恒的长篇、中短篇小说与电影剧本。",
-        "intro": "刘恒的长篇小说、中短篇小说与电影剧本，据《刘恒自选集》整理。《逍遥颂》未收，部分作品有删节。据扫描件识别整理，尚未逐字校对。",
+        "intro": "刘恒的长篇小说、中短篇小说与电影剧本，据《刘恒自选集》整理。部分作品有删节。据扫描件识别整理，尚未逐字校对。",
     },
     "wenyiduo": {
         "title": "闻一多全集", "author": "闻一多 著", "children": ["wenyiduo_hongzhu", "wenyiduo_jiwaishi", "wenyiduo_yishi", "wenyiduo_shipiping", "wenyiduo_lvshi", "wenyiduo_shenhua", "wenyiduo_tangshi", "wenyiduo_zawen", "wenyiduo_qinghua", "wenyiduo_jiwaiwen", "wenyiduo_shuxin"],
