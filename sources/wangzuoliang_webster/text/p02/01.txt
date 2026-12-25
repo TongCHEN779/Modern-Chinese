@@ -1,0 +1,441 @@
+# Chapter II The Adaptations
+原：出
+原：There were, however, the adaptations of Webster's plays astride the seventeenth and eighteenth centuries.
+原：At first it would seem almost unbelievable that Webster should have been favoured for adaptation by neo-classical writers who found fault with Shakespeare himself. Yet there are no less than five adaptations of his plays. Listed chronologically, they are: 1696, The City Bride, which is Joseph Harris's adaptation of A Cure for a Cuckold; 1707, Injur’d Love, by Nahum Tate the poet-laureate, an adaptation of The White Devil; 1735, The Fatal Secret, by Lewis Theobald, who claims to have made here a polished version of The Duchess of Malfi. The story of Webster's adaptations may well end here, as the two adaptations of the nineteenth century are of a less serious nature. The version of The Duchess of Malfi published in 1851 in the Tallis’s Acting Drama series is a badly garbled one, and distinguished only by copious stage directions. Love’s Graduate, printed privately at H. Daniel's press, Oxford, in 1885, is the realisation of an idea first suggested by Sir Edmund Gosse in 1874, that the Webster portion in A Cure for a Cuckold should be rescued from the low company of Rowley's Compasse and his erratic wife. S. E. Spring-Rice acted on the idea and succeeded in making the Lessingham-Bonvile story an independent play. Apart from a few verbal changes, the play is substantially what Webster is believed to have left it. But it represents also an amateurish, belle-lettrist view of the drama. One misses here not merely the earthiness and the rich humour of the Compasses, but something much more vital, namely, the Jacobean pattern of double plots. Webster had written with Rowley in mind; had there been no Rowley he would have written differently to suit a different purpose. The idea of extracting a subplot from a play may yield good reading matter, but the extraction would be fatal to most Elizabethan and Jacobean plays as drama.
+注原：of Malfi.：See his Preface to the play: “If I have borrow’d his Matter freely, I have taken it up on fair and open Credit; and hope, I have repaid the Principal with Interest”.
+注原：in 1874,：Gosse, “Prefatory Essay” to the play, and his Seventeenth Century Studies (1883, 1913), pp. 49 & 75-76.
+原：Gosse therefore has merely followed Lamb's practice of treating plays a books, a practice unknown however to Harris, Tate, and Theobald. Joseph Harris was one of the four actors of the King's Servants at Drury Lane who are said by Downes to have been "Bred up from Boys, under the Master ACTORS”. Tate explicitly said that Injur’d Love “was design’d to be Acted at the Theatre Royal”, though there is no record of its having ever been performed. Theobald, too, was a minor dramatist in his own right, though lovers of Pope seem to have known him only for crucifying poor Shakespeare once a week. The Fatal Secret was performed in 1733 at the Theatre Royal in Covent Garden. Unlike Lamb and Gosse, therefore, these three men approached Webster's plays as practitioners in the theatre. When they adapted Webster, they were interested in turning out versions fit for performance on the stage. This difference explains why the eighteenth-century adapters were constantly calling back the dead from limbo just when the curtain was about to fall. The Duchess of Malfi did not die, just as King Lear lived to see Cordelia wed Elgar. The happy endings do not necessarily make better theatre, but they must have pleased an audience better.
+注原：Master ACTORS”.：John Downes, Roscius Anglicanus (1708), p. 2.
+注原：been performed.：Nicoll (Eighteenth Century Drama 1700–1750 [Cambridge, 1925], p. 358) merely copies the title-page.
+注原：Covent Garden.：Theobald, Preface, Sig. A4, “They profess an Inclination to read sedately what, they are so kind to say, pleas’d them two Years ago in the Representation”. Nicoll, op. cit., p. 359, “1733. C.G.W.4/4-F.6".
+注原：audience better.：In the case of Lear, 1681, Tate says in the Dedication, “. . . till I found it well receiv’d by my Audience . . ”He also quotes Dryden's Preface to The Spanish Fryar. “Neither is it so Trivial an Understanding to make a Tragedy end happily, for 'tis more difficult to Save than to Kill: The Dagger and Cup of Poyson are alwaies in Readiness; but to bring the Action to the last Extremity, and then by probable Means to recover All, will require the Art and Judgment of a Writer, and cost him many a Pang in the Performance".
+原：Before however we discuss the individual adaptations, perhaps a question should be disposed of first: what are the plays of Webster that have been left untouched by the ravishers of his fame? There is first of all The Devil's Law-case, of which no adapted version seems to have existed. Even in the matter of editions, this play occupies a unique position. Except for the modern editions of Webster's complete works, The Devil's Law-case was never reprinted after the first edition of 1623. It was "approouedly well Acted by her Majesties Seruants”, but there is no record of further performance. In any case, it has been neglected by friend and foe alike. Then there is the case of Appius and Virginia. Betterton is said to have altered it for a performance around 1670, at Lincoln's Inn Fields. But Malone is wrong in calling the 1679 re-issue of the 1654 edition the Betterton adaptation. He has been misled by the new title-page, which bears the words, Appius and Virginia / Acted at the Dukes THEATRE / under the name of / THE ROMAN VIRGIN / or / UNJUST JUDGE, / a TRAGEDY. / By / JOHN WEBSTER / LONDON / Printed, and are to be sold / by most / Booksellers. 1679. But that is the only thing new about the re-issue. Its sheets are the old sheets of the 1654 edition, used it is true once before in the 1659 re-issue, which is proved not only by the collation of readings, but by other bibliographical evidence. That Betterton altered the play is likely, but this 1679 re-issue of Appius and Virginia is not his adaptation.
+注原：Inn Fields.：Downes, op. cit., p. 30. Pepys, however, saw it on May 12, 1669.
+注原：Betterton adaptation.：Malone, MS note on the fly-leaf of his copy of the 1679 re-issue now in the Bodleian (Malone 72[4]): “Langbaine says he was told by Cartwright the comedian that this play of Webster's was altered by Betterton on its revival at the Duke's Theatre. This therefore is Betterton's alteration. The original edition was printed in 1654. M." For Langbaine, see p. 20, supra.
+注原：the 1659：There has been some confusion about this 1659 re-issue. Either it was treated as the first edition (Langbaine, Account, p. 508; Gildon's Langbaine, p. 146; Giles Jacob, Poetical Register, 1719, p. 270, where apparently the date of the first edition is mistaken for that of the first performance; William Rufus Chetwood, Theatrical Records, 1756, p. 32; David Erskine Baker, Companion to the Play-house, 1764, II, Hh4, though in Biographia Dramatica, the 1782 edition of Baker, Isaac Reed corrected it as “T. 4to. 1654”; the later compilations apparently had merely followed Langbaine); or its date was given as 1655. Isaac Reed, curiously enough, first created the ghost quarto of 1655, as its first mention is to be found in Reed's edition of Dodsley's Old Plays, VI, p. 237. Edward Capell, however, recorded it correctly in Notitia Dramatica, C. 1783, sig. A3, where the two “editions” of Appius and Virginia are given as the quartos of 1654 and 1659. But John Egerton, Theatrical Remembrancer, 1788, p. 38, reverted to the non-existent 1655 quarto, He was followed by Charles Wentworth Dilke in Old English Plays, 1815, V, p. 353.
+注原：bibliographical evidence.：For bibliographical evidence, there is first of all the absence from all three issues of any list of dramatis personae. The reading on sig. [F4], “Pray pardon it”, punctuated by a comma, though the sentence actually ends here, is the same in all three. Even the water-marks, though falling on different sheets, are the same. Thus C2(Q1)-[B4] (Q2)-D2(Q3); [B4] (Ql)-Bl (Q2)-[E4](Q3), etc.
+注原：his adaptation.：See also Lucas, op. cit., I, p. 10, note 1.
+原：We know Joseph Harris to be the author of The City Bride because he signed the Dedication of the printed version to Sir John Walter. The play was acted, according to the title-page, “at the New Theatre, in Little Lincoln's Inn Fields, by His Majesty's Servants” But either because Webster was already pretty obscure by that time, or, what is more likely, because A Cure for a Cuckold was obscure, in any case Harris was bold enough to launch the play as a venture of his own. Though there are a Dedication, a Prologue and an Epilogue, that is, enough room in which to make his acknowledgements, Harris nowhere mentions the name of Webster or, for that matter, of Rowley.
+注原：Majesty's Servants”：Allardyce. Nicoll, A History of Restoration Drama (Cambridge, 1923), revised ed. (1927), p. 364, "L. I. F. c.Jan. 1696”.
+原：The adapted play first confronts us with a set of new names for its characters. A few old names still remain, such as Bonvile, “the Bridegroom”, Compasse, “a Master of a Vessel”, and Clara, “secretly in love with Bonvile”. Pettifog and Dodge, the two attorneys, still appear as such. But the other characters are not only re-named, but re-named in the old morality fashion. Thus Lessingham becomes Friendly, Woodroff Justice Merryman, Rochfield Summerfield, while Franckford the merchant is here Mr. Ventre, and there is added a Mr. Spruce, “a City Beau”. The female parts, too, are differently called. Annabel is perhaps little perturbed to see herself named Arabella, but Urse has certainly gone a long way to become Peg.
+原：But if we are to be led by the new names into expecting a new plot, we shall be very much mistaken. The two plots, the Lessingham-Bonvile intrigue and the earthy tale of the Compasses, are intact, though by cutting off the last sentence of the play, Harris has severed the only link between the two plots. In the words of Genest, Harris “has omitted Compasse in the last scene and consequently the best joke of the play”.' Another cutting of importance is the scene (I, ii, lines 31–121) in which Lessingham tests the avowed friendship of the gallants. In all other respects, the plot remains the same. Harris has even followed the original division of acts and scenes with a faithfulness that is a little astounding.
+注原：the play”.：– John Genest, Some Account of the English Stage, 10 vols. (1832), II, p. 92.
+原：Structurally, therefore, except for the loss of the best joke, there is no great change. Not so verbally. The language is generally so different that one might pronounce it a new play. The dialogue is done in a more jovial, more slick manner. Often the verse parts are rendered into prose. The very first scene of the play, for instance, in 2 which Friendly-Lessingham urges Clara to marry him at once, is in prose, with however tags like
+引诗：I must impute it to your Woman's Will,
+引诗：Still pleased with what it fancies, Good or Ill.
+引诗：⁣
+引诗：Suspense is the worst Torment we endure,
+引诗：'Tis Knowledge makes the Wound both safe and
+引诗：sure.
+原：Indeed, tags seem to be the only thing that distinguishes Harris's verse, which becomes downright doggerel where he wilfully rebels against the guidance of Webster. He feels much safer in prose. Hence he must always rewrite:
+引诗：Roch. It is the trembling'st trade to be a Thief,
+引诗：H’ad need have all the world bound to the peace;
+引诗：Besides the bushes, and the phanes of houses,
+引诗：Every thing that moves he goes in fear of’s life on.
+引诗：A furr-gown’d Cat, and meet her in the night,
+引诗：She stares with a Constables eye upon him;
+引诗：And every Dog, a Watch-man; a black Cowe
+引诗：And a Calf with a white face after her
+引诗：Shows like a surly Justice and his Clerk;
+引诗：And if the Baby go but to the bag,
+引诗：Tis ink and paper for a Mittimus:
+引诗：Sure I shall never thrive on't, and it may be
+引诗：I shall need take no care, I may be now
+引诗：At my journeys end, or but the Goals distance,
+引诗：And so to th' t’other place: I trust a woman
+引诗：With a secret worth a hanging—is that well?
+引诗：I could finde in my heart to run away yet.
+引诗：And that were base too, to run from a woman;
+引诗：I can lay claim to nothing but her Vows,
+引诗：And they shall strengthen me.
+注原：strengthen me.：II, iv, lines 101–120.
+引诗：Sum. What a trembling Trade's this, when Conscience,
+引诗：that shou’d be our only Guide, flies and leaves us to our
+引诗：accusing Guilt. A Thief! the very Name and Thought
+引诗：chills my Blood, and makes me tremble like an Aguefit.
+引诗：A Dog, nay every Bough that moves, puts us in fear
+引诗：of present Apprehension. Sure I shall never thrive on
+引诗：this Trade: Perhaps I need take no further Care, I may
+引诗：be now near to my Journey's End, or at least in a fair
+引诗：way to Newgate, and from thence to Tyburn, the only
+引诗：place that we poor Rogues can claim for an inheritance.
+引诗：Trust a Woman, and with a Matter of such Importance,
+引诗：what a simple Dog am I? I cou’d find in my Heart to
+引诗：run away: And that were base to run from a Woman,
+引诗：I can lay claim to nothing but her Vows, and those the
+引诗：women seldom or never mind.
+注原：never mind.：P.16.
+原：The verse passage is not Webster at his best and for all we know may have been written by Rowley, but it nevertheless retains the vivid Jacobean manner. The prose, on the other hand, is at once more formal and less lively.
+注原：by Rowley,：See Lucas, op. cit., III, pp. 15 & 18.
+引诗：And for a specimen of Harris's verse:
+引诗：⁣
+引诗：Fri. Oh my Dear Bonvile! Art thou then the Man?
+引诗：The only, only Man that I can call Friend,
+引诗：And only Friend that I am bound to Kill?
+引诗：A Friend, that for my sake wou’d stake his Life,
+引诗：Leave a chast Brid! And untouch’d Nuptial Bed
+引诗：For me base Man, nay worse than Savage Beast:
+引诗：The generous Lyon, never kills his kind
+引诗：They say, althô provoked to utmost rage;
+引诗：Yet I vile Monster, more ungrateful Man,
+引诗：Thus unprovoked, must kill my Brother Creature,
+引诗：And which is worse, my Dear and only Friend!
+引诗：All for the pleasure of a Foolish Woman.
+引诗：⁣
+引诗：O cruel Woman thus to command
+引诗：A Task so hard, yet what I can’t withstand!
+引诗：Oh! thou rare Copy of the Original,
+引诗：By which free Man at first received his fall;
+引诗：For she not only wou’d her self undo,
+引诗：And all her Sex, but Damn all Mankind too.
+注原：Mankind too.：P. 8, end of Act I.
+原：which is supposed to be an improved version of Webster's
+引诗：Less. Was ever known
+引诗：A man so miserably blest as I?
+引诗：I have no sooner found the greatest good,
+引诗：Man in this pilgrimage of Life can meet,
+引诗：But I must make the womb where twas conceived
+引诗：The Tomb to bury it, and the first hour it lives,
+引诗：The last it must breath? Yet there's a Fate
+引诗：That sways and governs above womans hate.
+注原：womans hate.：1, ii, 222-229.
+原：But besides bad verse and Restoration banter, there are traces also of Harris's effort to make the play more theatrical. The best example of this added theatricality is the behaviour of Bonvile after he has been told of the real intention of Friendly-Lessingham. In the original play, Bonvile merely says, “Go, and report that thou hast slain thy friend, etc." But in The City Bride he has fine gestures:
+引：Bon. I am defended against all that thou canst do,
+引诗：in having
+引诗：Justice on my side, and Friendship too to back it.
+引诗：But since Humanity now bears so sway,
+引诗：To this unguarded Breast come make your way.
+引：Strike home be sure. (Opens his Bosom.)
+注原：his Bosom.：In Act III, p. 19.
+原：Gestures, however, are not the only thing. Harris also makes generous use of music. Throughout the play there are songs and rhymed repartees. The play opens with a Song, “set by Mr. John Eccles, and Sung by Young La Roche. After this a Dance, and then the Scene”. In III, iii, Spruce calls in music, which turns out to be “a Dialogue set by Seignior Baptist”. I quote it for its typographical beauty, if not its historical interest:
+注原：of music.：Gildon, op. cit., p. 67, notes this.
+原：Man. A Woman's Love Woman. And Man’s is such,
+引：Man. Still too little, Woman. Or else too much. Wom. Men are extreams, Man. And Women too, Wom. All, all are false Man. All, all like you. Wom. You'l swear and lie Man. If you’l believe, Wom. And sigh and die, Man. Yet still deceive.
+原：Wom. Your Vows and Oaths, Man. Your Smiles and Tears,
+原：Wom. Are all but Baits, Man. Are all but Snares.
+引：Wom. To win a Heart, Man. And then destroy, Wom. The easy Fool, Man. The promis’d Joy.
+引诗：Another Strain.
+引诗：Wom. I’le have you offer no more your Pretending,
+引诗：Man. Nor will I suffer your modish Dissembling:
+引诗：Wom. For Honour commands,
+引诗：Man. And Freedom withstands,
+引诗：Wom. What you?
+引诗：Man. And you.
+引诗：Wom. I know wou’d have me be, your Slave,
+引诗：Man. I know wou’d have me be, your Slave.
+引诗：Wom. O, no, no, no!
+引诗：Man. No, no, no, no!
+引诗：Wom. I never will agree,
+引诗：Man. I ever will be free.
+原：After the defeat of the pirates, the sailors have a punch and a wine song (III, iii, p. 27). When Compasse remarries Peg, the ceremony is once again adorned by a Dialogue. This use of songs and repartees is kept up to the very end of the play, where three rhymed quatrains are spoken by three characters, which serve the purpose of a sort of grand tag:
+引诗：Sum. Then farewel all ye treacherous Paths of Vice
+引诗：Which lead Men blindfold to their End.
+引诗：In time like me repent you that are wise,
+引诗：And by Restraint your vicious Courses end.
+引诗：Ara. Were I to ask of Heaven its greatest Bliss
+引诗：On Earth, it cou’d bestow not one like this.
+引诗：After a Storm the Sun still shines most bright,
+引诗：And from the Chaos springs the purer Light.
+引诗：⁣
+引诗：Bon. A Day like this sure yet has never been,
+引诗：Wherein such various Changes e’re were seen
+引诗：Fortune to Day that work’d my Overthrow,
+引诗：Has made me happy in a Minute now.
+引诗：Bless’d with a virtuous Wife my Days I’ll spend,
+引诗：And ne’re trust Man, but I mistake my Friend.
+原：In that and other songs, as well as in the greater part of the play, Harris owes nothing to Webster or Rowley or Heywood, but is betraying his own time. Davenant had earlier espoused the “operas”. Purcell was busy writing music for songs in plays. So great was the popular demand for entertainment of a musical nature that even Betterton, the Shakespearean actor, had to procure from abroad Italian singers and French dancers. Madame Delphine, one of these artists, could already create an income tax problem, “having got by the Stage and Gentry above 10,000 Guineas”. Before such stiff competition, no wonder The City Bride failed on the first representation. Harris's colours went down, unsung, unwept, but Webster was not in his company.
+注原：or Heywood,：For Heywood's possible part in the writing of A Cure for a Cuckold, see Lucas, op. cit., III, pp. 11 ff
+注原：“operas”. Purcell：Downes, op. cit., p. 42, mentions for instance Purcell's songs in The Prophetess or Dioclesian and The Fairy Queen, the latter adapted from Shakespeare's Midsummer Night's Dream.
+注原：10,000 Guineas”.：Ibid., p. 46.
+注原：first representation.：As mentioned by Giles Jacob, The Poetical Register (1719), p. 129.
+原：Nahum Tate came to Webster a seasoned adapter of old plays fortified with years of experience in improving Shakespeare. It was already twenty-six years after his Lear, with its happy ending, won the applause at Dorset Garden when in 1707 he published his adaptation of The White Devil entitled Injur’d Love, or the Cruel Husband. The title is drawn from a passage assigned by Tate to Vittoria:
+引诗：Beware my Lord! Orphans and Widows cries,
+引诗：Defrauded Labour's starving Sighs are loud;
+引诗：But none, to draw down Vengeance from Above,
+引诗：No! None like the Complaints of injur'd Love.
+注原：injur'd Love.：Act I, p. 7.
+原：These are unmistakable Restoration lines, not found in Webster's original, nor is his name mentioned. The play in its general outline is still recognisable, though in both construction and language Tate has introduced many changes.
+原：We shall deal first with the changes in dramatic situations. When we turn from the original to the adaptation, we notice at once the absence of some of the most effective asides in Act I, Scene ii, where Flamineo poses as the peace-maker between Camillo and Vittoria. He feigns to praise Camillo, but the praise is immediately knocked down by a devastating aside:
+注原：Scene ii,：Division of acts and scenes that of F. L. Lucas. There is no division in the early quartos. Thus Q1 (1612) and Q2 (1631) bear no indication of acts, let alone scenes: characters simply come and go. Q3 (1665) starts with the division of acts, but the heading “Act Third” is nowhere to be found, though there is a separate "Arraignment of Vittoria”. The division in Q4 (1672), though regular, does not agree with that of Lucas.
+引：Fla. An excellent scholler, one that hath a head fild with calues braynes without any sage in them, come crouching in the hams to you for a nights lodging that hath an itch in's hams, which like the fier at the glasse house hath not gone out this seauen yeares—is hee not a courtly gentleman, —when he weares white satin one would take him by his blacke mussel to be no other creature then a maggot, you are a goodly Foile, I confesse, well set outbut couered with a false stone yon counterfaite dyamond.
+引：Cam. He will make her know what is in mee.
+注原：in mee.：1, ii, 131-140.
+原：That is dramatically poignant, which becomes in the hands of Tate simply and flatly:
+引诗：Fla. An excellent Scholar
+引诗：⁣
+引诗：Cam. He'll make her know what's in me.
+注原：in me.：P. 4.
+原：Even when, in one lone instance, Tate keeps the aside, it is transformed:
+原：Fla. I must now seemingly fall out with you (Aside)
+原：And shall a Gentleman so well Descended as (Aloud)
+原：Camilloa Paltry Slave, that within these (Aside)
+引诗：Two years rode with the Duke's Carriages.?
+原：where the original is:
+引：Fla. You need not haue carued him infaith, they say he is a capon already, I must now seemingly fall out with you. Shall a gentleman so well descended as Camilloa lousy slaue that within this twenty yeares rode with the blacke guard in the Dukes cariage mongst spits and dripping pannes.'
+注原：dripping pannes.：Ibid.
+原：Note also that Webster's “strong-lined” prose is here turned into neat lines of undistinguished verse.
+原：Act II opens with the interview scene. Brachiano vows never to kiss his wife again, and Isabella immediately—and far-fetchedly—thinks of Eve:
+注原：never to：1, ii, 125–129.
+引诗：Our Sacred Band dissolv'd, methinks we look
+引诗：Like the Transgressing Pair from Eden chas’d,
+引诗：A dreadful Vow fix’d, like the flaming Sword,
+引诗：High brandisht and divorcing our Return;
+引诗：But here's the Disproportion, Exil'd Eve
+引诗：Fled with her Consort; condemn’d Forlorn,
+引诗：To wander a wide World of Woe alone!
+原：Indeed, Isabella is not “turned Fury”, but plays an elegant parlour game with her husband. She rails, moralises, throws witty epigrams about:
+引诗：I'll hold a Decree
+引诗：That Ladies look well to their Hearts—Marriage is
+引诗：A Lottery!
+原：It is true that Webster, in order to underline her nobility and self-sacrifice, has made Isabella mention “divorce” of her own accord, whereupon Brachiano, happy for an opening to justify himself, says triumphantly to her brother, “You see 'tis not my seeking”. This is dramatic irony, because the audience knows perfectly well how barely a minute before Brachiano had flung Isabella to the floor. With Tate, there is no irony, nor suffering on the part of Isabella. All the time she is flirting light-heartedly with her husband, taking him at least as an accomplice in the mock show:
+引诗：Isa. I pray Sir tell me, (Aside to Bra.)
+引诗：How like you my Performances?
+引诗：Bra. Admirable, and like a topping Actress.
+注原：topping Actress.：P.19.
+原：Admirable spectacle, but the character of Isabella, one of the few really noble women in Webster, is destroyed.
+原：In Webster, there are two dumb shows which take place before the arraignment of Vittoria. Indeed, they are Webster's way—rather crude here, but nonetheless a methodof keeping to the logic of the events. Tate, on his part, retains only one of the two dumb shows, that which reveals the poisoning of Isabella. Not content with that, he postpones the show until after the trial. Because of the change, Camillo's death has to be reported by the Cardinal:
+引诗：The Mischief's come already;
+引诗：Our drowsy Politicks have watcht, it seems,
+引诗：While yours was fastCamillo our Commission’d
+引诗：Kinsman
+引诗：With other Captains met to pass the last Night
+引诗：In Sailors Merriment, and drinking Healths,
+引诗：To their boon VoyageA long Night for him
+引诗：He's dead.
+注原：He's dead.：P.21.
+原：He has not mentioned how Camillo died. Thus when he says later in the trial scene, "And by a vaulting Engine, an active Plot / He jumps into his Grave”, the audience is not prepared for it, as it would be by Webster's timely dumb show.
+原：The trial scene itself (III, ii; in Tate, Act II) is, apart from verbal changes to be noted later, comparatively untouched. Tate must have been aware, as Lamb was much later, of the fascinating beauty and power of the white devil before her judges.
+原：Another equally well-known scene, however, the scene that is laid in the house of convertites (IV, ii; Tate, III, iv), is severely dealt with. The quarrel between Brachiano and Vittoria, together with the quibbles and witticisms of Flamineo, and their reconciliation afterwards, from “Udsdeath, Ile cut her into Atomies” to “stay, ingratefull Rome!”, consisting of 163 lines in all, are cut. It may be suggested in passing that these cuts, besides killing for no apparent reason at all one of the most lively scenes of Webster, are fatal to the characterisation of Flamineo. The fascination of Flamineo is that he is an intellectual full of bon mots, shrewd observations, and unexpected, pungent tales. When he is torn from the context made up from these things, he appears as a mere villain, and mere villainy is not interesting.
+注原：an intellectual：Flamineo went to the University at Padua. See I, ii, pp. 313ff.
+原：In Tate's Act IV, we notice another change. We find the wrong man in disguise. Webster, following the Elizabethan practice of putting kings and dukes in disguise, makes Francisco, “the corpulent duke” himself, appear at Brachiano's court as a Moor volunteering for military service. This adds to the thrill and suspense of the scene. But apparently Tate does not think that the ruler of a dukedom should brave unnecessary dangers in the heart of his enemy's territoryconceptions of the personal bravery of a ruler must have changed following the establishment of a capitalist-scientific new orderand the disguise is worn by Lodovico instead.
+原：But if he has taken away lines and changed people's roles, Tate has also given things of his own. Thus to the Barriers ordered by Brachiano, he has added a masquerade dance. At the dance, he makes Zanche, now masqued, ask Flamineo questions concerning herself. Flamineo is apparently off his guard—a rare thing indeed for a man like himand pours out his heart a little too readily. This is probably better than having Flamineo talk to Hortensio about his affair with Zanche, as in the original, and must be considered as a point scored by Tate.
+原：Webster's Act V is noted for the dirge sung by Cornelia. It is not only praised by Lamb, but made use of by T. S. Eliot. Tate, however, is of a different mind. He cuts out the whole scene, dirge and all, and again resorts to the report-by-messenger device:
+注原：S. Eliot.：See Eliot, Collected Poems 1909–1935 (1936), p. 63: Oh keep the Dog far hence, that's friend to men, Or with his nails he'll dig it up again! The lines are in The Waste Land. Eliot points out their connection with Webster's dirge in a note on p. 79.
+引诗：Servt. Your Reverend Mother,
+引诗：Is grown a very old Woman in two hours:
+引诗：I found them winding of Marcello's Coarse;
+引诗：And there is such a solemn Melody,
+引诗：Tween doleful Songs, Tears and Elegies.
+引诗：Such as old Grandams watching by the dead
+引诗：Were won't to out were the Nights with; that
+引诗：believe me,
+引诗：I had no Eyes to guide me forth the room.
+引诗：They were so’ore charg'd with Water.
+原：These, to be sure, are Webster's lines, spoken by Francisco in V, iv. But they are not meant to stand alone, but lead immediately to the dirge itself. They are to prepare the audience psychologically for the shock and horror of the dirge. With Tate, there is the preparation, but the thing prepared for does not come off. The servant's report is followed immediately upon its heel by Brachiano's ghost throwing mud on Flamineo. In the last scene, Flamineo and his sister are killed off much as they are in Webster, only Flamineo is far less talkative, his prose passages being all cut.
+原：Tate has made numerous verbal changes throughout the play. They can be classed into two categories: revisions and cuts. We have noted how, in the case of Flamineo, the rendering of his lively prose into dull verse and the cutting of his asides have done harm to the realisation of his character. Other examples abound, but it would be a mere enumeration of minutiae if we do not seek to bring out, by the light of these minutiae, some of the motives and principles that have been at work. Clearly, in revising Webster Tate was governed by the Restoration sense of decorum. Thus the straightforward way of calling a spade a spade is avoided. Where Webster consistently uses “whore”, as in the trial scene, Tate shifts uneasily between the euphemisms of “curtezan” and “harlot”. In the same scene, Brachiano's “Cowardly dogs bark loudest: sirrah priest” becomes "Cowardly Dogs bark loudest; Reverend Sir”. One manifestation of the love of decorum is the tendency, advocated by the neo-classic critics, to prefer the general to the concrete, the dignified to the homely, the circumlocutory to the starkly naked:
+注原：neo-classic critics,：There is no need to quote Dryden or Rymer. Sir Thomas Pope Blount, for instance, says in his De Re Poetica (1694), p. 28, “The Expression or Language, says Rapin, must have five Qualities, to have all the Perfection that Poetry demands; It must be apt, clear, natural, lofty and splendid, and numerous”. He further clarifies, p. 29, “Fourthly, the Language must be lofty and splendid; for the common and ordinary Terms are not proper for a Poet; he must use Words that partake nothing of the Base andVulgar . . ."
+引诗：Bra. She Raves, the old Lady's Distracted.
+引诗：Fla. This ’tis for ancient Folks to keep ill Hours.
+引诗：Cor. Be your Love's every Kiss a Scorpion;
+引诗：May'st thou be envy’d, during his short Breath,
+引诗：To be the more despis’d when he is dead.
+引诗：⁣
+引诗：Vitt. Mistaken Zeal, but ’tis a Parent’s Care,
+引诗：And Duty bids me wait for her Conviction;
+引诗：Tho' mists of Errour Innocence may shroud,
+引诗：Truth and the Sun shine brighter from a Cloud.
+引诗：(Ex. Vitt.)
+原：Put this beside Webster's original:
+引诗：Brach. Fye, fye, the woman's mad.
+引诗：Cor. Bee thy act Iudas-like betray in kissing,
+引诗：Maiest thou be enuied during his short breath,
+引诗：And pittied like a wretch after his death.
+引诗：Vit. O me accurst! (Exit Victoria)
+注原：(Exit Victoria：“Victoria”, sic.; I, ii, 290–294.
+原：and we know how the heady old vintage has been watered. The gentle wits of the early eighteenth century also had a horror of the physical. Hence the old version:
+引：Vit. Dye with these pils in your most cursed mawes, Should bring you health, or while you sit a’th Bench, Let your owne spittle choake you.?
+注原：choake you.：III, ii, 287-289.
+原：must be changed to
+引：Vitt. Dye with those Pills in your perfidious Breast, Should bring you Health, or while you sit o’th Bench, Let your own Venom choak you.
+注原：choak you.：Act I, p. 27.
+原：“Spittle” of course is a mean thing to be mentioned in public and as such to be eschewed, but it is an imageone can see a man choking with his own phlegm and saliva—which cannot be supplied by the more literary “venom”.
+原：Most of the time, however, Tate is not diluting, but practising classical economy:
+引诗：Fla. Then cast Anchor.
+引诗：We cease to grieve, cease to be Fortunes Slaves;
+引诗：Nay, cease to Dye, by Dying.
+引诗：Thou art gon, and I am in a mist.²
+原：That is Tate's shortened and chastised version of the famous and oft-quoted dying words of Flamineo at the end of the play:
+引诗：Fla. Then cast ancor.
+引诗：“Prosperity doth bewitch men seeming cleere,
+注原：“P：Act V, p. 69.
+引诗：“But seas doe laugh, shew white, when Rocks are
+引诗：neere.
+引诗：“Wee cease to greiue, cease to be fortunes slaues,
+引诗：“Nay cease to dye by dying. Art thou gonne
+引诗：And thou so neare the bottome: falce reporte
+引诗：Which saies that woemen vie with the nine Muses
+引诗：For nine tough durable liues: I doe not looke
+引诗：Who went before, nor who shall follow mee;
+引诗：Noe, at my selfe I will begin and end:
+引诗：“While we looke vp to heauen wee confound
+引诗："Knowledge with knowledge. ô I am in a mist.
+原：Lovers of Webster need hardly be reminded that some of the lines they love most have been put to the scissors by the dramatist of a more civilised age.
+原：But here we are already in the second category, the cuts, which are to my mind much more revealing. As noted earlier, whole scenes and episodes have been done away with. For the rest, the cuts are mostly of the fables, the tales, the dreams, and the “characters” with which Webster gives his p lays a distinct climate. Webster's characters have the uncanny habit of telling stories at the oddest moments. Duke Francisco tells Camillo, on the eve of Camillo's departure for the expedition against the pirates, the story of the marriage of Phoebus the Sun god. This is not found in Tate. Both Vittoria and her waiting woman are given not only to dreaming dreams, but the telling of them. Indeed, they have between them all the dreams in the play. Vittoria's dream is insinuating, and told in such an admirable manner that even Flamineo the arch villain applauds it. “Excellent Divell. / Shee hath taught him in a dreame / To make away his Dutchesse and her husband”. Dreams and tales serve Webster an important dramatic purpose; Flamineo is here betraying the secret of Webster's art. But once again, in the white light of Tate's common sense, dreams have no place. The worst offender in the matter of telling stories is of course Flamineo himself. He remains an incomparable raconteur to his dying hour, when even “in a mist” he must waste his last breath to tell:
+注原：Sun god.：II, i, pp. 330ff.
+注原：the play.：I, ii, pp. 220ff. & V, iii, pp. 228ff.
+注原：no place.：Tate, p. 60, barely starts with the mention of Zanche's dream, but does not finish it up with details. The details are suppressed, presumably because he thinks they are bawdy.
+引：Let all that belong to Great men remember th’ould wives tradition, to be like the Lyons i’th’ Tower on Candlemas day, to mourne if the Sunne shine, for feare of the pittifull remainder of winter to come.
+注原：th’ould wives：“Wives” the reading adopted by Lucas; Q1 has “wides” (Sig. M2), an apparent misprint.
+原：This is in prose. Tate apparently thinks that Flamineo should die a straight, clean death. He is not allowed this last privilege of a gossiping career.
+原：According to my way of counting, in The White Devil Flamineo has told nine stories in the following order:
+引诗：1. “I my selfe haue loued a lady” (I, i; Tate: no);
+引诗：2. The crocodile and the bird (IV, ii; Tate: no);
+引诗：3. The two Capuchins (IV, iii; Tate, p. 44);
+原：4. Esop's tale of the foolish dog and its shadow (V, i; Tate: no);
+原：5. The peacock and the eagle (V, iv; Tate: p. 62);
+原：6. The little boy that rode behind his father (V, iv; Tate: p. 62);
+原：7. The woman committed to the Castle at night (V, iv; Tate: no);
+原：8. “O Lucian thy ridiculous Purgatory, etc.” (V, vi; Tate: no);
+原：9. Hypermnestra (V, vi; Tate: no).
+原：Of the nine, only two, items 3 and 5, appear in Tate. Item 6 is in a case of its own. Tate mentions the little boy and his father, but as Flamineo's words are cut short by the young Duke, he does not finish the story and hence fails to bring over the point at all. Another striking feature to be noted of this group of tales is that they are all written in prose, often deliberately so, as in the case of items 8 and 9, where Flamineo particularly breaks away from verse to tell the story in his best colloquial manner. There is a sudden drop of voice, as the teller of the story takes the audience into his confidence. For narration on this lowered plane, prose is not only a change, a break, but a necessity. Tate, however, seems to be intent on keeping to a level plane throughout the play, and we have seen already how he has no love to spare for the sort of terse prose that Webster is good at.
+注原：at all.：P. 62: Fla. Your Grace must be Merry, 'tis we have cause to Weep. For wot you Sir, what said the little Boy that rode behind his Father a Horseback—Gio. Away Buffon.
+原：Webster's “characters” fare even worse in the hands of Tate. I have come across no less than seven “characters” in The White Devil:
+引诗：1. Flamineo describing Camillo (I, ii; Tate: no);
+引诗：2. Flamineo describing the Ambassadors (III, i; Tate: no);
+引诗：3. The Cardinal on the “whore” (III, ii; Tate, p. 24);
+引诗：4. Flamineo on the Moor (V, i; Tate: no);
+引诗：5. Flamineo: “A new vp-start” etc. (V, i; Tate: no);
+引诗：6. Flamineo on Brachiano (V, iii; Tate: no);
+引诗：7. Flamineo's “Machiuillian” (V, iii; Tate: no).
+原：All that is left, in Injur’d Love, of the seven “characters”, is the Cardinal's delineation of the whore, but even the whore is not painted in “naturall red and white”, but haltingly and sketchily, leaving only a silhouette. The worst offender naturally receives the heaviest punishment. Flamineo is gossip incarnate; his charm is essentially the charm of digression. Stripped of his idle talk, he comes through a very different person, almost half dead.
+原：We are now in a position to see what Tate has done to Webster. On the constructive side, besides the prologue and the epilogue, he has introduced that scene of make-believe between Brachiano and Isabella. To the events that take place in Brachiano's palace, he has added a masquerade dance. There is amusing banter in the parlour game, and there is a covey of ladies at the dance, and no doubt they represent the poet-laureate's effort to make the solemn old play acceptable to the polite society of his own time. But it is essentially as a destructive force that Tate has functioned. He is ever obliging with his scissors and blue pencil. He has cut, among other things, a dumb show, two dreams, six small linking scenes,' two major episodes, all but three of the eleven stories, and all but one of the seven “characters”. The great majority of the passages cut are in prose, and in all the cases cited, they are simply cut and not replaced. by a corrected version. How his mind worked when he executed the cuttings can be seen from the cases of items 8 and 9 of Flamineo's “stories”, in which Webster's deliberate prose passages have been deliberately cut, the verse lines that in the former case precede and in the latter succeed the prose being largelyalmost completely, in the light of Tate's usual practice with old playsintact. Tate, we conclude, does not get along with Webster where Webster is most himself, “the slow, deliberate, careful writer, very much the conscious artist”. 
+注原：linking scenes,：Tate cuts the following 6 linking scenes: 1. Monticelso advising Camillo (II, i, 319ff.); 2. Flamineo's conversation with the lawyer (III, i, 11 ff.); 3. Monticelso and Lodovico; Francisco sending 1,000 ducats in the name of Monticelso (IV, iii, 83ff.); 4. Flamineo talking to Francisco, now in disguise, on pensions (V, i, 130ff.); 5. The courtier conveying to Flamineo the young Duke's order (V, iv, 26–40); and 6. Hortensio discovering “some blacke deed on foot” (V, v, 156–159).
+注原：major episodes,：The Scene in the house of convertites and the dirge scene.
+注原：the eleven：Eleven, because in addition to Flamineo's 9, there are Francisco's 2 (II, i, 330–351; and V, i, 125-129).
+注原：conscious artist”.：T. S. Eliot, Selected Essays, revised ed. (1934), p. 184.
+原：For the effect that we have reason to believe Webster is straining after is the effect of a complex pattern. His great plays are constructed on two levels. One level is supplied by the main plot. The other level is not necessarily or mechanically any subplot, but consists of what has been called “the patterned speech”. It is, in other words, the fables, the “characters”, the dreams, the many asides and digressions. They are there partly because the contemporary audience loved them, partly because they serve to build up a thickness, a new dimension, without which the bare plots become not merely thin, but definitely threadbare. Admittedly this explanation is a modern theory, and we may be merely turning a real weakness into a false triumph. The answer to this is that, first, Webster shared the patterned speech with the whole playwriting brotherhood of his time, Shakespeare for once not excepted; and, second, that he was not unaware of what he was doing. After Monticelso's “character” of the “whore”, Webster makes Vittoria say, “This character scapes me”. And Flamineo, the keeper of live confessions and dead secrets, may be once again appealed to:
+注原：patterned speech”：For the term “patterned speech” and the idea of two levels, I am indebted to Miss M. C. Bradbrook's book, Themes and Conventions of Elizabethan Tragedy (Cambridge, 1935), especially to Chapter V, “Conventions of Speech". Miss Bradbrook mentions William Empson's 1931 talk on “Plot and Sub-plot in the Elizabethan Drama”, later collected in Some Versions of the Pastoral (1935). See also note on Eliot, infra.
+注原：contemporary audience：See L. C. Knights, “Education and the Drama in the Age of Shakespeare”, The Criterion, Vol. XI (No. 45, for July 1932), pp. 599–625.
+引诗：It may appeare to some ridiculous
+引诗：Thus to talk knaue and madmen; and sometimes
+引诗：Come in with a dried sentence, stuft with sage.
+引诗：But this allowes my varying of shapes,
+引诗：⁣
+引诗：Knaues do grow great by being great mens apes.
+注原：mens apes.：IV, ii, 242-246.
+原："But this allowes my varying of shapes”: that is Webster explaining himself. He loves the talk and the dried sentence because he wants to have variety. He is fully alive to the beauty of “double patterns”. But. his voice was wasted on Tate. The Elizabethan manner was already not understood. Streamlining the play, Tate has succeeded only in shedding it of its glories. As we shall presently see in Theobald, Tate is by no means an ill-intentioned bungler. Nevertheless he stands a fair warning, not so much of the curious process of re-writing old plays called “Tatefication”, as of what happens when the cold logic of a science-serving age is allowed to tamper with poetic sensibility.
+注原：“double patterns”.：T. S. Eliot, Selected Essays, p. 229, “It is possible that what distinguishes poetic drama from prosaic drama is a kind of doubleness in the action, as if it took place on two planes at once”.
+原：Like Nahum Tate, Lewis Theobald came to Webster with his head full of Shakespeare. We need not mention Shakespeare Restored, 1726, or The Double Falsehood, 1728. Of more interest to us is Theobald's 1720 adaptation of Richard the Second, for Tate too had tried his hand at improving that particular Shakespeare play. Indeed, it almost looked as if in the eighteenth century a doctoring of Richard the Second constituted one of the qualifications for adapting Webster. There is perhaps no coincidence that Theobald's adaptation of The Duchess of Malfi, The Fatal Secret, was performed at Covent Garden in the same year when his edition of Shakespeare came out, but it puts Theobald on a different footing from Tate. Tate might have excused himself by saying that he did not understand Webster, but Theobald cannot have been ignorant of the language of the Elizabethans. Tate does not give Webster's name, but hints ambiguously in his epilogue that the play is "home-spun”, "English-writ”, an “Old Draft and True”. Theobald not only mentions Webster, but tells in no uncertain terms what he thinks of him. The prologue written by his friend Philip Frowde is already explicit enough, but Theobald's own Preface is much more important. It is a piece of Webster criticism written by a Shakespearean scholar, who was in his own view also something of a dramatist, and it has been noted by men like Oldys and Malone. In it he speaks of what first attracted him to The Duchess of Malfi, "I found something singularly engaging in the Passions, a mixture of the Masculine and the Tender, which induced me to think of modernizing them”. When he actually came to work on it, however, he found Webster very much at fault:
+注原：and Malone.：Witness for instance Oldys's note, copied by Malone, on the inter-leaf facing the account of Webster in Malone's copy of Langbaine (Bodleian Malone, p. 132): ". . . See a Character of him in Mr. Theobald's Preface and Frowde's Prol. to the Fatal Secret made up from the Dutchess of Malfy. O."
+引：As to our Countryman Webster, tho’ I am to confess Obligations to him, I am not oblig’d to be blind to all his Faults. He is not without his Incidents of Horror, almost as extravagant as those of the Spaniard. [Earlier Theobald had spoken about Lope de Vega's devicea “Piece of Cookery” —of presenting on the stage three heads in a dish.] He had a strong and impetuous Genius, but withal a most wild, and indigested one: He sometimes conceived nobly, but did not always express with Clearness; and if he now and then soars handsomly, he as often rises into the Region of Bombast: his Conceptions were so eccentric, that we are not to wonder why we cannot ever trace him. As for Rules, he either knew them not, or thought them too servile a Restraint. Hence it is, that he skips over Years and Kingdoms with an equal Liberty. (It must be
+原：confess’d, the Unities were very sparingly observ’d at
+引：the Time in which he wrote; however, when any Poet travels so fast, that the Imagination of his Spectators cannot keep pace with him, Probability is put quite out of Breath.) Nor has he been less licentious in another Respect: He makes mention of Galileo and Tasso, neither of whom were born till near half a Century after the Dutchess of Malfy was murther’d.
+原：Webster, in short, is found guilty on the same counts as Shakespeare, namely, of being a wild and untutored genius with an obsolete diction and an utter disregard of the Unities. One is reminded of Dryden in his harsher moods.
+原：That was critical common stock of the time, which should not surprise us. For need we be surprised by the happy ending which is Theobald's contribution to the story. Dryden's words, which Tate quoted to defend the fifth act of his Lear, might have been quoted with the same air of justice by Theobald. But Tate's practice with Webster would be called mild when it is compared with that of the King of the Dunces. He is the more dangerous type because more ambitious, having as it were a critical axe to grind on the old stone of Webster. To get an idea how Webster has suffered we must follow Theobald's operation act by act.
+原：The play opens with the Marquess of Pescara welcoming Delio (and not Antonio, as in Webster) back from France. They are joined by Antonio, who whispers to Delio, "I have a Secret for thy trusty Ear”, but does not have time to disclose it, as they are interrupted by the arrival of Bosola, the Cardinal, and Duke Ferdinand. Ferdinand secures Bosola's service as an “intelligencer” charged with the explicit mission of spying on the Duchess. The court scene follows, in which the main interest is the advice given by the brothers to the Duchess against her marrying again. There is no gentility on the part of the brothers, and the Duchess is made to swear. Having sworn, she weeps, a thing which Theobald makes her do very often but which Webster has never thought worthy of her.
+原：The thing we miss here more than any other is, however, Webster's scene of the secret marriage in the bed-chamber. It is one of those scenes very difficult to write, but when written gloriously successful. In/ leaving this scene out, Theobald has left unexplained one of the most important points of the story. à
+原：In Act II, Bosola, with much equivocation, hints to Ferdinand that an affair is going on between the Duchess and Antonio, the “once fantastick Scholar" (which is Delio's description of Bosola himself in Webster's III, iii) now turned “the spruce fantastick Courtier”. But action, not mere words, is what Ferdinand wants, and Bosola is urged to gain for him secret access to the Duchess's bed-chamber at night. The Duchess is in her chamber at the moment, talking to her woman about the terrible tempers of her brothers (which in Webster are given in two excellent “characters” by Antonio in I, ii). They are such bugbear that the mere thought of them makes her weep, so that when Antonio comes in, his first words are, “In Tears, my Princess?" The question of the moment is of course the vow she has made to her brothers of never marrying again. Nothing of any consequence seems to have been decided upon, and, curiously, they leave the room at two opposite doors. In the next scene we discover the brothers react to the news of their sister's guilty love according to their respective “humours”, and the choleric Ferdinand is chided by the phlegmatic Cardinal to bide their time.
+原：Theobald's Act II is curiously uneventful. Nothing happens. When one sets it against the life and variety of Webster's Act II, which begins with the eating of apricots, continues through the humour of the servants's scene and Antonio's dropping of a paper, temporarily interrupted by the sub-plot of Julia and the Cardinal, ending finally at the brothers reading Bosola's letter, one cannot but endorse the sentence that has been passed on Theobald's work elsewhere, “the most exquisite of verbal critics may be the most wretched of dramatic artists”.
+注原：dramatic artists”.：DNB, XIX, p. 599.
+原：Ferdinand could not stay long immobilised, and in Act III we find him arrive at last at the Duchess's chamber dagger in hand. The Duchess, "sitting undrest”, weeps and admits her guilt. Whereupon Ferdinand has a wonderful time, speechifying to his heart's full content, enlarging upon family honour and womanly virtue. But when he turns to go, he is confronted by Antonio with a drawn sword. This is however no duel scene. As the Duchess throws herself between the two men, Antonio, to everybody's surprise, tells how he had once saved Ferdinand's life in the field from the sword of the Gallick King. The statement is irrefutable, and Ferdinand leaves the stage in à rage. His revenge takes the form of a decree stripping the Duchess of her Dukedom. Upon learning this, the Duchess enjoins Antonio to flee to Ancona, and gives him a ring. 3
+原：Theobald has here introduced a new situation by making Ferdinand and Antonio meet in the bed-chamber of the Duchess. Webster makes them barely miss each other. But the meeting is inconsequential. Failing to exploit its full dramatic possibilities, Theobald finds himself following the pattern of events as set by Webster. He is apparently not content with this state of affairs, and retaliates by cutting some of Webster's most successful scenes. There is no shrine scene, which, with the ditty sung by the priests, has a formal, ritualistic beauty. Nor is the Duchess allowed to enjoy a fleeting moment of real happiness, when she says, “I pre-thee / When were we so merry? My haire tangles” (III, ii). Other omissions include the dismissal of Antonio, quite a ruse on the part of the Duchess, and her subsequent revelation to Bosola that Antonio is her husband, which is unbelievably simple-minded. Webster's Act III is a long act, consisting of five scenes, the last of which is the parting of Antonio from the Duchess, who is presently taken into custody by Bosola. Of these five scenes, only the substance of Scene ii, and even that incompletely, is allowed to remain in the Act III of The Fatal Secret. Because of this ruthless cutting, the reader will look in vain for some of the most memorable lines of Websterthe description of Mallateste, of Ferdinand, and Antonio's sudden awareness of the futility of the human situation: “Man (like to Cassia) is prou’d best, being bruiz' d".
+原：At the beginning of Act IV, Antonio and Delio return for a short while as pilgrims. The Marquess of Pescara exhibits his loyalty to the Duchess by taking up her case with the Cardinal, who, the “proud scarlet tyrant” that he is, simply abuses the old courtier. The preliminaries over, we find the Duchess receiving Ferdinand in the dark. Ferdinand gives her a ring as a token of reconciliation. When the lights come back, the ring turns out to be no other than the one given to Antonio by the Duchess herself. There can be only one explanation. While she is growing more and more apprehensive of Antonio's fate, Bosola breaks in with an officer and several “disguised” persons. She sees a coffin and is led off the stage, apparently to die. Ferdinand returns, debates with himself, decides that “she shall live”, only to find it too late, as Bosola presently directs his eyes to the Duchess's body in a coffin. Here it is irresistible not to put beside the oft-quoted “Couer her face: Mine eyes dazell: she di’d yong” the improved version of Theobald:
+引诗：Fer. Ha! Thou too fatally obedient Traytor!
+引诗：Is she then dead? Is Mercy sprung too late?
+引诗：Cover her Face; my Eyes begin to dazzle.
+原：But, in the end, the Duke is reconciled to Bosola and asks him to have the body buried. In Webster, there is no reconciliation with Bosola; Ferdinand simply goes mad.
+原：As is only to be expected, Theobald has done away with the madmen's dance. Cariola is strangely idle. She is not even present when the Duchess is led off, hence the latter has no occasion to say what posterity has wept unashamedly to hear her say
+引诗：I pray-thee looke thou giu'st my little boy
+引诗：Some sirrop for his cold and let the girle
+引：Say her prayers, ere she sleepe. Now, what you please, What death?
+原：Bosola does not sing, “Their life, a generall mist of error”. Nor has the audience the opportunity to see the Duchess revive, Desdemona-fashion, for a moment after her strangling. But what is absent in Theobald is not merely “the apparatus of torture”, which a man of his critical principles might have felt justified in doing without, but the subtle Webster pattern in which man's nobility is so closely woven with man's suffering.
+原：When Act V opens, Ferdinand, now completely distracted, comes in to ask, “Why should a single Man / Be pester’d with two Shadows?” Flavio, the young Duke's tutor, and the Marquess of Pescara have been watching him in the rear, and when they see Ferdinand drop a paper, they come out to pick it up, which, upon reading, turns out to be a letter in the hand of the Cardinal urging Ferdinand to send Bosola to “dispatch” the Duchess. After they retire to ponder over the appalling nature of their discovery, we find the Cardinal thinking aloud how best he can murder Ferdinand, so that the secret may go down to the grave with him. He is however disturbed by Bosola, who claims reward. The Cardinal disposes of him by pampering him with vague promises, and in a rather naive way further commissions him to track down Antonio. Antonio appears in the next scene, still disguised as a pilgrim, and in the erstwhile company of Delio. They find themselves before a ruined abbey, and Delio delivers his “ruins” set-piece. It must be mentioned in passing that, to his credit, Theobald has left the speech much as he received from Webster, except for one sentence, to which he cannot resist the temptation of making a slight addition. For Webster's
+引诗：And questionles, here in this open Court
+引诗：Which now lies naked to the iniuries
+引诗：Of stormy weather) some men lye Enterr'd
+引：we now read
+引诗：And, questionless, here in this open Court,
+引诗：(Which now lyes naked to the Injuries
+引诗：Of stormy Weather, and unsparing Time;)
+引诗：Some lye interr'd
+原：and are thankful that the rest has been spared. This is speedily followed by the Monument scene, in which Ferdinand intends to kill Bosola, but succeeds in stabbing the Cardinal instead, and is fatally wounded himself. When the young Duke comes forth with his entourage, his resolution is to get Bosola, dead or alive. To everybody's surprise, however, Bosola not only turns up with a brave front, but actually claims the pardon of the young Duke. He even produces the Duchess—beautifully alive! The body in the coffin, which Bosola earlier showed Ferdinand, had been a mere wax image. It requires only Antonio's shedding of his disguise to give the play a I
+原：genuinely happy ending.
+原：So death is banished in the end, but with it, how many other things! We do not find the poisoning of Julia, the doctor administering to Ferdinand, the echoes, the confining of the nobles and servants to their quarters by the Cardinal, to name only a few. Webster's Act V, we conclude, is no longer recognisable.
+原：For verbal changes, we notice first of all the change of parts. What is given by Webster to one character is often assigned by Theobald to another. Ferdinand's lines in I, ii“What cannot a neate knaue with a smooth tale, / Make a woman beleeue? farewell, lusty Widowe"—is spoken by Bosola in Theobald (p. 14). Theobald also makes Bosola (p. 13) speak what with subtle irony Webster (I, ii) reserves for the Duchess herself:
+引诗：This is flesh, and blood, (Sir),
+引诗：Tis not the figure cut in Allablaster
+引诗：Kneeles at my husbands tombe: Awake, awake (man)
+原：It is however not always Bosola who usurps other people's words. Sometimes he has to hear his own words on the mouth of others. Thus his lines about murder shrieking out (IV, ii) are with a few changes spoken by Ferdinand (p. 41). By Ferdinand (p. 53), too, are the following:
+引诗：We are meerely the Starres tennys-balls (strooke,
+引诗：and banded Which way please them)
+原：not, however, without their having first been revised to
+引诗：Man's but the Tennis-ball of Fate, and Bandy'd
+引诗：Which way it pleases.
+原：Theobald could not resist pegging down such ornaments as “Fate” and “unsparing Time", duly capitalised, of course.
+原：But we would be over-ingenious if we are led by these examples to think that there is anything deliberate in them. By giving to one character the words that are proper only to another, Theobald has certainly defeated Webster's dramatic purpose, but carried out no principle of his own except perhaps the principle of eclecticism. In all probability, Theobald, when he is short of good lines, simply looks right and left in Webster to find any passage that will do, irrespective of parts. The proof of this lies in the fact that there is no consistent exchange of the lines of any two particular parts. Bosola’s words, as we have seen, have been spoken by Ferdinand, but when next he looks up to see the borrower of his voice, he finds the Cardinal:
+引诗：I follow thee. Accurst Event of Chance!
+引诗：Am I thus shrunk from all my big-blown Hopes?
+引诗：Must I, who stood like a huge Pyramid,
+引诗：Begun upon a large and ample Base,
+引诗：End in a little Point, a kind of Nothing?
+引诗：Out, thou vain Life! In all our Quest of Greatness,
+引诗：Like wanton Boys, whose Pastime is their Toil, 2
+引诗：We chase gay glitt'ring Bubbles: which, when grasp'd,
+引诗：Melt in the Touch, and show the Cheat of Glory.
+原：These are the Cardinal's dying words, but they are culled from two. separate places in Webster (V, v and V, iv):
+引诗：Bos. Yes, I hold my weary soule, in my teeth,
+引诗：Tis ready to part from me: I do glory
+引诗：That thou, which stood'st like a huge Piramid
+引诗：Begun vpon a large, and ample base,
+引诗：Shalt end in a little point, a kind of nothing.
+引诗：⁣
+引诗：Ant. Some men have wish'd to die,
+引诗：At the hearing of the tydings: I am glad
+引诗：That I shall do't in sadness: I would not now
+引诗：Wish my wounds balm’de, nor heal'd: for I have no vse
+引诗：To put my life to: In all our Quest of Greatness . . .
+引诗：(Like wanton Boyes, whose pastime is their care)
+引诗：We follow after bubbles, blowne in th’ayre.
+引诗：Pleasure of life, what is't? onely the good houres
+引诗：Of an Ague: meerely a preparatiue to rest,
+引诗：To endure vexation: I doe not aske
+引诗：The processe of my death: onely commend me
+引诗：To Delio.
+原：Eclecticism of this kind should not surprise us: Theobald lived in an age of “culled beauties” and “treasuries of English wit”. What surprises us is how he has not culled enough. It would seem that he stops short just where Webster is most overwhelmingly dramatic, or beautiful, which with an Elizabethan amounted to the same thing. "Yes, I hold my weary soule, in my teeth”, "Pleasure of life, what is't? onely the good houres / Of an Ague”, "I have no vse / To put my life to”: these are the vital missing links in a superb poetic chain. Nor, of the things he retains, is Theobald content with leaving them as they are. He must revise and correct, and make everything daylight clear; he must chastise “the rude, old Bard”. Not “we follow after bubbles, blowne in th’ayre”, but “We chase gay glitt'ring Bubbles; which, when grasp'd, / Melt in the Touch, and show the Cheat of Glory”; not the terse
+注原：old Bard”.：From Philip Frowde's Prologue to the play: The rude, old Bard, if Critick Laws he knew, From a too warm Imagination drew
+引诗：I would haue you curse your selfe now, that your
+引诗：bounty
+引诗：(Which makes men truly noble) ere should make
+引诗：Me a villaine:
+原：but the elaborate
+引诗：Is it so strange,
+引诗：I would not let my Virtue down the Wind
+引诗：Without a Qualm at Parting? The Reflection
+引诗：Puzzles my Reason, why a Great Man's Bounty,
+引诗：That makes him truely Noble, or should do so,
+引诗：Must make the Man, on whom 'tis plac’d, a Villain.
+原：Bosola speaks smooth metre but school-ma'am English, and the pace is greatly slackened. Or, for still another example, let us compare the two versions of the Duchess's speech just before her death:
+引诗：Pull, and pull strongly, for your able strength,
+引诗：Must pull downe heauen vpon me:
+引诗：Yet stay, heauen gates are not so highly arch’d
+引诗：As Princes pallaces, they that enter there
+引诗：Must go vpon their knees: Come violent death,
+引诗：Serue for Mandragora, to make me sleepe;
+引诗：Go tell my brothers, when I am laid out,
+引诗：They then may feede in quiet.
+原：That is Webster. For Theobald, we have:
+引诗：Must it then have that Show of specious Justice?
+引诗：O dear Antonio, let thy hov'ring Spirit
+引诗：Wait to receive me! Come, thou violent Death,
+引诗：Serve for Mandragora to make me sleep.
+引诗：For I am much o'erwatched.—When I am dead,
+引诗：My vengeful Brothers then may sleep in Quiet.
+引诗：Lead to my Bridal-room: Heav'ns guard my Son!
+引诗：I come, Antonio! The relenting Tyrants,
+引诗：That parted us awhile, kind in their Rage
+引诗：Prepare to join us in eternal Wedlock.
+引诗：I am thine for ever now.
+原：If we are dissatisfied with Theobald, it is because rhetoric is no substitute for poetry.
+原：But Theobald's performance should be judged against the promise he has made us in the Preface. He has set out to do two things—to supply “clear” expression where the diction is obsolete, and to restore to the wildly irregular events of the play the Unities of Time, Place, and Action. Enough has been said of how, as far as verbal changes are concerned, Theobald, with his logic and rhetoric, likes to shed a flood of light where darkness, even of the thick Gothic kind, is far more meaningful. But perhaps in Theobald's own views, the restoration of the Unities is a far nobler effort than the substitution of elegant expressions for rough language. After all, the Unities are the battleground where critics since Dryden had waged their bitterest fight and no quarter was to be given until the appearance of Johnson. Webster has been convicted of the violation of the Unities/ of Time and Place: "he skips over Years and Kingdoms with an equal Liberty”. Theobald must have felt justified therefore 7 in not giving the Duchess any children by Antonio and not allowing her to run away to Loretto, though with his knowledge of the source of the story he ought to have known that Webster has erred because he was at times a little too faithful to the historical record. Theobald has reason and the angels on his side when he refuses to admit the deadman's hand, the corpses of Antonio and the children, and the dancing and singing lunatics. When all is said, however, there remains the happy ending. Is it in any way justified? Would Johnson, who could not bear to see the end of Lear, have defended Theobald as he did Tate, if he had bothered to read The Fatal Secret? I think not. For if Cordelia's death inflicts unnecessary pain on the audience, the end of the Duchess is not only required by Webster's fidelity to his source, but comes at once as a release and a relief. After all the “dreadful apparatus” has been used on her, the Duchess, too, would "hate him that would upon the rack of this tough world stretch her out longer”. The apparatus enhances the inevitability of the end, though admittedly it is a bit too strong for more placid tastes in more placid days. In removing the apparatus and changing the end, Theobald has committed no less an offence than the violation of the one thing most unviolable in the case of Webster, namely, the atmosphere. Here again is an example of how one cannot see the wood for the trees.
+原：It is time now to ask in what way the adaptations of Harris, Tate, and Theobald bear on the position of Webster's reputation in the early eighteenth century. The facts are perhaps worth a recapitulation. There had been up to 1735 one adaptation each of three of Webster’s plays, namely, A Cure for a Cuckold, The White Devil, and The Duchess of Malfi. Two out of the three adaptations had been acted on the stage, the one an immediate failure, the other a negligible success. While The Fatal Secret mentions Webster by name, the two other adaptations were launched as the original works of their respective adapters. There is no uniformity in the handling of Webster by his three adapters. Harris is most lavish with verbal revisions—so lavish that he may be said to have re-written the play—but he has kept to Webster's structure meticulously. Theobald changes both plot and language in a deliberate attempt to arrest Webster in the name of the Unities and to mummify him under the wrappings of an artificial classicism. It is Tate who, liking neither the telling nor the hearing of fables, has nevertheless shown Webster some degree of respect.
+注原：negligible success.：Theobald's own Preface bears testimony: “. . . But such was the Fate then, that, appearing at a Season when the Weather was warm, and the Town in a political Ferment, it was prais’d and for-saken”.
+原：That Webster's plays were adapted in the eighteenth century points to the fact that he was known to at least a few people. That these few people could already feel safe in adapting him without acknowledgement would, however, lead one to the view that Webster, though known, was as good as unknown. Yet this is not so is proved by the number of editions and performances of his plays. The White Devil had been printed four times (1612, 1631, 1665, 1672) before 1672, and The Duchess of Malfi issued five times (1623, 1640, 1664, 1678, 1708) before 1708. Even Appius and Virginia had had two re-issues (1659, 1679) after the first edition of 1654. The eighth decade of the seventeenth century, immediately after the Restoration, seemed to be a particularly propitious time for Webster, during which an edition each of The White Devil (1672), The Duchess of Malfi (1678), and Appius and Virginia (1679) came out close upon one another's heels. We cannot say that Webster had disappeared out of sight.
+注原：his plays.：There are other relevant things, such as dictionaries, “lives”, anthologies, and scholarly discussions, which are treated in Chapter III.
+原：That he was not in complete obscurity is further borne out by the record of the performances of his plays. The White Devil had been acted at least five times up to 1661, while The Duchess of Malfi had an even more prosperous career, being performed no less than eight times before the end of 1707. The audience could not have clamoured for the performance of a play without at the same time pronouncing the name of the playwright.
+注原：his plays.：See the Appendix.
+原：But if some of Webster's plays were still read and still acted, how shall we account for the fact that neither Harris nor Tate mentioned his name when they published their adaptations of his plays? The reason may be that Webster's reputation in the early eighteenth century was essentially built upon one play, The Duchess of Malfi. Lucas is probably right in thinking that before 1672 The White Devil could at least hold its own against The Duchess of Malfi in popularity, though curiously enough he has based his conclusion on the frequency of printed editions without taking into consideration also the number of stage performances. But after 1672, for some reasons unknown to us, a change in appreciation had set in. The public grew more enamoured of the Duchess. There had been not a single performance nor an edition of The White Devil between 1672 and 1708, during which time The Duchess of Malfi went through two editions (1678 and 1708) and three performances (1676, 1686, and 1707). Pepys enjoyed the performance of The Duchess of Malfi but not that of The White Devil; indeed, watching the latter, he felt that he “never had so little pleasure in a play in my life”. It is noteworthy that The Duchess of Malfi, along with Shakespeare's Henry the Eighth, came under an anonymous attack in 1698 for having violated the Unity of Time. It was the only play of Webster's, too, to be printed and acted in the early eighteenth century. The White Devil, on the other hand, had so fast slipped into oblivion that by 1731 even Fielding did not know that the passages he cited from Injur’d Love for parody and ridicule in his Tom Thumb were all written by Webster, and not Tate. Thus one has reason to say that when Dodsley printed The White Devil in his Old Plays in 1744, he was performing a rescue, and not because he preferred it to the better-known Duchess of Malfi. His aim was after all"to snatch some of the best Pieces of our old Dramatic Writers from total neglect and Oblivion”. Adapting a less obscure work of Webster's, perhaps Theobald could not choose but mention his name. The last performance of The Duchess of Malfi was probably still remembered, as the last edition was still being read. We do not question the intellectual integrity of Theobald. It is merely suggested that probably he was in a less enviable position, where he had to grapple with the established reputation of The Duchess of Malfi, than were Harris and Tate, who could in the comparative obscurity of A Cure for a Cuckold and The White Devil hide their own blushes of borrowed fame.
+注原：Malfi. Lucas：Op. cit., I, p. 101.
+注原：single performance：Downes, op. cit., p. 9, notes a performance of Vittoria Corombona by Killigrew's Company at Drury Lane between 1662 and 1682. He is vague about dates. I use Pepys's 1661 as the last performance. Hence none after 1672.
+注原：my life”.：For Pepys, see Diary, ed. cit., II, pp. 114, 116, 348; VI, pp. 48 & 53; VIII, pp. 165 & 322. The quotation is from II, p. 114, entry of Oct. 2, 1661.
+注原：of Time.：Anonymous, A Defence of Dramatick Poetry: being a review of Mr. Collier's view (1698), quoted in The Shakespeare Allusion Book, by Ingleby-Smith-Furnivall-Munro, 2 vols. (1909), II, p. 413.
+注原：Tom Thumb：2nd ed. (1731), “With Annotations of H. Scriblerus Secundus”.

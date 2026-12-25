@@ -2057,7 +2057,7 @@ for _k, _v in POETRY.items():
 TIJIE_LINKS = {}
 
 # 两个榜单共有的书只建一个页面：键是被合并的书名（不再单独生成），值是保留的那一本；合集页里的卡片链到保留的那本
-DUP_OF = {"zw100_01": "bnbz_09", "zw100_02": "bnbz_29", "zw100_03": "bnbz_38", "zw100_04": "bnbz_46", "zw100_05": "bnbz_55", "zw100_06": "bnbz_27", "zw100_07": "bnbz_28", "zw100_08": "bnbz_73", "zw100_09": "bnbz_40", "zw100_10": "bnbz_04", "zw100_12": "bnbz_15", "zw100_13": "bnbz_01", "zw100_14": "bnbz_51", "zw100_15": "bnbz_75", "zw100_16": "bnbz_08", "zw100_17": "bnbz_31", "zw100_18": "bnbz_93", "zw100_19": "bnbz_45", "zw100_20": "bnbz_88", "zw100_21": "bnbz_74", "zw100_25": "bnbz_79", "zw100_27": "bnbz_21", "zw100_32": "bnbz_02", "zw100_38": "bnbz_98", "zw100_62": "bnbz_20", "zw100_68": "bnbz_84", "zw100_92": "bnbz_90", "zw100_95": "bnbz_03"}
+DUP_OF = {"hushi_changshiji": "bnbz_06", "hushi_zhexueshidagang": "zhxd2_16", "wangmeng_huodongbian": "bnbz_91", "wjr_guaixianzhuang": "bnbz_03", "zw100_01": "bnbz_09", "zw100_02": "bnbz_29", "zw100_03": "bnbz_38", "zw100_04": "bnbz_46", "zw100_05": "bnbz_55", "zw100_06": "bnbz_27", "zw100_07": "bnbz_28", "zw100_08": "bnbz_73", "zw100_09": "bnbz_40", "zw100_10": "bnbz_04", "zw100_12": "bnbz_15", "zw100_13": "bnbz_01", "zw100_14": "bnbz_51", "zw100_15": "bnbz_75", "zw100_16": "bnbz_08", "zw100_17": "bnbz_31", "zw100_18": "bnbz_93", "zw100_19": "bnbz_45", "zw100_20": "bnbz_88", "zw100_21": "bnbz_74", "zw100_25": "bnbz_79", "zw100_27": "bnbz_21", "zw100_32": "bnbz_02", "zw100_38": "bnbz_98", "zw100_62": "bnbz_20", "zw100_68": "bnbz_84", "zw100_92": "bnbz_90", "zw100_95": "bnbz_03"}
 
 
 COLLECTIONS = {
@@ -2302,6 +2302,174 @@ COLLECTIONS = {
         "labels": {f"lnqj_{n:02d}": f"第{n}卷" for n in range(1, 40)},
         "home_intro": "人民出版社中文第一版，全三十九卷。",
         "intro": "《列宁全集》中文第一版，中共中央马克思恩格斯列宁斯大林著作编译局译，人民出版社出版，共三十九卷。原书繁简混排，这里统一为简体；部分表格和图式保留原书页图。据扫描件识别整理，尚未逐字校对。",
+    },
+    "fengzhi": {
+        "title": "冯至作品集", "author": "冯至 著", "children": ["fengzhi_shige", "fengzhi_sanwen", "fengzhi_yanjiu", "fengzhi_shuxin", "fengzhi_yizuo"],
+        "home_intro": "冯至的诗、文、论著、书信与译作，分五类。",
+        "card_intro": "冯至的诗歌、散文小说、研究论著、书信与译作，据《冯至全集》《冯至译文全集》整理。",
+        "intro": "冯至的诗歌、散文小说、研究论著、书信与译作，据《冯至全集》《冯至译文全集》整理。 据扫描件识别整理，尚未逐字校对。",
+    },
+    "fengzhi_shige": {
+        "title": "诗歌", "author": "冯至 著", "parent": "fengzhi", "children": ["fz_zuorizhige", "fz_beiyou", "fz_shisihangji", "fz_xijiaoji", "fz_shinianshichao", "fz_jiwaishi"],
+        "home_intro": "从《昨日之歌》《北游》《十四行集》到后期诗作与诗剧。",
+        "card_intro": "从《昨日之歌》《北游》《十四行集》到后期诗作与诗剧。",
+        "intro": "从《昨日之歌》《北游》《十四行集》到后期诗作与诗剧。",
+    },
+    "fengzhi_sanwen": {
+        "title": "散文与小说", "author": "冯至 著", "parent": "fengzhi", "children": ["fz_shanshui", "fz_wuzixu", "fz_dongou", "fz_zaoqisanwen", "fz_gushi", "fz_xuanjisanwen", "fz_lixieyang", "fz_wentan"],
+        "home_intro": "《山水》《伍子胥》以及历年散文、故事与随笔。",
+        "card_intro": "《山水》《伍子胥》以及历年散文、故事与随笔。",
+        "intro": "《山水》《伍子胥》以及历年散文、故事与随笔。",
+    },
+    "fengzhi_yanjiu": {
+        "title": "研究与论著", "author": "冯至 著", "parent": "fengzhi", "children": ["fz_dufuzhuan", "fz_shiyuyichan", "fz_deguowenxue", "fz_lungede", "fz_nuowalisi", "fz_xueshu"],
+        "home_intro": "《杜甫传》、德国文学与歌德研究及其他论文。",
+        "card_intro": "《杜甫传》、德国文学与歌德研究及其他论文。",
+        "intro": "《杜甫传》、德国文学与歌德研究及其他论文。",
+    },
+    "fengzhi_shuxin": {
+        "title": "书信·自传·年谱", "author": "冯至 著", "parent": "fengzhi", "children": ["fz_shuxin", "fz_zizhuan"],
+        "home_intro": "书信、自传与年谱。",
+        "card_intro": "书信、自传与年谱。",
+        "intro": "书信、自传与年谱。",
+    },
+    "fengzhi_yizuo": {
+        "title": "译作", "author": "冯至 译", "parent": "fengzhi", "children": ["fz_yishi", "fz_haine", "fz_dongtian", "fz_shenmei", "fz_shifengxin", "fz_maisite", "fz_gedenianpu", "fz_haerci", "fz_yuanfang", "fz_jiwaiyiwen"],
+        "home_intro": "歌德、海涅、席勒、里尔克等德语文学译作。",
+        "card_intro": "歌德、海涅、席勒、里尔克等德语文学译作。",
+        "intro": "歌德、海涅、席勒、里尔克等德语文学译作。",
+    },
+    "qianxuantong": {
+        "title": "钱玄同文集", "author": "钱玄同 著", "children": ["qxt_wenxuegeming", "qxt_suiganlu", "qxt_guoyu", "qxt_yinyun", "qxt_jingxue"],
+        "home_intro": "钱玄同论文学革命、国语运动、文字音韵与古史经学的文章及随感录。",
+        "card_intro": "钱玄同论文学革命、国语运动、文字音韵与古史经学的文章及随感录。",
+        "intro": "钱玄同论文学革命、汉字改革与国语运动、文字音韵、古史经学的文章及随感录，据中国人民大学出版社1999年版整理。注音字母识别多误，整表处保留原书页图。尚未逐字校对。",
+    },
+    "liuheng": {
+        "title": "刘恒自选集", "author": "刘恒 著", "children": ["liuheng_heidexue", "liuheng_xuzheng", "liuheng_gourideliangshi", "liuheng_judou"],
+        "home_intro": "刘恒的长篇、中短篇小说与电影剧本。",
+        "card_intro": "刘恒的长篇、中短篇小说与电影剧本。",
+        "intro": "刘恒的长篇小说、中短篇小说与电影剧本，据《刘恒自选集》整理。《苍河白日梦》《逍遥颂》未收，部分作品有删节。据扫描件识别整理，尚未逐字校对。",
+    },
+    "wenyiduo": {
+        "title": "闻一多全集", "author": "闻一多 著", "children": ["wenyiduo_hongzhu", "wenyiduo_jiwaishi", "wenyiduo_yishi", "wenyiduo_shipiping", "wenyiduo_lvshi", "wenyiduo_shenhua", "wenyiduo_tangshi", "wenyiduo_zawen", "wenyiduo_qinghua", "wenyiduo_jiwaiwen", "wenyiduo_shuxin"],
+        "home_intro": "闻一多的诗、诗文论、古典研究、译作与书信。",
+        "card_intro": "闻一多的诗、诗文论、古典研究、译作与书信。",
+        "intro": "闻一多的诗歌、译作、诗文评论、古典研究、杂文与书信，据开明版《闻一多全集》重印本及几种选本整理。《死水》《古典新义》站内另有单册。出自开明版的部分标点由第二次识别补入，错误较多。尚未逐字校对。",
+    },
+    "peifei": {
+        "title": "裴斐文集", "author": "裴斐 著", "children": ["peifei_wenxueyuanli", "peifei_libaishilun", "peifei_shiyuanqingbian", "peifei_lidu", "peifei_wenyuancihuang", "peifei_lunyu", "peifei_dushifenqi", "peifei_libaixuanji"],
+        "home_intro": "裴斐的文学理论、李杜研究、《论语》讲评与李白选注。",
+        "card_intro": "裴斐的文学理论、李杜研究、《论语》讲评与李白选注。",
+        "intro": "裴斐的文学理论、古代诗歌研究、《论语》讲评与李白诗文选注，据《裴斐文集》六卷整理。据扫描件识别整理，尚未逐字校对。",
+    },
+    "jinyi": {
+        "title": "靳以选集", "author": "靳以 著", "children": ["jinyi_qianxi", "jinyi_qiuhua", "jinyi_chuncao", "jinyi_duanpian", "jinyi_sanwen", "jinyi_renshibaitu"],
+        "home_intro": "靳以的长篇《前夕》、中短篇小说与散文。",
+        "card_intro": "靳以的长篇《前夕》、中短篇小说与散文。",
+        "intro": "靳以的长篇小说《前夕》、中短篇小说与散文，据《靳以选集》五卷整理。据扫描件识别整理，尚未逐字校对。",
+    },
+    "zhonglihe": {
+        "title": "钟理和全集", "author": "钟理和 著", "children": ["zhonglihe_duanpian1", "zhonglihe_duanpian2", "zhonglihe_jiazhutao", "zhonglihe_men", "zhonglihe_yu", "zhonglihe_lishan", "zhonglihe_weiwangao", "zhonglihe_zaoqi", "zhonglihe_sanwen", "zhonglihe_minjian", "zhonglihe_riji", "zhonglihe_shujian"],
+        "home_intro": "钟理和的小说、散文、日记与书简。",
+        "card_intro": "钟理和的小说、散文、日记与书简。",
+        "intro": "台湾作家钟理和的小说、散文、日记、书简及所收集的民间歌谣，据《钟理和全集》八册整理。部分作品有删节。据扫描件识别整理，尚未逐字校对。",
+    },
+    "yinguangxi": {
+        "title": "殷光熹文集", "author": "殷光熹 著", "children": ["yinguangxi_shijing", "yinguangxi_shisao", "yinguangxi_chuci_zhuping", "yinguangxi_chuci_luncong", "yinguangxi_tangsongci", "yinguangxi_songci_tanmei", "yinguangxi_songshi_shangxi", "yinguangxi_wenxue_sanlun", "yinguangxi_mobosang", "yinguangxi_wenyuan"],
+        "home_intro": "殷光熹的诗经楚辞与唐宋诗词研究及散论。",
+        "card_intro": "殷光熹的诗经楚辞与唐宋诗词研究及散论。",
+        "intro": "殷光熹的《诗经》《楚辞》、唐宋诗词研究、莫泊桑小说赏析及文学散论，据《殷光熹文集》八卷整理。据扫描件识别整理，尚未逐字校对。",
+    },
+    "wofoshanren": {
+        "title": "我佛山人文集", "author": "吴趼人 著", "children": ["wjr_guaixianzhuang", "wjr_jiuming", "wjr_hutu", "wjr_xiapian", "wjr_youcan", "wjr_facai", "wjr_shehui", "wjr_shitou", "wjr_tongshi", "wjr_liangjin", "wjr_yunnan", "wjr_henhai", "wjr_jieyu", "wjr_qingbian", "wjr_dianshu", "wjr_xixiang", "wjr_duanpian", "wjr_zhentan", "wjr_shengmo", "wjr_biji", "wjr_zhaji", "wjr_yanji", "wjr_qiaopi", "wjr_xiaolin", "wjr_xinxiaoshi", "wjr_huaji", "wjr_zengfang", "wjr_wulie", "wjr_shigao", "wjr_zawen", "wjr_waibian"],
+        "home_intro": "吴趼人的长篇与短篇小说、笔记、笑话、戏曲与诗文。",
+        "card_intro": "吴趼人的长篇与短篇小说、笔记、笑话、戏曲与诗文。",
+        "intro": "清末小说家吴趼人的小说、笔记、寓言笑话、戏曲与诗文，据《我佛山人文集》八卷整理。部分作品有删节。据扫描件识别整理，尚未逐字校对。",
+    },
+    "chengzhaocai": {
+        "title": "成兆才全集", "author": "成兆才 著", "children": ["chengzhaocai_1", "chengzhaocai_2", "chengzhaocai_3", "chengzhaocai_4"],
+        "home_intro": "评剧创始人成兆才的剧本，四卷。",
+        "card_intro": "评剧创始人成兆才的剧本，四卷。",
+        "intro": "评剧创始人之一成兆才的剧本，据《成兆才全集》四卷整理。部分剧目有删节或未收。据扫描件识别整理，尚未逐字校对。",
+    },
+    "xuzhimo": {
+        "title": "徐志摩全集", "author": "徐志摩 著", "children": ["xzm_zhimodeshi", "xzm_feilengcui", "xzm_menghuji", "xzm_yunyou", "xzm_jiwaishi", "xzm_yishi", "xzm_wenjia", "xzm_wenyi", "xzm_wenbing", "xzm_wending", "xzm_bubian", "xzm_yiwen", "xzm_lunpan", "xzm_mansfield", "xzm_yiduanpian", "xzm_wotihai", "xzm_mali", "xzm_biankungang", "xzm_yiju", "xzm_shuxin", "xzm_riji"],
+        "home_intro": "徐志摩的诗、散文、小说、戏剧、译作、书信与日记。",
+        "card_intro": "徐志摩的诗、散文、小说、戏剧、译作、书信与日记。",
+        "intro": "徐志摩的诗歌、散文、小说、戏剧、译作、书信与日记，据上海书店版《徐志摩全集》及中国致公出版社版诗文卷整理。出自前者的标点由识别补入，错误较多。部分作品有删节或未收。尚未逐字校对。",
+    },
+    "zhouxunchu": {
+        "title": "周勋初文集", "author": "周勋初 著", "children": ["zhouxunchu_jiugexinkao", "zhouxunchu_hanfeizizhaji", "zhouxunchu_hanfei", "zhouxunchu_wenshizhuan", "zhouxunchu_wenxindiaolongjiexi", "zhouxunchu_wenxuepipingxiaoshi", "zhouxunchu_wenshitanwei", "zhouxunchu_wenshizhixin", "zhouxunchu_gaoshinianpu", "zhouxunchu_shixianlibai", "zhouxunchu_tangshiwenxian", "zhouxunchu_bijixiaoshuokaosuo", "zhouxunchu_bijixiaoshuoxulu", "zhouxunchu_dangdaixueshu", "zhouxunchu_xixuedongjian", "zhouxunchu_wuweiji"],
+        "home_intro": "周勋初的先秦、唐代文学与文论研究及随笔，七卷。",
+        "card_intro": "周勋初的先秦、唐代文学与文论研究及随笔，七卷。",
+        "intro": "周勋初的《九歌》《韩非子》研究、文论史、唐代诗人与笔记小说研究及随笔，据《周勋初文集》七卷整理。据扫描件识别整理，尚未逐字校对。",
+    },
+    "yudafu": {
+        "title": "郁达夫全集", "author": "郁达夫 著", "children": ["ydf_duanpian", "ydf_miyang", "ydf_gudu", "ydf_sanwen", "ydf_youji", "ydf_zizhuan", "ydf_zawen1", "ydf_zawen2", "ydf_wenlun1", "ydf_wenlun2", "ydf_xiaoshuolun", "ydf_xijulun", "ydf_wenxuegaishuo", "ydf_shici", "ydf_yiwen", "ydf_shuxin", "ydf_riji"],
+        "home_intro": "郁达夫的小说、散文、游记、杂文、文论、诗词、译作、书信与日记。",
+        "card_intro": "郁达夫的小说、散文、游记、杂文、文论、诗词、译作、书信与日记。",
+        "intro": "郁达夫的小说、散文、游记、杂文、文论、诗词、译作、书信与日记，据《郁达夫全集》十二卷整理。部分作品有删节或未收。据扫描件识别整理，尚未逐字校对。",
+    },
+    "shizhecun": {
+        "title": "施蛰存全集", "author": "施蛰存 著", "children": ["shizhecun_shangyuandeng", "shizhecun_jiangjundetou", "shizhecun_meiyuzhixi", "shizhecun_shannvrenxingpin", "shizhecun_xiaozhenji", "shizhecun_jiwaixiaoshuo", "shizhecun_jianggan", "shizhecun_sanwen1", "shizhecun_sanwen2", "shizhecun_xuba", "shizhecun_riji", "shizhecun_shuxin", "shizhecun_tangshibaihua", "shizhecun_cihua", "shizhecun_shuijingzhu", "shizhecun_huanyuji", "shizhecun_manshu", "shizhecun_jigulu", "shizhecun_jinshiconghua", "shizhecun_jinshixuba", "shizhecun_tangbei", "shizhecun_xinshi", "shizhecun_beishanloushi", "shizhecun_weiqier", "shizhecun_wenshizalun", "shizhecun_yunjianbiezhi", "shizhecun_shiyilu"],
+        "home_intro": "施蛰存的小说、散文、诗、唐诗与词学研究、金石著作、日记与书简。",
+        "card_intro": "施蛰存的小说、散文、诗、唐诗与词学研究、金石著作、日记与书简。",
+        "intro": "施蛰存的小说、散文、诗、唐诗与词学研究、金石碑帖著作、日记与书简，据《施蛰存全集》十卷整理。第七卷扫描件缺后半部分；部分作品有删节或未收。据扫描件识别整理，尚未逐字校对。",
+    },
+    "quqiubai": {
+        "title": "瞿秋白文集", "author": "瞿秋白 著", "children": ["qqb_wx_exiang", "qqb_wx_chidu", "qqb_wx_wenyi", "qqb_wx_luandan", "qqb_wx_kulou", "qqb_wx_eguowenxue", "qqb_wx_xiaobona", "qqb_wx_shige", "qqb_wx_shuxin", "qqb_wx_wenyilun", "qqb_wx_yuyan", "qqb_wx_latinhua", "qqb_wx_xianshi", "qqb_wx_yilun", "qqb_wx_yizuo", "qqb_wx_gaoerji", "qqb_wx_gaoerjilunwen", "qqb_zz_1", "qqb_zz_2", "qqb_zz_3", "qqb_zz_4", "qqb_zz_5", "qqb_zz_6", "qqb_zz_7", "qqb_zz_8"],
+        "home_intro": "瞿秋白的文学著译与政治理论著作。",
+        "card_intro": "瞿秋白的文学著译与政治理论著作。",
+        "intro": "瞿秋白的散文、诗歌、文艺论著、译作与政治理论著作，据《瞿秋白文集》文学编第一至五卷与政治理论编八卷整理。部分作品有删节或未收。据扫描件识别整理，尚未逐字校对。",
+    },
+    "wangzuoliang": {
+        "title": "王佐良全集", "author": "王佐良 著", "children": ["wangzuoliang_yingguowenxueshi", "wangzuoliang_yingguoshishi", "wangzuoliang_langmanshige", "wangzuoliang_sanwenliubian", "wangzuoliang_wenxueshilunji", "wangzuoliang_wenxuelunwenji", "wangzuoliang_shaxuxulun", "wangzuoliang_webster", "wangzuoliang_affinity", "wangzuoliang_beginning", "wangzuoliang_wentixue", "wangzuoliang_fanyi", "wangzuoliang_lunshifanyi", "wangzuoliang_yingshijingjie", "wangzuoliang_wuwennongmo", "wangzuoliang_mingpian", "wangzuoliang_zhaolan", "wangzuoliang_fengge", "wangzuoliang_zhonglou", "wangzuoliang_fengjingxian", "wangzuoliang_yiwen", "wangzuoliang_shiji", "wangzuoliang_pengsi", "wangzuoliang_sugelan", "wangzuoliang_yingguoshixuan", "wangzuoliang_leiyu"],
+        "home_intro": "王佐良的英国文学史、诗史、翻译与文体研究、散文、诗作和译诗。",
+        "card_intro": "王佐良的英国文学史、诗史、翻译与文体研究、散文、诗作和译诗。",
+        "intro": "王佐良的英国文学史与诗史、比较文学、翻译和文体研究、散文、诗作与译作，据《王佐良全集》十二卷整理。部分内容未收。据扫描件识别整理，尚未逐字校对。",
+    },
+    "taofen": {
+        "title": "韬奋全集", "author": "邹韬奋 著", "children": ["taofen_wen1927", "taofen_zhiyezhidao", "taofen_shuji", "taofen_wen1929", "taofen_wen1931", "taofen_xiaoyanlun1", "taofen_wen1932", "taofen_xinxiang1", "taofen_renwu", "taofen_shiye", "taofen_wen1933", "taofen_xiaoyanlun2", "taofen_xinxiang2", "taofen_manbi", "taofen_xiaoyanlun3", "taofen_pingzong1", "taofen_pingzong2", "taofen_wen1936", "taofen_pingzong3", "taofen_dazhong", "taofen_tanbai", "taofen_wen1937", "taofen_zhanwang", "taofen_jingli", "taofen_yiyu", "taofen_1938", "taofen_jibian", "taofen_zaiji", "taofen_1939", "taofen_1940", "taofen_shiyeguanli", "taofen_kangzhan", "taofen_duikang", "taofen_huannan", "taofen_1941", "taofen_gaizao", "taofen_kexue", "taofen_zhiyejiaoyu", "taofen_zhinengceyan", "taofen_zhiyezhidao_yi", "taofen_zhiyexinli", "taofen_minben", "taofen_zishu", "taofen_yingnv", "taofen_nvzi", "taofen_gaoerji", "taofen_dushu", "taofen_cong", "taofen_sulian", "taofen_shehui", "taofen_yiwen"],
+        "home_intro": "邹韬奋的时评、专集、游记、书信与译作。",
+        "card_intro": "邹韬奋的时评、专集、游记、书信与译作。",
+        "intro": "邹韬奋的报刊文章、各专集、海外通讯、信箱与译作，据上海人民出版社1995年版《韬奋全集》十四卷整理。部分篇目有删节或未收。据扫描件识别整理，尚未逐字校对。",
+    },
+    "zhouzhenfu": {
+        "title": "周振甫文集", "author": "周振甫 著", "children": ["zhouzhenfu_maoshici", "zhouzhenfu_luxunshi", "zhouzhenfu_fengge", "zhouzhenfu_shipin", "zhouzhenfu_shicilihua", "zhouzhenfu_aiguoshici", "zhouzhenfu_renjiancihua", "zhouzhenfu_zhanji", "zhouzhenfu_wenzhanglihua", "zhouzhenfu_xiaoshuolihua", "zhouzhenfu_tanyiluduben", "zhouzhenfu_zhouyi", "zhouzhenfu_wenlunmanbi", "zhouzhenfu_xiucixueshi", "zhouzhenfu_xueguwen", "zhouzhenfu_zhongguowenzhangxueshi", "zhouzhenfu_wenlunsanji", "zhouzhenfu_wenxindiaolongyizhu", "zhouzhenfu_wenxindiaolongshuyu", "zhouzhenfu_taoyuanming", "zhouzhenfu_lishangyin", "zhouzhenfu_suxun", "zhouzhenfu_guwenxuanzhu", "zhouzhenfu_shiwenqianshi", "zhouzhenfu_yanfusixiangshuping", "zhouzhenfu_yanfushiwenxuan", "zhouzhenfu_tansitongwenxuan"],
+        "home_intro": "周振甫的诗词文章例话、古典文论译注、诗文选注与修辞学史。",
+        "card_intro": "周振甫的诗词文章例话、古典文论译注、诗文选注与修辞学史。",
+        "intro": "周振甫的诗词、文章、小说例话，古典文论与经典译注，诗文选注，中国文章学史与修辞学史等，据《周振甫文集》十卷整理。部分作品有删节。据扫描件识别整理，尚未逐字校对。",
+    },
+    "wangmeng": {
+        "title": "王蒙文存", "author": "王蒙 著", "children": ["wangmeng_qingchunwansui", "wangmeng_huodongbian", "wangmeng_ansha", "wangmeng_lianai", "wangmeng_shitai", "wangmeng_chouchu", "wangmeng_kuanghuan", "wangmeng_zaiyili", "wangmeng_xindaluren", "wangmeng_zhongpian1", "wangmeng_zhongpian2", "wangmeng_duanpian1", "wangmeng_duanpian2", "wangmeng_duanpian3", "wangmeng_weixing", "wangmeng_yixiaoshuo", "wangmeng_sanwen1", "wangmeng_sanwen2", "wangmeng_baogao", "wangmeng_shige", "wangmeng_jiutishi", "wangmeng_yishi", "wangmeng_yudushujie", "wangmeng_hongloumeng", "wangmeng_lishangyin", "wangmeng_jiangyan", "wangmeng_fangtan", "wangmeng_duihualu", "wangmeng_chuangzuotan", "wangmeng_wenyizatan", "wangmeng_pinglun", "wangmeng_xuba", "wangmeng_zonglun", "wangmeng_daiyan"],
+        "home_intro": "王蒙的长篇与中短篇小说、散文、诗歌、评论、讲演与访谈。",
+        "card_intro": "王蒙的长篇与中短篇小说、散文、诗歌、评论、讲演与访谈。",
+        "intro": "王蒙的长篇、中短篇与微型小说、散文杂文、诗歌与译作、《红楼梦》与李商隐研究、讲演访谈与文学评论，据人民文学出版社《王蒙文存》二十三卷整理。部分卷扫描缺页。尚未逐字校对。",
+    },
+    "taoxingzhi": {
+        "title": "陶行知全集", "author": "陶行知 著", "children": ["taoxingzhi_jiaoyugaizao", "taoxingzhi_wen1", "taoxingzhi_taolunji", "taoxingzhi_zhaifu", "taoxingzhi_wen2", "taoxingzhi_gumiao", "taoxingzhi_puji", "taoxingzhi_xiaoxiansheng", "taoxingzhi_pujixubian", "taoxingzhi_pujisanbian", "taoxingzhi_dazhongjiaoyu", "taoxingzhi_wen3", "taoxingzhi_yucai", "taoxingzhi_wen4", "taoxingzhi_qianzike", "taoxingzhi_laoshaotong", "taoxingzhi_kexue", "taoxingzhi_yingwen", "taoxingzhi_yishi", "taoxingzhi_7_shige1933", "taoxingzhi_7_xuji", "taoxingzhi_7_bieji", "taoxingzhi_7_sanji", "taoxingzhi_7_shige1936", "taoxingzhi_7_jiwai", "taoxingzhi_8_zhixingshuxin", "taoxingzhi_8_shuxin", "taoxingzhi_9_shuxin", "taoxingzhi_11_wen", "taoxingzhi_11_shi", "taoxingzhi_11_shuxin", "taoxingzhi_11_yingwen"],
+        "home_intro": "陶行知的教育论著、时评、诗歌与书信。",
+        "card_intro": "陶行知的教育论著、时评、诗歌与书信。",
+        "intro": "教育家陶行知的教育论著、课本读物、时评杂文、诗歌、书信与译作，据《陶行知全集》卷一至九及补遗整理。卷十手稿影印未收。据扫描件识别整理，尚未逐字校对。",
+    },
+    "zhengzhenduo": {
+        "title": "郑振铎全集", "author": "郑振铎 著", "children": ["zhengzhenduo_jiating", "zhengzhenduo_quhuozhe", "zhengzhenduo_guigongtang", "zhengzhenduo_duanpian", "zhengzhenduo_huobaoju", "zhengzhenduo_xuezhao", "zhengzhenduo_zhanhao", "zhengzhenduo_jiwaishi", "zhengzhenduo_shanzhong", "zhengzhenduo_haiyan", "zhengzhenduo_xixing", "zhengzhenduo_zheju", "zhengzhenduo_sanwen", "zhengzhenduo_zawen", "zhengzhenduo_wenxuezalun", "zhengzhenduo_tangdao", "zhengzhenduo_gudai", "zhengzhenduo_xiaoshuo", "zhengzhenduo_xiqu", "zhengzhenduo_ciqu", "zhengzhenduo_zalun", "zhengzhenduo_xinziliao", "zhengzhenduo_gudianwenlun", "zhengzhenduo_manbu", "zhengzhenduo_xuba", "zhengzhenduo_jiezhong", "zhengzhenduo_chatubenwenxueshi", "zhengzhenduo_wenxuedagang", "zhengzhenduo_ertongwenxuelun", "zhengzhenduo_tonghua", "zhengzhenduo_ertonggushi", "zhengzhenduo_ertongshige", "zhengzhenduo_ertongyiwen", "zhengzhenduo_yishuwenlun", "zhengzhenduo_mukehuashi", "zhengzhenduo_wenwukaogu", "zhengzhenduo_fajueshi", "zhengzhenduo_waiguowenxuewenlun", "zhengzhenduo_eguowenxueshilue", "zhengzhenduo_taigeerzhuan", "zhengzhenduo_shuxin", "zhengzhenduo_ouxingriji", "zhengzhenduo_qiushurilu", "zhengzhenduo_riji", "zhengzhenduo_tiba", "zhengzhenduo_lianaigushi", "zhengzhenduo_xilashenhua", "zhengzhenduo_huisema", "zhengzhenduo_shaning", "zhengzhenduo_eguoduanpian", "zhengzhenduo_taigeershixuan", "zhengzhenduo_gaojiasuo", "zhengzhenduo_minsuxue", "zhengzhenduo_zayi"],
+        "home_intro": "郑振铎的创作、文学史与研究论著、书信日记与译作。",
+        "card_intro": "郑振铎的创作、文学史与研究论著、书信日记与译作。",
+        "intro": "郑振铎的小说、诗文、中国文学研究、文学史、儿童文学、艺术考古论著、书信日记与译作，据《郑振铎全集》二十卷整理。《中国俗文学史》站内另有单册。部分内容有删节。据扫描件识别整理，尚未逐字校对。",
+    },
+    "hushi": {
+        "title": "胡适文集", "author": "胡适 著", "children": ["hushi_zhexueshidagang", "hushi_woxinyang", "hushi_sishizishu", "hushi_xinwenxue", "hushi_koushu", "hushi_xianfunianbiao", "hushi_wencun1", "hushi_wencun2", "hushi_wencun3", "hushi_wencun4", "hushi_renquan", "hushi_nanyou", "hushi_mingxue", "hushi_zhonggu_changbian", "hushi_zhonggu_xiaoshi", "hushi_zhangshizhai", "hushi_cuishu", "hushi_daidongyuan", "hushi_qibaishi", "hushi_dingwenjiang", "hushi_huairen", "hushi_guoyu", "hushi_baihua", "hushi_xuba", "hushi_jiushigao", "hushi_changshihou", "hushi_zaonian", "hushi_jiwai_yuyan", "hushi_jiwai_lishi", "hushi_jiwai_zhexue", "hushi_jiwai_chanzong", "hushi_jiwai_shuijingzhu", "hushi_jiwai_zawen", "hushi_shilun1", "hushi_shilun2", "hushi_shilun3", "hushi_yanjiang", "hushi_jiwaishi", "hushi_buyi_wenlun", "hushi_buyi_cilun", "hushi_buyi_hongxue", "hushi_riji", "hushi_shuxin1", "hushi_shuxin2", "hushi_shuxin3", "hushi_changshiji"],
+        "home_intro": "胡适的文存、学术专著、时论、演讲、诗文、日记与书信选。",
+        "card_intro": "胡适的文存、学术专著、时论、演讲、诗文、日记与书信选。",
+        "intro": "胡适的文存、哲学史与文学史专著、考证、传记、时论、演讲、诗词、日记与书信选，主要据北京大学出版社版《胡适文集》十二卷整理，并据另一套选本补收。《尝试集》《中国哲学史大纲》站内另有单册。部分内容有删节。尚未逐字校对。",
+    },
+    "tangjunyi": {
+        "title": "唐君毅全集", "author": "唐君毅 著", "children": ["tangjunyi_zaoqiwengao", "tangjunyi_zhongxibijiao", "tangjunyi_renshengtiyan", "tangjunyi_daodeziwo", "tangjunyi_zhihuidaode", "tangjunyi_xinwurensheng", "tangjunyi_aiqingfuyin", "tangjunyi_qingnianyuxuewen", "tangjunyi_tiyanxubian", "tangjunyi_bingliqiankun", "tangjunyi_zhesijilu", "tangjunyi_wenhuajingshen", "tangjunyi_wenhuayushijie", "tangjunyi_renwenchongjian", "tangjunyi_zhongguorenwen", "tangjunyi_wenhuayishi", "tangjunyi_zhonghuarenwen", "tangjunyi_dongxiwenhua", "tangjunyi_xinya", "tangjunyi_zongjiao", "tangjunyi_daolun", "tangjunyi_yuanxing", "tangjunyi_yuandao1", "tangjunyi_yuandao2", "tangjunyi_yuandao3", "tangjunyi_yuanjiao", "tangjunyi_zhexuegailun", "tangjunyi_shengmingcunzai", "tangjunyi_zhongguogudaizhexue", "tangjunyi_zhongxizhexue", "tangjunyi_yingwen", "tangjunyi_zhitingguangshu", "tangjunyi_shujian", "tangjunyi_riji", "tangjunyi_nianpu"],
+        "home_intro": "新儒家学者唐君毅的哲学与文化论著、书信、日记及年谱。",
+        "card_intro": "新儒家学者唐君毅的哲学与文化论著、书信、日记及年谱。",
+        "intro": "唐君毅的哲学专著、文化论著、书信与日记，附何仁富、汪丽华所撰年谱，据九州出版社版《唐君毅全集》第一至三十二卷、第三十四卷整理。据扫描件识别整理，尚未逐字校对。",
     },
 }
 COLLECTION_OF = {}
@@ -3483,6 +3651,20 @@ INITIAL.setdefault("雍", "Y")
 INITIAL.setdefault("东", "D")
 INITIAL.setdefault("村", "C")
 INITIAL.setdefault("夏", "X")
+INITIAL.setdefault("郑", "Z")
+INITIAL.setdefault("陶", "T")
+INITIAL.setdefault("韬", "T")
+INITIAL.setdefault("瞿", "Q")
+INITIAL.setdefault("施", "S")
+INITIAL.setdefault("郁", "Y")
+INITIAL.setdefault("周", "Z")
+INITIAL.setdefault("徐", "X")
+INITIAL.setdefault("殷", "Y")
+INITIAL.setdefault("钱", "Q")
+INITIAL.setdefault("裴", "P")
+INITIAL.setdefault("靳", "J")
+INITIAL.setdefault("钟", "Z")
+INITIAL.setdefault("闻", "W")
 
 
 def build_collection(slug):

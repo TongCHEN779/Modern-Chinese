@@ -1,0 +1,590 @@
+# Modernist Poetry in China
+原：Modernism may have spent its force as a literary movement, but there are still repercussions. The on-going debate in China over “obscure poetry” and the stream-of-consciousness technique in fiction is a case in point. Listening to the arguments for or against, one sometimes gets the feeling that the Chinese seem never to have known modernism. Yet that is not the case. For quite a few Chinese writers, modernism was once a direct, intimate experience.
+小题：1
+原：Take the case of the “new poetry”. The literary revolution around 1919 was a tremendous event by any standard. For one thing, all of a sudden poets turned their backs on the classical tradition and started to write a colloquial free verse. The classical tradition, however, was not to be repudiated so easily. Except for some of Liu Fu's work, which used the vernacular with some degree of success, most of the "new” poems read like poor imitations of the ci poetry of the Song Dynasty. Hence, when a younger generation of poets came on the scene, they found that, unless they were content to write insipid prose poems or vernacular doggerel, they would have to find new models and perhaps a completely new aesthetic. Hitherto all the talk had been about using the spoken language to treat new themes demanded by a democratic new age; no one had bothered to look into aesthetic problems. Now people found Guo Moruo, leader of the Creationists in Shanghai, imitating Walt Whitman, Xu Zhimo and the Crescent group imitating the English Romantics, and Wen Yiduo, the painter-poet, trying, by imposing discipline as regards metre and rhyme, to give a formal beauty to the new poetry. But there were other aesthetics, other voices. Soon some of the younger Creationists were borrowing cadences and motifs from the French Symbolists:
+引诗：我从café中出来
+引诗：身上添了
+引诗：中酒的
+引诗：疲乏……
+引诗：(王独清：《我从Café中出来》)
+引诗：I step out from a café
+引诗：My body afflicted
+引诗：With the fatigue of drink
+引诗：(“I Step Out From a Café”)
+原：Thus Wang Duqing, striking the pose of a fin-de-siècle Parisian decadent, spotlighted the novel typographical device of inserting the French word café into his Chinese lines. Also, Feng Naichao was heard singing "Life's Elegy”, thus:
+引诗：今霄轮到我唱生命的哀歌
+引诗：外间哀哀哭泣的夜雨成河
+引诗：怎得心里的泪泉如注地再涌
+引诗：洗涤我哀愁浸蚀的心窝
+引诗：(冯乃超：《生命的哀歌》)
+引诗：Tonight it's my turn to sing life’s elegy
+引诗：Outside it's pouring floods of bitter tears
+引诗：Oh that I could open my fountain of tears too
+引诗：To wash my heart eroded by sorrows
+原：Which is surely an echo, or re-echo, of Verlaine's lines: 2
+引诗：Il pleure dans mon coeur
+引诗：Comme il pleut sur la ville;
+引诗：Quelle est cette langueur
+引诗：Qui pènétre mon coeur?
+引诗：(“Ariette”)
+原：The borrowing is obvious. All the same, to have discovered a poetry of modern sensibility, of new nuances and resonances, at a time when most other Chinese poets were copying a tired English romanticism, was something of an achievement.
+原：Two other poets also wrote in the Symbolist mode—with better results. Li Jinfa packed startling images into elliptical lines:
+引诗：我们散步在死草上，
+引诗：悲愤纠缠在膝下。
+引诗：粉红之记忆
+引诗：如道旁朽兽，发出奇臭。
+引诗：(李金发：《夜之歌》)
+引诗：We stroll on dead grass,
+引诗：Sorrow and bitterness entangling our legs.
+引诗：Pink memories,
+引诗：Like animals decaying by the roadside, emitting
+引诗：stench.
+原：These come from a poem entitled, appropriately, “Nocturne”. Li was capable of turning out lines worthy of Baudelaire himself:
+引诗：夕阳之火不能把时间之烦闷
+引诗：化成灰烬
+引诗：(《弃妇》)
+引诗：No fire of a setting sun can burn
+引诗：Time's ennui to dust.
+引诗：("Forsaken Woman”)
+原：But it was a Baudelaire who had learned his mother tongue the wrong way. While indubitably Li had a fine sense of form and his metaphors were arresting, his Chinese was a medley of archaisms and colloquialisms, strung together somehow with the antique connective “之”. This was a weakness immediately pounced on by his detractors, who were offended by his exotic “decadence” anyway.
+原：Li's confrère, Dai Wangshu, wrote more elegant Chinese, being steeped in the classical tradition. He started out with rather conventional stuff, then, having read French poetry, evolved a new music:
+引诗：撑着油纸伞，独自
+引诗：徬徨在悠长，悠长
+引诗：又寂寥的雨巷，
+引诗：我希望逢着
+引诗：一个丁香一样地
+引诗：结着愁怨的姑娘。
+引诗：(戴望舒：《雨巷》)
+引诗：Holding a paper umbrella, alone,
+引诗：Wandering in the long, long,
+引诗：Deserted alley in the rain,
+引诗：I hope I may meet
+引诗：A girl lilac-like
+引诗：With sorrow in her heart.
+引诗：(“The Alley in the Rain”)
+原：The resonant, melodic lines, with its long syllables, remind one of Verlaine's "Chanson d’automne”:
+引诗：Les sanglots longs
+引诗：Des violons
+引诗：De l'automne
+引诗：Blessent mon coeur
+引诗：D'une langueur
+引诗：Monotone
+原：But the situation and the atmosphere in Dai's poem are classical-Chinese, calling a Chinese reader's mind back to the well-known lines of the Tang and Song dynasties:
+引诗：丁香空结雨中愁
+引诗：⁣
+引诗：小楼一夜听春雨
+引诗：深巷明朝卖杏花
+原：There is thus a blending of Chinese-classical and French-Symbolist qualities. Soon, however, the poet announced:
+引：Poetry should not rely on music, but should do away with the musical element altogether.
+注原：element altogether.：《诗论零札》(《戴望舒诗集》),四川人民出版社，1981年，第161页（DaiWangshu, Poems, Chengdu, 1981, p. 161)。
+原：And, sure enough, a new manner emerged, colloquial, prose-like, rhythmically loosened up:
+引诗：我底记忆是忠实于我的，
+引诗：忠实甚于我最好的友人。
+引诗：(《我底记忆》)
+引诗：My memory is faithful to me,
+引诗：More faithful than my best friends . . .
+引诗：(“My Memory”)
+原：It is a speaking, rather than singing, voice that is addressing us. This loosening-up yielded some very good poems: “Nostalgia for Heaven”“Autumn Dream” “Country Girl” “Autumn Fly” “Paradise Bird”, etc. The poet seemed to have acquired a new ease, which enabled him to try out experiments, such as putting classical quotations into a very modern context:
+引诗：士为知己者用，
+引诗：故承恩的灯，
+引诗：遂做了恋的同谋人。
+引诗：(《灯》)
+引诗：A scholar gives glad service to those who value him.
+引诗：So the much-favoured lamp
+引诗：Becomes a conspirator in love.
+引诗：(“Lamp”)
+原：Or striving for a haiku effect:
+引诗：木叶的红色，
+引诗：木叶的黄色，
+引诗：木叶的土灰色：
+引诗：窗外的下午！
+引诗：(《秋蝇》)
+引诗：Leaves in red,
+引诗：Leaves in yellow,
+引诗：Leaves in earth-grey:
+引诗：Afternoon outside the window!
+引诗：(“Autumn Fly”)
+原：Or adapting a French philosophe's maxim:
+引诗：我思想，故我是蝴蝶，
+引诗：万年后小花的轻呼，
+引诗：透过无梦无醒的云雾，
+引诗：来振撼我斑斓的彩翼。
+引诗：(《我思想》)
+引诗：I think, therefore I’m a butterfly . . .
+引诗：Flowers' whispers across ten thousand years
+引：Will pierce mists where one doesn't dream or wake up To flutter my bright-hued wings.
+原：(“I Think”)
+原：Here, in the first line, Descartes (Cogito ergo sum) meets Zhuang Zhou, the third-century B. C. Chinese philosopher who is supposed to have in a dream seen himself transformed into a butterfly. Reading these poems, one finds it hard not to speculate a little on what would have happened to Chinese poetry if Dai had gone on experimenting like this?
+原：Experimentation stopped, however. The causes were domestic strife—the poet's wife left him—as well as the general political situation: the White Terror in Shanghai, the Kuomintang suppression of progressive literature and the counter measures adopted by the Left-wing Writers League, Japanese armed invasion and, finally, the full-scale Sino-Japanese war. Dai couldn't help but be drawn in. The magazine Xian Dai, or Les Contemporains, to which Dai Wangshu contributed, assumed an outwardly neutralist stance, but the poet himself underwent a slow but perceptible change. The poem “A Finger Cut Off marked the beginning of this change:
+引诗：关于他的“可怜又可笑的爱情”我是一些也不知道，
+引诗：我知道的只是他是在一个工人家里被捕去的；
+引诗：随后是酷刑吧，随后是惨苦的牢狱吧，
+引诗：随后是死刑吧，那等待着我们大家的死刑吧。
+引诗：(《断指》)
+引诗：I know nothing of his "ridiculous, pitiful love affairs”,
+引诗：Only that he was arrested in a worker's place,
+引诗：And there followed torture, and horrible prison,
+引诗：And execution, a fate which awaits us all.
+原：If here the poet was just beginning to see that beyond the world of his imagination there existed another, harsh world of realities, soon he had a full taste of the latter when he wrote:
+引诗：我用残损的手掌
+引诗：摸索这广大的土地：
+引诗：这一角已变成灰烬，
+引诗：那一角只是血和泥……
+引诗：(《我用残损的手掌》，1942)
+引诗：I let my mangled palm
+引诗：Move over the vast map of our land:
+引诗：One corner I touch is in ashes,
+引诗：Another just blood and mire . . .
+引诗：(“I Let My Mangled Palm”, 1942)
+原：For Dai had, following the outbreak of the hostilities in Shanghai, moved to Hong Kong and when the latter city fell to the Japanese in the initial stage of the Pacific war, he was persecuted by the occupation forces. Hence the “mangled palm”. But the poem does not end on a note of lamentation:
+引诗：无形的手掌掠过无限的江山，
+引诗：手指沾了血和灰，手掌沾了阴暗，
+引诗：只有那辽远的一角依然完整，
+引诗：温暖，明朗，坚固而蓬勃生春。
+引诗：在那上面，我用残损的手掌轻抚，
+引诗：像恋人的柔发，婴孩手中乳。
+引诗：我把全部的力量运在手掌
+引诗：贴在上面，寄与爱和一切希望，
+引诗：因为只有那里是太阳，是春，
+引诗：将驱逐阴暗，带来苏生，
+引诗：因为只有那里我们不像牲口一样活，
+引诗：蝼蚁一样死……那里，永恒的中国！
+引诗：My invisible palm moves over our infinite land,
+引诗：Fingers smeared with blood and ashes, palm soiled
+引诗：by darkness.
+引诗：One remote corner alone is intact,
+引诗：Warm, bright, solid, thriving.
+引诗：I caress that corner with my mangled palm,
+引诗：It feels soft as a girl’s hair to her lover, or a mother’s
+引诗：breast to her baby.
+引诗：I put all my strength into my palm
+引诗：And place it over that corner, with all my love and
+引诗：hope,
+引诗：Because only there is found sunshine and spring,
+引诗：Which will dispel darkness and bring back life,
+引诗：Because only there we do not live like beasts,
+引诗：Or die like ants. There, the eternal China!
+原：This is a poem admired by many of his fellow poets. Ai Qing comments thus:
+引：In the poem “I Let My Mangled Palm” the poet relates how he moves his palm over a map of China. In highly concise language, he gives an overview of the vast areas under enemy occupation, his grief filling every line of the verse. Later on, however, his mood suddenly changes, when he expresses his deepest love for the Communist-led liberated areas (I think by “that corner" he means Yan'an).
+注原：means Yan'an).：艾青:《望舒的诗》，引自《戴望舒诗集》，第7页（Ai Qing: “On Dai Wangshu's Poetry”, in Dai Wangshu, Poems, p. 7)。
+原：Bian Zhilin adds:
+引：This poem must be considered one of a dozen or so best poems written by Dai Wangshu throughout his poetic career, even if judged by artistic standards alone.
+注原：standards alone.：卞之琳：《序》，同上书，第8页(Bian Zhilin: Preface to Dai Wangshu, Poems, p. 8)。
+原：Significantly, both Ai Qing and Bian Zhilin underwent a similar change, each in his own way, but eventually leading to the same destination.
+原：Ai Qing is still actively writing poetry. Only a few months ago, his volume Songs of Return was awarded first prize for poetry by the All-China Writers Association. People are apt to forget, though, that he had gone to Paris to study art in the early thirties and, while there, started to write poetry under the influence of Emile Verhaeren and G. Apollinaire. Two lines of Apollinaire stuck in his memory and he used them as the epitaph of one of his own poems:
+引诗：J’avais un mirliton que je n’aurais pas échangé
+引诗：Contre un bâton de marechal de France
+原：What a proud affirmation of the glory and integrity of poetic art! But Ai Qing's own poem has a different tale to tell:
+引诗：我从你彩色的欧罗巴
+引诗：带回了一支芦笛，
+引诗：同着它　7
+引诗：我会在大西洋边
+引诗：象在自己家里般走着，
+小题：如今
+引诗：你的诗集“Alcool”是在上海的巡捕房里，
+引诗：我是“犯了罪”的，
+引诗：在这里
+引诗：芦笛也是禁物。
+引诗：(艾青:《芦笛—纪念故诗人阿波里内尔》)
+引诗：From your many-coloured Europe
+引诗：I brought back a reed pipe.
+引诗：It had kept me company
+引诗：When I wandered on the shores of the Atlantic
+引诗：As though I was walking about in my own home.
+引诗：Now
+引诗：Your volume Alcool is in the police office of the
+引诗：Shanghai International Settlement,
+引诗：And I am a “convicted criminal”,
+引诗：Here
+引诗：Even a reed pipe is forbidden.
+原：("Reed Pipe, in Memory of the Poet G. Appollinaire”)
+原：That was the sort of situation a poet found himself in in a Shanghai ruled jointly by foreign bankers and Kuomintang officers. Any talk about the integrity of poetic art became just silly when there wasn’t the least security for the poet's person. Ai Qing came to this realization much earlier than Dai Wangshu, his later poetic career also differed from Dai's, but both went through the same kind of change—from adoption and then renunciation of European symbolism to reaffirmation of Chinese realities, and in the process their reed pipes gave out different melodies.
+原：Bian Zhilin, too, treasured his reed pipe. Avid for the new, he laid himself wide open to nearly all the modernist poetic voices from Western Europe: Baudelaire, Verlaine, Eliot, Yeats, Rilke, Valéry, Auden, Aragon, Brecht. This list and the order in which the names are placed are Bian's own. These, he recalls, have been the influences he had been subjected to in various stages of his writing career. However, Bian is also steeped in classical Chinese poetry. His early work, he tells us himself, had been affected "by the end-of-the-world mutterings of the poetry of late Tang and Southern Song dynasties as much as by the fin-de-siècle moods of the West”. Later on, he absorbed largely from contemporary English poetry. A line like
+注原：Bian's own.：卞之琳：《雕虫纪历》，增订版，香港三联书店，1982年，第20页（Bian Zhilin, Records of a Carving Insect, revised ed., Hong Kong, 1982, p. 20)。
+注原：the West”.：同上，第19页。
+引诗：伸向黄昏的道路象一段灰心
+引诗：(卞之琳：《归》)
+引诗：The road stretches into the dusk like a twinge of
+引诗：despair
+引诗：("Return”)
+小题：is obviously inspired by
+引诗：Streets that follow like a tedious argument
+引诗：Of insidious intent
+引：To lead you to an overwhelming question. . .
+引：(T. S. Eliot, “ The Love Song of J. Alfred Prufrock”)
+原：Only the Chinese poet wrote with greater concision, the result of being brought up on classical Chinese poetry, with its concern for neatness, polish and formal beauty.
+原：By the middle 1930s, Bian, a young man still in his twenties, reached the peak of his poetic art. He wrote a very modernist poem entitled “Distances Organised”, with a last line that astounded his readers:
+引诗：友人带来了雪意和五点钟。
+引：A friend brought the feel of snow and five o’clock.
+原：So many readers complained about its incomprehensibility that Bian felt obliged to append notes, to wit, seven notes to a poem of no more than ten lines, probably a record in the ratio of notes to lines in any twentieth-century poem, East or West! But he could very well write a good poem without the aid of a single note, as in "Fragment”:
+引诗：你站在桥上看风景，
+引诗：看风景人在楼上看你。
+引诗：明月装饰了你的窗子，
+引诗：你装饰了别人的梦。
+引诗：(《断章》)
+引诗：You watched the sight from a bridge,
+引诗：As a sightseer watched you from a tower.
+引诗：The moon adorns your window,
+引诗：And you adorn another's dream.
+原：His best work of the period is indubitably "Chiba”:
+引诗：象候鸟衔来了异方的种子，
+引诗：三桅船载来了一支尺八，
+引诗：从夕阳里，从海西头。
+引诗：长安丸载来的海西客
+引诗：夜半听楼下醉汉的尺八，
+引诗：想一个孤馆寄居的番客
+引诗：听了雁声，动了乡愁，
+引诗：得了慰藉于邻家的尺八，
+引诗：次朝在长安市的繁华里
+引诗：独访取一支凄凉的竹管……
+引诗：(为什么霓虹灯的万花间
+引诗：还飘着一缕凄凉的古香？)
+引诗：归去也，归去也，归去也
+引诗：象候鸟衔来了异方的种子，
+引诗：三桅船载来了一支尺八，
+引诗：尺八乃成了三岛的花草。
+引诗：(为什么霓虹灯的万花间
+引诗：还飘着一缕凄凉的古香？)
+引诗：归去也，归去也，归去也—
+引诗：海西人想带回失去的悲哀吗？
+引诗：(1935年6月19日)
+引诗：Like a migrant bird bringing seeds from afar,
+引诗：A three-masted ship brought a chiba
+引诗：From the evening sun, from the ocean's west shore.
+引诗：Choan Maru brought a passenger from the ocean's
+引诗：west shore.
+引诗：He sat up at midnight listening to a drunken man
+引诗：playing a chiba downstairs,
+引诗：And imagined a foreign lodger in a lone hotel in
+引诗：Chang'an
+引诗：Feeling homesick when he heard the wild geese cry,
+引诗：And finding relief in the music of a chiba played
+引诗：next door,
+引诗：So that the next morning he walked the streets of
+引诗：the thronging metropolis,
+引诗：Looking solely for that sad-sounding bamboo
+引诗：instrument . . .
+引诗：(Why is there a wisp of sadness, an ancient scent
+引诗：Floating in a neon-lit, flower-decked hall?)
+引诗：Homeward, homeward, homeward bound!
+引诗：Like a migrant bird bringing seeds from afar,
+引诗：A three-masted ship brought a chiba
+引诗：Which has since become a plant of the Three Isles.
+引诗：(Why is there a wisp of sadness, an ancient scent
+引诗：Floating in a neon-lit, flower-decked hall?)
+引诗：Homeward, homeward, homeward bound!
+引诗：Does the stranger from the ocean's west shore
+引诗：want to take home some forgotten sadness?
+原：Chiba is a 5-or-6-holed clarinet made of bamboo, now rarely seen in China, its place of origin, but still played a lot in Japan where it had been introduced in the 7th century. The poet heard it played during his short stay in Japan in 1935, and the music made him homesick. But the homesickness, he confides, is not unmixed with "regret over China's sad decline in national power”. He had gone to Japan to see for himself the true face of Japanese militarism:
+注原：7th century.：In Japan the instrument is called shakuhachi.
+注原：national power”.：《雕虫纪历》,增订版，第6页(Records, p. 6)
+引：The more the other side inflicted gunfire on us, the more I wanted to see what was going on in their rear. Thus I experienced at first hand how detestable and ludicrous were the police and secret agents of a militarist regime, and how wretched and withal how good were the common people under the fascist yoke.
+原：This mood was shared by many other twentieth-century Chinese poets. However dedicated to the perfection of their artand in this Bian's sensitivity and fastidiousness were unparalleled—they felt deeply about their country's plight, a feeling not often found in the modernist poetry of Western Europe and North America. Also, the poem testifies to another phenomenon in contemporary Chinese poetry, namely, the presence, as yet strong and all pervading, of the classical poetic tradition. The poet adopts a Western form, free verse, and a 3-or-4-pause line, rather in the manner of the English iambic pentametre, but the poem is structured around three refrains, chiefly the line totally archaic in diction:
+引诗：归去也，归去也，归去也
+引诗：Homeward, homeward, homeward bound!
+原：which has refrains within a refrain: three cries, desolate but determined, conveying with its medieval resonance the special quality of the instrument as well as the emotional response of the poet on hearing it played.
+原：Thus the poem reveals the change the poet was undergoing. When the anti-Japanese war eventually started, Bian went to where Dai Wangshu had longed, but failed, to go: Yan’an. It was in early 1938. The whole nation was in an elated mood, because at last China was locked in full-scale war with the long-hated enemy. Bian toured the front and wrote a series of poems later collected in Letters of Salutation, a volume which has perhaps not received its due credit. Here is war poetry of an original kind. Each “letter” is a vignette of someone involved in the war effort: a sharpshooter, a new recruit, two kids on guard-duty, a girl who had the quickness of mind and hand to puncture an intruder's bicycle tyre with a sewing needle, villagers evacuated into the hills, villagers tearing up and carrying off sections of a railway used by the enemy, people building a military airfield, youths opening up new land, a commissar, a general, the chief strategist himself:
+小题：《论持久战》的著者
+引诗：手在你用处真是无限。
+引诗：如何摆星罗棋布的战局？
+引诗：如何犬牙交错了拉锯？
+引诗：包围反包围如何打眼？
+引诗：⁣
+引诗：下围棋的能手笔下生花，
+引诗：不，植根在每一个人心中
+引诗：三阶段：后退，相持，反攻—
+引诗：你是顺从了，主宰了辩证法。
+引诗：⁣
+引诗：如今手也到了新阶段，
+引诗：拿起锄头来捣翻棘刺，
+引诗：号召了，你自己也实行生产。
+引诗：⁣
+引诗：最难忘你那“打出去”的手势
+引诗：常用以指挥感情的洪流
+引诗：协入一种必然的大节奏。
+引诗：(1938年11月20日)
+小题：The Author of On Protracted War
+引诗：Hands have infinite uses for you.
+引诗：How place the pieces on the checkerboard of a war?
+引诗：How keep the enemy interlocked as with dog's
+引诗：teeth?
+引诗：How counter encirclement with a prior move?
+引诗：⁣
+引诗：The go-master is also skilled in using a pen.
+引诗：Implanted in everyone's mind your "three stages"-
+引诗：Retreat, stalemate, counterattack.
+引诗：You obey and so master dialectics.
+引诗：⁣
+引诗：Now your hands have also reached "the new stage",
+引诗：When they lift a hoe to overturn brambles.
+引诗：You urge others to produce as you do it yourself.
+引诗：⁣
+引诗：Most unforgettable your hands thrusting out for a
+引诗：“breakthrough”,
+引诗：A gesture you use in conducting the floodtide of
+引诗：emotion
+引诗：Into the rhythm of an inevitable harmony.
+原：This is addressed to Mao Zedong—admiring, but without any feeling of awe, just one poet talking to another, and so wholly different from the thousands of hymns that would appear in the years to come. Bian also manages to put in the major happenings of the time: the mobile guerrilla war, the master strategy, the campaign for everyone to take a hand in producing more food, the titanic organisation work for the eventual counter offensiveall within the small compass of a short poem and through one central image: hands, hands playing the chess of war, hands writing the strategic plans, hands working in the fields, hands gesticulating before a mass meeting. Yet the form of the poem is thoroughly Western—in fact, a neatly written sonnet, with not a single rhyme out of order in its fourteen polished lines!
+原：At almost the same time, a young English poet was also writing a sonnet sequence to record his impressions of the fighting in China. This was W. H. Auden and the sonnets appeared in the book Journey to a War on which he collaborated with Christopher Isherwood. A little later, Bian Zhilin translated several of these sonnets into Chinese, apparently a labour of love, performed with neither condescension nor unctuousness, but with a new assurance acquired from a difficult task just completed: he had succeeded, in his Letters of Salutation, in filling a compact literary form of the West with the floodtide of emotion surging on the China front.
+小题：2
+原：What ensued, however, was a long silence. Bian came out of the mountains of the northwest to arrive at Kunming in 1939 and for the next eleven years he did not write a single poem. But he wasn't wholly lost to poetry. Teaching at the Southwest Associated University, he gave courses on poetry and translated Auden and other Western modernists; indeed, he arrived just in time to witness a new wave of Chinese modernism arising out of the campus of that wartime institution.
+原：For the Southwest Associated University, or Lianda for short, was a university of refugees. It was made up of three of China's most prestigious universities from the north, namely, Peking and Tsing Hua in Beiping and Nankai in Tianjin. Driven out of their original sites by the advancing Japanese army in autumn, 1937, they had moved, by stages, to the country’s southwestern corner, the province of Yunnan, where eventually they settled down in its capital city, Kunming. Conditions were appalling: cramped quarters, no proper equipment and, what hurt most, almost no books. But people, particularly the young, didn't mind the hardships too much in the first flush of a national war. There was a wartime camaraderie and a sharpened sense of intellectual quest. The faculty had many noted writers: Wen Yiduo, Zhu Ziqing, Shen Congwen, Feng Zhi, Li Guangtian, etc. Qian Zhongshu lectured on European Renaissance literature and 20th-century Western novel, and the Englishman William Empson gave a course on contemporary English poetry. From among the students emerged poets like Mu Dan, Du Yunxie, Zheng Min and a host of others.
+原：Modernism did not exactly take over the university, but it became a powerful trend there and this time, along with French symbolism and Pound-Eliot modernism, Rainer Maria Rilke also made his influence felt.
+原：This last was seen in the work of Feng Zhi. Feng was no newcomer, but had established his fame back in the 1920s, when Lu Xun, leading light of the new literature, praised him, perhaps on the strength of his long poem Northbound Journey (1929), as “China’s most outstanding lyric poet”. Then he dropped out of sight, burying himself in Goethe studies at Heidelberg. When he surfaced in Kunming around 1940, he had acquired a new poetic voice, He began to write sonnets, completing twenty-seven of them within the year 1941. Sonnet 27 would be a fair specimen:
+注原：lyric poet”：鲁迅：《《中国新文学大系〉小说二集序》，引自《鲁迅全集》，北京：人民文学出版社，1981年，第6卷，第243页(Lu Xun: Complete Works, VI, p. 243)。
+引诗：从一片泛滥无形的水里
+引诗：取水人取来椭圆的一瓶，
+引诗：这点水就得到一个定形；
+引诗：看，在秋风里飘扬的风旗，
+引诗：⁣
+引诗：它把住些把不住的事体，
+引诗：让远方的光、远方的黑夜
+引诗：和些远方的草木的荣谢，
+引诗：还有个奔向远方的心意，
+引诗：⁣
+引诗：都保留一些在这面旗上，
+引诗：我们空空听过一夜风声，
+引诗：空看了一天的草黄叶红，
+引诗：⁣
+引诗：向何处安排我们的思想？
+引诗：但愿这些诗象一面风旗
+引诗：把住一些把不住的事体。
+引诗：(冯至：《十四行》之二十七)
+引诗：⁣
+引诗：When from an expanse of flowing water
+引诗：A carrier takes a round bottleful,
+引诗：He is giving the formless form.
+引诗：Look, the vane fluttering in the autumn wind
+引诗：⁣
+引诗：Is catching what is uncatchable.
+引诗：Let far lights and far nights
+引诗：And plants growing and decaying in far places,
+引诗：And a mind that soars into far space,
+引诗：⁣
+引诗：All leave something on the vane.
+引诗：We listened to the wind all night,
+引诗：And watched all day grass yellowing and leaves reddening,
+引诗：⁣
+引诗：Without finding a place to settle our thoughts.
+引诗：Will these verses act like the vane
+引诗：And catch what is uncatchable?
+原：Here one finds the poet not only musing, but also exploring into the ways of artistic abstraction. Hence the metaphors, which are unusual for Chinese poetry: a round bottle to give form to the formless, a vane to catch what is uncatchable. There is, however, enough of the ordinary and tangible to reassure the reader: autumn wind, far lights, plants growing and decaying, while the poet's voice, low, unhurried, slightly sad, is wholly enticing. At the same time, one hears echoes of Rilke's Duineser Elegien:
+引诗：... also
+引诗：lauter Unsägliches . . . .
+引诗：⁣
+引诗：Bringt doch der Wanderer auch vom Hange des
+引诗：Bergrands
+引诗：nicht eine Hand voll Erde ins Tal, die Allen unsägliche,
+引诗：sondern
+引诗：ein erworbenes Wort, reines, den gelben und blaun
+引诗：Enzian .. . .
+引诗：(“Die Neunte Elegie”)
+原：Both poets are intent on expressing the inexpressible—Feng's "uncatchables” and Rilke's "purely untellable things”. Feng's water carrier plays much the same role as Rilke's wanderer, personae speaking for the poets themselves. Both look to man's creative writing—Feng's “these verses” and Rilke's “pure word”—for a way out. Above all, there is the same atmosphere of impassioned contemplation.
+原：Feng has other moods, less Rilkean but equally modernist, as may be seen in Sonnet 21:
+引诗：我们听着狂风里的暴雨，
+引诗：我们在灯光下这样孤单，
+引诗：我们在这小小的茅屋里
+引诗：就是和我们用具的中间
+引诗：⁣
+引诗：也有了千里万里的距离：
+引诗：铜炉在向往深山的矿苗，
+引诗：瓷壶在向往江边的陶泥，
+引诗：它们都象风雨中的飞鸟
+引诗：⁣
+引诗：各自东西。我们紧紧抱住，
+引诗：好象自身也都不能自主。
+引诗：狂风把一切都吹入高空，
+引诗：⁣
+引诗：暴雨把一切又淋入泥土，
+引诗：只剩下这点微弱的灯红
+引诗：在证实我们生命的暂住。
+引诗：⁣
+引诗：Listening to the rough wind and the pelting rain,
+引诗：We feel so lonely beside the lamp.
+引诗：In this tiny thatched hovel of ours,
+引诗：Even between the utensils and ourselves
+引诗：⁣
+引诗：There is a distance of ten thousand miles:
+引诗：For the copper kettle is looking back to the ore in
+引诗：the mountains,
+引诗：And the china pot to the clay on the river bank.
+引诗：They are like the birds tossed by the storm
+引诗：⁣
+引诗：Each to his own destiny. Tightly we cling to each
+引诗：other,
+引诗：Not sure if we are our own masters.
+引诗：The rough wind sends everything flying to the sky:
+引诗：⁣
+引诗：The heavy rain pelts them back again to the earth,
+引诗：With only this dim glow of a lamp remaining
+引诗：To confirm the transience of our lives' stay.
+原：Man's helplessness in a hostile universe: a theme pretty well worked over by various European poets. The original thing is perhaps the point about the utensils, the dialectical relationship between the raw material and the finished product, between nature and art, expressed in images that are quite Chinese: the copper kettle, the china pot, the ore in the mountains, the clay on the river bank. And if we scrutinize the sonnet a bit more closely, we’ll find poems within the poem, made up of something left over from Du Fu's famous lamentation over the West Wind breaking into his thatched cottage and echoes of a thousand classical Chinese 8-line poems dealing with “Night Thoughts”. Of the latter, two specimens may be cited, both written around 1900, another crisis hour:
+引诗：千声檐铁百淋铃，雨横风狂暂一停。
+引诗：正望鸡鸣天下白，又惊鹅击海东青。
+引诗：沉阴噎噎何多日，残月晖晖尚几星。
+引诗：斗空苍茫吾独立，万家酣梦几人醒。
+引诗：(黄遵宪：《夜起》)
+引诗：After a thousand sounds from the eaves bells
+引诗：buffeted by the rains,
+引诗：The storm has subsided for the moment.
+引诗：Time after time scanning the sky for the dawn,
+引诗：Only to be shocked by the eagle striking in the east.
+引诗：Dull and cloudy days seem never ending,
+引诗：Only a few stars glimmer around the waning moon.
+引诗：Under a boundless sky I stand alone, wondering
+引诗：How many are awake as the multitudes sleep?
+引诗：(Huang Zunxian: “Rising at Night”)
+引诗：⁣
+引诗：苦月霜林微有阴，灯寒欲雪夜钟深。
+引诗：此时危坐管宁榻，抱膝乃为梁父吟。
+引诗：斗酒纵横天下事，名山风雨百年心。
+引诗：摊书兀兀了无睡，起听五更孤角沉。
+引诗：(谭嗣同：《夜成》)
+引诗：Wan moon, shrivelled frost, a little cloud,
+引：The lamp feels cold, with snow coming and the
+引：nighthours deepening.
+引：Bolt upright I sit on my recluse’s couch.
+引：Holding my knees, I sing a dirge of hopes abandoned. A measure of wine induces reckless talk about
+引：affairs of the world.
+引：Storm-swept, the famed mountain yet holds my
+引：everlasting longing.
+引：Opening a book, sick with thoughts, all sleep gone, I rise to hear a lone bugle announcing five o’clock.
+原：(Tan Sitong: “Composed at Night”)
+原：Feng Zhi may not have actually read these two poems, but the point is, there is in his innermost ear the insistent whisper of hundreds of classical poems dealing with a similar situation, poems which moreover urge on him certain moods, reflections, even stock phrases, as well as certain requirements of form. Why did Feng, and Bian Zhilin for that matter, choose the sonnet as a favourite form? Was it not because there are certain similarities between the sonnet and the Chinese 8-line poem in both form and content structure? Even y
+原：the medial balanced couplets of the latter are not absent from Feng's Sonnet 21, to wit:
+引诗：二
+引诗：狂风把一切都吹入高空
+引诗：暴雨把一切又淋入泥土
+引：The rough wind sends everything flying to the sky: The heavy rain pelts them back again to the earth
+原：Willy-nilly, he was writing a sonnet in the manner and spirit of a Chinese lvshi!
+原：There are of course differences. While the two classical poets directed their night thoughts- to national affairs, Feng Zhi was concerned with an individual's uneasy feeling in an alien universe. The former, politically conscious, wrote to reach the public's ear; the latter, inwardly drawn, wrote to express his private feelings. Yet it isn't private enough, when one remembers the case of Rilke. Feng speaks only of “a mind that soars into far space”, while Rilke's elegies are a record of some tremendous spiritual adventure, a long, sustained quest of one single, timeless event in which life and death are just two aspects of the same process. Hence he has an intensity not found in Feng, who is much milder, as befitting a Chinese scholar reared in the humane Confucian tradition. In the final analysis, Rilke's influence on Feng was but skin-deep, while the Chinese classical poetic tradition had long been working, unobstrusively but subtly, in his bones.
+原：Nor did his feeling of cosmic loneliness last. Even as he was writing the sonnets cited above, he was aware of the mutterings of a world of suffering and strife outside. Sonnet 14 seems to be concerned with art, revealing his impressions of the paintings of Van Gogh, yet he tells how his eye is caught, not only by the sunflowers and cypresses, but also by the wretched prisoners "peeling potatoes in a prison yard”, who are “lumps of ice never to be melted”, not even by the fierce burning sun of a passionate genius like Van Gogh, a situation which draws a query from the poet:
+引诗：这中间你画了吊桥，
+引诗：画了轻盈的船：你可要
+引诗：把那些不幸者迎接过来？
+引诗：(《十四行》之十四)
+引诗：In the middle you’ve painted a hanging bridge
+引诗：And several lithesome boats. Did you want
+引诗：To ferry over some of the unfortunate ones?
+原：A query light in tone, almost a whisper, but really a cry, much like E. M. Forster's: Only connect!
+原：And connect he did. When enemy air raids caused the populace of Kunming to take to the hills behind the university, Feng Zhi was elated by the “togetherness”:
+引诗：和暖的阳光内
+引诗：我们来到郊外，
+引诗：象不同的河水
+引诗：融成一片大海。……
+引诗：(《十四行》之七)
+引诗：Under the warm sun
+引诗：We came outside the city,
+引诗：Like many rivers flowing
+引诗：Into one harmonious ocean . . .
+引诗：(“Sonnet” 7)
+原：The short, staccato lines—a new notesound like the quick footsteps of people dodging the Japanese bombers. The nation was united in the face of foreign invasion. The poet was enthused, but he also raised the warning: Let us not fall apart again the moment we’re out of danger! Like Dai Wangshu, Ai Qing and Bian Zhilin before him, Feng Zhi had now completed his metamorphosis, from a poet of private concerns to one filled with anxiety about the nation's future. But the warning went unheeded. Almost immediately after victory over Japan, civil strife came to a head again. Then, in December 1945, government soldiers shot to death four students at the gate of the university's Teachers College. This was the sort of situation that drew the poet-scholar Wen Yiduo into the fight for democracy which soon cost him his life; it also caused Feng Zhi to stop writing his Rilkean sonnets altogether.
+原：Among the students, there were also poets writing in the modernist mode. Du Yunxie resorted to Audenesque irony in writing about his misadventures as an army interpreter on the chaotic Burma road. Zheng Min, a woman student of the philosophy department, another devotee of Rilke's, wrote quiet, sensitive metaphysical poetry admired by many. But the person who gave modernism a boost was Mu Dan, who majored in foreign languages. He excelled in expressing a mood of anguish and self-torture:
+引诗：我知道
+引诗：一个更紧的死亡追在后头。
+引诗：因为我听见了洪水，随着巨风，
+引诗：从远而近，在我们的心里拍打，
+引诗：吞蚀着古旧的血液和骨肉！
+引诗：⁣
+引诗：在一瞬间
+引诗：我看见了遍野的白骨
+引诗：旋动
+引诗：(穆旦：《从空虚到充实》)
+引诗：I feel
+引诗：A more binding death behind my ear,
+引诗：As I hear the waters and the winds,
+引诗：Beating from afar and in our hearts,
+引诗：Devouring our ancient blood and bones.
+引诗：⁣
+引诗：In an instant
+引诗：I see the white bones on the plain
+引诗：Whirling
+引诗：(“From Void to Fullness”)
+原：Alongside this preoccupation with death, almost Jacobean in its intensity, there was also a fascinated absorption in violence:
+引诗：勃朗宁，毛瑟，三号手提式，
+引诗：或是爆进人肉去的左轮，
+引诗：它们能给我绝望后的快乐，
+引诗：大
+引诗：对着漆黑的枪口，你就会看见
+引诗：从历史的扭转的弹道里
+引诗：我是得到了二次的诞生。
+引诗：(《五月》)
+引诗：Browning, Mauser and Model Three–
+引诗：Or the revolver which explodes into man's flesh,
+引诗：All give me the sudden joy of a moment's despair.
+引诗：Looking into the dark muzzle, you will see
+引诗：From the twisted rifle-groove of history
+引诗：I get another incarnation.
+引诗：(“May”)
+原：Which at once plunges us into the 20th century, an age of Angst and terrorism. And there is nothing literary about it; for Mu Dan's generation had experienced exile and war. The young poet himself had walked all the way from Hunan to Yunnan, a distance of over one thousand kilometres, which enabled him to see an interior China made up of villages and small towns. Then he took part in the fighting against the Japanese in Burma, surviving the disastrous retreat into India by a fluke. Hence the bitterness. Hence also the abandon.
+引诗：His love poetry, too, was different from the usual sort:
+引诗：⁣
+引诗：你底眼睛看见这一场火灾，
+引诗：你看不见我，虽然我为你点燃；
+引诗：唉，那燃烧着的不过是成熟的年代，
+引诗：你底，我底。我们相隔如重山！
+引诗：(《诗八首》之一)
+引诗：Your eyes have seen this disaster of fire
+引诗：But not me, though I have been ignited by you.
+引诗：Alas, what is burning is only our mature years,
+引诗：Yours and mine. We are separated by mountains!
+引诗：("Eight Poems”, I)
+引诗：⁣
+引诗：静静地，我们拥抱在
+引诗：用言语所能照明的世界里，
+引诗：而那未成形的黑暗是可怕的，
+引诗：那可能和不可能的使我们沉迷。
+引诗：(《诗八首》之四)
+引诗：Quietly, we embraced
+引诗：In a world lit up by words,
+引诗：Frightened by darkness yet unformed,
+引诗：Fascinated by what's possible and impossible.
+引诗：("Eight Poems ”, IV)
+原：When one reads these lines with one's memory still fresh of the elegant, tentative love poems of the Chinese classical poets, or even of an earlier vernacular poet like Xu Zhimo, one senses the impact of European modernism.
+原：Compared with his teachers like Feng Zhi and Bian Zhilin, Mu Dan seems to have had the least to do with the Chinese classical tradition. His diction, imagery and syntax are all westernized, e.g. “death's womb” “the jungle of ideas” “I hanged my erring youth”“I cry from the wilderness of my heart” “You gave us abundance and the pangs of abundance” “Water flowing down mountain rocks deposited you and me”, etc. When he made an occasional sortie into Chinese classical poetry, it was to appropriate moods and modes of an antique quaintness to set off the new and modern:
+注原：me”, etc.：The Chinese originals are, respectively: 死的子宫，观念的丛林，我缢死了我错误的童年，我从我心的旷野里呼喊，你给我们丰富和丰富的痛苦，水流山石间沉淀下你我.
+引诗：负心儿郎多情女
+引诗：荷花池旁订誓盟
+引诗：而今独自依栏想
+引诗：落花飞絮满天空
+引诗：⁣
+引诗：而五月的黄昏是那样的朦朦!
+引诗：在火炬的行列叫喊过去以后，
+引诗：谁也不会看见的
+引诗：被恭维的街道就把他们倾出，
+引诗：在报上登过救济民生的谈话后，
+引诗：谁也不会看见的
+引诗：愚蠢的人们就扑进泥沼里，
+引诗：而谋害者，凯歌着五月的自由，
+引诗：紧握一切无形电力的总枢纽。
+引诗：(《五月》)
+引诗：⁣
+引诗：The disdainful man and the sentimental girl
+引诗：Pledged to love beside the lotus pond.
+引诗：Leaning on a balustrade, lost in thought,
+引诗：She saw a sky full of falling flowers.
+引诗：⁣
+引诗：But the May evenings are such a blur.
+引诗：When the shouting torchlight processions have passed,
+引诗：The flattered street, without anybody noticing,
+引诗：Empties them all into the gutters.
+引诗：After the papers reported speeches of poor relief,
+引诗：The dupes immediately plunged into the puddle,
+引诗：While the Murderer, singing gleefully of the
+引诗：freedom of May,
+引诗：Held tight the main switch of all unseen electricity.
+引诗：(“May”)
+原：How like the early Auden are the last two lines—the personification, the industrial metaphors, the ironical political touch! Yet Auden, coming from a Western, and so less old, tradition, did not hear so many ancient poetic voices as Mu Dan inevitably did he was captivated by them even as he consciously rebelled against them. It is also questionable whether the English poet was as seriously concerned. For his part Mu Dan had an earnestness positively Shelleyan, which however didn't make him Romantic, only more complex.
+原：Complexity is a mark of modernism, but in Mu Dan's case it was a complexity that came first of all from the condition of China. If Feng Zhi and Bian Zhilin had to pass through a period of artistic self-perfection before they succumbed, so to speak, to the pull of Chinese realities, the younger poet was keenly aware, throughout his poetic career, of the strife and contradictions in life. He had grown up with the Japanese threat and lived through the years of war and exile in constant anxiety. He was in the thick of the real, rough world from beginning to end. But this doesn't mean that he stood still; he too had developed. Emotionally he outgrew mere helpless anger to become aware of more fundamental questions, and self-torture soon gave way to self-examination, which combined to give his poetry greater depth. Stylistically he purified his poetic language, so that the early rude “abundance and the pangs of abundance” evolved into a stage where he could "light up a world with words”, where, indeed, he became one of the most original users of modern Chinese, least afflicted with the age-old problem of clichés. This two-fold development yielded a number of good poems, like “Fissure” "May” "Precursor” "Eight Poems”, etc.
+原：But he was destined not to write any more poetry. For all his brilliance, his work had been flawed by a certain lack of focus, reflecting a lack of a sense of direction. In 1946, when jubilance over victory in the foreign war was being rapidly replaced by worries about the renewal of the civil war, Mu Dan, who had been a dreamy idealist at the beginning of his poetic career, now found himself "lodged between two darknesses, one past, the other to come”. Just turned 30, he felt old, “consumed by the fires of destruction”. He had come to the end of his tether, emotionally as well as poetically. His fellow poets dispersed. His readers, never numerous in any case, soon turned to poetry of other modes.
+注原：to come”.：Quoted from the poem《三十岁诞辰有感》(“Reflections on My Thirtieth Birthday”).
+注原：of destruction”.：Ibid.
+原：Thus the second wave of modernism subsided, leaving only some eddies in Beiping and Shanghai. Meanwhile, the main stream of the new poetry surged ahead. This was the poetry which Ai Qing, after renouncing French symbolism, had helped to nurture, until now it became a powerful, mass-based literature in the Liberated Areas and in cities where the internal conflict was particularly sharp, like Chongqing and Guilin. Its impact was felt even in the university in Kunming. One man in particular listened to the distant voices. He was the one-time singer of the Crescent Group, the poet-scholar Wen Yiduo. He read and was impressed by the poems of Tian Jian, an activist in Yan’an. Wen called Tian “the Drummer of Our Time" and commented on his work thus:
+引：Here there is nothing hidden between the lines, no lingering effect, no half-rhyme, no stylistic tricks, only plain words, straightforward, sincere, brief but full of matter; indeed, only drum beats, monotonous perhaps, but loud, powerful, forcing their way into your ears and your heart . . .
+引：It is a roll of drums, goading you to love, inciting you to hate, urging you to live with the maximum heat and strength, on this earth of ours.
+注原：of ours.：闻一多:《时代的鼓手》(《闻一多全集》丁),第235、238页(Wen Yiduo, Works, IV, pp. 235 and 238)。Cf. D. H. Lawrence: “Before everything I like sincerity, and a quickening spon–taneous emotion. I do not worship music or the half-said thing” (Letter of 17 July 1908, in The Collected Letters of D. H. Lawrence, ed. Harry T. Moore, Vol. I [New York, 1962], p. 21).
+原：Here, Wen not only praised the poetry of Tian Jian, but also criticized, if only by implication, other kinds of poetry, certainly those that had resorted to “hiding between the lines” "lingering effects” “half-rhymes” “stylistic tricks”. Did the latter also include the works of the Kunming modernists? We only know that Wen selected a number of poems by Mu Dan, Du Yunxie and others for the Anthology of Modern Chinese Poetry he was then compiling. He had stopped writing poetry himself, but was still keenly interested in what the young poets around him were doing. Indeed, he was generous with help to anybody in or out of the university who approached him on questions of poetry. Yet his own views on poetry were never in doubt. He had all along advocatedand himself practisedwriting poetry to express one's feelings about the larger issues confronting the nation. The erstwhile Chicago art student who had returned to China to shock the bourgeoisie by once painting his rooms all black, never really went in for art for art's sake; all his famous poems, from the chants of a Chinese laundryman in America to “Dead Water” and “Cold Night”, were the outpourings of a stout patriotic heart. Now, in the midst of intense activities for the democratic cause, he once more came out to commend, in speeches and writings, a vernacular poetry rooted in the soil of the vast territories of the northwest, where alone the Chinese people could, as he put it, “live with the maximum heat and strength”. He spoke these words in reference to that combative, mass-based poetry, but, given the time and the place, could he not also have had in view the modernist productions of his younger colleagues at the university?
+注原：then compiling.：This Anthology is included in Wen's Works, IV. The author is indebted to several friends for helping to track down and elucidate the Spanish and Russian originals of some of the passages cited. Particular thanks are due to Professor Liu Zongci, Mr. Jiang Zhifang and Mr. Zhou Qiang.
+原：It would be unhistorical, however, to dismiss the modernist trend as consisting only of a technique of suggestiveness or stylistic tricks. Modernism meant more than that. It brought a sense of the new to China, which sharpened the poetic sensibility of two generations. Yet it did not develop into a powerful movement. It had come to China at a crisis hour, when the country, engulfed in war and revolution, wanted desperately to ward off foreign aggression and to find ways to feed its vast population. Chinese poets were seriously concerned with these problems. Many of them, then or X
+原：later, joined in the effort to build a just society. Moreover, they had been reared in one of the most splendid and longest-living poetic traditions in world literature. Thus there never arose a situation where a superior, more enlightened poetry descended from Western Europe to succour an outworn native poetry, either ideologically or artistically. Even from the point of view of technique, European modernism had surprisingly little to teach the Chinese poets. Apart from urban rhythms, industrial metaphors and some novel theories of psychology, a cultivated Chinese found most of the Western modernist ways of writing déjà-vu. He thought his own classical masters had achieved similar effects by ways more economical a long time ago. This explains why it was relatively easy for Chinese poets to adopt the European modernist mode. This also explains why they could pick and choose, keeping what they found useful and rejecting the rest, and why in the end their Chinese qualities reasserted themselves. All the important poets discussed above—Dai Wangshu, Ai Qing, Bian Zhilin, Feng Zhi, Mu Danunderwent this process of change and each wrote his more enduring work when his modernist sensibility responded, sympathetically and intimately, to Chinese realities.
+原：1982

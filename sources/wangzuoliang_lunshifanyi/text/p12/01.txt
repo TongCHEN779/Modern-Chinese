@@ -1,0 +1,131 @@
+# 附录 Poem into Poem: a Review
+原：摘要：这是一篇书评，所评都是诗歌翻译，译者都是诗人，中外兼有。诗歌翻译牵涉到三个因素：原诗的意义，译诗时的诗艺情况，译诗所用的语言情况—总起来说就是如何在译诗里运用语言。评者对此用大量实例进行了分析，并有所发挥。
+原：These observations have been occasioned by a few books I have recently consulted. They are:
+原：《戴望舒译诗集》，湖南人民出版社，1983。
+原：(Verse Translations by Dai Wangshu, Changsha: Hunan People’s Publishing House, 1983)
+原：查良铮译，《济慈诗选》，人民文学出版社，1958。
+原：(John Keats, Selected Poems, translated by Zha Liangzheng. Beijing: People’s Literature Publishing House, 1958)
+原：查良铮译，《唐璜》，人民文学出版社，1980。
+原：(George Gordon Byron, Don Juan, translated by Zha Liangzheng. Beijing: People's Literature Publishing House, 1980)
+原：Charles Tomlinson, ed. The Oxford Book of Verse in English Translation. Oxford: OUP, 1980.
+原：Robert Bly, The Eight Stages of Translation. St. Paul: Ally Press and Boston: Rowan Tree Press, 1986.
+原：It will be noticed that the names on the list, authors and translators alike, are all poets and the books themselves are all verse translations.
+原：Bly's book contains an essay which is perhaps the most detailed discussion of the actual process of verse translation that has appeared anywhere so far. It will serve conveniently as a starting point of our discussion.
+小题：1
+原：Working on a translation of a sonnet of Rainer Maria Rilke's, Bly found that he had to go through eight stages before a final version emerged. Rilke's original reads:
+引诗：Frühling ist wiedergekommen. Die Erde
+引诗：ist wie ein Kind, das Gedichte weiss;
+引诗：viele, o viele . . .Für die Beschwerde
+引诗：langen Lernens bekommt sie den Preis.
+引诗：⁣
+引诗：Streng war ihr Lehrer. Wir mochten das Weisse
+引诗：an dem Barte des alten Manns.
+引诗：Nun, wie das Grüne, das Blaue heisse,
+引诗：dürfen wir fragen: sie kanns, sie kanns!
+引诗：⁣
+引诗：Erde, die frei hat, du glückliche, spiele
+引诗：nun mit den Kindern. Wir wollen dich fangen,
+引诗：fröhliche Erde. Dem Frohsten gelingts.
+引诗：O, was der Lehrer sie lehrte das Viele,
+引诗：und was gedruckt steht in Wurzeln und langen
+引诗：schwierigen Stämmen: sie singts, sie singts!
+原：Bly’s first and final versions are as follows:
+引诗：First Version
+引诗：Spring has returned again. The earth
+引诗：is like a child that knows poems;
+引诗：many, oh many. For the burdens
+引诗：of her long study, she receives the prize.
+引诗：⁣
+引诗：Her teacher was hard. We liked the white
+引诗：in the old man's beard.
+引诗：Now, how the green [things] and the blue are called,
+引诗：we dare to ask: she knows it, she knows it!
+引诗：⁣
+引诗：Earth, on vacation, you lucky one, play
+引诗：with the children now. We’d like to catch you,
+引诗：happy earth. Success goes to the happiest.
+引诗：⁣
+引诗：Oh what the teacher taught her, so many things,
+引诗：and what is imprinted [or pressed] into roots and the long
+引诗：difficult stems: She sings it, she sings it!
+引诗：Final Version
+引诗：Spring is here, has come! The earth
+引诗：is like a child who has learned her poems
+引诗：so many poems! . . . Her study, long,
+引诗：strenuous, earns it . . . the prize comes to her.
+引诗：⁣
+引诗：Her teacher was stern. We loved the white
+引诗：showing in the beard of the old man.
+引诗：What is blue and what is green have distinct names
+引诗：What are they? Earth knows all that by heart!
+引诗：⁣
+引诗：Earth, free now of school, lucky one, come,
+引诗：play with the children. We want to tag you,
+引诗：wholly glad earth. The most whole catches you.
+引诗：⁣
+引诗：Earth's teacher, how much he taught her!
+引诗：So much! And what lies printed inside roots,
+引诗：inside long, involved stalks: earth carries that and sings it!
+原：Thus the journey from the literal to the literary. What were some of the problems he grappled with at each stage? They may be summarized as follows:
+原：1. Socio-cultural differences, e.g. in a poet's attitude towards growth. Rilke uses the adjective “schwierigen” to describe tree trunks and plant stems, to stress the difficulty of growth. This is contrary to the Whitmanesque or American notion that growth is spontaneous.
+原：2. Questions of word ordere.g. what to do with the German delayed verb, in the lines.
+引诗：Für die Beschwerde
+引诗：langen Lernens bekommt sie den Preis.
+原：The genius of the English language would require the verb to come immediately after the main noun.
+原：3. Is it American English? Where the original is in the spoken style, is it spoken American English? Bly points out that 19th-century translators in general rarely asked this question:
+引：It was Whitman, Pound, and William Carlos Williams who sharpened everyone’s sense for spoken English and spoken American. The marvelous translation that is now being done in the United States, work that has been going on for thirty years or more, is partly a gift of these three men and their faith that poetry can be composed in spoken rhythms.
+原：(p. 29)
+原：4. Tone, or mood—the translator, in finding spoken phrases to replace written, must at the same time keep the tone of the original. Rilke's German has two levels at least: an upper and a lower. Even his lower, however, is a bit higher than lower-level American. Thus “viele, o viele” should not be translated as "many, oh many,” which sounds bookish in American English, or as “a lot! a lot!” because “the stopped sounds create a pugnacious mood” (p. 33) not found in the original. Eventually Bly settles for “So much!”
+原：5. Sound—which is not the same thing as metre. In fact, Bly distinguishes between metre and “certain rhythms felt in the muscle systems” a kind of “body motion” (p. 38). Rilke often starts with a powerful beat on the opening syllable of a line:
+引诗：Frühling ist wiedergekommen.
+原：This Bly takes to be a characteristic rhythm of pre-Christian or pagan poetry, unlike the later English iambic rhythm, “in which the first syllable is somewhat ingratiating, softer, more modest, and prepares the way for the heavier second stroke” (p. 37). So in his version Bly also keeps the heavy beat on the first syllable, thus:
+引诗：Spring is here, has come!
+原：6. Native-speakers' help sought—“a very painful stage,” says Bly, for not only are the translator's errors spotted, but his fondest solutions often turn out to be wrong.
+原：7. Other people's versions consulted—in the present case, there are available three other versions of the same Rilke sonnet: English ones by J. B. Leishman and Al Poulin and a French one by J. F. Angelloz. Bly likes Angelloz's best, Leishman's least, the latter for reproducing end rhymes and “adding images that destroy the poem's integrity” (p. 44).
+原：8. Last touches.
+原：All this may sound a bit technical. Actually at least three important things are involved: a poem's meaning, the state of poetic art and the state of the language used by the translator.
+原：Certainly Bly’s discussion makes one more aware than ever of the difficulty of understanding a poem in a foreign language. Socio-cultural differences are formidable enough, but the matter is made much more complex when one realizes that meaning does not consist in the meaning of words only, but also in syntactical structures, speech rhythms, levels of style, and such mysterious things variously called by various people as “sentence sound” (Robert Frost), “the mind’s speech” (Charles Olson), a phrase’s “desperate living tone or fragrance” (Bly himself), etc. A translator simply can’t begin without a grasp of these and many other things related to meaning.
+原：Poetic art is involved because no verse translator worth his salt will stop unless his version reads like poetry. “With Poesie to open Poesie”—thus George Chapman on his aim as a translator of Homer. But ideas on what is poetry vary with men and time. Bly's point about “marvelous translation” being made possible in the United States only after Whitman, Pound and William Carlos Williams composed poetry in speech rhythms shows what may be gained when there is a genuine revolution in poetic art. On the negative side, we may quote another poet-translator, Donald Davie, on “the amateur, wretched sceptic that he is, who cannot be sure of having poetry at all unless he has these external features of it”—i.e. rhyme and metre (Tomlinson, 1986, xii). To this day some translators in China equate poetry with these external features.
+原：Language is of course ever-present, in translation as in other matters. The question is how a translator meets its demands and exploits its resources. This would require, first of all, an intimate understanding, on the part of the translator, of its genius, its idiosyncracies and potentialities, its past and present, what it can do and what it chooses not to do. One can acquire this kind of intimate understanding only of one's mother tongue, hence in verse translation at least, translating into a foreign language is out of the question.
+原：Finally, Bly's eight stages are intermixed. As he himself says at the very outset, “The difficulties are all one difficulty, something immense, knotted, exasperating, fond of disguises, resistant, confusing, all of a piece” (p. 13). Likewise, the three factors we have been discussing are really one factor, namely the poetic use of language.
+小题：2
+原：How have Chinese translators faced up to the challengeand the immense possibilitiesof verse translation?
+原：To begin with, one marvels at the progress made. Three men in particular made notable contributions—Dai Wangshu in the thirties and forties with his translations of Baudelaire and García Lorca, Bian Zhilin in the fifties and sixties with his translation of Shakespeare's tragedies, and Zha Liangzheng in two periods, the fifties with his translations of Pushkin, Keats and T. S. Eliot, and the seventies with his crowning work, a complete translation of Byron's Don Juan.
+原：This is of course a greatly simplified account, but I think it suffices to show a kind of gradation in the use of baihua or spoken Chinese in verse translation.
+原：All three men were poets—and modernist poets at that. They were all fascinated by what's new in art and literature, not afraid to administer the shock of the difficult, and keen on using language in a daring, creative way.
+原：In the mean time, the Chinese language itself was changing fast, faster perhaps than the English language in America in the same period, for there had just occurred in China around 1919 a gigantic language reform. Almost overnight the polished classical literary language was abandoned and the street language of Peking used in its stead in all “new writings.” The whole linguistic situation was fluid, bringing exciting opportunities but also a train of problems, particularly in verse writing. The earliest specimens of the new vernacular verse looked so flat, so insipid beside the splendid achievements of classical poetry.
+原：Dai Wangshu's first verse translations revealed some of these problems. He translated Verlaine's “Ariette” thus:
+引诗：霏霏窗外雨，
+引诗：滴滴淋街宇，
+引诗：似为我忧心，
+引诗：低吟凄楚声。
+引诗：(《泪珠飘落萦心曲》)
+原：This shows how strong was still the pull of the classical poetic tradition despite the valiant efforts made by the men of 1919. For in both sentiment and language this is conventional Chinese verse, hardly doing justice to the French symbolist. But the remarkable thing is that Dai soon graduated from this to something rather different:
+引诗：你将有林檎的香味
+引诗：在你的衫子上和你的手上，
+引诗：而你的头发将充满了
+引诗：秋天的温柔和芬芳。
+引诗：林檎树上都已结满了林檎，
+引诗：到果树园去吧，西蒙纳，
+引诗：到果树园去吧。
+引诗：(果尔蒙：《果树园》)
+原：That is his translation of Remy de Gourmont's “Le Verger.” Still elegant, the language is colloquial, loose in structure, chatty in tone, a bit repetitive (as required by the original), buta new feature—tense-conscious, as evidenced by the use of “将” and “了.” There was a parallel development in Dai's own poetry—“vide”《我的记忆》:
+引诗：我的记忆是忠实于我的，
+引诗：忠实甚于我最好的友人。
+原：The point is, a poet translating poetry both gives and takes, and this applies to his relationship with the language he uses as well, exploiting and enriching it at the same time. Anyway, by the time Dai came to translate Baudelaire, he had at his disposal a linguistic medium more or less adequate for the task, so that he could turn out versions like:
+引诗：亚伯的种，你的插秧
+引诗：和牲畜，瞧，都有丰收；
+引诗：⁣
+引诗：该隐的种，你的五脏
+引诗：在号饥，象一只老狗
+引诗：(《亚伯与该隐》)
+原：which is close to the original:
+引诗：Race d’Abel, vois tes semailles
+引诗：Et ton bétail venir à bien;
+引诗：⁣
+引诗：Race de Caïn, tes entrailles
+引诗：Hurlent la faim comme un vieux chien.
+引诗：(Abel et Caïn)
+原：Also, passages like:
+引诗：秋天暖和的晚间，当我闭了眼
+引诗：呼吸着你炙热的胸膛的香味，

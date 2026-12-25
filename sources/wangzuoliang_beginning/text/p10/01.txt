@@ -1,0 +1,93 @@
+# Translation Standard in China: a Survey
+原：What constitutes excellence in translation? The answer made by Yan Fu at the start of a great era of translation in modern China has had a lasting effect. Writing in 1898 in the preface of his own translation of Thomas Henry Huxley’s Evolution and Ethics, Yan laid down this criterion :
+引：Translation has to do three difficult things: to be faithful, expressive and elegant. For a translation to be faithful to the original is difficult enough, and yet if it is not expressive, it is tantamount to having no translation. Hence expressiveness should also be required . . . . The Book of Changes says that rhetoric should uphold truthfulness. Confucius says that expressiveness is all that matters in language. He adds that if one’s language lacks grace, it will not travel far. These qualities, then, are the criterion of good writing and, I believe, of good translation too. Hence besides faithfulness and expressiveness, a translator should also aim at elegance.
+注原：at elegance.：《天演论》译例言；罗编，第136页。(Luo Xinzhang, ed. On Translation. Beijing: Commercial Press, 1984 [hereafter referred to as “Luo” ], p.136) i
+原：Thus the famous three-point standard for a good translation. What lent authority to the pronouncement was Yan's own success as a practitioner, for besides Huxley's work, he also rendered into elegant classical Chinese Adam Smith's Wealth of Nations, Montesquieu's Spirit of Laws, John Stuart Mill's On Liberty and System of Logic, Herbert Spencer’s Principles of Sociology, etc., all basic books of modern Western thought. There is a lot more in the preface—such as Yan's explanation why he did not go in for a word-for-word or even sentence-for-sentence translation but had resorted to paraphrase in many cases—but it is the three points that have come to exert a tremendous influence on almost all later translators and writers on translation in China.
+原：This standard, agreed to by nearly everybody, has nevertheless occasioned endless controversies. Even the point about faithfulness to the original has been disputed. Faithful to what, it has been asked, to the letter or spirit of the original? In the early 1930s, the question was hotly debated between two schools of translators, those who went in for “smooth” rendering and those who practised literal translation. The former found their spokesman in Zhao Jingshen (赵景深), who argued that since readers cared above all for something easy to read, he wouldn't mind a few departures from the original so long as he could produce a smooth version. Thus he would “rearrange Yan's three points in a new order, as follows: expressiveness, faithfulness, elegance”. The latter included the eminent writer Lu Xun and the communist ideologue Qu Qiubai (瞿秋白), who not only upheld faithfulness as the first principle, but gave it a new interpretation. For they would equate faithfulness with literalness, and literalness included the reproduction in Chinese the sentence structure and word order of the original and this for a good reason:
+注原：faithfulness, elegance”：《读书月刊》1931年第3期；罗编，第267页注[ 3]。(Luo, p. 287, n. 3)
+引：A literal translation introduces not only new subject matter, but also new ways of expression. The Chinese language, whether written or spoken, is too imprecise . . . . To remedy that, we will have to undergo a little ordeal, that is, to bring in bizarre ways of constructing sentencesancient, outlandish, foreign ways, incorporating them into our language.
+注原：our language.：《二心集》，1932;罗编，第276页。(Luo, p. 276)
+原：Thus Lu Xun. His friend Qu Qiubai would go even further:
+原：Our demand is: absolute accuracy and
+引：absolute vernacular. By the latter I mean the language used must be intelligible to all when read aloud.
+注原：read aloud.：《瞿秋白来信》；罗编，第276页。(Luo, p. 276)
+原：He too believed in the necessity of introducing new linguistic elements, but with this proviso:
+原：To create new ways of expression, they must
+原：fulfil one condition, namely, they can all be spoken.
+注原：be spoken.：《再论翻译》；罗编，第281页。(Luo, p. 281)
+原：This is asserted vis-à-vis the archaic prose used by Yan Fu as well as the sort of half-bookish, half-vernacular, "lackey's lingo” spouted by Zhao Jingshen and others.
+原：Qu also disposed of “elegance”, another much disputed point. By elegance Yan Fu had meant the use of “the vocabulary and syntax of the era before the Han Dynasty” which he insisted “could express subtle thoughts better than latter-day journalese”, though his real purpose was to attract the mandarin-scholars, “those who read ancient classics”. This became an untenable position after the language reform of 1919, when baihua or the spoken language replaced wenyan or classical Chinese in most publications. In any case, if the original is not written in a deliberately archaic style, then any attempt at giving it an antique glow in the translation amounts to a violation of Yan's first principle, namely, faithfulness. Hence Qu Qiubai's observation: “In espousing elegance, Yan wiped out faithfulness and expressiveness”. Still, the dispute went on unabated about what constitutes elegance and, indeed, whether elegance should be made a criterion at all. Obviously, a good deal depends on the nature of the original. If the original is not elegant in language, stylistic embellishments would be quite out of place. And in certain kinds of writing, such as philosophical works, a translator is often obliged to combat the very idea of elegance. Professor Chen Kang (陈康), after translating Plato's “Parmenides”, sums up his experience thus:
+注原：and expressiveness”：《瞿秋白来信》；罗编，第267页。(Luo,p.267)
+引：Faithfulness is our unshakable fundamental principle. Our translation cannot but be literal. Being literal, it is often inelegant, even unidiomatic. Whenever it becomes impossible to take care of both meaning and language, our self-imposed rule is: keep the meaning even at the expense of the language, not the other way round. True, there is the adage: If language lacks grace, it will not travel far,' but we could add: If language exceeds substance, the farther it travels the more humiliating it becomes.
+注原：it becomes.：《柏拉图(巴曼尼得斯篇〉序》；罗编，第445页。(Luo,p.445)
+原：He, too, has a reason why inelegance is often unavoidable: 8
+引：The purpose of translating philosophical writings is to convey ideas unknown to one's native land. However, the words and expressions of a particular language are accustomed to express, as indeed they can only express, ideas already in that language. Hence if we adhere absolutely to the principle of faithfulness and yet want to express in words and expressions already familiar to us ideas that have never occurred in our land, we will be trying to do the impossible. In such cases, either you sacrifice ideas, or you sacrifice language.
+注原：sacrifice language.：《柏拉图〈巴曼尼得斯篇〉序》；罗编，第444页。(Luo,p.444)
+原：Substantially the same reason as advanced by Lu Xun, namely, new ideas require new expressions, however inelegant. At the same time, it should be pointed out that in all these disputes, no one went so far as to champion inelegance as a virtue. It may be unavoidable, even inevitable, yet not really desirable. In actual practice, even when translating difficult treatises on literary theory by Soviet ideologues, Lu Xun tried to make his versions as readable as possible.
+原：Elegance, then, must be considered in the context of faithfulness. Later discussions tended to see all three points as interrelated. In a way, that was Yan's original position; he had written: "All this effort is to achieve expressiveness and to be expressive is really to be faithful” (“凡此经营，皆以为达；为达，即所以为信也”), etc. After years of discussion and—even more important of practice there has emerged a clearer, more integrated view, summed up by Qian Zhongshu (钱锺书) thus:
+引：Faithfulness in translation should include expressiveness. Expressiveness gives full scope to faithfulness, and elegance is not just to adorn expressiveness. To convey the meaning of the original in the same style that is faithfulness.
+注原：is faithfulness.：《管锥编》，1101；罗编，第23页。(Luo, p. 23)
+原：This may be taken as a modus vivendi. In recent years, there have been signs of a growing weariness with the perpetual wrangle about the three points and discussions have moved on in two directions. First, the specific standards for different genres of writing. Modern stylistics has shed light on the special features—phonetic, lexical and syntacticof such different kinds of writing as scientific papers, advertisements, public notices, news reports and such varied utterances as sermons, speeches, sports commentaries, telephone conversations, etc. Obviously each requires a different standard. Sociolinguistics has for its part added a new dimension to the discussion of “equivalents” in translation by emphasizing the social or cultural factor: different speech communities have different ways of addressing people, being polite or rude, crying their wares, showing their approval or displeasure, etc. In such cases, a literal translation would often be misleading, if not fatal, and the suggested solution is: find the usage pertaining to the particular “variety” in the target language.
+原：Second, the total effect of a translation of a literary work. This question came to the fore when some signal successes had been registered in practice—notably the translation of the works of Shakespeare by Zhu Shenghao (朱生豪) and that of the novels of Balzac by Fu Lei (傅雷). Both are considered models of literary translationaccurate, readable, done in a Chinese that combines vigour with grace. Both translators speak in disfavour of the stiff, word-for-word translation and would strive for “resemblance in spirit” (神似). Specifically, this means, in Fu Lei's words:
+引：To strive for resemblance in spirit, not in appearance, the translator must write pure Chinese, not something stiff and awkward, but a language which can be read aloud harmoniously in a rhythm and tempo akin to the original.
+注原：the original.：《谈文学翻译书》；罗编，第694页。(Luo, p. 694)
+原：Here the concern is no longer with the three points, which are taken for granted, but reaches a higher plane where more stringent demands are made on the translator. Two prerequisites stand out: an intimate understanding of the original, all the nuances and overtones in it, and a supple use of the target language. Neither of which is easy to achieve. Fu Lei's striving for “resemblance in spirit” had only a limited success in his own translationscertainly his range of vocabulary and mastery of demotic language falls short of Balzac's rich, protean Frenchand for most others it has remained only an ideal.
+原：Neither can “appearance” be ignored altogether, For verse translators, there are stanzaic forms and rhyme schemes to consider. Even the sonnet, Shakespearean or otherwise, has been reproduced with its intricate pattern intact. Here certainly the Chinese classical tradition of excellent short poems has helped. The most valiant effort has been made by poets who would not rest until they have translated Shakespeare's poetic dramas in suitable Chinese verse, for good as Zhu Shenghao's versions, mentioned above, are, they are prose renderings. After decades of persistent work, the erstwhile modernist poet Bian Zhilin has been able to establish a Chinese verse line of five metrical units, punctuated by five pauses, as an equivalent to the English iambic pentameter and with this he started to translate Hamlet in 1954, followed by Othello (1956), Lear (1977) and Macbeth (1983), finally published together as Four Tragedies of Shakespeare in 1988, a labour of over thirty years. And a crowning success, too, for here we see verse used as Shakespeare meant to à use itas a dramatic medium for dramatic effects. Another recent achievement is the translation by Zha Liangzheng of Byron's Don Juan, all sixteen cantos of it in stanzas of eight lines each, with a rhyme scheme close to the original ottava rima. Again it is a poet's work, which not only keeps the form or "appearance” of Byron's verse, but manages to catch its spirit too—the wit, the vivacity, the cynicism, the ardour in love and war, the whole spectrum of the young lord's moods and yearnings.
+原：By now we can leave translation standard behind, for we have come to the point where aesthetics takes over.
+小题：Select Bibliography
+原：罗新璋编：《翻译论集》，北京：商务印书馆，1984年(简称“罗编”)。(Luo Xinzhang, ed. On Translation. Beijing: Commercial Press [hereafter referred to as “Luo”])
+原：严复:《(原富〉译事例言》,1901年(罗编，第138页)。(Yan Fu, Preface to his translation of The Wealth of Nations; Luo, p. 138)
+原：严复:《与梁任公论所译〈原富〉书》,1902年(罗编，第140页)。(Yan Fu, Letter to Liang Qichao on translating Adam Smith; Luo, p. 140)
+原：严复:《<天演论〉译例言》,1905年(罗编，第136页)。(Yan Fu, Preface to his translation of Evolution and Ethics; Luo, p. 136)
+原：贺麟：《严复的翻译》，1925年(罗编，第146页)。(He Lin, Yan Fu's Translations; Luo, p. 146)
+原：林纾：《<巴黎茶花女遗事〉引》，1899年(罗编，第161页)。(Lin Shu, Preface to his translation of La Dame aux Camélias; Luo, p. 161)
+原：林纾：《<黑奴吁天录〉例言》, 1901年(罗编，第162页)。(Lin Shu, Preface to his translation of Uncle Tom’s Cabin; Luo, p. 162)
+原：林纾：《<吟边燕语〉序》，1904年(罗编，第165页)。(Lin Shu, Preface to his translation of The Tales from Shakespeare; Luo, p. 165)
+原：林纾：《〈撒克逊劫后英雄略〉序》，1905年(罗编，第167页)。(Lin Shu, Preface to his translation of Ivanhoe; Luo, p. 167)
+原：林纾:《译〈孝女耐儿传〉序》，1907年(罗编，第177页)。(Lin Shu, Preface to his translation of The Old Curiosity Shop; Luo, p. 177)
+原：林纾：《〈块肉余生述〉前编序》，1908年(商务印书馆，1981)。(Lin Shu, Preface to his translation of David Copperfield; Beijing: Commercial Press, 1981)
+原：钱锺书：《林纾的翻译》，1963年(罗编，第696页)。(Qian Zhongshu, Lin Shu's Translations; Luo, p. 696)
+原：王国维：《书辜氏汤生英译〈中庸〉后》，1906年（罗编，第197页)。(Wang Guowei, Afterword to Gu Hongming's translation of Zhong Yong; Luo, p. 197)
+原：鲁迅:《卢氏(艺术论〉小序》,1929年(《鲁迅全集》卷十；罗编，第260页)。(Lu Xun, Preface to his translation of Lunarcharsky, On Art; Luo, p. 260)
+原：鲁迅：《<小彼德〉译本序》，1929年(《三闲集》；罗编，第262页)。(Lu Xun, Preface to Xu Xia's translation of Hermynia Zur Muchlen, Little Peter, Luo, p. 262)
+原：鲁迅：《鲁迅和瞿秋白关于翻译的通信》，1932年（《二心集》；罗编，第265页)。(Lu Xun, Correspondence on translation with Qu Qiubai; Luo, p. 265)
+原：瞿秋白：《再论翻译》，1932年(《瞿秋白文集》；罗编，第279页)。(Qu Qiubai, Again on Translation; Luo, p. 279)
+原：鲁迅：《关于翻译》，1933年(《南腔北调集》；罗编，第288页)。(Lu Xun, About Translation; Luo, p. 288)
+原：鲁迅：《为翻译辩护》，1933年(《准风月谈》；罗编，第291页)。(Lu Xun, In Defence of Translation; Luo, p. 291)
+原：鲁迅：《关于翻译(上)》,1933年(《准风月谈》；罗编，第293页)。(Lu Xun, About Translation (I); Luo, p. 293)
+原：鲁迅：《关于翻译(下)》,1933年(《准风月谈》；罗编，第295页)。(Lu Xun, About Translation (II); Luo, p. 295)
+原：鲁迅：《非有复译不可》，1935年(《且介亭杂文二集》；罗编，第297页)。(Lu Xun, The Necessity of Re-translation; Luo, p. 297)
+原：鲁迅：《“题未定”草》，1935年(《且介亭杂文二集》；罗编，第299页)。(Lu Xun, Note Without a Title; Luo, p. 299)
+原：郭沫若:《<论诗札记〉之余》，1921年(罗编，第328页)。(Guo Moruo, Afterword to Notes on Poetry; Luo, p. 328)
+原：郭沫若：《〈浮士德〉简论》，1947年(罗编，第335页)。(Guo Moruo, Brief Discussion of Faust; Luo, p. 335)
+原：郭沫若：《谈文学翻译工作》，1954年(罗编，第498页)。(Guo Moruo, On Literary Translation; Luo, p. 498)
+原：郭沫若：《关于翻译标准问题》，1955年(罗编，第500页)。(Guo Moruo, About Translation Standard; Luo, p. 500)
+原：茅盾：《译文学书方法的讨论》，1921年(罗编，第337页)。(Mao Dun, Discussions on Translating Literary Works; Luo, p. 337)
+原：茅盾：《译诗的一些意见》, 1922年(罗编，第344页)。(Mao Dun, My Opinion on Verse Translation; Luo, p. 344)
+原：茅盾:《直译·顺译·歪译》,1934年(罗编，第351页)。(Mao Dun, Literal Translation, Smooth Translation, Crooked Translation; Luo, p. 351)
+原：茅盾：《<简爱〉的两个译本》，1937年(罗编，第354页)。(Mao Dun, Two Versions of Jane Eyre; Luo, p. 354)
+原：茅盾：《为发展文学翻译事业和提高翻译质量而奋斗》，1954年(罗编，第501页)。(Mao Dun, Strive for the Development and Higher Quality of Literary Translation; Luo, p. 501)
+原：茅盾：《〈茅盾译文选集〉序》，1980年(罗编，第518页)。(Mao Dun, Preface to Mao Dun, Selected Translations; Luo, p. 518)
+原：郑振铎：《译文学书的方法如何？》，1921年(罗编，第369页)。(Zheng Zhenduo, What About the Method of Translating Literary Works; Luo, p. 369)
+原：朱生豪：《《莎士比亚戏剧全集〉译本自序》，1944年(罗编，第456页)。(Zhu Shenghao, Preface to his translation of The Complete Works of Shakespeare; Luo, p. 456)
+原：卞之琳：《莎士比亚悲剧论痕》，北京：三联书店，1989年。(Bian Zhilin, On Shakespeare’s Tragedies)
+原：傅雷：《致林以亮论翻译书》，1951(?)年(罗编，第545页)。(Fu Lei, Letter to Lin Yiliang on Translation; Luo, p. 545)
+原：傅雷:《《高老头〉重译本序》, 1951年(罗编，第558页)。(Fu Lei, Preface to his revised translation of Le Père Goriot; Luo, p. 558)
+原：傅雷：《翻译经验点滴》，1957年(罗编，第625页)。(FuLei, My Fragmentary Experience of Translation; Luo, p. 625)
+原：傅雷：《论文学翻译书》,1963年(罗编，第694页)。(Fu Lei, Letter on Literary Translation; Luo, p. 694)
+原：林语堂：《论翻译》，1932年(《语言学论丛》；罗编，第417页)。(Lin Yutang, On Translation; Linguistic Studies; Luo, p. 417)
+原：陈康：《论信达雅与哲学著作翻译》，1942年(《柏拉图〈巴曼尼得斯篇〉序》；罗编，第443页)。(Chen Kang, Faithfulness, Expressiveness and Elegance and Translation of Philosophical Works; Preface to Plato's "Parmenides”; Luo, p. 443)
+原：朱光潜：《谈翻译》，1944年(罗编，第447页)。(ZhuGuangqian, On Translation; Luo, p. 447)
+原：巴金：《一点感想》，1951年(罗编，第550页)。(BaJin,Some Reflections; Luo, p. 550)
+原：李健吾:《翻译笔谈》,1951年(罗编，第552页)。(LiJianwu, About Translation; Luo, p. 552)
+原：徐永焕：《论翻译的矛盾统一》，1963年(罗编，第678页)。(Xu Yongying, Translation—Unity in Contradictions; Luo, p. 678)
+原：赵元任：《论翻译中信、达、雅的信的幅度》，1967年（罗编，第726页)。(Zhao Yuanren, Dimensions of Fidelity in Translation; Luo, p.
+小题：726
+原：余光中：《翻译和创作》,1969年(罗编，第742页)。(Yu Guangzhong, Translation and Creative Writing; Luo, p. 742)
+原：林以亮：《翻译的理论与实践》，1974年(罗编，第754页)。(Lin Yiliang, Theory and Practice of Translation; Luo, p. 754)
+原：钱锺书：《译事三难》，1979年(《管锥编》第三册；罗编，第23页)。(Qian Zhongshu, Translation's Three Difficulties; Luo, p. 23)
+原：刘靖之：《重神似不重形似》，1980年(罗编，第852页)。(Liu Jingzhi, Resemblance in Spirit, Not in Appearance; Luo, p. 852)
+原：金岳霖：《论翻译》，1983年(《知识论》第15章《语言》；罗编,第463 页)。(Jin Yuelin, On Translation; Epistemology, ch. 15; Luo, p.
+小题：463)
+原：范仲英, “Some Remarks on the Criteria of Translation,” Babel, Vol. 36, No. 2, pp. 97–110.
+原：1990

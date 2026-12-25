@@ -1,0 +1,406 @@
+# 现代英语的简练
+小题：1
+原：简练是一个文体学的概念。本文企图研究现代英语中一些达到简练的手段，并在过程中观察一下现代英语的若干特色。所以说“一些”和“若干”，是表示作者不追求全面。
+原：文体学家认为简练有二种。一种是个别作家风格上的简练，即写得干净利落，言简意赅之类。由于作家各有一套特别写法，而造成这写法的原因很多，其中有的与语言无直接关系—例如追求美—因此某些文体学家，如法国有名的巴意(Charles Bally)，就认为作家风格不是文体学研究的对象。另一种是语言本身所有的足以造成简练的因素或手段。每种语言都有此类手段，有些手段与其他语言共同，有些则为它所独具。文体学家一般着重当今全民语言中的口语手段——当今，即不须追溯历史起源和过去用法；全民语言，即不仅是少数风流雅士所用的语言；口语，即书面语的价值只在它是口语的记录。
+注原：研究的对象。：Charles Bally, Traité de stylistique française, 3-e ed., (Genève-Paris, 1951), I, p. 19. 但有不少文体学者反对此说。这些人大多是研究外国语言文学的文体风格的人，而且卓有成绩，例如瑞士德语区人Karl Vossler之于法语(Frankreichs Kultur und Sprache [Heidelberg, 1929]),奥国人Leo Spitzer 之于西班牙语(Linguistics and Literary History [Princeton, 1948]),德国人Erich Auerbach 之纵论欧洲古今各代表作家(Mimesis [Berne, 1946; English ed., Princeton, 1953]),英国人 R. A. Sayce 之论法语散文风格(Style in French Prose [Oxford, 1953])等。
+原：就英语而论，两种简练之间有密切关系，同样需要研究。这道理以后自明。
+原：我们先来观察语言事实，看看英语的词汇和句法之中有些什么足以造成简练的表现手段。
+原：但是开宗明义，必须强调语音的贯穿一切的重要性。人如不开口说话，也就没有传达思想与感情的可能。从语言的简练来说，最直截了当的手段莫过于大喊一声：Sh!Fire!Thief! Look out!弱化，缩字(don't, can't, I'm, they're, etc.),连读，重音的减少(如hold-up，round-up，set-back等复合词以前有两个重音，现在则只有第一字有重音)，这些都是有助于简练的。更为重要的，是英语语调的作用。在任何语言里语调都是极为重要的，许多曲折的意思、微妙的心情是靠语调来传达的。靠了语调之助，在英语中可以完全不变句子的语法结构而使它意义不同: She said that? You'll come?有的学者甚至于说英语语调常常单独起在别的语言中由副词和语调共起的作用。因此，在我们讨论英语词汇和句法的简练手段的时候，必须把语音的重要性时刻记在心头。
+注原：第一字有重音：参阅R. W. Zandvoort评Daniel Jones 诸书文，见English Studies (February 1957), p. 44。
+注原：共起的作用。：Maria Schubiger, The Role of Intonation in English (Cambridge, 1935), p. 4.
+原：简练的意义不仅在数量上的减缩，也在质量上的提高，如更大的便利，更直截了当，效率更高，速度更大，使用上更见有力等。
+原：英语词汇中有许多利于简练的因素，下面只是其中的一部分：
+原：1. 词类互换的方便。这是语言学家常说的老话，但这点方便真是到了一个惊人的程度，可从下列例子看出：
+引诗：换成名词：
+引诗：The haves and the have-nots.
+引诗：All the ares and beens are there; he is only a has-been,
+引诗：or a would-have-been.
+引诗：I’ve done about thirty complete re-writes.
+引诗：The word is one of Jonson's rejects.
+引诗：Oh, he is a sneak.
+引诗：Nothing doing, all the women give him the go-by.
+引诗：You must be a throw-back, Jon. The primeval
+引诗：Forsytes were farmers.
+引诗：You can’t believe it on American say-so.
+引诗：Dressed for the guests now, she gave her cocktail
+引诗：arrangements a last once-over.
+引诗：⁣
+引诗：The cumbrous reach-me-downs.
+引诗：But there isn't somehow a nice Christmassy getting-
+引诗：togetherness about all this.
+引诗：⁣
+引诗：换成动词：
+引诗：I’m afraid we’ll have to rough it.
+引诗：Cars serviced here.
+注原：Cars serviced：To service a car, to signature a letter, to author a book, to contact and to suspicion a man, etc.:这类动词是新闻记者与广告撰写家的宠儿，却受到热心保卫英语纯洁性的人的攻击，如 Alan Herbert (What a Word, 1935), Ivor Brown (Book of Words, 1944), Ernest Gowers (Plain Words, 1948), etc.
+引诗：He was duly feted.
+引诗：Perhaps that girl friend of Richard's was trying to
+引诗：bot him up.
+引诗：For Heaven's sake don’t play-act!
+引诗：There was always something in Nelson himself . .
+引诗：that . . . made them conspicuously reluctant to allow
+引诗：him to command-in-chief.
+引诗：. . . the bread-winner armchair-slumbered, legs out,
+引诗：hand across the eyes.
+原：关于带名词的动词我已另有一文，这里不再多谈。这种变化的办法过去作家也常用，撒克雷的《浮华世界》里有一个为人常引的例子：They my-loved and my-deared each other.更妙的却是司惠夫特（Swift）形容艾狄生的一句话：“Lethim fine-lady it to the end.”
+注原：我已另有一文：王佐良：《读书札记》，见《西方语文》1957年6月第1卷第1期，第83—84页。
+注原：the end.”：语出 Journal to Stella,引见 Sir Herbert J. C. Grierson, Rhetoric and English Composition, revised ed. (Edinburgh & London, 1945), p. 17。
+引诗：换成形容词
+引诗：She is an ivory-tower writer.
+引诗：He looks very ruling class.
+引：The Openshaw branch was very active and go-ahead.
+原：关于形容词，还有许多话要说，请看下节。
+原：2.形容语构成的方便。现代英语有许多构成新的形容语的方法，这里只举二法：加词缀和复合构成。
+原：词缀约在八九年前，在一部分英国知识分子之间流行着两个形容词：amoral和apolitical。这里的前缀a-与in-、im-、un-不同；immoral(不道德)表示说话人的不赞成的态度，但那时候一些知识分子正热衷于新怀疑主义，不肯表示反对态度，因此创了amoral(无道德感）来表达那个“非理智”的时代精神。同样，apolitical(无政治感）也是与当时一些人的“我什么也不在乎”的心情完全一致的。
+引诗：后缀-y构词能力特强，看下列便知：
+引诗：⁣
+引诗：Those nosey old women!
+引诗：He never was very dressy.
+引诗：What, another new dress! You do look so summery.
+引诗：She looks Londony.
+引诗：⁣
+引诗：Oh, you mean the arty and tarty types.
+引诗：You don't find the room too tobaccoy?
+引诗：There must be something goosey about me.
+原：它是一个口语色彩特别浓厚的后缀，最易用来构成临时用语(nonce words)。
+原：类似的后缀还有-ish，它有几个意义：“具有某种性质”，如liverish (肝火颇旺), bookish (书卷气重), stylish (时髦); “带着某种倾向”，如darkish (略黑，然不是真黑)，longish (比短的长，比长的又短)，plumpish(略见发福，并非痴肥)。其他有趣的例子如ticklish，uppish，standoffish，mawkish等。司惠夫特不喜欢这个后缀，曾经讽刺过uppish，并且故意恶作剧，劝告大家说“a little more-ish”，现代作家泼利斯脱莱( J. B. Priestley）则既喜欢-y又喜欢-ish，除了前引“ nice Christmassy getting-togetherness”之外，又曾写“a sort of summerish-ness in the air”。这些多半来自口语的例子证明它们旺盛的生命力，构词能力，和简练——试想我们如果不用-ish，就得另外用多么冗长的说法（例如somewhat long、a little dark，而碰到bookish、standoffish就不知更要费多少周章了)!
+原：复合构成这里值得注意之点不在英语中有复合构成法——从古英语的时代起，就有许多复合名词——而在以形容语而论，这个办法在英语中运用之广，似乎超过欧洲其他语言。这种复合形容语用处很大，既能作定语，也能作谓语：
+注原：以形容语而论：以名词论，则德语构成复合名词更为方便。
+引诗：Britain became bomb-conscious.
+引诗：I returned to an Archer-less London.
+引诗：The task is impossible: the book is review proof.
+引诗：The man is rhythm deaf.
+引诗：He fired with a manual book precision.
+引诗：Surrealism is a typical city-delirium movement.
+引诗：Very fly-by-night these foreigners are. They don't settle.
+引诗：We have, in my Hamlet-going life, broken free
+引诗：of certain deadening elements in the tradition of
+引诗：Shakespearian acting.
+引诗：She gave me a come-hither look.
+引诗：Fred took an if anything still more dim view than I did.
+引诗：There was an I-told-you-so air on his face.
+原：这类复合形容语的例子之多，是说不完的：trigger-happyYanks, a washed-out look, a played-out feeling, a wait-and-see policy, a pay-as-you-goplan,等等。现代作家创造此类复合形容语，几乎到了毫无顾忌的地步。过去的作家中，莎士比亚和斯班塞不必论了，就是19世纪的撒克雷，也曾在《亨利·艾斯蒙》中将money-distressed和church-sworn等复合形容语当作谓语来用。
+原：英语构词之法甚多，但从这里所举例子看来，单是加词缀和复合构成二法就已经给了说英语的人以一种运用自如的方便，使他们能以最小的麻烦去达到很大的效果；由于充分发掘词法上的可能性，便使句法能够保持简单和灵便的状态。
+原：3.虚词运用之妙，英语虚词运用之妙，中国学生应该最能欣赏，因为汉语就以虚词用得妙著称。在选择下列例子时，我打破了一般语法的范畴，将副词之类也包括了进来：
+引诗：That is Andrew all over.
+引诗：That is just like father.
+引诗：Feeling does so quicken thought.
+引诗：I bitched you so.
+引诗：He touches, all too briefly, on style.
+引诗：Could the man who has no illusion about himself
+引诗：ever be a braggart?
+引诗：The floods were facts enough, but the water has
+引诗：gone down a good deal since Sunday.
+引诗：The second period is far the more important.
+引诗：That's it.
+引诗：His reputation, such as it is, is ephemeral.
+原：一个虚词的增加，助之以语调的运用，常常就改变了整句话的意义，因此虚词是最为经济的一种表达手段。
+原：虚词中最重要的一类是前置词和连接词。它们比其他虚词更能有助于简练：
+引诗：You’ve got the book in you.
+引诗：Dickens is lucky in his illustrators.
+引诗：She talked him into marrying her.
+引诗：He did well by his subject and helped to fill a gap.
+引诗：He’ll tell on someone. (Cf. about someone)
+引诗：He walked out on the meeting. (Cf. from the meeting)
+引诗：I thought of that blond wife of his who was said
+引诗：to betray him with his junior officers.
+引诗：Let me treasure the right things, see this world
+引诗：brighter for the frame of death.
+引诗：Only five pounds stood between him and the gaol.
+原：也许会有人问：前置词之类与简练何关？回答是：试将上面的每句话仔细研究，看看有否更加经济的说法?如将它们译成汉语，常须增加一个动词或更多的词(“狄更斯的幸运在他有一些很好的画家替他画插图”，“她讲得极为动听，终于使他同她结婚了”等)。而且前置词一字之易，意义上就有天渊之别，如 walk out on the meeting指一怒退席，与from the meeting之仅说因故离会，便有很大不同。
+引诗：让我们不要忘了那个常用而未尽其妙的and:
+引诗：⁣
+引诗：You and your fine words!
+引：I want to talk to you as a friend, Major Scobie. There are diamonds and diamonds and Syrians and Syrians.
+引：[Someone said All Quiet on the Western Front is not a book to leave in the drawing room. The answer:] Well, I suppose there are drawing rooms and drawing rooms.
+原：这一类的and真做到着墨无多而含义深远了。但是比它还要简练的却有下面例子中的after:
+引：It takes a street cleaner several hours to clean up after the darned pigeons.
+引：[Sebastian, drunk at a party, had been sick in Charles Rider's room. At first the college servant, Lunt, who had had to clean up, complained. Then, after he had been handsomely tipped, he said:] A most amusing gentleman, I’m sure it’s quite a pleasure to clean up after him.
+原：这里之所以简练，部分的原因还在pigeons和him二字代表了整件事情，这点下文当再谈到。
+原：冠词又如何？现代的趋势似乎是少用定冠词。这里当然要注意英美用法不同，作家之间也不一致—往往一个作家本人就前后不一致，有些现代作家还故意删去冠词，Henry Green就是这样一个人，他的小说PartyGoing是这样开始的：
+引：Fog was so dense, bird that had been disturbed went flat into a balustrade and slowly fell, dead, at her feet.
+原：但是对于该不该用冠词的问题，不应该——也不可能——有人来下武断的命令。如果前后完全一致，则下面一段吉卜林(Rudyard Kipling)的文章就要失去讽刺的力量了：
+引：So the government wrote on the back of the letter, “instruct Mr. Pinecoffin to furnish Mr. Nafferton with any information in his power." Government is very prone to writing things on the backs of letters which, later, lead to trouble and confusion.
+原：(Plain Tales)
+原：我也不准备说删去冠词一定就能造成简练。如前面所说，简练不只是一个数量上的观念。它也代表更高的效率。冠词的某些现代用法显然是能够增加英语使用的效率的：
+引：It was a Saturday; she had left Paris on the Thursday.
+引：When he had finished Jonson, [he said] he would like to tackle Chapman. And had we not the Jonson, a Chapman is what we would above all have desired . . .
+原：假如一个作家写了两本书，姑名之为Byron'sCraftsmanship和The Tyranny of the Rhetoricians，是否我们每次提到，都必须将全名说出呢？不必，我们可以采用比目录学者所允许的任何短题更为精短的办法：
+引：The Byron is a much better book than the Rhetoricians (or the Tyranny).
+原：定冠词还可以用来产生一种诙谐的效果，例如在Priestley的Good Companions中一个学校的年青教员们把那个难于应付的校长太太Mrs. Tarpin背地里称为The Tarpin。
+原：4. 词与事的方程式。上面我们已经提过pigeons和 him两字代表了整件事情或整片背景。这不是什么新奇手法，在许多旧式的修辞学教本里总有若干类似的例子列在“旁借”与“对代”二格（metonymy and synecdoche）之下。这也不是英语独有的手法，许多语言都可以供给同样的例子。但是同汉语比较起来，有些借代法在英语中用起来更为精练。例如我们在日常谈话里一般要说“淝水之战”，除非是在旧诗里，单用“淝水”这个地名是意义不够完全的；但在英语中却可以径直以地名代表整个事件，如Waterloo made the general's fame或Stalingrad was the turning point of World War II. 下列例子更见精练：
+引诗：Any chance of a porter?
+引：I’ve heard travellers complain that Spain is no longer cheap.
+原：与此相似的情形是只用一个简单的形容词或副词，就可表达说话者本人对他正在客观地叙述的事或人的评论。这类现象在讽刺或俏皮文章中最多，因此先举二个老例：
+引诗：Yet there's no doubt she only meant to clasp
+引诗：His fingers with a pure Platonic squeeze.
+引诗：(Byron, Don Juan)
+引诗：Then a sentimental passion of a vegetable fashion
+引诗：must excite your languid spleen,
+引诗：An attachment à la Plato for a bashful young
+引诗：potato, or a not-too-French French bean!
+引诗：Though the Philistines may jostle, you will rank as
+引诗：an apostle in the high aesthetic band,
+引诗：If you walk down Piccadilly with a poppy or a lily
+引诗：in your medieval hand.
+引诗：And ev’ryone will say,
+引诗：As you walk your flow'ry way,
+引诗：“If he’s content with a vegetable love which would
+引诗：certainly not suit me,
+引诗：Why, what a most particularly pure young man this
+引诗：pure young man must be!”
+引诗：(Gilbert and Sullivan, Patience)
+原：两段引文都极有趣，都是用讽刺家的口语体写的。拜伦的“Platonic squeeze”与后面一段中“an attachment à la Plato for a bashful youngpotato”实是一事，同指所谓精神式的恋爱，妙在Platonic (精神）与squeeze (身体的接触）相联。请读者再注意 a vegetable fashion, the high aesthetic band, your medieval hand, your flow’ry way, a vegetable love, a most particularly pure youngman：每个形容词都是代表了一整片背景，而且作者的态度也是明显可见的。
+原：带评论性的副词有understandably，significantly，justifiably, unconscionably, helpfully, lamentably, regretfully, rightly,等等。马克·吐温有一篇暴露美国资产阶级选举丑剧的文章，叫做《竞选州长记》(Mark Twain, Running for Governor),其中提到报纸第一天诬蔑他为醉鬼、小偷、嫖客等等，第二天又故意登出访问记，说他对于这些罪名一言不发，其中意味深长云云，英文就只用了“suggestively silent”两字，可见精练。再从那位无法模仿的萧伯纳举一例：
+引：. . The writer who aims at producing the platitudes which are “not for an age, but for all time” has his reward in being unreadable in all ages; while Plato and Aristophanes trying to knock some sense into the Athens of their day, Shakespear peopling that same Athens with Elizabethan mechanics and Warwickshire hunts, Ibsen photographing the local doctors and vestrymen of a Norwegian parish, Carpaccio painting the life of St Ursula exactly as if she were a lady living in the next street to him, are still alive and at home everywhere among the dust and ashes of many thousands of academic, punctilious, most archaeologically correct men of letters and art who spent their lives haughtily avoiding the journalists' vulgar obsession with the ephemeral.
+原：(Sanity of Art)
+原：这是十分有力的一段好文章，但是文章的力量部分地是由一些形容词和那个最为精练的“背景副词” archaeologically造成的。
+原：这类副词译成汉语时总比普通副词困难，往往要更动整个汉语句子的结构。这种困难也就使我们看出原文的精练(自然又有许多地方是汉语来得精练)。
+原：我国学生有喜欢堆砌形容词的，希望不要从这点讨论中获得鼓励。这里说的是作为精练手段之一的形容词和副词。没有比故意堆砌一些不必要的形容词和副词的文章更叫人憎厌的了；太多的形容词和副词只会减低文章的速度，挫钝文章的锋刃。用得恰当，形容词和副词有助于精练；用得不当，它们只能转移读者的注意力，也就是在准确传达意义上起了一定的阻碍作用。
+小题：III
+原：现在我们来看达成简练的句法手段。
+原：1.词序。对于英语这样一种曲折（inflexion）已极度减少的语言说来，词序极为重要。Garden flower与flower garden不是一回事；这一点与汉语相同，园花与花园也是两样东西。
+注原：也是两样东西：词序在法语中也重要，但程度不如英语之甚。Un homme pauvre是真正贫穷的，但Un pauvre homme则可能很富。
+原：英语词序有其僵硬之处，例如德语中vielleicht一字在句中可放的位置，就比英语中意义相当的perhaps要多。但由于这种僵硬，英语中有许多固定说法，一经学会，用起来倒很方便。
+原：首先，有一类可以称为“句法式的形容语” (the syntactical epithet),例如 that beast of a man, that rat-hole of a place, a great bursting haggis of a book等。这些短语中词序如有变动，意义亦必随之而变，如that woman of a man是指忸忸怩怩的男人，而a big gawky boy of a girl 则是指一个没有一点温柔气息的女孩子。
+引诗：其次，英语中有一些日常应用的公式：
+引诗：⁣
+引诗：Speaking (“是我”；接电话时说的。)
+引诗：Fine young girl, that.
+引诗：All the more shame, he!
+引诗：Not that I know of.
+引诗：Height five foot nine. Age thirty-three.
+引诗：The book is yours for the asking.
+引诗：He came out none the worse for wear.
+引诗：It won't get any the sweeter for keeping.
+引诗：No time for sports, what with lectures and meetings.
+原：这些公式实际都是捷径，而且是许多人走惯了的安全捷径。
+原：2.省略。英语有一个趋势，足以部分地抵消上面所说词序僵硬的作用，那就是句中某些词的省略。英语的省略有多种多样，可从下面例句看出：
+引诗：Say when. (替客人倒酒时说的，意为“告我
+引诗：什么时候倒够了。”)
+引诗：Of all the persons!
+引诗：Oh, that he should have been there!
+引诗：Him teach English?
+引诗：The cat wants in. 
+注原：wants in.：引自Ralph B. Long, “The Clause Patterns of Contemporary English," American Speech (February, 1957), pp. 12-30，这一节里有些例子是否合乎一般语法书上“省略” (ellipsis）的定义，是可以争论的。但即使作为句型看，它们也是不同一般，省词甚多而仍能完整准确地达意，故云“精练”。
+引诗：They slept three in a bed.1
+引诗：A gentleman to strike a lady!
+引诗：I hardly know where to begin.
+引诗：I should think not!
+引诗：She went into it with her eyes open.
+引诗：I have not a bookplatetoo diffident or too much
+引诗：bother.
+原：有时在最不经意的地方也会发现省略:
+注原：也会发现省略：此三例引自Simeon Potter所写书评，评见Modern Language Review, XLII (1947), p. 368。
+引诗：She travelled third class. (=as a third class passenger)
+引诗：He was well-to-do. (=well able to do for himself)
+引诗：He gave me to understand that the car had left long ago.
+引诗：(=gave me information which led me to understand)
+原：比较容易看出的是下列句子中关系代词和连接词的省略：
+引诗：He has bought the book I recommended.
+引诗：⁣
+引诗：I'm fascinated by the way he works.
+引诗：There's a man downstairs wants to see you.
+引诗：He’s so good he always wins.
+注原：always wins.：这类例子越来越多，在美国口语中几乎that已不再见。但如so后有一连串的词相隔时，则that仍是需要的。
+引诗：What is it makes us love, makes us die?
+原：以及在随意体裁中主词的省略：
+引诗：Went to the museum at six. Dined with the Actons,
+引诗：etc. (日记)
+引诗：Am looking round for a house for you. Will write
+引诗：again. (书信)
+引诗：Thought I’d drop in for a chat.
+引诗：Might as well do it while the going's good.
+原：前置词放在句末时，当然关系代词就省略了。这是有名的英语灵活现象，似乎不必举例了，但也许下面诸例是比较不寻常的：
+注原：不必举例了，：这是一个有名的例子，引见Ernest Gowers, op. cit., p. 74。
+引诗：Do as you would be done by.
+引：They came back with two more passengers than they went away with.
+引：What did you choose that book to be read to out of for?2
+原：引用这些例子，是为了来说明英语伸缩性之大，并重申英语虚词运用之妙。
+引诗：此外还有一种引人注意的省略：
+引诗：⁣
+引诗：He was nicely got up regardless. (of expenses)
+引诗：At $4.95 per, Random House is understandably
+引诗：ecstatic. (per copy)
+引诗：Did you ever? (see or hear the like)
+引诗：I’m no earthly. (no earthly good)
+引诗：Why didn’t he go? I told him to.
+引诗：More successful off-stage than on.
+引诗：The station master thought that the air, his
+引诗：atmosphere, was wonderfully clear considering, although
+引诗：everyone did seem smudged by fog. (considering
+引诗：everything)
+引诗：You’d better do it, or else. (you’ll be held responsible)
+引诗：He thought of going down to the Alhambra and
+引诗：standing for an hour or so to look at the ballet, but
+引诗：decided against.
+引诗：You understand? Well, then, try to act accordin’!
+原：这里也可以谈一下及物动词的“绝对”用法，即省略了宾语：
+引：Always, the absolute critic omits, or minimizes, or rejects.
+引：Bacon's figures of speech are forensic, intended to convince and confound.
+引：The variety and ardour of his curiosity delight and dazzle; yet in the end the eccentricity and lack of coherence of his interests tire.
+原：如要更多的例子，可到Johnson，Gibbon等18世纪作家的文章中去找。这一用法是有浓厚的书卷气的，不常在口语中发现。这类及物动词常常是成对出现，而且多半以同一子音开始（即有双声现象)。
+原：省略问题谈到最后，必然要举出一些标题、口号、成语为例，以见英语中省略到了什么程度：
+引诗：Miners Out
+引诗：No Smoking
+引诗：No Thoroughfare
+引诗：To Let, To Be Let
+引诗：Much cry little wool.
+引诗：Come one, come all.
+引诗：Like father, like son.
+引诗：First come first served.
+引诗：One man one vote.
+原：在这些地方，英语的精练接近了汉语中文言的精练。有些人并且在这里看出了英语将来发展的趋势。但是标题和格言之类在大多数语言里都是简短的，而且英语的格言，同其他欧洲语言中的格言一样，是受言简意赅的拉丁格言影响的。所以还不能就此肯定英语将来必然会成电报体的语言，要知道英语中除了精练的表现手段之外，也还有一些趋向繁复的因素。
+原：3.紧凑。紧凑的结果必然是：重要的东西突出了，次要的东西退诸背景地位。有几种紧凑的方法：利用同位语。例如：
+引诗：Lean, tough, hard as a nail, he turned the offer down.
+引诗：An old man, he is particularly fond of children.
+引诗：I charge you, a dying man, to pull on.
+引诗：She wondered if this were what you saw when you
+引诗：stood on your wedding day, a Queen, on your balcony
+引诗：looking at subjects below.
+原：这里第三句中同位语的位置是奇怪的，a dying man是Ⅰ的同位语。在第四句中HenryGreen把同位语a Queen放在很好的位置上，其作用之一是打破了两个以on开始的短语在韵律上的单调的重复。
+引诗：利用分词短语及独立短语。例如：
+引诗：⁣
+引诗：Rather put out by the discovery, she went home.
+引：He stood to listen and, listening, he found himself being discussed.
+引：A people’s delegate, he went, pen in hand, to note all the opinions.
+引：All things being equal, there can be no reasonable doubt about the outcome.
+原：中国学生应该注意的是：分词短语虽好，可也不能以此为紧凑的唯一方法；英语学到一定程度的中国学生往往过分喜欢用分词短语，他们应该知道有时短句更见紧凑，而且更加有力：
+引：In the little world yonder, Sphinx, my place is as high as yours in the great desert; only I wander, and you sit still; I conquer, and you endure; I work and wonder, you watch and wait..
+原：(Shaw, Caesar & Cleopatra)
+原：另一方面，说分词短语书卷气太重也还不是定论。在美国可能是；在英国，则口语中还是用它，下面两例便是：
+引：And what bull's eyes you can score with the prepositional verb if only you’ll search for it and, having found it, let the preposition come at the end of the sentences.
+原：(John Hilton)
+引：We chose the nearest seaside place because of the fares and we chose a Saturday because father having the day off, it made it easier for him to come too.
+原：(Mrs. Lilian Balch)
+原：两例都是从《牛津英语谈片选》中摘来，而且都是广播谈话：John Hilton是30年代的名广播员，以平易亲切著，Mrs. Lilian Balch是工人家庭主妇，她的谈话是在1949年广播的，更是毫无文气可言。
+注原：英语谈片选》：James Sutherland, ed., The Oxford Book of English Talk (Oxford, 1954).
+原：有些语法学家所反对的“悬在半空的形容语”（the dangling modifier）也不真是那样坏的东西。好些讲究文字的作家用它：
+引：Educated a Catholic, the impression of that early training was never effaced …
+原：(Sir Herbert Grierson)
+引：Having identified the influential authors it remains to consider what their influence really was.
+原：(C. S. Lewis)
+引：A wiry clean-shaven little man of abstemious habits, bald as a coot yet something of a beau, with a flower in his buttonhole, his clear blue eyes sparkled with the flame of youthful endeavour.
+原：(Harold Acton)我提出这些问题是因为对于所谓语法上的禁忌，我意要采取一种开明的态度。在语言的运用上，一定程度的自由总是能够提高它的效率的。
+原：如果说分词是欧洲许多语言所共有的，那么thegerund (the verb-noun in-ing)却是英语独具的现象。它一身而兼二任——又是动词，又是名词，因此它的变化无穷：
+注原：独具的现象。：一如恩尼安博士在他那篇论英语的文章中(C. T. Onions, “The English Language,” The Character of England, ed. Sir Earnest Barker [Oxford, 1947], pp. 280-302)所指出，法语虽有与英语动名词相当的-ant形式，但它没有同样广泛的用法，例如不能构成类似下列的句子及短语：There is no getting over it, What a nuisance turning us out so early, boiling point, acting edition, eating apples, etc.
+引诗：Seeing is believing.
+引诗：Daughtering is a game I have no turn for.
+引诗：There is no denying the fact.
+引诗：It won't bear thinking of.
+引诗：All these comings and goings dazzle me.
+引诗：The thing is past praying for.
+引诗：The scandal took much living down.
+引诗：It's no use him coming without a car.
+引诗：Well, she got rather a “having” nature.
+引：But beyond the struggle he envisaged them coming again to demand, as their right, work pleasant in the doing . . .
+引：The greatest sacrifice in marriage is the sacrifice of the adventurous attitude towards life: the being settled.
+原：这一种便利增加了英语简练的机会，这也就是别的欧洲语言所没有的机会。
+原：此外，还有一些零星的有助于简练的表达手段，包括：
+原：i.一种特别善于连结的that和which之类的关系代词和连接词，如：
+引诗：A: Our turn to do what?
+引诗：B: To behave sensibly
+引诗：A: Which is more than you’re doing.
+原：又如：
+引诗：X: What did he tell you?
+引诗：Y: That you are going away.
+原：ii.句法上的特别单位，如两个动词并列，实则只有后一个是能有宾语的及物动词：
+引诗：This is not a book one can sit down and read.
+引：His nature drives him forward to fortunes which, for better or for worse, are different from those which it is in his power to pause and enjoy.
+原：其他单位（亦即须将整个短语看成一个句法单位）：
+注原：个句法单位）：Onions, op. cit.,还曾赞美英语中a thousand and one nights的方便合理。他指出，同样的意思在法语要说les mille nuits et une nuit,不免累赘；在德语要说tausend und eine Nacht，则又不合逻辑。
+小题：2
+引诗：For the Kingdom of God's sake
+引诗：The man I saw in Peking's hat
+引诗：Another terror was in case they should find the man gone.
+引诗：After five's the best time.
+小题：IV
+原：以上所谈，是现代英语的词汇和句法中，有哪些简练的手段。但这个叙述是不完全的：不仅因为必然还有许多简练手段是我们所没有提起的，而且因为这些手段虽然存在，也还要在人们使用它们之后才能生效。同样的一些手段，在不同的人用起来效率可以相差很远，而使用语言效率最高的人当中便有着古往今来的作家。
+原：因此，我们还得看看，作家们怎样使用英语的简练手段。
+原：前面曾经说过，有一派文体学家不主张研究作家风格，理由是作家追求的是美，用词造句不同凡响。实际上（且不论作家追求的是否是美)，作家有其特殊之处，但更多的却是与一般使用者相同之处。他们的最好的手段来自全民语言，只不过由于他们使用语言最精，又回头来在某些地方影响了全民语言。我们前面举的例子有许多就是从现代作家选来的，但它们所代表的是全民语言中共同的简练手段。
+原：现在要观察的，是作家们怎样有意识地来达到简练的效果。什么是他们最精练的手段？
+原：在这里，我们同样地不能全面，主要只能根据少数有代表意义的作家的作品（主要是小说，因为小说大部分接近口语，不至于书卷气太重）来进行观察。
+原：我们虽在讨论着简练，但并非不知现代英语中也有一些趋向繁复的因素。例如英语的时态用法便十分复杂。就风格而论，现代英美官样文章和新闻笔法(officialese and journalese）也以冗长为世所病。同时，一如我们在开始就指出的，说英语有一些简练手段，其中有许多是别的语言所无，也并不等于说整个而论，英语就一定比其他语言简练。每个语言都自有其简练之道：繁复于此者往往简练于彼。
+注原：长为世所病。：关于此点，除了前引Herbert, Brown, Gowers诸人的著作外，读者还可参考R. W. Chapman, “The Decay of Syntax” (收集在The Portrait of a Scholar 中)，他几乎是第一个批评乱用in the case of, has the character of, of an interesting nature等冗长说法的人。
+原：但是，就在作了上述的保留之后，我们还是可以说：英语使用的总的趋势是由繁趋简。
+原：先讲形式方面，有人曾经量过句子的长短，而得到结论，说是20世纪作家舍长句而用短句，甚至有数字为证。另外有人研究句子结构，也断言现代作家少用复杂的句型(如the periodic sentence)。其实这些话都有显著的例外。以长句和复句而论，世纪初的亨利·詹姆斯(Henry James)，后来的散太洋那(George Santayana)，以写自传出名的奥斯勃·薛特惠尔(SirOsbertSitwell)都是喜欢写复杂长句的，便是萧伯纳，一方面固然善于向敌人猛掷一些匕首似的短句，一方面却又滔滔不绝地长句过页，如上面曾举的一例便是。因此，不能单纯依靠统计数字。
+原：但是仅仅说他们写得自然、流利，写思想过程而不是思想本身，或说他们最忌“修辞术”种种，则又偏重印象，同样不能令人满足。英美老派文学批评家谈起散文风格，就是喜欢采取这种说法。他们不是没有重要的发现，他们的文章优美可读，也远比某些英美的“新批评家”高明，但他们病在只依赖个人的趣味与灵感，缺乏一个系统的方法。
+原：本文想建议一条探讨的途径：我们为什么不能先从观察语言事实入手，但又不止于此，而是逐渐进到文学写作的讨论呢？
+原：例如我们在前面谈过的词与事的方程式，便可作为起点。这方程式云云不是语言学的名词；但是这一类方程式之所以可能，却是因为有一个坚硬的语言事实，即英语动词tobe的各类用法：
+引诗：We are season tickets.
+引诗：I'm Louisiana, he's Texas.
+引诗：You are not much comfort, are you?
+引：Have you brought any photographs of your Loved One? They are the greatest help in recreating personality.
+引：He is my age and about my height too.
+引：We shan't be long.
+引：.. tell him to see my porter does not put it in the cloakroom if we are a long time.
+引：But he [Charles II] showed humour, dying, when he apologized for being such an unconscionable long time about it.
+引：That car is easily the best value you can get anywhere.
+原：以上的tobe用法并无奇特之处，是语言事实。在这些语言事实之上，作家们建立起下列的方程式：
+引：I had forgotten the importance of forms—not in duplicate or quadruplicate, which is the degree of civilization England has reached, but forms in shoals of twelve.
+原：(Doris Lessing)
+引：Within the next two hours I had given him a job. I was chum no longer, but “Sir.” “Chum” was anarchy and the name of any twisty bleeder you knocked up against, but “sir” (for Thompson, out of naval nursery) was hierarchy, order, pay-day and peace.
+原：(V. S. Pritchett)
+引：I shut my eyes and she was again the same as she used to be: she was the hiss of steam, the clink of a cup, she was a certain hour of the night and the promise of rest.
+原：(Graham Greene)
+原：在所有的例子里，tobe是一个等号，但是方程式的两端是些什么奇异的东西呵！像在新派的电影片里一样，一些不必要的中间步骤全给取消了。
+原：这种方程式的用法不限于创作，可从下面一个从新闻杂志取来的例子看出：
+引：Henry V was all simple, engaging action, and Olivier gave it a clarion confidence and sweetness. Hamlet is action in near paralysis, a play of subtle and ambiguous thought and of even subtler emotions.
+原：(Time)
+原：这是堂而皇之的笔法，炫耀过甚，显得俗气。但其中方程式显然存在。在一张报纸的体育栏上，我又曾看见过这样描写一个网球选手：
+引：His play with X is tactics and strategy; his play with Y is pure dialectics.
+原：在以上一些例子里，真正使人吃惊的还不在方程式本身，而在性质极不相同的东西猝然并列，例如抽象的和具体的。抽象和具体并列也是一个老手法；某些现代写作的特别之处在于作者们通过具体事物和抽象概念的并列来造成一种现代的机智：
+引：I. . . came back by the dreary wall of the Vietnamese Sureté that seemed to smell of urine and injustice.
+原：(Graham Greene)
+引：He smiled brightly, neatly, efficiently, a military abbreviation of a smile.
+原：(Graham Greene)
+引：Round the corner . . . stood the law courts and the police station, a great stone building like the grandiloquent boast of weak men.
+原：(Graham Greene)
+引：She was convenient; but Dennis came of an earlier civilization with sharper needs. He sought the intangible, the veiled face in the fog, the silhouette at the lighted doorway, the secret graces of a body which hid itself under formal velvet.
+原：(Evelyn Waugh)
+原：在这些例子里，方程式是隐含的，连等号(动词tobe）也取消了，亦即更向精练前进了一步。
+原：而且，如果我们仔细看一下，我们就会发现自己已经进人比喻的境界了。
+原：我们这里所谓比喻包括一切明比和暗喻，一切形象。方程式其实就已经是一种“比”；取消了等号，即取消了最后一个中间步骤，使得两个相比的东西重叠起来，混合起来，就有了比喻。比喻是方程式的一种发展。
+原：古往今来，讲话写文，总少不了要用比喻。现代的比喻与过去又有什么不同？
+原：有些表面上的特点可以先谈。我们已经指出过所比事物的奇异。请再研究从Graham Greene引来的一例：
+引：It was past midnight when he drove into town. The houses were white as bones in the moonlight; the quiet streets stretched out on either side like the arms of a skeleton, and the faint smell of flowers lay on the air.
+原：(The Heart of the Matter)
+原：读着这段引文，我们如果对英美现代文学略有所知，总不免有一种似曾相识的感觉。它使我们记起一个诗人在1917年写的一节诗：
+引诗：Let us go then, you and I,
+引诗：When the evening is spread out against the sky
+引诗：Like a patient etherised upon a table;
+引诗：Let us go, through certain half-deserted streets,
+引诗：The muttering retreats
+引诗：Of restless nights in one-night hotels
+引诗：And sawdust restaurants with oyster-shells:
+引诗：Streets that follow like a tedious argument
+引诗：Of insidious intent
+引诗：To lead you to an overwhelming question . . .
+注原：. .：T. S. Eliot, “The Love Song of J. Alfred Prufrock," Collected Poems, p. 11.
+原：这一个诗人曾经用他的反传统的、不美的，甚至丑恶的现代形象（如在这里将黄昏比作一个上了麻醉药、躺在手术台上的病人）震惊了第一次世界大战后的英美文坛。他曾推崇17世纪玄学派诗人约翰·邓恩（John Donne）的许多诗，有一行更是经常引用：
+引诗：A bracelet of bright hair about the bone,
+原：他认为在这行诗里“最有力的效果来自突然的对照，即将闪亮的头发’同尸骨’二者所引起的联想突然放在一处”。“这种将许多形象和它们所引起的复杂的联想串连在一处的技巧，”他继续说，“是邓恩所熟悉的那个时代的戏剧家们写文章的特色，莎士比亚之外，在密特尔顿、魏勃士特、透纳诸人的作品里也常可见到，而且正是他们文字之所以生气勃勃的原因之一”。
+注原：的原因之一”：T. S. Eliot, Selected Essays (New York, 1932), p. 243.
+原：我们很难说格林在那段引文里直接模仿艾略特和邓恩——在一本小说里比喻的性质是由一定的情节和一定的场面来决定的，然而我们看到了同样的“突然的对照”，同样的“将许多形象和它们所引起的复杂联想串连在一起”的手法，而且，不完全是由于偶合，还有同样的绝望的漫长道路，同样的对死亡的苦思，对尸骨的神往。
+原：因此，这里的相似是骨子里的相似；换言之，问题不只是技巧上的接近，而更是精神上的默契。尽管两段引文的写作时间差了30年，诗人和小说家的基本态度是一个：感到幻灭。如果有所不同，那只在格林的写法更见干脆，其所表现的心情更见阴郁，而这也是理该如此的：格林的书出版在1948年，那时另一次世界大战结束不久，西欧许多地方还是一片废墟。
+原：所以比喻体现了时代精神，效力又非任何普通单词可比。比喻不只代表时代，而能给予时代以生动、集中、有效的表现。这样看来，将比喻当作一种装饰又是何等错误。故意拿来美化文章的比喻不是真正的比喻；真正的比喻是表达某一意义必不可少而且最为准确与清楚的手段，亦即任何语言重要的组成部分。
+原：但不是在所有的现代比喻里都可以寻着尸骨，也不是一切现代比喻都描绘输电的铁塔和倒闭的工厂，像在奥登（W. H.Auden）的早期诗里所见。大多数还是传统的比喻，简单、清楚、古老的形象，像巨石和太阳之类。但就是这些传统比喻在像格林那样的作家手中也带上了一种现代人的危机感：
+引诗：Darkness, when once it fell, fell like a stone.
+引诗：(The Quiet American)
+引：They looked like schoolboys, but with the Vietnamese age drops suddenly like the sun—they are boys and then they are old men.
+原：(Ibid.)
+原：或者是人与人间无法透过的隔膜：
+引：They [husband and wife] could say nothing now which wasn't formal: unreality cloaked their movements: although they could touch each other it was as if the whole coast line of a continent was already between them: their words were like the stilted sentences of a bad letter-writer.
+原：(The Heart of the Matter)
+原：也许我们已经引了过多的格林了，现在让我们来引别的作家，而且要引得长些，完全些。任何谈现代英语简练的人最后总不得不提到那位最为干净利落的作家—汉明威。这儿是从他在1952年出版的小说《老人与海》中挑来的一整个片断：
+注原：的一整个片断：选自1955年的伦敦版，第67—69页。
+引：As the sun set he remembered, to give himself more confidence, the time in the tavern at Casablanca when he had played the hand game with the great negro from Cienfuegos who was the strongest man on the docks. They had gone one day and one night with their elbows on a chalk line on the table and their forearms straight up and their hands gripped tight. Each one was trying to force the other's hand down onto the table. There was much betting and people went in and out of the room under the kerosene lights and he had looked at the arm and hand of the negro and at the negro’s face. They changed the referees every four hours after the first eight so that the referees could sleep. Blood came out from under the fingernails of both his and the negro's hands and they looked each other in the eye and at their hands and forearms and the bettors went in and out of the room and sat on high chairs against the wall and watched. The walls were painted bright blue and were of wood and the lamps threw their shadows against them. The negro’s shadow was huge and it moved on the wall as the breeze moved the lamps.
+引：The odds would change back and forth all night and they fed the negro rum and lighted cigarettes for him. Then the negro, after the rum, would try for a tremendous effort and once he had the old man, who was not an old man then but was Santiago El Cam-peon, nearly three inches off balance. But the old man had raised his hand up to dead even again. He was sure then that he had the negro, who was a fine man and a great athlete, beaten. And at daylight when the bettors were asking that it be called a draw and the referee was shaking his head, he had unleashed his effort and forced the hand of the negro down and down until it rested on the wood. The match had started on a Sunday morning and ended on a Monday morning. Many of the bettors had asked for a draw because they had to go to work on the docks loading sacks of sugar or at the Havana Coal Company. Otherwise everyone would have wanted it to go to a finish. But he had finished it anyway and before anyone had to go to work.
+引：For a long time after that everyone had called him The Champion and there had been a return match in the spring. But not much money was bet and he had won it quite easily since he had broken the confidence of the negro from Cienfuegos in the first match. After that he had a few matches and then no more. He decided that he could beat anyone if he wanted to badly enough and he decided that it was bad for his right hand for fishing. He had tried a few practice matches with his left hand. But his left hand had always been a traitor and would not do what he called on it to do and he did not trust it.
+原：这里的口语韵律，字句的故意重复，描写的准确和透彻，以及表面的简单之下的矫揉造作—这一切全是汉明威的典型笔法。作家像是只写实物，动作，一切都是客观的叙述，对于人物的内心活动则似乎没有谈到。但是仔细一看，我们便会发现内心世界仍然存在：这一世界有它的气氛和它的价值标准。手指甲下流出来的鲜血，在淡蓝色木板墙上随着煤油灯光移动着的黑人的巨大的身影，一个强者对于另一个强者的尊敬—“他是一个好人，又是一个伟大的运动员”
+原：这些创造了气氛，也泄露了一些价值标准。但是使我们完全抓住这个世界的价值标准的却是一个比喻：“他的左手一直是一个叛徒，不愿做他要它做的，因此他也不信任它。”
+原：汉明威在第一次世界大战之后的年代里，是以一个反战、反英雄主义的作家的姿态出现在英美文坛的。他属于“迷途的一代”。在风格上他也摆脱了文绉绉的笔法，力求写得实在，具体，文字要明亮而坚硬，句子要合乎口语习惯。但是正同这种反对掉书袋的写法本身又成为有无数赞美者和模仿者的另一种书袋一样，他的反英雄主义在骨子里还是英雄主义，只不过更有意识地趋向纯朴而已。于是我们看见一个奇怪的现象：一个为时髦人物所捧的流行作家却写西班牙的斗牛者，非洲的猎人，在古巴海面与鲨鱼和大自然搏斗的渔夫——总之，一些强壮的、坚决的、靠本能和天性行事的原始人，而不是神经质的欧美都市居民。汉明威有一种反理智的倾向，这是他的一个方面；但是同时他又曾是一个反法西斯主义的战士。《老人与海》是1952年在美国出版的，那正是麦卡锡主义像恶运似的压在每个善良的美国人头上，告密者成为名利双收的爱国者和民族英雄的时候。在老渔人对于他的叛徒似的左手的鄙弃里面，我以为我们是听见了汉明威向20世纪50年代之初的美国政治局面抗议的声音。无论如何，抗议的声音是听得清楚的，而且由于“叛徒”一字一直到整个情节的结束才出现，它带有特别的强调—它的力量是整个情节累积起来的力量。这个比喻告诉我们：在汉明威的个人英雄主义的内心世界里，最大的罪恶莫过于背叛和出卖。
+原：这样，一个比喻让我们看见了一个作家在时间的某一点上对于客观世界的反应换言之，他对于世界和人生的看法。
+原：写到这里，我希望已说明了我的论点。如果一个比喻能够包含这么多，表达这么多，那么结论是显然的：超过英语本身的表达手段，超过一切语法和词汇的因素，现代英语里最精练的手段是一个既属语言学范畴又属文学范畴的手段：比喻。
+原：1957年
+小题：1

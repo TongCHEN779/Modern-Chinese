@@ -1,0 +1,309 @@
+# 现代英语的多种功用
+原：语言的功用在于进行“交流” (communication)。这一点论者已多，无须多说。
+原：然而交流有多种多样，似乎还可商讨。另外，是否还有交流以外的功用，也似乎值得探索。
+原：在同一语言社会内部的成员之间，通过语言来交流的究竟是什么？一般的回答是：思想、感情。但是我们还可深人看看。
+原：显然，人们也通过语言来交换情报，即互相通报已经或正在发生的事情。现代英语中的陈述句(declarative sentence)就是经常拿来进行这类交流的。
+原：然而有没有纯粹的陈述、纯粹的事实叙述呢？说话的人的语调(intonation）就往往泄露了他的情绪或态度。听说有的英语广播机构要求它的广播员用一种客观的口气来报告新闻。事实上这种“客观”是一个“虚构”（fiction)。新闻的选择就是有观点、有立场的，新闻的陈述也很难做到没有情绪，有时候广播员竭力用一种四平八稳的声调叙述一件事情，但是人们只消拿他在叙述另一件显然是他所赞成或使他高兴的事情时所用的哪怕只有细微不同的另一种声调一比，也就可以看出他对所叙述的事情是不以为然或至少是态度冷淡的。
+原：其次，还有说话者的意图，也是交流中的一个因素。在现代英语里，经常有句子的语法形式与实际用意不一致的现象。形式上是一个问句，但实际上是一种要求：
+引诗：Is that mint sauce over there?
+引诗：Can you tell me the time?
+引诗：Will you please sign here?
+原：或者是一种谴责：
+引诗：When will you grow up?
+原：形式上是一个命令，实际上是客气的邀请：
+引诗：Do stay.
+引诗：Have a drink.
+原：与此相似，然而较难捉摸的则是表面上似是赞美，而实际上却另有意图的一类说话。例如在一次关于戏剧的讨论里，有人引一位批评家的话说：
+引：Mr. Jackson is a young playwright to be admired, I suppose.
+原：这个Isuppose就露出了说话者的意图。果然被谈及的年青剧作家反唇相讥说：
+引诗：I regret the inflection of "I suppose.”
+原：此外，不同阶层的人，还有不同的交流方式。一位英国文艺评论者写道：
+引：The working class communicate more through nonverbal means. If some one punches you on the nose, it means he disagrees with you. Apart from this, it would be obvious to an observer at a factory management board meeting who were the representatives from the shop floor. The working class man is likely to be less controlled and polished, more given to outbursts of feelings, or at least to revealing signs of his feelings.
+原：他甚至以他自己作例：
+引：As a working class person at a university where people were mainly middle-class, I often found myself unintentionally upsetting people who felt that I was being unnecessarily aggressive. But the problem is really acute in my marriage. I have noticed that in all mixed class marriages. There is an extra stress that is absent when people marry from the same class. If I speak normally, my wife feels I am being aggressive. If I shout, she says I am being violent. If I become violent, she says she will leave me. We are never on the same wavelength.
+注原：same wavelength.：Nigel Gray, The Silent Majority (1973), pp. 217-218.
+原：另一位英国评论者说明了原因：
+引：… we have to remember as well that the physical conditions of the working lives of men, and of some women, are often noisy, dirty and smelly. We all know this in our heads, but realise it freshly only if we pass through some of those deep caverns in Leeds where the engines clang and hammer ceaselessly and the sparks fly out of huge doorways and men can be seen, black to the shoulders, heaving and straining at hot pieces-of-metal: or through the huge area in Hull which has a permanent pall of cooking fish-meal over it, seeping through the packed houses. The heavy, rough and beast-of-burden work is still there to be done and working class people do it. These are not conditions which produce measured tones or the more padded conversational allowances.
+注原：conversational allowances.：Richard Hoggart, The Uses of Literacy, 1957 (Pelican Books, 1958), pp. 88-89.
+原：以上只是说，在交流之中，有各种复杂因素。但是我们却又不能从此断定：关于事实的交流根本不可能。大量的科技文献就是为交流事实、交流情报而写作和出版的。在这方面，英语在当今世界上起着突出的作用。几年前有人统计，世界上88%的科技文献是写成或译成英语的(其中绝大部分是原来就用英文写的，小部分则是在以俄、德、法等语发表后很快译成英文的)。并且还出现这样的现象，即在瑞典、意大利、日本等几个非英语国家里，计算机、核子物理等方面的科技人员在讨论专业时也越来越多地用英语（而不是他们的本族语）进行交流。
+注原：）进行交流。：根据B. Lott, “English in the teaching of science throughout the world," Science and Technology in a Second Language (CILT Reports and Papers 7, December 1971)
+原：与此同时还出现了越来越多的外国人用英文写文章的现象，而且不限于科学著作，还用英文从事文艺创作，写出了小说、剧本、传记甚至于诗歌。非洲尼日利亚的Chinua Achebe 和 Wole Soyinka，肯尼亚的James Ngugi，加纳的George Awooner-Williams (现改名Kofi Awooner）和A. K. Armah，南非的Ezekiel Mphahlele、Lewis Nkosi和 Athol Fugard，拉丁美洲地区特立尼达的V. S. Naipaul,印度人R. K. Narayan、Dom Moraes、Nirad C. Chaudhuri 以及较早的Mulk Raj Anand，等等—他们都是在更高、更富于想象力的一层上用英语进行了思想、感情的交流。他们既使用了英语，也以各自独特的方式在不同程度上影响了或丰富了它。
+原：伴随着出现的就是更大规模的翻译活动。这是一种双向交流。大量的英语书刊（特别是科技、贸易、文学、航海、体育方面的）在译成世界各国语言，另一方面则有大量的外国书刊在译成英语。口译方面的活动规模更大。我们在这里只谈一点：英语文学翻译。近年来译成英语的外国文学作品在数量和质量上都进入一个新的繁荣时期。许多过去已有出色译文的各国名著被重新翻译出版，例如《企鹅古典丛书》(Penguin Classics)就是受到欢迎的，其主编人E. V. Rieu对译者只提出两个字的要求：“Write English!”这是以“顺”为主的翻译原则，但是这个“顺”必须用现代地道英语表现出来，Rieu自已就以荷马史诗的新译实践了这个主张。针锋相对地，俄国血统的美国作家Nabokov则完全用直译的办法译了普希金的《叶甫盖尼·奥涅金》，提出了maximaltranslation的主张，亦即要：
+引：. . . rendering as closely as the associative and syntactical capacities of another language allows the exact contextual meaning of the original.
+注原：the original.：转引自Peter Newmark, “The theory and craft of translation,” Language Teaching and Linguistics Abstracts, No. 1 (1976)。
+原：为了做到这一点，他不惜一切代价：
+引：In fact, to my ideal of literalism I have sacrificed everything (elegance, euphony, clarity, good taste, modern usage and even grammar) that the dainty mimic prizes higher than truth.
+注原：than truth.：转引自George Steiner, After Babel (1975), p. 315。
+原：看来这存在已久的直译意译之争还要继续下去，但是最好的检验标准仍然是译文本身的质量。绝对的意译等于否定翻译，绝对的直译也被多次的尝试证明为此路不通（Nabokov的译文就遭受俄文大师Gerschenkron的否定。)。许多好的译者总是兼采直译意译之长，而且不论根据什么理论，好的译文才会受到读者欢迎，而只有为读者接受，译文才起了交流作用。
+注原：on的否定。：Alexander Gerschenkron, “A Manufactured Monument,” Modern Philology LXIII (1966), p. 340.
+原：拿我们中国古典文学作品来说，近年来也是新译迭出。《红楼梦》有了两个英文全译本，就是显著的例子。《西游记》也至少有两人在作全译。《史记》、《世说新语》等散文作品，陶潜、谢灵运、阮籍、李白、苏东坡、陆游的诗，辛弃疾的词，李贺、李商隐的晚唐诗，都有了第一次或更好的译本。大型的中国旧体诗选也出版了，即柳无忌与罗郁正主编的SunflowerSplendor(1975)，其中译文虽然不是全都出色，却都是重新译过的。以前译中、日文作品，英国人ArthurWaley曾经受到推崇，但是现在在日文作品方面E. G. Seidensticker新译的《源氏物语》公认为超过了他，而在中文作品方面，他对于《西游记》等作品所采取的选译法受到指摘，他的汉唐等朝诗歌的译文也有不少已被新译代替(但他译的白居易诗仍然是卓越的)，而他所未曾涉足的许多“禁区”(如杜甫诗、晚唐诗、宋词）也被后人一一突破了。
+原：对于现代英语中翻译事业的繁荣，上面提到的主编兼翻译家E.V. Rieu是感到兴奋的，他说：
+引：Translation in England is once more approaching Elizabethan standards. And the Americans, too, judging by their output and its quality, are keenly aware of the importance of the art.
+注原：the art.：–“Translation,” Cassell’s Encyclopedia of Literature, ed. S. H. Steinberg, Vol. I (1953).
+原：伊利莎白朝的翻译运动是对英国文化、文学、语言都产生了重大影响的，现在这另一个伟大的翻译时代的出现，不仅在世界上若干种文化、文学之间搭了桥梁，而且必然要对今天和明天的英语产生重大影响。
+原：把“交流”这一概念从语言学家的技术性的定义解放出来，我们看到的就是这样一幅波澜壮阔的世界图景。
+小题：二
+原：然而“交流”问题还有另外一面，那就是在交流中语言不是用来表达思想感情，而是用来遮盖或掩饰思想感情。
+原：有各种各样、不同程度的遮盖与掩饰，从用好话说坏事、不体面的事到大白天说瞎话甚至用沉默来作为遁术。
+原：现代英语里有两种并存趋势：一是对过去常要遮盖、掩饰的事或物直言不讳，于是许多脏话、骂人话进了客厅和词典；另一是出现了许多新的“婉词” (euphemism)，如劳资关系称为industrial relations，罢工称为industrial action，会谈顺利称之为productive，不顺利称之为counterproductive,一种武器将要废弃不用或一个工厂或企业快要关门称之为phase itself out，等等。这类婉词共有的特点是：堂皇化，抽象化。
+原：至于同样的话（特别是政治名词）而在不同的人之间有着差异巨大甚至完全相反的意义的现象，也是常见的。只需听一个西方政治人物用英语召开的新闻招待会，你就会发现问答之间都是既有真话，又有假话，既有直说，又有遮掩，而在这种斗智的场面上，玩弄政治名词更是常有之事。
+原：这一类话只需听者注意实质，注意上下文，注意社会背景，并不十分难懂。比较难懂的——特别是对外国学生来说—可能是“言非所意”的一类和所谓“私人语言”。
+原：“言非所意”的情况在现代文学作品中有许多例子。一篇现代美国短篇小说中，两个人在争论着怎样对待一个从疯人院逃出来的人，一个要捉他，一个要保护他，于是有这样一段对话：
+引：“. . . Then one night he just disappeared. Left, you might say, just went, and nobody ever saw hide or hair of him again. And then I come along and find him here," said Mr. Hatch, “all settled down and playing the same song."
+引：“He never acted crazy to me,” said Mr. Thomson. “He always acted like a sensible man, to me. He never got married, for one thing, and he works like a horse, and I bet he’s got the first cent I paid him when he landed here, and he don’t drink, and he never says a word, much less swear, and he don't waste time runnin’ around Saturday nights, and if he's crazy," said Mr. Thomson, “why, I think I’ll go crazy myself for a change."
+引：“Haw, ha,” said Mr. Hatch, “heh, he, that’s good! Ha, ha, ha, I hadn’t thought of it jes like that. Yeah, that's right! Let’s all go crazy and get rid of our wives and save money, hey?" He smiled unpleasantly, showing his little rabbit teeth.
+引：Mr. Thomson felt he was being misunderstood. . . .
+原：(Katherine Anne Porter, Noon Wine)
+原：这个远方来人所说的最后一段话完全是讽刺性的反话。当地主人则由于自己言不尽意而对自己不满。这里作者写出了来人的可憎，替后来他的被杀留下伏笔；同时，我们也看见了人与人之间交流是怎样曲折的事情。
+引：再请看下面的对话，也是从一篇现代小说里摘录的：
+引：“It's been a very strange day,” she said. “Hadn’t you ought to put your hat on even under the canvas at noon? You told me that, you know."
+引：“Might put it on,” said Wilson.
+引：“You know you have a very red face, Mr. Wilson,” she told him and smiled again.
+引：“Drink,” said Wilson.
+引：“I don’t think so,” she said. “Francis drinks a great deal, but his face is never red.”
+引：“It’s red today," Macomber tried a joke.
+引：“No," said Margaret. “It's mine that's red today. But Mr. Wilson's is always red."
+引：(Ernest Hemingway, “The Short Happy Life of Francis Macomber")
+原：这里red face既有实义（猎手兼响导Wilson的脸给非洲的太阳照得很红)，又有象征意义(去打猎的富翁Macomber一遇狮子就给骇跑了，因此丢了脸，他的妻子Margaret更是替他感到羞耻)。后来还有这样一段下文：
+引：“Here comes the Memsahib," he said. She was walking over from her tent looking refreshed and cheerful and quite lovely. She had a very perfect oval face, so perfect that you expected her to be stupid. But she wasn’t stupid, Wilson thought, no, not stupid.
+引：“How is the beautiful red-faced Mr. Wilson? Are you feeling better, Francis, my pearl?”
+引：“Oh, much,” said Macomber.
+引：“I’ve dropped the whole thing,” she said, sitting down at the table. “What importance is there to whether Francis is any good at killing lions? That's not his trade. That's Mr. Wilson's trade. Mr. Wilson is really very impressive killing anything. You do kill anything, don't you?”
+引：“Oh, anything,” said Wilson. “Simply anything.”…
+原：小说里的对话并不能做到像在真实人生中一样，汉明威还免不了模式化(stylized)的毛病，但是包特的这一段对白却是写得特别逼真的，曾经引起不少人问她是从什么地方听来的，否则怎么能写得那样如见其人？无论如何，虽然经过作家的加工，这两段话，都反映了一个确实存在的现象，即在交流之中，有些话并不代表真意，有些话甚至是反话，而且不只是“言非所意”，还有“意在不言中”的情况。
+原：这也就是为什么学习英语的人绝不可低估了解内容的困难，为什么他必须注重上下文，注重社会背景，为什么他不能不读文学作品，因为只有文学作品能提供最多样的上下文与最深刻的社会背景。
+原：但是另外还有一个现象，更使外国学生感到困难的，即一个英语本族语者在同外国人或本国陌生人讲话时所用的语言不难了解，而当他同他的家人、熟朋友、密切的同事等等讲话的时候，他用的语言则使外国人感到非常难解。这里面有非语言的因素，例如他说的事情是外人不知的，但是仍然有语言上的特点所造成的困难，这个特点即是文体学家所研究的“语域”特点，其极端的表现则是所谓“私人语言”。
+原：我们没有能够寻到“私人语言”的录音，于是又求助于那无所不包的文学作品：
+引诗：What was it like?'
+引诗：'Anywhere.'
+引诗：The people you stayed with?’
+引诗：'Ordinary.'
+引诗：‘So why go?’
+引诗：To see what it was like.’
+引诗：⁣
+引诗：She pulled him to her. You’re just a baby.
+引诗：Yes.'
+引诗：Upset.'
+引诗：I’m not upset. I’m panicking. Love me.'
+引诗：I do. I do love you.
+引诗：For ever.'
+引诗：How'
+引：Love is not love which alters when it alteration finds. Quote.
+原：(Alan Garner, Red Shift)这一段其实算不了真正的“私人语言”，只不过有点近似而已。问答双方都是讲得简洁，把所有不必要的说明性的话语统统去掉了，在好几个地方就只说一个字(anywhere是表示说话者刚到过的那个外国城市也很平凡，同任何别的地方差不多，而最后一个quote则是指出对方在引用莎士比亚的名句)。这一点，以及这段话里的短促的口语节奏，确是表现了某些英国青年嘴上所讲的当代英语的特色。
+原：在同行之间的谈话里，则又出现一些只流行于小圈子内部的行话与术语。下面是两个大学教师的对白：
+引诗：I suppose I don’t believe in group virtue . . .
+引诗：Which, I imagine, is why you teach sociology and I
+引诗：teach literature.'
+引诗：Ah, yes, but how do you teach it?
+引诗：Do you mean am I a structuralist or a Leavisite
+引诗：or a psycholinguistician or a formalist or a Christian
+引诗：existentialist or a phenomenologist?'
+引诗：Yes.'
+引诗：Ah, well, I’m none of them.'
+引诗：(Malcolm Bradbury, The History Man)
+原：group virtue是社会学名词，而从 structuralist 起的一长串名词是指的英美文学批评方面的各种流行派别，即结构主义派，F. R.Leavis的追随者，心理语言学派，形式主义派，基督教存在主义派，现象学派。这些词汇的出现也带来了这两个谈话者所处的环境的特殊气候。对于不习惯这种气候的局外人，这样的语言是起不了多少交流作用的。
+小题：三
+原：语言通常是在干工作、办公事、处理日常人生里各类事务时用的，是有“正经”目的的。
+原：但这却并不是使用语言的唯一目的，因为人们也通过语言来开玩笑，说俏皮话，或显示自己的口才、文才，等等。换言之，语言也有游戏功用。
+原：有一位著名的英国语言学家到北京来讲学，曾经举了他自己与他的英国同伴在经过北京动物园时的一段对话来说明这一点。
+引诗：—So this is the Peking Zoo. Well, the Peking Zoo
+引诗：made history, you know.
+引诗：—How?
+引诗：—Pandawise.
+引诗：—What a horrible word!
+原：这里的语言的游戏功用见于pandawise一词，或更确切地说，见于-wise这个时髦的后缀。-wise作为后缀不自今日始，clockwise, anticlockwise (意指in the direction of)或crabwise (意指in the manner of)都是早已有了的，但是近来多了一个新用法，意指in connection with、with regard to，于是出现了许多由名词和-wise组成的副词：taxwise、moneywise、saleswise、cricketwise等等，都是指与某事某物有关，或针对某事某物某方面而言。这位语言学家用pandawise是说：北京动物园成功地实现了大熊猫的人工授精，因此针对这方面来说，它是创造了历史的。由于要说得不那么严肃，所以他即景生情，创造了这个pandawise的新词。自然，这个新词只有一瞬间的生命，大家笑过一阵，它也就从人们的记忆里消失了。
+原：但是语言的游戏功能却不是时间所能摧毁的，它不仅是存在已久，到处都有，而且有无穷的生命力。它是人民语言里常见的现象。孩子们从小就唱游戏性的儿歌：
+引诗：1. Jack Sprat could eat no fat,
+引诗：His wife could eat no lean;
+引诗：And so between both, you see,
+引诗：They licked the platter clean.
+引诗：2. Tell tale, tit!
+引诗：Your tongue shall be split.
+引诗：And all the dogs in the town
+引诗：Shall have a little bit.
+原：英国工人之间流行着游戏性的rhymingslang，例如用plates of meat 来代表 feet, trouble and strife代表wife,更曲折一点的如用sky来代表pocket，其过程是：原来sky-rocket与pocket押韵，后来把rocket省略了，就变成sky= pocket;类似的情况还有daisies = boots(原是daisy roots与boots押韵), Ask the Christmas = Ask the guard (原是Christmas card与guard押韵，后来把card省略了)。
+原：此外，双声、叠韵、一语双关、近似的复合词等等，也都显出了语言的游戏功用，在现代英语里，例子也是俯拾即是：
+引诗：1. beerage (peerage won on beer profits)
+引：2. If the Middle East touches people's hearts,
+引：inflation touches their pay packets.
+引：3. the who's who of what's what (伦敦Times报
+引：为扩大销路而登的广告)
+引：4. They tell us we must be traffic-conscious. How
+引：could we be otherwise? How not be concussion-
+引：apprehensive, annihilation-evasive, and similar
+引：compound words?
+引：5. London has been cosmopolitanised, democratised,
+引：commercialised, mechanised, standardised,
+引：vulgarised so extensively that one's pride
+引：in showing it to a foreigner is changed to a
+引：wholesome humility.
+原：游戏可以是为游戏而游戏，但游戏也可以有严肃的用意。《红楼梦》里说的“满纸荒唐言，一把辛酸泪”就是指的这个。据说有一次萧伯纳碰见大财阀大报阀Northcliffe，后者见这老头儿又干又瘦，就说了一句：
+引：The trouble with you, Shaw, is that you look as if there were a famine in the land.
+原：萧立刻作了这样的回答：
+引：The trouble with you, Northcliffe, is that you look as if you were the cause of it.
+原：两人都作了语言游戏，本来财阀想取笑萧伯纳，不料反给萧挖苦了一番。两句话结构一样，萧只更动了两三个字就有力地回击过去，显示了他的急智和他的锐利的词锋。
+原：不只是有单句的幽默、机智、讥讽，还有成段的滑稽式的模仿(parody)，嘲弄式的学样(take-off)，还有整篇整本的饱含深意的游戏笔墨，这后者就是讽刺文学。60年代以来，有几部美国长篇小说用一种独特的开玩笑的方式揭露了美国社会里荒谬万分、极不合理的一面，人们称之为“黑色幽默”。这类小说里的代表作之一是海勒的《军规二十二条》(Joseph Heller, Catch-22, 1961),其中有这样一段：
+引：Yossarian looked at him soberly and tried another approach. “Is Orr crazy?”
+引：“He sure is," Doc Daneeka said.
+引：“Can you ground him?”
+引：“I sure can. But first he has to ask me to. That's part of the rule."
+引：“Then why doesn't he ask you to?"
+引：“Because he’s crazy,” Doc Daneeka said. “He has to be crazy to keep flying combat missions after all the close calls he's had. Sure, I can ground Orr. But first he has to ask me to."
+引：“That's all he has to do to be grounded?”
+引：“That's all. Let him ask me.”
+引：“And then you can ground him?”
+引：“No. Then I can’t ground him."
+引：“You mean there's a catch?”
+引：“Sure there's a catch,” Doc Daneeka replied, “Catch-22. Anyone who wants to get out of combat duty isn't really crazy."
+引：There was only one catch and that was Catch-22, which specified that a concern for one's own safety in the face of dangers that were real and immediate was the process of a rational mind. Orr was crazy and could be grounded. All he had to do was ask; and as soon as he did, he would no longer be crazy and would have to fly combat missions. Orr would be crazy to fly more missions and sane if he didn’t, but if he was sane he had to fly them. If he flew them he was crazy and didn't have to; but if he didn't want to he was sane and had to. Yossarian was moved very deeply by the absolute simplicity of this clause of Catch-22 and let out a respectable whistle.
+引：“That's some catch, that Catch-22," he observed.
+引："It's the best there is," Doc Daneeka agreed.
+原：这真是一段妙文，把美国军队里的官僚主义写得何等具体，其内情又是何等荒谬!最后的一问一答更显出从马克·吐温以来的美国讽刺文学的特色：口语体，短句子，简单的词汇，不露感情的平板口气，隐藏在赞美后面的连说话者本人也未必意识到的巨大讽刺。
+原：附带地说，Catch-22一词已经进入字典，成为一个固定的形容词，如说aCatch-22 situation之类，而字典之所以这样做，正是因为它早已在谈话和文章里经常有出现。下面是较近的一例：
+注原：已经进入字典：例如Concise Oxford Dictionary第6版(1976), p. 156。
+引：Oxford and Cambridge despised the study of English. The new linguistic scholars were in a Catch-22 situation, for they could not propagate the new learning without a degree in it, and they could not get a degree in what they themselves were creating.
+引：(Anthony Burgess, TLS, 30 September 1977)
+原：游戏功用对于语言是重要的，正同游戏是人们生活里所绝不可少的一样。取走了游戏语言，就是取走了广播和电视上的全部相声和喜剧，取走了全部幽默和讽刺文学，也取走了我们日常谈话里的全部笑料和风趣。
+原：即使只是为游戏而游戏，只是讲究语言运用的艺术从而感到乐趣，回头来也是有助于语言的，因为这样的游戏会使人们将语言运用得更伸缩自如，更活泼，更富于想象力，而具备了这些品质，这一语言也就能更好地发挥它的别的功用。
+小题：四
+原：语言还有一种双重功用，即既能保存过去，又能探索将来。
+原：20世纪流行的是所谓共时语言学(synchronic linguistics), 19世纪学者所研究的则被称为历时语言学（diachronic linguistics)。当De Saussure及其弟子初起之际，人们竞以当前语言为研究对象，而将语言在历史上的变迁种种搁在一边。研究当前语言确是当务之急，而且果然一扫学究气，做出了重大成绩；然而以为当前就是一切，则又片面了。且不说语言后面有社会与文化，而社会与文化是有历史的，就从语言本身来说，共时之中就包含着历时，当代的语言之中就存贮着过去的积累：语音、句子结构、词汇莫不如此。单从词汇来说，许多单词词义的丰富多彩正是由于有历史上的不断变化与补充，而一旦从单词进入到词组与句子，我们就看见有两个重要因素跨越过去与现在而起着作用：其一是历代人民所喜爱的成语、谚语、民歌、童谣等等所组成的口语及口头文学传统，其二是历代文学家、思想家、政治家、群众中的其他优秀人物所留下的特创的词、说法、比喻、形象、隽语等等所组成的笔头文学传统。这两者又是互为滋养、互相增益的。例如英美人民中间形容空气之类的浓厚，常用一个说法thick enough to cut with a knife，就是时间久远而又是多人在各种场合用过的，这当中就有作家。19世纪初年，平民政论家William Cobbett的Rural Rides一书开宗明义第一句就是：
+引：Fog that you might cut with a knife all the way from London to Newbury.
+原：(1821)
+原：20世纪第二次世界大战以后，这个说法仍然不断出现，或在流行小说里：
+引诗：Moreover, the hostility to white men is thick
+引诗：enough to cut with a knife.
+引诗：(Herman Wouk, The Winds of War, 1971, p. 801)
+原：或在工人谈吐里：
+引：You can cut the heat with a knife, especially when it gets up in the nineties.
+原：(Studs Terkel, Working, 1972, p. 164)
+原：但也出现在美国现代诗的名篇里：
+引诗：You could cut the brackish winds with a knife
+引诗：(Robert Lowell, “The Quaker Graveyard in Nantucket,"
+小题：VII)
+原：以上只是笔者一个短时期阅读中所见，远不是周详的调查，然而已清楚地证明这类民间说法的持久的生命力。
+原：同样，从古以来的文学传统在现代英语里也是一个强大的存在。莎士比亚的例子已经无须再举了，就是像蒲伯那样一个影响远不及莎士比亚的18世纪诗人，也仍然继续以他的名句(a little learning is a dangerous thing; fools rush in where angels fear to tread; damn with faint praise; to err is human, to forgive divine; who breaks a butterfly upon a wheel?等等)滋润了、光彩了现代一般人的谈吐。
+原：然而又不是一切过去的东西都存在了下来。时间起了巨大的冲刷与淘汰作用，“变”是根本的、经常的，只不过句子结构变得慢些，词汇变得快些，特别是在经过一次大的事件(如世界规模的战争)之后。现代英语里，不仅有大量的新词，而且许多旧词带上了新义，例如：erode(their superiority in this area is not going to be eroded; her reputation has been eroded by all this talk about her private life; there is no erosion of principles), rhetoric (Mexico has given up the land reform rhetoric, and also the third world rhetoric), dimension (add a new dimension to; it reveals the absence of a strong philosophic dimension to Wilson's mind; the Scottish dimension will not disappear from British politics), profile (lower its negotiating profile), cosmetic (he made some changes, but they were cosmetic; come up with some cosmetic measures), scenario (the scenario for the coup had been worked out), dialogue (start a North-South dialogue), credibility (credibility gap; has no credibility abroad), structure 作为动词(no change in the structuring of articles; a text is a structured whole; his highly structured style of writing), distance作为动词(the political parties are distancing themselves from the military government)，等等。我们在前面谈“婉词”时提过的堂皇化、抽象化的趋势在这里也是明显的。科技的进展创造了大量的新词、新说法，也赋予若干旧词以新义。例如elegant这个形容词原意是“优美的”、“精致的”，一般用来形容服饰、举止、风格等，现在增加了一个新义：(of ideas)neat and simple: an elegant piece of reasoning; an elegant scientific proof (Longman Dictionary of Contemporary English, 1978)。根据OED Supplement来看，这个新义从50年代以来就已确立，它所举的50与60年代的例子有：the most elegant discussions (1952)；this operation . . . was sensitive and it was elegant (1966) ; MacNeish's demonstration is particularly elegant because he could trace the whole processes in a small, almost self-contained area (1966),可见这个新用法是首先在科学界流行的，以至今天有不少通俗作家都说起Einstein's elegant formula之类的话来了。
+原：然而创新最力、影响最大的仍然要数文学家。一方面，他们刷新旧的，摈弃陈词滥调。另一方面，他们创造新词，试验新的写作样式，引入新的韵律和形象，以至对一个文学品种进行全面的改革。
+原：这样的语言活动不是凭空出现的，而总是为了要满足表达新的内容的迫切需要。历史上，伴随着一个大的文化运动或作为它的前驱，总是要出现一场语言的大改革：欧洲文艺复兴运动之前有古希腊文的再起，中国五四新文化运动中有文言与白话之争。英国文学史上几次诗歌用词的辩论也不只是语言问题。当华兹华斯等浪漫派诗人反对18世纪英国诗中的虚饰的空洞的词藻，提出要用“一种更朴素又更强调的……真正的人的语言”来写诗的时候，他们就明白宣告是为了要表达“自然流露的强烈感情”—具体说，就是第一代浪漫诗人在法国大革命的震撼下始而欢欣继而痛苦的感受。时间再往前流，再一个世纪过去，浪漫派的诗歌用词也从清新而变为滥调了，于是在第一次世界大战前后，另一代的诗人起来，要求另一次语言的更新。不只是诗人，还有小说与传记作者，还有文艺评论家；不只是文学，还牵涉到音乐、绘画、雕刻建筑等其他部门；不只是英美，而是法国首先发难，后来又传播到整个欧洲、美国和拉丁美洲：一个现代主义潮流出现在大半个世界。
+原：现代派里是什么人都有的：从无政府主义者直到法西斯主义分子，其出发点与归宿也各不相同，然而有一点是共同的，即他们都意识到20世纪初年科学和生产上的巨大进展给资本主义世界带来了新的更尖锐的社会矛盾，于是他们要求用新的语言、新的艺术手法来表达新的现实和他们在这样一个变动时期的新的心情。
+原：现在，几十年又过去了，各类“新写作”、“新方向”的文集、选本蒙上了灰尘，那么，这些作家在英语上又留下了什么痕迹，对英语的潜力的发掘又取得了什么比较有点长远意义的成果呢？
+原：我们先来看看他们做了些什么。大致说来，他们进行了两类试验。
+原：一类试验从形式入手，由创造个别新词进到作品整体结构上的改革，可以拿Joyce的一段文章为例：
+引：. . .Ho hang! Hang ho! And the clash of our cries till we spring to be free. Auravoles, they says, never heed of your name! But I'm loothing them that's here and all I lothe. Loonely in me loneness . . . . We pass through grass behush the bush to. Whish! A gull. Gulls. Far calls. Coming, far! End here. Us then. Finn, again! Take. Bussoftlhee, mememormee! Till thousendsthee. Lps. The keys to. Given! A way a lone a last a loved a long the
+原：这是他的小说FinnegansWake(1939)的最后一段，末句未完，半途倏然而止，为的是要回头接上此书第一页的开始一句：
+引：riverrun, past Eve and Adam's, from swerve of shore to bend of bay, brings us by a commodious vicus of recirculation back to Howth Castle and Environs.
+原：而Joyce之所以要这样做，是为了要表示全书构成一个圆周式的整体，因此头即是尾，尾也是头，而这一点又是为了要表示阅读本书就是一个连续不断的过程。这是结构上的试验。从语言本身看，作者在这里是充分利用了英语有复合词、拟声词和双关语等等的特点，然而又加以改造，例如上引第一段开始的Ho hang! Hang ho!实是中国“黄河” (Hwang Ho)的名词变成，下面一句的Auravoles则是法语au revoir（再见)加上aureole（光环）等词形成，而整段则是表示一条河在不断涌流，直到进入大海。Joyce并不是在此卖弄学问或故弄玄虚，而是要让词的声音和所唤起的其他词的回响造成一种音乐效果，让读者在即使不懂个别词义的情况下也能意识到这里是传达着一种“流逝”的总印象。附带说一句：这类手法以前在英国诗里是颇有些人用过的，但把它用来写长篇小说，这却以Joyce为第一人。
+原：这样的作品能够被人理解么？毫无疑问，一般读者是只会感到十分困难的。然而也颇有一些人对此书发生兴趣。1963年，当美国著名理论物理学家Murray Gell-Mann (1969年诺贝尔奖的获得者）提出基本粒子可以再分为更小的成分时，他把这个成分的名字定为quark(“夸克”)。这个字他是在Joyce的FinnegansWake里寻到的。一个物理学家居然涉猎这本连不少文艺批评家都认为是天书般难懂的作品，真可谓尖端惜尖端了。
+注原：e里寻到的。：quark实际上是旧词，1860、1893年都有人作为动词用过，指（蛙、鸦等）呱呱地叫。Joyce在此是旧词新用。
+原：如果说这样的事出于偶然，那么当代苏格兰大诗人Hugh MacDiarmid对Joyce的敬意就完全是长期思考与学习的结果了。他不只是佩服Joyce，而且还立志要把Joyce所做的一切实践于苏格兰。果然，他也在自己诗里用了大量的拟声词，复合词，特别从方言词典里挑来的苏格兰古词，后来又用了大量古代和现代的外语词（梵文、古希腊文、汉语，直到法、德、西、意、俄语等等)，大量来自外国作品的引语和典故。他认为语言是“心智生活的中心神秘处”：
+引诗：The painful and ecstatic awareness
+引诗：Of language as the central mystery
+引诗：Of the intellectual life, the great obsession
+引诗：With language and the point of consciousness
+引诗：(In Memoriam James Joyce, 1955)
+原：换言之，他把刷新语言同加深人的敏感联系在一起，因此他认为他同Joyce两人所进行的创新的“冒险”是有重大意义的：
+引诗：That is what adventuring in dictionaries means,
+引诗：All the abysses and altitudes of the mind of man,
+引诗：Every test and trial of the spirit,
+引诗：Among the debris of all past literature
+引诗：And raw material of the literature to be.
+原：何止是古今的文学!MacDiarmid还进而要将文学与科学结合起来，写出了这样的诗：
+引诗：And, constantly, I seek
+引诗：A poetry of facts. . .
+引诗：The beautiful relations
+引诗：Shown only by biochemistry
+引诗：Replace a stupefied sense of wonder
+引诗：With something more wonderful
+引诗：Because natural and understandable.
+引诗：Nature is more wonderful
+引诗：When it is at least partly understood . . .
+引诗：(The Kind of Poetry I Want, 1961)
+引诗：⁣
+引诗：以上是一类试验。
+原：另一类试验不以创造新词为出发点，而致力于创造新的韵律和新的形象。
+原：在韵律方面，特别显著的是诗的散文化所带来的变化。英语现代诗当然仍有歌唱式的韵律，Dylan Thomas的作品里就响着咒语式的迷人音乐；但是主要的倾向，特别在现代派崛起之初，却是散文化的自由诗体和口语韵律。这是对晚期浪漫派的优美而无力的音乐的故意示威。这也是惠特曼的美国势力大规模打进英国诗坛的明证。影响所及，连诗的翻译也以摈弃脚韵的自由诗为主。19世纪末年，H.A.Giles等人译中国诗，是硬将唐诗套入浪漫派末流的四行体形式的，脚韵的安排主要是abab，加上用词上追求传统的“诗意”，读起来就像是三四流的维多利亚时期英国诗。等到ArthurWaley等人起来，他们抛弃了脚韵和诗歌用语的老套，而用自由诗体和白描手法，着重形象、意境和气氛的移植，于是一时显得十分新鲜。正是由于有这段历史，至今英美译得比较成功的中国古诗绝大多数是不押韵的。
+原：见诸散文作品的，则是韵律上的放松，灵活，低调，插入语多，没有过分肃穆或过分堂皇的调子，甚至多用停顿和静默。这后者可以 Harold Pinter的作品为例。在这个被人称为“荒诞派”的剧作家所写的话剧或电影脚本里，对话总是减到最低限度，沉默冷场处总是很多，这就更使人感到作家所写的是一个异样荒凉的、光秃秃的精神世界。
+原：然而引起更大注意的则是新的形象。20年代，T.S. Eliot等人以新奇甚至怪诞的形象令文坛侧目：
+引诗：When the evening is spread out against the sky
+引诗：Like a patient etherised upon a table
+引诗：⁣
+引诗：I have measured out my life with coffee spoons.
+引诗：⁣
+引诗：He knew that thought clings round dead limbs
+引诗：Tightening its lusts and luxuries
+引诗：⁣
+引诗：Streets that follow like a tedious argument
+引诗：Of insidious intent
+引诗：To lead you to an overwhelming question
+原：这里有现代科学的影子(a patient etherised upon a table)，有现代有闲阶级的百无聊赖的生活的反映(measured out my life with coffee spoons),更多的则是一种从17世纪英国诗人邓恩(John Donne)所学来的“玄学式的机智”。然而Eliot的这些形象给予英语的影响并不深，人们现在引用的是他的另外几个词句：
+引诗：the intolerable wrestle with words
+引诗：⁣
+引诗：I know the voices dying with a dying fall
+引诗：⁣
+引诗：This is the way the world ends
+引诗：Not with a bang, but with a whimper.
+原：这里仍然有形象。特别是最后这一bang与whimper的对照，是不少人至今在日常谈话里也有时借用的。显然，过分奇幻的形象如昙花一现，而字面并不特殊，然而切近人生基本处境的形象则存在了下来。
+原：30年代，W.H. Auden等人的诗里又出现一种以当代时事与心理分析结合在一起的形象：
+引诗：In the deserts of the heart
+引诗：Let the healing fountains start,
+引诗：In the prison of his days
+引诗：Teach the free man how to praise.
+原：还有一种新的（以别于18世纪诗歌里那种老的）拟人化的形象：
+引诗：Time that is intolerant
+引诗：Of the brave and innocent,
+引诗：And indifferent in a week
+引诗：To a beautiful physique,
+引诗：⁣
+引诗：Worships language and forgives
+引诗：Everyone by whom it lives;
+引诗：Pardons cowardice, conceit,
+引诗：Lays its honours at their feet.
+原：40年代、50年代……不只是诗里，就在散文作品里，也有许多带着明显的现代色彩的形象不断出现：
+引诗：The ugliness was like handcuffs on his wrists.
+引诗：(Graham Greene, 1948)
+引：Every kilometre a small mud watch-tower stood up above the flat fields like an exclamation mark.
+原：(Graham Greene, 1955)
+引：He had known these faces before—they were not so different from the cramped, mean, stern, brave, florid, bestial, brutish, narrow, calculating, incurious, hardy, wily, leathery, simple, good, stingy, small-town faces he had once been familiar with in his outfit overseas.
+原：(Norman Mailer, 1968)
+引：As she left him, the boy's face was first blurred, then obliterated by the unconscionable fog.
+原：(Patrick White, 1976)
+引：The afternoon dissolved into rain, which reduced every face, especially Mrs. Roxburgh's, to the state of first innocence.
+原：(Patrick White, 1976)
+引：The multitudinous windows of the new Hilton looked to me like the heavy-lidded eyes of insomnia-sufferers, aching for rest.
+原：(Saul Bellow, 1976)
+原：这种趋势，连向来赶浪头的新闻记者和政论作者也早已接了过来：
+引：Archaeology . . . is a provocative amalgam of insight and adventure . . . It is the ability to hold that relic in the hand and hear in the mind's eye an echo of some forgotten language, almost understood.
+原：(Time, Dec. 13, 1963)
+引：[They tried] to swab up with their pocket handkerchiefs the ocean of social decay.
+原：(Alistair Cooke, America, 1973, p. 376)
+引：His capitalist was given the satisfaction of knowing that his end came not with a whimper but with a bang.
+引：(J. K. Galbraith, The Age of Uncertainty, 1977, p. 103)
+原：既然形象纷至沓来，我们也应有所辨别。就如Eliot的形象一样，仅仅是新奇的东西往往站不住脚；真正给予语言以较长远的影响的是那些既有新意境又有普遍意义的，在用词上是纯朴而又明亮的一类形象：
+引诗：the foul rag-and-bone shop of the heart
+引诗：(W. B. Yeats)
+引诗：⁣
+引诗：There is more enterprise in walking naked.
+引诗：(W. B. Yeats)
+引诗：⁣
+引诗：All changed, changed utterly:
+引诗：⁣
+引诗：A terrible beauty is born.
+引诗：(W. B. Yeats)
+引诗：⁣
+引诗：The force that through the green fuse drives the
+引诗：flower
+引诗：Drives my green age
+引诗：(Dylan Thomas)
+引：But they had one tight place of anxiety in their hearts, one darkness in their eyes, which showed all their lives.
+原：(D. H. Lawrence, Sons and L overs)
+引：Therefore the dusky, golden softness of this man's sensuous flame of life, that flowed off his flesh like the flame from a candle, not baffled and gripped into incandescence by thought and spirit as her life was, seemed to her something wonderful, beyond her.
+原：(D. H. Lawrence, ibid.)
+引：He had tried a few practice matches with his left hand. But his left hand had always been a traitor and would not do what he called on it to do and he did not trust it.
+原：(Ernest Hemingway, Old Man and the Sea)
+原：当然，形象不是一切。文学作品里，也有一个形象也不用的（如Wordsworth的We Are Seven等诗)。但是，形象又是十分重要的，因为在每一个形象后面有人的想象力在活跃。成了老套的形象之所以使人感到沉闷，是因为它后面已没有新鲜的思想与敏感。于是在为了要表现新的现实、新的思想情感而刷新语言的过程里，总有新的形象不断涌现。这当中，特别是那些带有全局性意义的新鲜形象更是要在语言里留下深刻影响。所谓全局性，就是最切合一个具体场合而又最能透露出一个重要作家的中心思想。上面引的Yeats的一句诗：a terrible beauty is born，就是一例。把爱尔兰人民1916年复活节起义以后的局势称之为beauty，这在别人可能是一种亵渎，然而在诗人Yeats则是衷心的歌颂，因为在他的世界观里，“美”就是最高境界；可是这个“美”来之不易，起义者遭遇了惨重损失，全部领导人都为英军枪杀，因此它又是令人惊怖的；但是他们的鲜血毕竟浇灌出了爱尔兰民族的新生。就这样普普通通五个词，毫不矫揉造作，毫不纤巧，却带来了一整片东西，称之为背景也好，历史也好，总之是一个大局面，大深度。
+原：正是在形象上，人们还找到了文学和科学的会合点。现代核子物理奠基者之一、哥本哈根学派的创始人波尔(Niels Bohr）就是作如是观的：
+引：Niels Bohr's taste also ran to poetry. He said to Heisenberg, When it comes to atoms, language can be used only as in poetry. The poet, too, is not nearly so concerned with describing facts as with creating images. That is an unexpected thought: when it comes to atoms, language is not describing facts but creating images. But it is so. What lies below the visible world is always imaginary, in the literal sense: a play of images.
+注原：of images.：Jacob Bronowski, The Ascent of Man (1973), p. 340.
+原：这就是说，最高的科学境界同最高的诗的境界都是只能用形象表现的。语言进行探索的途径还多，然而无论是Joyce的大量引入新词和改革通篇结构的探索或是诗人们运用形象的探索都不是雕虫小技，而是有意义的创造活动，这样的探索有时是失败的，然而当它进行得顺利的时候，人的无比活跃的想象力就取得了一次新的胜利。
+原：1979年
