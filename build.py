@@ -2057,7 +2057,7 @@ for _k, _v in POETRY.items():
 TIJIE_LINKS = {}
 
 # 两个榜单共有的书只建一个页面：键是被合并的书名（不再单独生成），值是保留的那一本；合集页里的卡片链到保留的那本
-DUP_OF = {"hushi_changshiji": "bnbz_06", "hushi_zhexueshidagang": "zhxd2_16", "wangmeng_huodongbian": "bnbz_91", "wjr_guaixianzhuang": "bnbz_03", "zw100_01": "bnbz_09", "zw100_02": "bnbz_29", "zw100_03": "bnbz_38", "zw100_04": "bnbz_46", "zw100_05": "bnbz_55", "zw100_06": "bnbz_27", "zw100_07": "bnbz_28", "zw100_08": "bnbz_73", "zw100_09": "bnbz_40", "zw100_10": "bnbz_04", "zw100_12": "bnbz_15", "zw100_13": "bnbz_01", "zw100_14": "bnbz_51", "zw100_15": "bnbz_75", "zw100_16": "bnbz_08", "zw100_17": "bnbz_31", "zw100_18": "bnbz_93", "zw100_19": "bnbz_45", "zw100_20": "bnbz_88", "zw100_21": "bnbz_74", "zw100_25": "bnbz_79", "zw100_27": "bnbz_21", "zw100_32": "bnbz_02", "zw100_38": "bnbz_98", "zw100_62": "bnbz_20", "zw100_68": "bnbz_84", "zw100_92": "bnbz_90", "zw100_95": "bnbz_03"}
+DUP_OF = {"jjxk_exiang": "qqb_wx_exiang", "jjxk_chidu": "qqb_wx_chidu", "jjxk_luandan": "qqb_wx_luandan", "jjxk_duoyu": "qqb_zz_7", "jjxk_jingli": "taofen_jingli", "jjxk_songyuan": "zhxd_03", "jjxk_xiqu": "zhxd_04", "yyhd_tixiao": "bnbz_21", "yyhd_yuli": "zw100_59", "hushi_changshiji": "bnbz_06", "hushi_zhexueshidagang": "zhxd2_16", "wangmeng_huodongbian": "bnbz_91", "wjr_guaixianzhuang": "bnbz_03", "zw100_01": "bnbz_09", "zw100_02": "bnbz_29", "zw100_03": "bnbz_38", "zw100_04": "bnbz_46", "zw100_05": "bnbz_55", "zw100_06": "bnbz_27", "zw100_07": "bnbz_28", "zw100_08": "bnbz_73", "zw100_09": "bnbz_40", "zw100_10": "bnbz_04", "zw100_12": "bnbz_15", "zw100_13": "bnbz_01", "zw100_14": "bnbz_51", "zw100_15": "bnbz_75", "zw100_16": "bnbz_08", "zw100_17": "bnbz_31", "zw100_18": "bnbz_93", "zw100_19": "bnbz_45", "zw100_20": "bnbz_88", "zw100_21": "bnbz_74", "zw100_25": "bnbz_79", "zw100_27": "bnbz_21", "zw100_32": "bnbz_02", "zw100_38": "bnbz_98", "zw100_62": "bnbz_20", "zw100_68": "bnbz_84", "zw100_92": "bnbz_90", "zw100_95": "bnbz_03"}
 
 
 COLLECTIONS = {
@@ -2470,6 +2470,84 @@ COLLECTIONS = {
         "home_intro": "新儒家学者唐君毅的哲学与文化论著、书信、日记及年谱。",
         "card_intro": "新儒家学者唐君毅的哲学与文化论著、书信、日记及年谱。",
         "intro": "唐君毅的哲学专著、文化论著、书信与日记，附何仁富、汪丽华所撰年谱，据九州出版社版《唐君毅全集》第一至三十二卷、第三十四卷整理。据扫描件识别整理，尚未逐字校对。",
+    },
+    "yingzhaowang": {
+        "title": "鹰爪王", "author": "郑证因 著", "children": ["yzw_1", "yzw_2", "yzw_3", "yzw_4"],
+        "home_intro": "民国技击小说代表作。",
+        "card_intro": "民国技击小说代表作。",
+        "intro": "郑证因的长篇技击小说《鹰爪王》，全七十三回，分四册。部分内容有删节。据扫描件识别整理，尚未逐字校对。",
+    },
+    "kant": {
+        "title": "康德著作全集", "author": "［德］康德 著", "children": ["kant_huoli", "kant_ziranshi", "kant_v1_lunwen", "kant_v2_lunwen1", "kant_zhengju", "kant_mei", "kant_meng", "kant_v2_lunwen2", "kant_xingshi", "kant_chuncui2", "kant_chuncui1", "kant_daolun", "kant_dianji", "kant_chushi", "kant_shijian", "kant_panduanli", "kant_zongjiao", "kant_daode", "kant_xueke", "kant_renleixue", "kant_yongjiuheping", "kant_faxian", "kant_lishi", "kant_zhexue", "kant_shuping", "kant_luojixue", "kant_dili", "kant_jiaoyuxue"],
+        "home_intro": "康德著作九卷。",
+        "card_intro": "康德著作九卷。",
+        "intro": "康德的三大批判及其他专著、论文，据李秋零主编《康德著作全集》九卷整理。部分内容有删节。据扫描件识别整理，尚未逐字校对。",
+    },
+    "sidalinquanji": {
+        "title": "斯大林全集", "author": "［苏］斯大林 著", "children": ["stalin_01", "stalin_02", "stalin_03", "stalin_04", "stalin_05", "stalin_06", "stalin_07", "stalin_08", "stalin_09", "stalin_10", "stalin_11", "stalin_12", "stalin_13"],
+        "home_intro": "《斯大林全集》十三卷。",
+        "card_intro": "《斯大林全集》十三卷。",
+        "intro": "据人民出版社版《斯大林全集》第一至十三卷整理。原扫描为繁体竖排，标点系机器按页图补入，引用请核对原书。据扫描件识别整理，尚未逐字校对。",
+    },
+    "makesiquanji": {
+        "title": "马克思恩格斯全集", "author": "［德］马克思、恩格斯 著", "children": ["makesi_01", "makesi_02", "makesi_03", "makesi_04", "makesi_05", "makesi_06", "makesi_07", "makesi_08", "makesi_09", "makesi_10", "makesi_11", "makesi_12", "makesi_13", "makesi_15", "makesi_17", "makesi_19"],
+        "home_intro": "《马克思恩格斯全集》部分卷次。",
+        "card_intro": "《马克思恩格斯全集》部分卷次。",
+        "intro": "据人民出版社版《马克思恩格斯全集》整理，现收第一至十三、十五、十七、十九卷。部分内容有删节。据扫描件识别整理，尚未逐字校对。",
+    },
+    "jiujixinkan": {
+        "title": "旧籍新刊", "author": "蒋廷黻、陈嘉庚、梁启超等 著", "children": ["jjxk_dbwhs", "jjxk_jhgl", "jjxk_nqhyl", "jjxk_puxue", "jjxk_qdxsgl", "jjxk_wjslw", "jjxk_xsx", "jjxk_zgjds", "jjxk_zglsyjf", "jjxk_exiang", "jjxk_chidu", "jjxk_luandan", "jjxk_duoyu", "jjxk_jingli", "jjxk_songyuan", "jjxk_xiqu"],
+        "home_intro": "近代史著与回忆录重刊。",
+        "card_intro": "近代史著与回忆录重刊。",
+        "intro": "《旧籍新刊》丛书所收史著、学术著作与回忆录，部分书目链接到站内已有版本。部分内容有删节。据扫描件识别整理，尚未逐字校对。",
+    },
+    "minjianwenxuejikan": {
+        "title": "民间文学集刊", "author": "上海文化出版社等 编", "children": ["mjwx_01", "mjwx_02", "mjwx_03", "mjwx_04", "mjwx_05", "mjwx_06", "mjwx_07", "mjwx_08", "mjwx_09", "mjwx_10"],
+        "home_intro": "民间故事、歌谣与研究文章。",
+        "card_intro": "民间故事、歌谣与研究文章。",
+        "intro": "《民间文学集刊》第一至十本。部分内容有删节。据扫描件识别整理，尚未逐字校对。",
+    },
+    "yuyanxuexuanyi": {
+        "title": "语言学论文选译", "author": "中国科学院语言研究所等 编", "children": ["yyxxy_01", "yyxxy_02", "yyxxy_03", "yyxxy_04"],
+        "home_intro": "语言学译文四辑。",
+        "card_intro": "语言学译文四辑。",
+        "intro": "《语言学论文选译》第一至四辑。据扫描件识别整理，尚未逐字校对。",
+    },
+    "hanzufengsushi": {
+        "title": "汉族风俗史", "author": "徐杰舜 主编", "children": ["hzfs_1", "hzfs_2", "hzfs_3", "hzfs_4", "hzfs_5"],
+        "home_intro": "从先秦到民国的汉族风俗。",
+        "card_intro": "从先秦到民国的汉族风俗。",
+        "intro": "《汉族风俗史》五卷。部分内容有删节。据扫描件识别整理，尚未逐字校对。",
+    },
+    "yuemantang": {
+        "title": "越缦堂读书记", "author": "李慈铭 著", "children": ["ymt_jing", "ymt_shi", "ymt_zi", "ymt_ji", "ymt_cong"],
+        "home_intro": "晚清学者李慈铭的读书札记。",
+        "card_intro": "晚清学者李慈铭的读书札记。",
+        "intro": "据辽宁教育出版社整理本，按经、史、子、集及丛书分编。部分内容有删节。据扫描件识别整理，尚未逐字校对。",
+    },
+    "wulinfangxiangzhi": {
+        "title": "武林坊巷志", "author": "丁丙 辑", "children": ["wlfx_1", "wlfx_2", "wlfx_3", "wlfx_4", "wlfx_05", "wlfx_07", "wlfx_08"],
+        "home_intro": "清末杭州坊巷掌故总汇。",
+        "card_intro": "清末杭州坊巷掌故总汇。",
+        "intro": "按坊巷辑录杭州史料。现收第一至五、七、八册，缺第六册。部分内容有删节。据扫描件识别整理，尚未逐字校对。",
+    },
+    "maozedongpingdian": {
+        "title": "毛泽东评点", "author": "毛泽东 评点", "children": ["mzdpd_zhexue", "mzdpd_24shi", "mzdpd_lsrw", "mzdpd_sxzz", "mzdpd_shizhuanjicheng", "mzdpd_wenfujicheng", "mzdpd_shicijicheng", "mzdpd_cifu", "mzdpd_yuanqu", "mzdpd_guwen", "mzdpd_dushi", "mzdpd_tangshi", "mzdpd_songci", "mzdpd_shici", "mzdpd_mc1", "mzdpd_mc2", "mzdpd_mc3", "mzdpd_xs1", "mzdpd_xs2", "mzdpd_sanqu"],
+        "home_intro": "毛泽东读诗文史书的批注与相关赏析。",
+        "card_intro": "毛泽东读诗文史书的批注与相关赏析。",
+        "intro": "毛泽东批注、圈阅的哲学、史书、诗词文赋与小说，以及各家赏析。部分内容有删节。据扫描件识别整理，尚未逐字校对。",
+    },
+    "yuanyanghudie": {
+        "title": "鸳鸯蝴蝶派经典", "author": "秦瘦鸥、张恨水、徐枕亚、李涵秋等 著", "children": ["yyhd_qiuhaitang", "yyhd_xinqiuhaitang", "yyhd_tixiao", "yyhd_yuli", "yyhd_fengyuelou_1", "yyhd_fengyuelou_2", "yyhd_fengyuelou_3", "yyhd_fengyuelou_4", "yyhd_guodujing_1", "yyhd_guodujing_2", "yyhd_guodujing_3", "yyhd_hongxing", "yyhd_renjiandiyu"],
+        "home_intro": "民国通俗言情小说。",
+        "card_intro": "民国通俗言情小说。",
+        "intro": "《鸳鸯蝴蝶派八大经典作》中收录的作品。部分内容有删节。据扫描件识别整理，尚未逐字校对。",
+    },
+    "qixiajingzhong": {
+        "title": "奇侠精忠全传", "author": "赵焕亭", "children": ["qxjz_1", "qxjz_2", "qxjz_3", "qxjz_4", "qxjz_5"],
+        "home_intro": "赵焕亭长篇武侠小说，五卷二百一十八回，以清乾嘉间名将杨遇春事迹为干。",
+        "card_intro": "赵焕亭长篇武侠小说，五卷二百一十八回，以清乾嘉间名将杨遇春事迹为干。",
+        "intro": "赵焕亭长篇武侠小说《奇侠精忠全传》，五卷二百一十八回。以清乾嘉间名将杨遇春事迹为干，写群侠习艺、平苗、平教乱的始末。",
     },
 }
 COLLECTION_OF = {}
@@ -3651,6 +3729,14 @@ INITIAL.setdefault("雍", "Y")
 INITIAL.setdefault("东", "D")
 INITIAL.setdefault("村", "C")
 INITIAL.setdefault("夏", "X")
+INITIAL.setdefault("奇", "Q")
+INITIAL.setdefault("鸳", "Y")
+INITIAL.setdefault("越", "Y")
+INITIAL.setdefault("汉", "H")
+INITIAL.setdefault("语", "Y")
+INITIAL.setdefault("民", "M")
+INITIAL.setdefault("斯", "S")
+INITIAL.setdefault("鹰", "Y")
 INITIAL.setdefault("郑", "Z")
 INITIAL.setdefault("陶", "T")
 INITIAL.setdefault("韬", "T")
