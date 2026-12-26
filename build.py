@@ -2549,6 +2549,12 @@ COLLECTIONS = {
         "card_intro": "赵焕亭长篇武侠小说，五卷二百一十八回，以清乾嘉间名将杨遇春事迹为干。",
         "intro": "赵焕亭长篇武侠小说《奇侠精忠全传》，五卷二百一十八回。以清乾嘉间名将杨遇春事迹为干，写群侠习艺、平苗、平教乱的始末。",
     },
+    "hzlz": {
+        "title": "还珠楼主小说全集", "author": "还珠楼主 著", "children": ["hzlz_sshz", "hzlz_ssxz", "hzlz_emqa", "hzlz_cmzrzj", "hzlz_wdyrz", "hzlz_wdqn", "hzlz_qcsjx_1", "hzlz_qcsjx_2", "hzlz_qcsjx_3", "hzlz_qcsjx_4", "hzlz_qcsjx_5", "hzlz_qcsjx_6", "hzlz_yhzqj_1", "hzlz_yhzqj_2", "hzlz_yhzqj_3", "hzlz_bsx_1", "hzlz_bsx_2", "hzlz_mhxy", "hzlz_qmssx", "hzlz_llxy", "hzlz_tdz", "hzlz_yryws", "hzlz_hsl_1", "hzlz_hsl_2", "hzlz_hmy", "hzlz_dxdlz_1", "hzlz_dxdlz_2", "hzlz_dsg_1", "hzlz_dsg_2", "hzlz_wlgx", "hzlz_nxymz", "hzlz_hzsw", "hzlz_xgmzz", "hzlz_bsyxp", "hzlz_tsfx", "hzlz_zlxy", "hzlz_dmyx", "hzlz_bhtlj", "hzlz_jxsy", "hzlz_lssy", "hzlz_glyrz", "hzlz_hhe", "hzlz_jm", "hzlz_yxgj", "hzlz_swg", "hzlz_l", "hzlz_yfz", "hzlz_df"],
+        "home_intro": "还珠楼主的武侠小说与历史小说，收《青城十九侠》《蛮荒侠隐》《云海争奇记》《蜀山剑侠后传》等，据《还珠楼主小说全集》。",
+        "card_intro": "还珠楼主的武侠小说与历史小说，收《青城十九侠》《蛮荒侠隐》《云海争奇记》《蜀山剑侠后传》等，据《还珠楼主小说全集》。",
+        "intro": "据《还珠楼主小说全集》整理，收蜀山系列别传、《青城十九侠》等武侠小说及《杜甫》《岳飞传》等历史小说。《蜀山剑侠传》十卷另见“20世纪中文小说100强”。部分内容有删节，页内标“（此处删节）”。",
+    },
 }
 COLLECTION_OF = {}
 for _k in LOCAL_BOOKS:
@@ -3729,6 +3735,7 @@ INITIAL.setdefault("雍", "Y")
 INITIAL.setdefault("东", "D")
 INITIAL.setdefault("村", "C")
 INITIAL.setdefault("夏", "X")
+INITIAL.setdefault("还", "H")
 INITIAL.setdefault("奇", "Q")
 INITIAL.setdefault("鸳", "Y")
 INITIAL.setdefault("越", "Y")
