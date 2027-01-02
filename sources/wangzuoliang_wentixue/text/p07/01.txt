@@ -1,0 +1,254 @@
+# 英语文体学研究及其他
+原：1963年，笔者曾谈过英语文体、风格的研究。此文可视为该文之续。
+小题：研究的现状
+原：事隔十多年，英语文体、风格研究出现了一些什么新情况呢？
+原：笔者所见有限，但即使如此，也感到颇有变化。
+原：以前，有关文体学(stylistics)的著作多半是用法文、德文、西班牙文、俄文来写的，用英文写的寥寥无几，从现代语言学的观点来写的更是绝无仅有。现在的情况则是：
+原：1.理论探讨加深了。有两本英文书代表了两次文体学会议的成果。其一是《语言中的文体》(Sebeok，1960)，代表了1958年在美国印第安那大学举行的那次会议的成果。(笔者在1963年文中曾提到此书，这里不再赘述。)其二是《文学文体讨论会汇编》(Chatman,1971),收集了1969年在意大利Bellagio地方举行的会议的论文与讨论摘要。这次会议比上次题目更集中，而参加者更广泛；上次会议只有美国人出席，这次会议则还有欧洲十个国家的学者参加，其中有颇受注意的人物，如英国语言学派的 M. A. K. Halliday，法国结构主义美学家Roland Barthes，法国传统文体学派的Pierre Guiraud,英国语义学家Stephen Ullmann，捷克学者Lubomír Doležel等。他们同美国的W. K. Wimsatt, René Wellek，Josephine Miles等人聚在一起，讨论了六个方面的问题：1.文体的定义与内涵；2.文体学与其他学科的关系；3.文体的要素；4.历史上的各种文体；5.不同体裁（genres）的文体；6.个别作家的文体。会上仍然有语言学派与文艺学派的对立，而语言学派中又有以已故的Charles Bally为开创人的法国文体学派与以Roman Jacobson（他本人这次并未出席）为代表的东欧“形式主义”派的分别。争论还在继续，但是问题集中了，主要在于：1.什么是文体，这里出现了关于形式与内容的老争论，但也有新看法，即着重社会、文化环境（context）的主张开始抬头了。2.什么是文体特征，大部分人的意见是文体的特征是语言运用上不同常规之处，即所谓“变异”（deviation）之处，然而对于什么是常规（norm）则又各持一端。3.研究文学文体，单用语言学行不行？多数的回答是：不行。文体学并不只是语言学的一个分支，而是界乎语言学与文艺学之间的一个独立学科。
+原：2.在英国本身，有关英语文体的专著也已出现。这些专著不同于过去文艺批评式或作文、修辞讲话式的文章，是用现代语言学的观点来写的。其中J.Spencer等人合著的《语言学与文体》(Enkvist et al., 1964)是一种初步的探索，讨论了若干基本概念；而A. E. Darbyshire的《文体语法》(Darbyshire, 1971）则运用了Chomsky的转换语法(transformational grammar)的理论来谈文体；但是最有实用价值的也许是D. Crystal与D. Davy合著的《英语文体调查》(Crystal and Davy, 1969)一书。此书分成两大部分。第一部分讨论文体学理论和研究方法。作者们提出两套描述系统，一套是语言学的(其中仅在语音描述方面，其细致周到程度就远远超出一般的语音、语调记录)，另一套是文体学的（主要是把“场合” [situation]对于文体的影响分为若干因素，其中有说话者所属阶层、方言区，所处时代，所用是口语还是书面文字，有无对谈者，以及他的职业、身份、爱好，等等)。在书的第二部分，作者们把上述方法具体应用于分析现代英语的五种文体（日常会话，现场评述，教堂讲道，新闻报道，法律文书)，做得比较细致、系统，因而所获得的结论也就更有说服力，例如他们发现，尽管各种文体有差别，但是同多于异，任何一体之中最多最常见的还是共同的核心语言(common core)，这就是一个要产生重大影响的结论。可惜的是，这类结论并不多，更多的情况是：读者只见作者们记录下来了无数现象，而没有恰当的综合。
+原：3.出现了一类新的课程，新的教科书，新的唱片与录音带。眼下英国学者如谈英语现状，往往要在他们的讲课里插入“各类英语” (varieties of English)一题，而且讲法大同小异，即总要列举并分析日常会话、体育比赛现场解说、教堂讲道、科学著作、法律文书等类，有的还加上商业广告文体。相应而产生了一些教科书，其中如Leslie Dickinson与Ronald Mackin两人合编的《各类口头英语》(Dickinson and Mackin, 1969）专选会话、讨论之类的口语体，附有录音带，其中多数是事先不准备稿子的现场发言。书面体各体文选有H.L.B. Moody所编的《各类英语》(1970）等书。就连灵格风唱片的《高级教程》（1971）也是根据“各类英语”的原则来编写的。
+原：若问这类各体文选与从前大学外语系用作教本的“散文选”之类有何不同，回答是：上述Moody的书虽然在前言里用了现代英国语言学的某些名词，实际上仍是传统的散文选，不过选文较短，写作时间较近，并且多了“科学与技术语域(registers)”一栏而已。但是像《各类口头英语》之类的书则是过去少见的，附有录音带更是当代特色。而这类文选与教本之所以出现，毕竟表示人们更加意识到文体学研究对于掌握英语的重要性了。
+原：由于注意各类文体，也就跟着有专对其中某一文体的特点的探讨。其中实用价值较大的是《科学地说来》(1971)一书。此书随同一套以科技为题的英语会话唱片分送，是根据原在1967年发行的《科学家发言了》一书修订而成。唱片的会话部分并无特别的科技色彩，但最后部分“简单方程式与科学公式的读法”一节对于外国学生是十分难得的材料。书里对于科技英语特点的叙述虽然主要仍是许多研究者所熟悉的一类，例如多用名词与被动语态，但是分析得比较细致，而且也提出了新的现象，如科学家喜欢简练，因此多用短句，例如在下列成对的句子里：
+引：The computer prints out maps which predict pressure patterns. / The computer prints out maps predicting pressure patterns.
+引：The depression is causing the rain which has been reported in this area. / The depression is causing the rain reported in this area.
+原：科学家一般采用第二句。典型科技英语句子是下列一类：
+引诗：The flask containing the solution was broken.
+引诗：The technique adopted was very advanced.
+引诗：Operated continuously, this huge plant is very
+引诗：economical.
+引诗：Blowing over the earth, the wind picks up as
+引诗：vapour huge quantities of water.
+原：若问上列句子是口语体还是书面体，那么本书的编者回答道：“科技英语令人感到意外的一点，乃是这一种比较正式的文体既用于笔头，也用于口头。除非一位科学家故意要说得随便，那么只要他是在讨论他的专业，他的话就总是像出自一本教科书似的。”(第129页)这一段话对于我们编写与讲授科技英语教材的教师们显然是有参考价值的。
+原：然而“各类英语”还有一解，即不只是各类文体的英语，而是世界各地区的英语，大到各个英语国家，小到美国黑人或甚至纽约市民所讲的英语。英、美两国英语的异同继续受到研究者的注意，澳洲和新西兰英语的特点也有了专著(Turner, 1966)，而且有的英国学者认为澳洲英语已对英国本土英语产生仅次子美国英语的影响(Quirk，1972, p. 73)。世界其他地区的英语，包括所谓“洋泾浜英语”(pidgin)，也有了更多的调查、研究，英语已被看成是一种世界语言。对于美国内部的各类英语的研究主要由William Labov等美国学者进行，他们除了研究语言现象之外，还从社会语言学的角度注意人们对于某地区某类英语的印象和态度（是喜欢本地口音还是憎厌，是引以为荣还是引以为耻，等等)。也有一本论文汇编，名叫《今天的各类英语》(Bailey and Robinson, 1973)，透露出这些方面的研究情况。
+原：4.影响及于其他方面的语言研究，例如语法研究和词典编纂。文体学家的贡献之一，是使语言研究者把眼光从单句转移到整篇谈话或文章上面。过去语法学家大多注意单句，只有Kruisinga与Zandvoort等少数人讨论到“句群” (sentence groups)，等到70年代之初出现Quirk等人所著《现代英语语法》(Quirk et al., 1972),人们就看到整个一章专论句子的连接（Ch. 10 Sentence connection)，而所举的例句从一问一答直至六句（p.663）、八句（p.656）、九句（p.652）的一整段。我们在这里摘录较短的几例：
+引诗：A: You must have spoken to him today.
+引诗：B: Actually, I haven't.
+引诗：They want to help her. Only, she refuses to
+引诗：accept help.
+引：A: The economic crisis is likely to become worse
+引：in the next few months.
+引：B: Does it seem to you, then, that the Prime
+引：Minister is taking a big risk in calling for an
+引：election this year?
+引：He doesn’t study at all. Instead, he sits and daydreams.
+引：It never should have happened. She went out and left the baby unattended.
+引：A Soviet newspaper carried out an experiment the other day to see if Moscow's telephone service was as bad as most people here think it is. It was.
+引：Have you ever seen a pig fly?
+引：Have you ever seen a shark walk?
+原：上面斜体字都是联结句子的词（不只有instead之类的副词，还有it之类的代名词，而最后一例则是通过平行的句子结构来联结的。总之，方式很多，而这方面正是外国学生比较容易忽略的，特别是不甚重视作文的外国学生)。这本语法对于文体的注意还见于许多其他章节，如第一章对于“各类英语” (varieties of English and classes of varieties)的相当详细的讨论，第十三章对于“复杂的名词短语”(the complex noun phrase）与文体的关系的讨论，特别是第十四章对于“突出重点” (focus, theme and emphasis)这一重要文体学概念的专章处理，都是以前语法书里少见的。
+原：在词典方面，近年来较新的英语词典不仅添加了用法(usage)小注(如American Heritage Dictionary, 1969),而且普遍地加强了有关词的搭配和文体的说明，除了标志“正式”、“随常”，“书面语”、“俚语”之类，还区分说话者职业、社会地位等等的所谓“语域”(register)。这方面做得较出色的是《牛津当代地道英语词典》上卷(Cowie and Mackin, 1975)。这本词典对于成语动词（phrasalverbs）根据现代语言学原则作了科学的、新颖的处理。以随手拾来的fallout一词为例，与它有关的词目共有fall out, fall out，fallout, it falls out that, fall out/out of, fall out (with), fall out of favour (with), fall out of love (with)八条，其中两条如下：
+引：fall out [A1] happen, occur S:  things, events, everything. A: thus, in this way; as arranged, as we had anticipated □I was pleased with the way things had fallen out. UTN ■ Everything fell out as we had planned. α an adv. phrase or clause is usu present.
+引：fall out [A1 B1i pass] (military) dismiss, (cause to) go off parade. S: [A1] O: [B1] soldier, platoon. S: [B1] sergeant, officer  At the end of the drill parade, the battalion fell out.  The troops had been fallen out by the roadside.
+原：这里A1B1B1i是句型表上的号码，pass表示可以转换为被动式（这就是一个新项目，表示编者们吸收了Chomsky学派的某些原理)。S表示可以用作主语的词，O表示可以用作宾语的词，表示只能用所列举的词，而不能用类似的词。这样的标明是过去任何词典所未见的，对于要弄清词与词的搭配的学生，其实用价值是可想而知的。但是还有其他值得注意的地方。在fallout条下还有一个记号：A，即是Adjunct,下面列举了thus, in this way等词，并在本条最后加了一注，说明fallout一般总要有一个副词或副词从句相伴出现，即只能说Everything fell out as we had planned,而不能光秃秃地只说Everythingfellout。过去人们查词典，须仔细琢磨例句才能体会出这类用法特点，现在则由词典编者清楚地向读者点明了。而这里的例句也不是充塞在过去词典里的“陈货”，它们无例外地是从第二次世界大战以后出版的刊物、书籍以及广播中收集来的，所以这本词典题名《当代地道英语》是完全符合实际的。
+注原：播中收集来的：fall out第一个例句后的UTN就是Iris Murdoch的小说Under the Net (1954）的缩称,表示选自该书。
+原：5.作家语言研究有了新进展。进展大致在三个方面：(1)根据语音学原则研究诗律，这是Roman Jacobson (1960, 1966）及其追随者一直在进行的。（2）研究古典作家的语言，有几本专著出版，如《狄更斯的语言》(Brook, 1970)。(3)研究现代作家的语言，在这方面最引人注意的是Halliday探讨当代英国作家William Golding所写的长篇小说《继承者》(The Inheritors, 1955)的语言的一篇文章(Halliday, 1973;又见Chatman，1971)。Golding此书写的是尼安德特人(即更新世晚期、旧石器时代中期的“古人”）怎样被后来的Homo sapiens (即“今人”，亦即今天人类的祖先）所代替。作家替前者唱挽歌，带着一种惋惜的感情写这些“古人”的纯朴，而对于那些“今人”，则着力刻画他们的凶暴和掠夺性。他是用什么语言手段来突出这一分别的呢？Halliday通过对三段典型文章中的句子结构，特别是其中及物动词的使用情况，进行了细致的分析，证明当作家写“古人”的时候，他的句子大多包含不及物动词，而这是与“古人”的无力挽救自己快灭亡的处境的题材一致的；等到作家写“今人”的时候，则他的句子多数包含及物动词，而且是描述强有力的行动的及物动词，而这又是与“今人”的咄咄逼人一致的。这样，句子结构中的及物动词的多少表达了不同的人物处境，表达了他们不同的世界观。Halliday在文章中还探讨了若干文体学的基本理论问题，如什么是“突出” (foregrounding),有哪些不同种类的突出，突出是否构成了不同于常规的变异，并且重申了语言的三大功能，即达意（ideational)、对话(interpersonal)与成文(textual),因此此文无论从语言理论或风格分析来说都是一篇力作。
+小题：成就与新的认识
+原：文体学对于英语研究与学习带来了什么好处？它本身还存在什么缺点与问题？
+原：文体学并不能解决有关英语和英语使用的一切问题，但是在下面几个问题上它使人们得到了新的认识：
+原：1.英语现状。由于进行了各类英语的调查研究，人们对于当前应用于各种实际场合的英语，有了更多的认识。目前文体学家所研究的大多是当今各类“实用”英语，因此就是最重实际的人也很难指责他们不切实际，历史迷，学究气。由于他们着重包括语音、语法、文体的全面语言分析，他们又没有眼下某些研究现代英语的人偏重词汇变化的片面性。特别是由于对随常口语进行了研究，人们对会话文体的特点有了更多了解，也就产生了对于语法问题的新见解，例如有越来越多的人认为：实际上有两套英语语法，即口语、书面语各有一套，这样，某些长期纠缠不清的问题，如关于下列句子是否恰当的争论：
+注原：面语各有一套：原来是多数语言学家主张编写口语语法，但是英国学派的J. R. Firth一直认为书面语有其独特的生命力。现在则Roland Barthes等人也主张口语、书面语应该各有一套语法。(Chatman, 1971, pp. 7 & 13)
+引诗：Everyone has their off days.
+引诗：Everyone should have a phone of their own.
+引诗：It's me.
+引诗：He's older than me.
+引诗：Who was he looking for?
+引诗：You'd better go slow.
+引诗：Nowadays Sunday is not observed like it used to.
+引诗：Young girls do not dress the way their grandmothers did.
+原：就比较容易解决了。那就是说，在随常口语里，上述句子都是对的，无可非议的。在书面语里，则又另是一种情况。上列第2句本是英国邮局（兼营电话业务）漆在运邮件的大卡车上的广告，然而引起了某些英国人士的讥讽。他们之中有人写信给《泰晤士报》说：当邮局居然写这种不通的英文的时候，我们怎么能够期望我们的孩子能够真正识字呢？这种看法也不限于老一辈的人。当语法学家(Mittins et al., 1970)把类似的五十几个句子以调查表的形式寄给大学生征求意见时，也颇有一些年青人认为若干这类句子是不能接受的（例如 Who was he looking for?就有32%的填表者反对)。其实有些人虽然不肯写这类句子，自己说起来却常常犯禁，可见如果按照实际语言使用情况，承认口语与书面语各有其本身语法，那就不至于发生强迫口语服从书面语语法的现象。
+注原：真正识字呢？：见Encounter杂志（1977年7月号）“Life and Letters Today”栏。
+原：同样，如果人们注意口、笔语的区别，也可对于当前世界各地区英语之间的异同得到较确切的认识。例如美国英语与英国英语的差别主要在于口语，而写起文章来，则教育程度大致相当的英、美人在修辞、造句上几无二致，其差别仅在拼法、若干具体事物的名称和个人风格色彩而已。十多年前，一英一美两个语言学教授在一次广播讨论中请人读了几段文章（一段美国人写的关于病毒的科学文章，由英国人读；一段选自美国《新共和》杂志的关于一座新建筑的文章，由英国人读；一段选自英国《新政治家》杂志的音乐评论，由美国人读)，听起来英美难分，连说俏皮话的方式都是一样的；经过分析，也只发现在. . . so that they shouldn't look like loot一句中shouldn't是英国用法（美国人会用wouldn't)，艺术陈列馆的名称有点不同(artgallery—英；art museum—美;其实美国也有称gallery的)，此外就是一个颠倒结构(ignored is the simple truth that . . .)显示以《时代》(Time)杂志为代表的美国新闻体风格，但在英国这类结构尽管近来少用，却仍然是完全可以接受的。
+注原：一次广播讨论：Randolph Quirk and A. H. Marckwardt, A Common Language (录音).
+原：事实上，各类英语之间，世界各地区的英语之间，相同之处远远超过差别。在各类英语之间，有着共同的核心语言，任何一类英语中最大量最常见的语言现象都属于核心英语。在世界各地区的英语之间，也是有着共同的语法和绝大部分共同的词汇，而语音语调上的差别虽然初听似乎很大，实则只要掌握了某些特点，稍作调整，了解仍是不成问题的。
+原：当然，也有人强调各地区英语之异的，特别是对于将来发展趋势有各种猜测。有的人以为英语会在若干年后处于拉丁语的境地，即从现在各地区共有的英语演变到英国、美洲、大洋洲等处各有一种独立的语言，犹如中世纪的拉丁语演变成为近代欧洲的意、法、西、葡等语一样。但是也有反对此说的，看来还得由时间来作出判断。
+原：另有一种变化涉及人们对于所谓“标准英语”的态度。现在普遍的看法是：世界上有若干个“标准英语”。事实上人们早就不把英国英语作为唯一的标准了，它本身也受到美国英语——近来还有澳洲英语—越来越大的影响。而在英国内部，地方方言在舞台、广播和其他方面都更为抬头，以英国南部受过贵族中学和牛津剑桥两大学教育的人的发音为代表的所谓RP (Received Pronunciation)也早已不再能君临天下，60年前萧伯纳写卖花女通过学会上层阶级人士的发音而被人看作公主，今天则出现了像Winchester那样的，贵族中学的学生反过来学伦敦东区的Cockney口音的情况。但是以为RP已经在消亡则又不符事实；事实上，由于广播、电视的普及，RP反而为更广大的听众所熟悉，而除非英国社会制度经过一次革命性的变化，有些职业，有些办公室的门(例如英国外交部)，仍是只向能用RP说话的人开放。
+原：总之，现代英语方面很广，情况也复杂，由于进行了各类英语的研究，由于注意到了它在各个地区各种实际场合的使用情况，对它的了解比以前之仅凭印象或仅凭书面材料要全面、深人一些，然而这一切也仅仅是一个开始。
+原：2.语言环境的重要性。所谓语言用得恰当，是指恰当于它的环境，这环境主要有两类。一类是语言本身的，如词与词之间的通常搭配关系，如一句话的上下文所构成的意义范围。另一类是社会生活的，即所谓“场合” (situation)。文体学所观察、研究的就是什么样的语言适用于什么样的场合。同样的一个意思，在不同的场合，其表达方式就呈现语音、词汇和句子结构的不同。有人以下面几句为例(Warburg, 1959):
+引诗：Your silence is requested.
+引诗：Quiet, please.
+引诗：Would you be so good?
+引诗：Do shut up.
+引诗：Put a sock in it.
+引诗：Drop dead!
+原：以上都是一个意思，即要对方不说话，然而口气从客气一直演变到不满意，不耐烦，以至破口大骂，文体从庄重直至俚俗，就是场合决定的，这场合既包括当时当地的处境，也包括说话者本人的情况（教育程度、社会地位、职业等等）和他同谈话对手之间的关系（是见客人还是家人，是初见还是向来熟悉，等等)。外国学生学习英语的困难之一就在于不知如何判断场合，如何在恰当的场合使用恰当的语言，因此在该庄重的场合说话太随便，而在该随便的场合又过分文绉绉。此外，历来有一种似是而非的看法，以为语言中某些词、某些说法总是好的、美的，例如Fowler兄弟在几十年前写的The King's English一书中告诫读者说：
+引诗：能用短词、简单词就不用长词大词；
+引诗：能用盎格鲁撒克逊词就不用拉丁词……
+原：等等，就是忘了场合这一极为重要的因素。在法律文书里怎能避用拉丁词呢？在科学讨论里怎能不出现长词大词呢？就在日常生活的一般场合里，也不是仅用短词、简单词就能圆满地达意表情的。如果我们注意听英美本国人的随常谈话，就会发现若干所谓大词、复杂结构仍是经常出现的。文体学的成就之一，正是打破了这类的绝对说法，并将场合对语言使用的重要性提到了新的高度。
+原：文体学还有一功，那就是使研究者的注意力从单词、单句进到一段落、一整篇。语言的功用之一正是能够联句成文，而研究语言能否运用于某一场合，也不是只看单词单句，而还要看整篇谈话或文章。正如Halliday所说：“通过这一联句成文（textual）的功用，语言才同它自己内部又同场合联结起来，这样成篇的谈话或文章(discourse)才成为可能”(Halliday，1973, p. 107)。所以近来出现了所谓“篇章分析”(discourse analysis)，着重研究句子以上的单位，其中包括语言的与非语言的上下文(verbal and non-verbal context)，前者如：
+注原：现了所谓“篇章分析”(discourse analysis)：关于这方面研究情况，可参阅Coulthard，1975。
+引诗：Linus: Do you want to play with me, Violet?
+引诗：Violet: You’re younger than me. [shuts the door.]
+引诗：Linus: [puzzled.] She didn't answer my question.
+原：这类“答非所问”的事在语言中是常见的。有个英国研究者写道:“如果一个本族语者把Is that mint sauce over there?或Can you tell me the time?当作yes/no问题，把Have a drink当作命令，把I wishyou'dgo away当作只需要口头表示同意的句子，那么他就会发现世界真是一个令人迷惑不解的奇怪地方了。”(转引自Coulthard，1975)这一类形式与功能不一致的语言现象是一般语法书所不处理的。所谓非语言的上下文则是指用姿势或眼神等等表示谈话已经中止或希望对方响应之类的现象。这类现象本身可能并不重要，然而研究者注意到它们是因为它们在通篇谈话中有其作用，而从单词、单句进而注意到通篇，无论在语言的学习和使用上都是重要的、可喜的一步。我们的某些英文翻译文章之所以读起来不通顺不流利，原因之一就是过分重视了词对词、句对句，而不善于从整段整篇出发利用上下文，利用句与句之间或段与段之间的联结手段（包括代名词的使用)。
+原：3.社会因素的重要性。上面谈到文体学所始终注意的场合就是一种社会因素。毕竟是整个社会环境决定语言的使用和变化，这是不言而喻的。但是社会因素在语言中之无所不在，其渗透程度之深，其影响之及于语音、词汇、语法更不必说文体—各个方面，却是人们—特别是外国学生——过去认识不足的。文体学家对英语会话体进行了研究，发现由于会话有第二者、第三者等的参与，说话人之间的交情亲疏、身份高下等等社会关系造成了这类文体的某些语言特点，如多次重复this, that, this one, that's a good one之类词语，大量运用简称、缩体，谈话者向听话者常说you see, isn't it, mind you之类的插入语，而听话者又常说yes，really, ohno!之类的话作为响应；如果两者关系很密切，年龄与教育背景又相当，那就还会出现一些只有他们之间才懂的俚语、引语、笑料之类，而且话题变化无常，句子常不完整，常有迟疑、停顿或重叠(即两人抢着说)，常有小错，常常半途换句，等等。这些都是社会因素影响和渗透语言的明显证据。
+原：正是这种人与人之间的社会关系，使得语言中产生如何使用称呼的问题。在汉语里，称“您”还是称“你”是由社会关系决定的。在英语中，称人的姓还是称人的名，也要看说话者与对方的亲疏程度。所谓on first name terms总是表示关系比较亲近，但也要看时代和社会地位。看过Sherlock Holmes故事的人都知道Holmes与Dr. Watson虽是知交，却互以姓氏（而不是名字）称呼。而且这也不只是上世纪末的事，在英国至今还有老一辈的绅士沿用此俗。当然，英语国家的多数人，特别是美国人，喜欢一见面就显得热情，或表示不拘礼节，往往以名字相称；但也正因成了社会风气，互称小名有时又只是表面敷衍，并不代表深挚的友情。
+引：有些话可以自己说自己，但别人说则极不礼貌，如：
+引：An old dog like me is not going to die easily.
+引：I’m one of a dying breed, a laborer. Strictly muscle work.
+引：We had a bad attack of linguistic nationalism just then.
+原：有些话可以由长辈、老师等说，而晚辈、学生等不常说，如：
+引诗：That's a good question.
+原：类似的情况是英美的某些政客在竞选时碰到选民提出难答的问题时，会说：
+引诗：Oh, Mrs. Smith, that's an interesting question.
+引诗：⁣
+引诗：有些话只说半句，绝少有人把句子说完，如：
+引诗：If you'll just sign your name at the bottom . . . Thank
+引诗：you.
+原：有的词可以用在描述，但不能用来直接提问，如可以说：
+引诗：She's got a beautiful voice.
+引诗：That's a beautiful scarf.
+引诗：Isn't that skirt beautiful?
+引诗：⁣
+引诗：但很少说：
+引诗：⁣
+引诗：Is her voice beautiful?
+引诗：Is the skirt beautiful?
+引诗：Have you got a beautiful scarf?
+原：称人a wise old bird犹如称人“识途老马”，是赞词；称熟朋友you lucky dog是表示羡慕，但是叫一声you dog则是骂人；说某人是a vile thief只是发泄不满或愤怒，说他是a thief则是控告或毁谤，是要负法律责任的。
+原：英美不少人喜欢用one来指自己，请看下面这样的一问一答：
+引：—You seem to put a lot of colour into your
+引：singing. Do you work things out or is it just
+引：an emotional response?
+引：—One does work out something . . . then one puts
+引：one's imagination in it.
+原：这是一段实录。尽管提问者直截了当地用了you与your字样，答话者则始终避免说I，而一直用one与one's等词。
+引：同样，一个英国小说家这样谈到她所创造的人物：
+引：There are a lot of people who are not me . . . Yet it often turns out in the end that something about the structure of the work itself has drawn all these people . . . into a kind of form which ultimately is the form of one'’s own mind.
+原：为什么要选择one？可能是因为说话者感到说I,I,I之类太突出自己，而改成one不但比较有礼貌，而且使人更注意所谈的事，而不是只注意说话的人。然而one又不能滥用，在必须表示个人责任的时候，又必须说I。
+注原：又必须说I。：此文发表以后，笔者在The Sewanee Review (Summer 1979)，读到Denis Donoghue, “One-way Communication”一文，其中对英国上层人士之喜用one来指自己一点有所论述，但其中对Empson的评语（“Imperialism is never very far from Empson's style, which has a way of dividing people into English and Others. . . . ”[p. 408])是不公允的。
+原：凡此都说明一点，即语言是一种社会行为，要掌握好语言必须深入了解使用这种语言的社会。
+原：4.核心英语与各类英语的关系。各类英语虽然确有特点，但是情况又各有不同。有的文体，如法律文书，其特点比较明显、具体，有的文体，如新闻文体，则又范围太大，类中有类，没有多少明显的共同特点。文体学家曾经努力寻找能具体体现某一文体特点的语言现象，虽有所获，但却不能确立“某一场合与某一语言现象之间的一对一的联系”，也不能“从某一场合预测必然会出现某一语言现象，或把某一语言现象判断为一定属于某一场合” (Crystal and Davy，1969，p. 62)。
+原：但是他们的努力又不是白费的。也许在多数情况下文体与语言之间，场合与具体语言现象之间，一对一的联系是不存在的，存在的只是大致范围内的联系，即大致有某些语言现象适合于某一场合、某一文体，而且人们能肯定这一点的程度也是随文体而变的，例如对于天气预报、操场口令、体育比赛报道等等，人们辨认与预测某些语言现象的能力就高些，肯定性也大些，而对于无所不包的文学，则除了某一作家个人的风格特点之外，很难预测或判断多少特点。
+原：更值得注意的是：这些与场合相联的文体特点，在任何一类英语里都占着很小很小的比例，而它们所共有的，而且在任何一类里都占着最大数量的，则是核心语言。
+原：所谓共同核心语言究竟是什么？它就是基本词汇，基本句型，共同的语音、语调、拼法、大小写，共同的单复数变化(man/men)，共同的动词变化(如单数第三人称要在末尾加s)，共同的词缀意义(如表示反义的un-，in-)，等等—一句话，不具有特殊文体色彩的全部英语。
+原：在文体与文体之间，各类英语与核心英语之间，也不是总有截然分明的界线的。它们互相影响，互相渗透，然而又有主有从（例如总的趋势是口语影响书面语)，有先有后（昨天是科学英语，今天可能变成随常会话英语)。特别是共同核心英语，是对各体各类影响最多最大，而同时又从各体各类得到不断的补充与更新的。
+原：当一个英国语言学者在讲课时说：“In conversation the speaker gets feedback from the person spoken to”，他是把一个原属于“科学英语”的feedback (反馈）当作共同核心英语(反应）来用了，而这并不是他个人的独创，就像Advanced Learner's Dictionary这样为初学者编的英语词典也在它1974年的新版里加上了一个新义：2. (colloq) information, etc. (about a product) given by the user to the supplier, maker, etc.,并举例说：interesting feedback via the market research department。另外的例子如 dimension (尺寸；线度；<数>维（数)，度（数)，元→方面：China's diplomacy has another dimension)，parameter（参数→标准：By any parameter the guerrilla war is escalating), spectrum (光谱→范围：across the whole spectrum of political persuasion)，都是不同时期的科学词汇而后来变成了共同核心词汇，并且至今还是活跃的词汇。
+原：但是也有相反的发展，即从共同核心英语变成了科学英语。Quirk(1972,p.75)以计算技术和电子学这两门尖端科学为例，举出下列各词：input, output, store, drum, hardware，woofer，tweeter, rumble，说明在这里，科学家工程师一反用希腊、拉丁来源的大词的习惯，让共同核心语言担当了新的科学任务。
+原：将来出现更新的科学部门，又将出现一些什么词汇？一定会有无数新创的词，然而许多这类新创的词一定又会很快变成共同核心英语的一部分。
+原：从自然科学，从工程，从体育，从军事，从艺术，从政治、经济、哲学等一切社会科学部门，共同核心英语就是这样不断得到新鲜血液，不断充实与丰富自己，同时它又不断把旧的、陈腐的词语与结构排除出去。
+原：共同核心英语的重要既如此，那么又从什么地方可以最方便最有效地学到它呢？回答是：在活的口语中，又在最广义的文学语言中。
+小题：缺点与问题
+原：英语文体学还没有能够解决若干重要理论问题，它的研究方法也还没有确立。
+原：一门成熟的科学必有一套原则，一套系统的研究步骤和记录、整理材料的方法。就英语文体学来说，Crystal与Davy提供了一个较好的方法，但是就是他们自己也承认这方法是初步的、不完备的。他们并且慨叹至今还无法调查和记录当代英语的全面情况。
+原：在理论方面，争论的问题也不少。我们在这里只提出两个来讨论。
+原：第一个就是上文已涉及过的常规与变异问题。多数研究者认为文体的特色就在使用语言的时候，表现出某种程度的变异。对整个共同核心语言的常规来说，表现某一特殊文体特色的那些语言用法就构成一种变异，而在这一文体的内部，虽有某些共同的语言特点，亦即有它本身的常规，但是用法上（特别在强调或突出某一点的手法上）又经常出现各人的个人特点，亦即经常出现变异。
+原：所谓变异，也有各种各样。文体学家所谈的主要是指语言内部语音、句子结构和词汇方面的普通的、常见的小变化、小不同。Quirk（1972，p. 102）曾举出下列一个口语体的句子：
+引：I've been very interested in the Elizabethan dialogue —how to read it without being too amused by it.
+原：如果说话人拿笔来写下同样意思，则句子会变成：
+引：I've been interested in how to read the Elizabethan dialogue without being too amused by it.
+原：第一句实际上是不合逻辑的，它把 how to read it变成了the Elizabethan dialogue的同位语，因此也是违反一般的语法规则的。然而在口语里，这一种结构却是别人一听就能懂的，原因在于它突出了后面的howto部分。这种不合语法的结构是一种变异，而它正体现了口语体的文体特点。
+原：变异也可以表现在用词上。例如问人年龄，英语的习惯用法（亦即“常规”）是问：
+引诗：How old are you?
+小题：如果说话的人故意改变一下，问人
+引诗：How young is she?
+原：那就别有含意，就是一种变异。
+引诗：又如英语成语说：
+引诗：⁣
+引诗：First come, first served.
+原：而你因在饭馆等了好久还没吃上饭，发牢骚说：
+引诗：First come, last served.
+原：那也是一种变异，而变异造成了突出即强调的效果。
+原：这种变异在语言里是十分普通、到处可见的。有时候人们故意说反话，例如：
+引：I’d hoped to lead the scoundrel up Pennsylvania Avenue in chains, with the rest of you kicking him where it would do the most good!
+原：英语中有birthday present的说法，但是Lewis Carroll在Through the Looking-Glass 一书里写道：
+引诗：They gave it me—for an unbirthday present.
+原：这是故意的变易，是为了造成诙谐的效果。英语中这类开玩笑的幽默话多得是，其特点往往是只在现成的说法、用词上作一个小小的然而关键的变异，就形成了一种引人注意的突出。
+原：变异还可以表现在一种意想不到的并列上。当有人问一位美国女作家谁是世界上的重要作家时，她回答道：“Tolstoy, Flaubert and me”，这就充分突出了她自己。当一位美国工人面对挑衅的小流氓说：“I don't beat women, drunks and fools”,这就充分表示了他的鄙视。当一位英国音乐指挥说：
+引：Good music is that which penetrates the ear with facility and quits the memory with difficulty. Nine-tenths of our so-called modern music enters the ear with extreme difficulty and quits our memories with unflattering facility.
+原：他既用了并列，又用了对照，而结果是突出了他对好的和坏的音乐的完全不同的感情。而当伟大的国际主义者白求恩在他的日记里这样写中国的共产党人：
+引：I have the inestimable good fortune to be among and to work among people to whom communism is a way of life, not merely a way of talking and thinking. Their communism is simple and profound, reflex as a knee jerk, unconscious as the movement of their lungs, automatic as the beating of the heart. They are implacable in their hate; world-embracing in their love.
+引：The stoic Chinese indeed! I have found comrades who belong to the very hierarchy of humanity. They have seen cruelty, yet know gentleness; they have tasted bitterness, yet know how to smile; they have endured vast suffering, yet know patience, optimism, quiet wisdom. I have come to love them; I know they love me too.
+注原：me too.：转引自 Ted Allan, “The Making of a Martyr,” The Canadian Magazine, (July 12, 1975)。
+原：他又是怀着怎样的深情，怎样的同志爱，来歌颂中国党和中国人民！这里的对照就更加鲜明、强烈，第一段谈中国共产党人实践与理论一致，而不是像西欧北美的某些人那样仅仅是口头上的共产主义者；第二段用中国人民的深厚、真挚、爱憎分明的感情来驳斥外国有些人说什么中国人“麻木不仁”，谈他们饱经忧患而心胸开阔，镇定乐观；日记一开始，白求恩以能来到中国人民中间为莫大的幸福，而到这段日记之末，他又静静地然而又无法抑制其内心的幸福感地对自己说：我爱上了他们，而我知道他们也是爱我的。这一段普通文字，加上那体现医生本色的几个比喻(reflex as a knee jerk等等),是只有1939年身处延安窑洞的白求恩才能写的，是不同寻常的，是独特的，是突出，是可喜的“变异”。
+原：以上说明了一点，即各种类型、不同程度的“变异”构成了文体的特点。但并不是所有的研究者都同意这一论点。有的人以为倒是某些常规的语言现象构成了文体特色。主张变异者的理论基点在于变异形成一种突出，但反对者提出了另一论点，认为突出可有两类(Halliday，1973，p. 113),一类是不同常规之处，另一类则语言现象是完全合乎常规的，只是其出现的频率与分布的格局有点异常，这也构成了文体特色。
+注原：了文体特色。：例如 René Wellek，Dell Hymes, Angus McIntosh等人(见Sebeok, 1960中前二人的论文；又Review of English Literature 1965年4 月号McIntosh “Saying” —文)。
+原：这个问题还会争论下去，但是讨论已经深入到一种程度，似乎已经可以得出若干暂时的结论：
+原：一、文体的特色在于不同程度的突出，造成突出的可以有各种语言手段；
+原：二、本族语者对于什么是语言常规是大体上“心中有数”的（即大体上知道什么是符合他那语言的习惯用法的)，因此对于什么是变异也是可以大致辨认的；
+原：三、不论常规或变异都只有一种大致的范围，其边缘常是模糊的、交叉的（例如常规过甚变成了老套，而变异过甚又变成了怪诞，界线是不易分清的；在局部是常规的，在全局可能是变异，反之亦然；同时还有时间因素，在昨天是变异的，在今天可能成了常规）；
+原：四、在使用语言的过程中，人们是在不断进行选择的，从同义词里选择，从相似的句子结构里选择，选择最符合某一场合所需要的东西；选择的前提是对于这个语言的各种表达手段有比较深刻、比较全面的了解与使用经验；同时，既然是选择，也就有主观判断，也就有个人的创造活动；事实上，即使是最不善于运用语言的本族语者，也总是不断地在进行着最低程度的创造的，只是就绝大多数人而言，这种创造并不越出常规语言的大范围。
+原：如果这几条大致可以成立的话，那么对于学习英语的外翻学生说来，显然应该首先着力常规语言的掌握，应该取得广泛的各式各样的使用经验，熟悉英语的各种表达手段；但是同时他又应该观察和理解变异，同时在使用英语时力求能将自己的意思充分地表达出来，而不是由于在语法、词汇上“但求无过”而避难就易，从而对问题谈不深、谈不畅。正同一个本族语者在不断进行小创新一样，一个真正掌握了英语的外国人也是可以在常规英语的大范围内（亦即在英语语言规律所许可的范围内）进行一些“变异”的，特别在词汇方面。
+原：第二个尚未解决的关键问题是文学语言问题。虽有上面提到的对于作家语言的各项研究，包括Halliday那样颇有新意的研究，但是总的说来，目前英语文体学的研究主要以各类实用文体为对象，而对文学语言是注意不够的。然而文学语言却是极为重要的。从语言常规来说，包罗共同核心语言最广最多的乃是各类文学作品，因为正如两位英国语言学家所说，“文学能够模拟全部人类经验——语言的与非语言的经验。” (Crystal and Davy, 1969, p. 79)。同时，它又包括了任何一类的文体，它是“各类英语”的总汇，而且在一部作品之中，总是几种文体并存。不同文体的转换与对照正是文学语言中常见的强有力的表达手段之一，例如：
+引：He talked about William Blake at Felpham and Milton's Eden, and he ran down the city. The city, was lousy.
+原：(Saul Bellow, Humboldt's Gift, 1975)
+原：这里第一句是一般的叙述句，但它的内容是高雅的文学谈吐(主人公谈着两个大诗人布莱克和密尔顿的意境)，and之后的第二句用了一个颇为口语化的ran down(说人坏话，主人公在骂那城市)，而第三句则是没有引号的引语，用模拟的口气告诉读者主人公究竟是怎么骂的，他用了lousy一词，这是俚俗的词，在文体和社会气氛上都与前面的高雅谈吐形成对照，表明这个主人公是美国那类既要标榜风雅又要表示随俗的资产阶级知识分子。
+原：另一方面，从语言变异来说，最多最大的变异也只能在文学语言里寻到。上面提到的并列手法，在文学家的笔下就运用得更加出色。当一位英国女作家这样地写她小说中的主要人物：
+引：She was adolescent, and therefore bound to be unhappy; British, and therefore uneasy and defensive; in the fourth decade of the twentieth century, and therefore inescapably beset with problems of race and class; female, and obliged to repudiate the shackled women of the past.
+原：(Doris Lessing, Martha Quest, 1952)
+原：我们看到有一系列的并列结构，把人们不常联在一起的事物完全合理地(因为完全符合当时当地的情况）联在一起，简洁地然而又意味深长地仅仅用一句话就描画出了一个20世纪40年代英国姑娘的生活环境、时代气氛和她本人的思想感情。作家没有用什么惊人的华丽的词藻，就靠这并列结构以及把这些结构联结起来的therefore这个极为普通的词，出色地造成了突出的效果。
+原：当然，也有写文章是靠用比喻、用形象来突出意思的。下面是从一位美国女历史家的著作里引来的两句话:
+注原：引来的两句话：Barbara Tuchman, Stilwell and the American Experience in China (Bantam Books, 1972), Pp. 347&453.
+引：He met [the British general] with every anti-Limey antenna quivering on the alert.
+引：Between policy-makers in the capital and realities in the field lies an eternal gap whitened by the bones of failed and futile efforts.
+原：第一句里的“触角”比喻是新鲜的，只能在科学技术发达的20世纪后半期才能出现，但是也许第二句里的比喻用得更具匠心，更为突出，因为作者把在京城的决策者们的主观判断同战场上的现实情况之间的巨大不调和，用无数失败和徒劳的努力所造成的累累白骨这一形象生动地表达出来了。
+原：这样，我们进到了形象思维、形象语言的境界。要说常规语言，作家——特别是诗人——最善于运用共同核心语言。当W.B.Yeats针对20世纪初年爱尔兰的革命形势，写下这样的诗行：
+引诗：All changed, changed utterly:
+引诗：A terrible beauty is born.
+引诗：(Easter, 1916)
+原：他是把核心语言的运用推到了一个新的高峰。
+原：要说语言中的变异，作家——特别是诗人——在发掘语言的表达力上又最大胆，最喜欢走险路“语不惊人死不休”。已经无须拿莎士比亚、密尔顿、布莱克、济慈等等古典诗人来举例了，就连当今英国诗人也仍然有长于形象思维的：
+引诗：Hatless, I take off
+引诗：My cycle-clips in awkward silence
+引诗：(Philip Larkin, Church-Going)
+原：这里的形象毫无通常所谓诗意(一个没戴帽子的年青人手拿他刚才骑车时用的裤腿夹子，局促不安地站在教堂里，默不做声)，但它正是50年代那个已经失去世界大国地位的平凡的英国的写照。作为对照的，也有另外一种诗，另外一种形象：
+小题：The Skeleton of the Future
+引诗：Red granite and black diorite, with the blue
+引诗：Of the labradorite crystals gleaming like precious
+引诗：stones
+引诗：In the light reflected from the snow; and behind
+引诗：them
+引诗：The eternal lightning of Lenin's bones.
+引诗：(Hugh MacDiarmid)
+原：全诗就只短短四行，然而从题目到末行都是充满了形象，充满了色彩(墓室里有红色的花岗石，黑色的闪长岩，像宝石般闪耀着蓝色的拉长石，而从墓门外面又映现着雪地的一片白色，更把墓室衬托得坚实、庄严，同时又充满了革命理想的光辉)，而在这一切之上则是列宁遗体所发出来的“永恒的闪电”。这“闪电”的形象由于出现在全诗之末而更加突出，它是无产阶级向旧世界宣战的闪电，它又是为人类照耀未来道路的闪电，于是我们又回到了诗的题目题目里的skeleton既是列宁的遗体，又指未来共产主义社会的骨架。这样的诗的形象的运用，加上诗里的音韵的效果(特别是罕见的diorite, labradorite等难读的矿物名同常用的stone，light, snow，bones等长音词所形成的对照)，使得诗人不但能够庄严地然又满怀革命激情地写出了他对伟大革命导师的崇敬，而且能够通过历史的透视宣告列宁的不朽和列宁主义的永恒的雷鸣电轰般的革命威力。谁说现代英语诗里没有好的革命诗?
+原：可是一谈到形象，我们就立刻发现当前英语文体学研究的缺陷了。用现代语言学的方法来研究文体是一个成就，然而在文学语言面前，特别是形象语言面前，语言学家却望而却步了。个别人偶尔提到了比喻(如Quirk, 1973, pp. 118ff.),然而除了用些paradigmatic relation，syntagmatic relation之类的名词之外，有什么新见解新发现呢?在这种时候，人们就不由得不想到那门古老的、可以至少上溯亚里士多德的修辞学，想到在20世纪对于文学语言进行了精湛分析的文学批评家(I. A. Richards, William Empson, Cleanth Brooks等人),想到Curtius与Leavis等把刷新文学语言同欧洲或英国文化前途联系起来的有抱负的文学研究者了。难道这些人的努力都是完全无助于文体学研究的吗？还是要等时间来促成一个既包括语言学又包括文艺学的新的综合呢?
+注原：解新发现呢?：最近颇有一些新的专著和论文合集出版，但是成绩显著的，仍是文学批评家的著作，如Watson (1970), Steiner (1975),以及较早的Nowottny (1962）等人所编、著的。请参阅参考书目。
+小题：同中国学生的关系
+原：上面已经有不少地方涉及到了英语文体的研究对于外国学生的用处，这所谓外国学生主要就是指的中国学生。这里我们再归纳几点。
+原：第一，文体研究是重要的。中国学生在大致掌握了英语语音、语法和一定数量的词汇之后，其提高的关键之一就在能否在适当的场合用适当的英语。这一点已经无须赘述了。然而还必须补充一点：就从了解英语来说，也一定要有辨别各种文体的能力。不如此，则对别人故意越出语言常规之处，或故意拿几种文体对照，来造成不同程度的特殊效果（强调、诙谐等等）之处，就不容易了解，或产生误解，而这就阻碍了思想情感的交流。这里谈的还不是英美作家、诗人所造成的特殊艺术效果，而是英语国家里最普通的本族语者——以及把英语真正学到家了的外国人—在运用日常英语时所不断进行的小变异、小创新。随着运用英语的经验越来越丰富，水平越来越提高，即使是外国学生也会逐渐体会到英语文体的特点与效果，但是有意识地观察和学习它们，却可以缩短这提高的过程。对于一些特殊性较强的文体，如法律文书(其中包括商业合同，外交上的条约和国际会议上的决议案草案，等等)，如不了解、不熟悉它们的特殊写法与用语，则尽管已经很好地掌握了一般英语，撰拟和翻译起来仍然会显得不内行、不到家，而且可能因此而在文字上出现漏洞，给人以可乘之机。
+原：因此，连同翻译工作者在内，中国学生都应该观察、学习、掌握各类英语、各种文体的共同处和特点，为此他们需要文体学的基本知识，就同他们需要语音、词汇、语法的基本知识一样。把这种基本知识提供给他们，并在文体学这个门类里展开科学研究，则是英语教师和英语研究者的工作。
+原：第二，中国学生既需要最大量的“共同核心”英语，也需要“各类英语”。共同核心语言是基础，是根本，怎样强调其重要性也不会过分的。但是只掌握共同核心语言，拿它来应付一切场面，以一体应万变，却又是要误事的。就词汇来说，中国学生要有能用普通英语说明专门事物的能力，但这只适合于使用随常口语的场合，所面对的听众也只能是一般的亦即非专门人才的听众。而在一群同行讨论专门问题的时候，或草拟某些专门文件的时候，那么专门名词是非用不可的。专门名词（包括专门名词的简称、缩写）不但更精确，而且更省事，例如废料回收如不说recycle就很费唇舌，“杀伤弹”如不译成anti-personnel shell就必然要冗长地啰嗦地译成a shell with a powerful capacity to kill and wound 之类的外行话。这省事不只是省说话人自己的事，也省听话人的事。本来语言就犹如一套电码，译码解码都要快，大家都省下了时间，这样才符合向四个现代化进军的要求。
+原：第三，必须坚持实践。就多数中国学生来说，可以不从事文体学的专门研究，却必须有对于各种文体、各类英语的实践的经验。所谓实践就是听说读写译。必须要有用英语进行朗读、会话、演说、辩论的能力，近来各外语院系在这方面下力很大，成绩也显著，应该保持并提高；但是同时又要看清在语言学习中各种能力是互相补充、互相促进的，而要巩固初期的局部的收获又必须有长远的全盘的安排。就现在我个人所看到的情况而言，似乎有这样一些值得改进的地方：听力训练不足，要求不严，把听懂英语的困难估计低了，而事实上最过硬的要求就是听懂，绝不比自己说话容易，对作文也有所忽略，理由往往是“将来顶多搞点笔译，不大会用英文写文章”，殊不知笔译的基础在于作文，只有通过作文才能较好地学到联句成篇的能力，有条理地合乎逻辑地表达思想的能力，比较精确地推敲用词的能力，等等，而要写得好，首先要有好的东西可写，从而又会推动对于思想内容和文化知识的高度注意。有的错误不通过作文不易发觉，如its/it's之别，又如拼法、标点与书写格式上的问题。有的文体，如法律文书、商业信件、演讲稿等等，不动笔是根本无法学到的。而从作文中学到的，却能转用到口语（句子更完整更多样化些，条理更清楚些，讲的内容和方式更有力或更风趣些，等等)，转用到阅读（注意别人写的内容、写法，因此也会读得更深更仔细些)。口语一人难练，作文则自力易行，可以用英文写信、写日记、写笔记、写摘要、写读后感、写论文，以至写诗写小说剧本。如果能够通过作文，同时也通过听说读译等其他活动，一个学习者能逐渐体会出一些甘苦自知的经验，摆脱教室的窄狭天地，那就会学得更有劲头，更有收获。其他有关阅读和知识面的问题，论者已多，我就不在这里赘述了。
+原：第四，文体训练和研究要达到的目的是能在适当的场合使用适当的语言适合就是一切。但是不要忘了，这适合包括适合于一个中国学生、中国翻译、中国教师、中国外语研究者的身份。一个中国学生要出色地掌握英语是完全可以做到的；如果说在语音、语调的自然流利方面，在随母乳俱来的“语感”方面中国学生难同英语国家的本族语者相比，那么在说得写得更有内容(更有新思想，更有见地)，更有条理，以至把形象语言运用得更鲜明生动，中国人是可以超过本族语者的。语言毕竟不只是若干声音若干符号的综合，在语言背后有思想，有要传达的“信息”(information)，而在这些方面没有人是天生占优势的。事在人为，所谓地道英语，所谓当代英语，都是不难学到的，但是我们要有选择。我们要观察、了解一切英语语言现象，但是我们自己说的写的英语，却不会——也不应该——包括下流话，贵族腔，等等，因为语言是一种社会行为，说这样的语言不适合我们作为社会主义新中国人民的身份。时髦词语(vogue words)无疑是要注意的，但又必须全面（而不是根据一二孤例）观察，并且要加以分析，它们有的变成了共同核心语言，有的则昙花一现，很快就消失了。地点和对象也有关系：能在伦敦那具体环境里说的，在北京未必合适；可以对一个澳洲人讲的，也许不适合于对美国人讲。这当中要不断进行调整和适应，但有一点是不变的，即我们自己是一个有深远的文化传统而近百年来又不断反帝、反封建，终于取得人民大革命的胜利并且还在继续进行社会主义革命和建设的伟大国家的一分子！再说，我们又何必把自己的眼光囿于标准发音和口语公式之中，而不去看看其他方面，例如形象语言？当我国的翻译工作者把毛主席的名言：
+引诗：枪杆子里面出政权
+小题：译成比较相称的
+原：Political power grows out of the barrel of a gun
+原：的时候，也就是比较成功地运用形象语言的时候，我们的译文就造成了巨大的影响。这说明语言后面的思想的重要，因为这影响首先是毛泽东思想的威力；这也说明在更好地掌握共同核心语言的基础上学习形象语言对于翻译工作者的重要。译文没有光秃秃地写成political power comes from a gun,而是用了grow与out of the barrel of a gun，亦即用了两个形象，于是较好地表达了原文的意义。我们英语学生难道不能从中悟到一点道理么？
+注原：了巨大的影响：这影响可以从英美人的套用、仿用看出。较近的两例是“... being committed to the adage that power grows out of the barrel of a gun” ( Frederick Forsyth, The Dogs of War [Bantam Books, 1976], p. 227）和James Reston在《纽约时报》(1978年1月15日）所写文中的套用。
+原：1978年
+小题：参考书目
+原：Bailey, R. W. and J. L. Robinson. eds. Varieties of Present-Day English. New
+原：York, 1973.
+原：Barber, C. Linguistic Change in Present-Day English. Edinburgh and London,
+原：1964.
+原：Brook, G. L. The Language of Dickens. London, 1970.
+原：Brookes, B. C. Scientifically Speaking. London, 1971.
+原：Chapman, R. Linguistics and Literature. London, 1973.
+原：Chatman, S. ed. Literary Style: a Symposium. London, 1971.
+原：Coulthard, M. “Discourse analysis in English.” Language Teaching and
+原：Linguistics Abstracts, I, 2. 1975.
+原：Cowie, A. P. and R. Mackin, eds. Oxford Dictionary of Current Diomatic
+原：English, Vol. 1. 1975.
+原：Crystal, D. and D. Davy. Investigating English Style. London, 1969.
+原：Darbyshire, A. E. Grammar of Style. London, 1971.
+原：Dickinson, L. and R. Mackin Varieties of Spoken English. London, 1969. Enkvist, N. E., et al. Linguistics and Style. London, 1964.
+原：Foster, B. The Changing English Language. London, 1968.
+原：Fowler, R. ed. Essays on Style and Language. London, 1966.
+原：Halliday, M. A. K. Explorations in the Functions of Language. London, 1973. Jacobson, R. “Linguistics and Poetics.” Style in Language. Ed. T. A. Sebeok.
+原：1960.
+原：Jacobson, R. “On Linguistic Aspects of Translation.” On Translation. Ed. R.
+原：A. Brower. 1966.
+原：Leech, G. N. A Linguistic Guide to English Poetry. London, 1969.
+原：Mittins, W. H., et al. Attitudes to English Usage. London, 1970.
+原：Nowottny, W. The Language Poets Use. London, 1962.
+原：Page, N. Speech in the English Novel. London, 1973.
+原：Potter, S. Changing English, 2nd edn. London, 1975.
+原：Quirk, R. The English Language and Images of Matter. London, 1972.
+原：Quirk, R., et al. Grammar of Contemporary English. London, 1972.
+原：Sebeok, T. A., ed. Style in Language. Cambridge: Mass, 1960.
+原：Steiner, G. After Babel. London and New York, 1975.
+原：Strang, B. M. H. Modern English Structure, 2nd edn. London, 1968.
+原：Turner, G. W. Stylistics. London, 1973.
+原：Warburg, J. “Some Aspects of Style.” The Teaching of English. Ed R. Quirk
+原：and A. H. Smith. London, 1959.
+原：Watson, G. ed. Literary English Since Shakespeare. London, 1970.
+原：Widdowson, H. G. Stylistics and the Teaching of Literature. London, 1975.

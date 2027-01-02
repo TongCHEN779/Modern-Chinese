@@ -1,0 +1,101 @@
+# 关于英语的文体、风格研究
+原：本文拟谈下列几个方面：英语文体、风格是否存在，文体、风格研究有无必要，是否可能，英美研究文体、风格的情况，以及关于我们在教学与科学研究上适当开展这方面探讨的几点建议。
+原：在文章开头，需要说明的一点是：这里所谈的风格不是“美文”（finewriting）的风格，不是装饰、点缀的东西，而是英语本身里词和词的组合所具有的一种特殊表达性能，与其说是属于文艺学的范畴，不如说是属于语言学的范畴。
+小题：有无文体、风格？
+原：有的。首先，任何语言都有口语与书面语的分别。在通常情况下，口语总是随便一些，突兀一些：
+引诗：A. . . . But what you’ve said does bring me to my
+引诗：point.
+引诗：B. Which was?
+引诗：A. Some sense of direction.
+原：这是一段谈话的实录。改成书面语，即使是竭力写得像口语的书面语，那么B的问题就会变成What was that?之类，而A的回答又十分可能变成(It was) how important it is to know whereone'sgoing之类。这里的差别主要不在词汇，而在句子结构(Which was?是一种不规则的简略句，靠语调手段—升调—才完成了意义的表达)，也在句子与句子之间的联结情况(紧密还是松懈?在现例中十分紧密，B问A答可以当作语法上的一句话来看待)。通常情况之下，书面语总是修整，规矩，有头有尾。
+原：其次，口语和书面语本身，又各有若干文体。同样是口语，家常闲谈与正式演讲往往有词汇与句法上的显著不同，在语音、语调上也有变化，例如英国南部标准音里的[r]在发音时一般不需卷舌，但是演讲者常有为了使后排听众听得清楚而将其发成卷舌音的。对于资本主义世界常见的警察殴打示威群众，纽约与伦敦的官方发言人往往这样轻描淡写地声明一句：
+引：Although there have been clashes, only in a few cases were the injuries fatal.
+原：而工人听了，则会这样揭出真相：
+引诗：Some were killed!
+原：事情一样，而说法两异：一个打统治阶级的官腔，句子长，用词艰深，转弯抹角，吞吞吐吐；一个表人民大众的义愤，句子短，用词明确，有什么说什么，加上高昂的声调，含有控诉的力量。
+原：这种文体的区别在书面语里更为明显。写便函不会用写公文布告的笔法，写小品文要避免写科学教科书的语气，条约、合同和法律文书还存在不少老的格式和套语。英美的文学教授往往以仿古为雅：The University is in danger of being killed with kindness. (意为各方面的资本家资助虽多，但都附有苛刻条件，结果大学反而感到自身难保；这里的典故来自17世纪Thomas Heywood所写商人家庭悲剧A Woman Killed withKindness,1607)。而纽约和伦敦的报馆记者则又经常以炫新为能：He presents the image of cold, intellectual realism. 这当中image一字是所谓“时髦字”(vogue word)。字本身当然是古已有之，但过去多半用在文艺批评里，指艺术形象，或用在科学著述里，指瞳孔或照相机里的影像，现在则用来指一个国家、一个社会、一个政治人物所给人的总印象，有the Smith image、the neutralist image、build up an image等等的说法。下半句里cold, intellectual realism大意为尖刻世故，缺乏热情；从文字讲，它们代表了某些英美报刊文章在某些情形下故意追求抽象化的趋势，例如不干脆说British troops have cleared out而偏要说Britain's military presence is withdrawn;不说One should have no racial prejudice 而说 It necessitates a projection of the human mind over the barrier of race，原因或是为了遮掩真相，或是为了表示高超、深刻，结果是用词越来越大，越来越空，而句子也往往跟着冗长起来，扭曲起来。
+原：第三，作家与作家之间，作品与作品之间，有风格的不同。同是17世纪作家，密尔顿的散文与班扬的散文便有显著的差别；同在一个咖啡店里月旦人物，约翰生的谈吐不同于哥尔斯密司的谈吐；同在19世纪中叶写小说，狄更斯恣意地运用英文的渲染、夸张、强调等各方面的表现手段，萨克雷则比较地讲究含蓄、节制、文雅；到了19世纪末年，同样是擅长警句的爱尔兰人，王尔德的轻浮与俏皮毕竟胜不过萧伯纳的精辟与辛辣。便是同一个作家的风格也不是固定不变，而是有发展的；有时在同一作家身上有几种风格并存，随着作品的对象、体裁、题材与用意的不同而变化。罗斯金描写建筑、绘画和云景用的是一种笔墨，而当他给英国工人写公开信(Fors Clavigera)的时候，他就不再写“美文”,而用素净的、质朴的词汇和比较简单的句法来表达他的社会思想了。凡此种种，都是曾经有人研究，或值得学者探讨的。
+原：第四，还有一个总的英语风格。将以上各项放在一起，将各种细节—语音的、词汇的、语法的—加以归纳、比较、联串、综合，我们应该可以略窥英语表达力的全貌。实际上，一个学习英语的外国人对于它多少有个总的印象，例如相对而言，英语的词汇丰富，同义词特多，而语法则在某些方面比较简单，在另外一些方面(如时态的运用）又比较复杂。但是做学问不能仅凭印象，必须进一步考察大量的语言事实，从表达力着眼，来逐步获得一些比较科学的结论。这里问题不只是要寻找英语的某些特点，而在根据这些特点来探索英语的某些常见的表达手段。例如英语的特点之一是有大量的同音词(homophones)。一方面，这个特点构成了口语方面的一些含糊不清的地方。听见有人说['souinmə'ʃi:n],如果不知前言后语，就很难判断他说的究竟是sewing machine (缝纫机)还是sowing machine (播种机)。但是另一方面，这个特点又使英语便于造成一语双关（punning）的特殊效果。莎士比亚之善用双关语是尽人皆知的，康格里夫、盖伊、费尔丁、谢立丹、拜伦、兰姆、狄更斯、王尔德、萧伯纳，写喜歌剧的吉尔伯特(W. S. Gilbert)、写《阿丽丝漫游奇境记》的凯洛尔（LewisCarroll）等，也都是运用双关语的能手。但双关语绝不限于英文文学作品里才有，它是英国人民语言中一个有久远历史的，至今还有无限生命力的表达手段，特别利于讽刺。在星期天的伦敦街头，看着许多貌似虔诚的绅士淑女纷纷走进教堂，一个工人这样说道：
+引：On Sunday they pray for you and on Monday they prey on you.
+原：这当中是有一根尖刺的，而这刺却来源于这样一个语言事实：pray（祷告）和prey（掠夺）是同音词，发音都是[prei]。其实四百年前，莎士比亚就在这两个同音词上做过文章：
+引：. . . for they pray continually to their saint, the commonwealth; or rather, not pray to her, but prey on her.
+原：(Henry IV, II, ii)
+小题：有无研究的必要？
+原：英语的文体、风格确实是存在的，但是我们是否需要研究它们呢？对于我们中国的外语工作者，这种研究有什么用处？
+原：在此我们要赶紧声明一句：文体、风格的研究有它的复杂性，有不少因素还未探讨，已探讨的也不是都有结论；有它的不稳定性，至今还没有一套行之有效的完备方法；有它的流弊，很容易谈得玄虚，或堆积一些零碎的语言现象，得不出有普遍意义的结论。总之，这种研究中待决的问题还多，还不是一个成熟的学科。
+原：但是在作了这样的保留之后，我们还是可以说，文体、风格的研究是有实际用处的。它可以使我们更深入地观察英语的性能，看到英语的长处、短处，以及我们在学习英语时应该特别注意或者警惕的地方，因为英语一方面不难使用，一方面却又在不小心的或过分小心的使用者面前布满了陷阱。使用是我们的目标，而深入的有目的的观察正可以促使我们使用得更有成效。进行这样的研究，至少有三层好处：第一，在全部文体、风格的研究中，最经常也是最重要的活动是比较和选择，比较各种近似的表达手段，观察它们之间的细致差别，根据要表达的思想情感来决定何者最为适合、最为有效，在这样的过程里我们不仅会变得更加精细、准确，而且会更加注意实际效果，更加注意形式与内容的统一。第二，既然从使用和实效出发，文体、风格的研究要求我们注意英语的现状，远过于英语的过去；这样我们就会更加熟悉现代英语里各种通常的表达手段。第三，文体、风格成分复杂，包含了语音、词汇、语法以至心理、政治、社会等各方面的因素，一个研究者必须对它们作综合的考察，而且还要从局部（一词一句）进到全体（一段一篇），又从全体回到局部，检验并深化对局部的了解，因此他不得不既要具体，又要全面，既要掌握语言事实，又要体会感情色彩和全盘的情调气氛。
+原：对于英语教学来说，文体、风格之类最忌空谈，能否说出口语体、笔语体的名称或修辞格的定义，对于能否确切了解与恰当运用英语，没有多少关系。但是教师在教材的选择上却须具备有关文体、风格的知识，例如我们目下的初年级教材着重选用能够上口但又不过分口语化的文字，中、高年级需要有利于笔头模仿的各种实用文体（书信、布告、公文、特殊的报纸文体之类）以及一定数量的艺术文体。教师有一点文体、风格的研究显然可以选择得更自觉更细致，自己编写起教材来也容易有意识地注意文体上的适合性。对于高年级的学生，对于处在提高阶段的学习者，文体、风格的训练能够帮助他掌握英语已如上述，但是这所谓掌握不只是自己会说会写，还包含着对别人说的写的有确切的了解。真正确切地了解外语不是易事，造成了解困难的有许多因素，其中也有文体、风格的因素。例如当Ralph Fox描绘与季米特洛夫同在莱比锡纳粹法庭上受审却向敌人投降的软骨头Torgler其人时，他写了这样一段话：
+引：Torgler is soon shown his mistake. The captors delight in degrading the self-respect of theirt “respectable” victim. They tell him he is to be shot, take him down a dark corridor, put a revolver at the back of his head so that he screams with fear. He is not any longer virtue defending his innocence, only a badly scared man, determined to try and keep some outward semblance of self-respect, but no more than that.
+原：(The Novel and the People)
+原：这当中作者辛辣地嘲笑了这个逃兵自以为“体面”，实则完全无耻的丑态，为此他将respect一字特地重复三次(两次self-respect，另一次带引号的“respectable”)。革命者不喜讲respectable，这个字带来的是这样一种气氛：讲究社会地位，憎厌一切新的东西，沉浸在资产阶级生活方式之中，等等。在最后一句话里，由于两种文体并列，又产生了一种强烈的讽刺效果。前半句中virtue defending his innocence在用词（注意virtue的拟人化）与形象上都属于英国18世纪小说，它使我们想到Pamela, or Virtue Rewarded之类的书名，在我们面前唤起了Pamela之类的穷苦姑娘在竭力抵抗少爷们对于她们贞操的进攻的景象；后半句中only a badly scared man在用词与节奏上都属于20世纪的口语，活活画出一个被敌人骇坏了的胆小鬼；这一个从古雅的18世纪文体跌落到平凡的现代口语体的转变用一种戏剧性的猝然方式完成了Torgler的最后暴露：他自以为是道德的化身，实际上他哪里谈得上道德，哪里谈得上诗意的化身，哪里谈得上有一点抵抗的心思，他只是最无骨气的现代小市民而已！文体一变，人物的身价也就落了千丈。作者并没有现身说法，他只是通过一个风格手段生动地表达了他的用意。如果不了解这里文体、风格上的特色，那么就很难体会作者暴露的彻底和谴责的严厉。
+原：对于翻译工作者来说，当然首先需要提高政治和全面业务的水平，但是有一点文体、风格方面的修养也是必要的。在译者掌握外语已到一定水平的时候，他所遭遇的困难主要是两个：风格和背景知识。在翻译当中，译者时刻在寻找对等说法(equivalents)，但是寻找确切的对等说法不只是寻找相同的意义，还包括寻找相同的情感色彩，相同的分寸和轻重，相同的锋利或含蓄，新鲜或古雅，通俗或书卷气，平铺直叙或形象化，等等总之，相同的政治的、社会的、美学的效果，而这些正是风格研究中所经常考虑的问题。对等说法之间的关系不只是简单的兵对兵、将对将的关系，在一种语言用正面说法的在另一种语言可能适宜于用反面说法(试比较“唯你是问”与“You shall answer for it”)，在一种语言用词汇手段来表达的在另一种语言里可能用语法手段（试比较“我早就料到这点”与“I thought as much”；“你这就故意叫人为难了”与“You are being difficult”)，这就需要译者对外语的各种表达手段十分熟悉（对本族语的熟悉是不消说的)，而这正是风格研究所要达到的目标。一个胜任的译者需要能够做到遇见一句汉语立时想出几种外语译法，能够在第一种译法碰壁的时候立时用第二、第三、第四种去解围、突破，取得胜利，这就需要他除了比较两种语言之外，还要比较外语内部各种近似的表达手段，不仅比较，而且加以选择比较和选择，像我们在前面所已说过的，又是文体、风格研究里经常进行的工作；我们甚至可以说，整个文体、一　风格研究就是一种规模巨大的同义语（最广义的同义语）的研究。比较和选择的目的是为了使译法更忠实、更确切、更得体；而所谓得体，是指原文战斗性强的，译文还它一个战斗性强；原文谈笑风生，译文还它一个谈笑风生；原文文的译文也文，原文俗的译文也俗；条约、公文上的套语不拿到家常闲谈里去说，文学气味太重的丽词忌在科学文章里出现——一句话，得体之体虽可有各种理解，但是显然也包括了文体之体。
+小题：能不能研究？
+原：事实上，已经进行了有关文体、风格的研究，而且中外皆然，历史久长。它包含在文学批评之内，像我们中国的《文心雕龙》就是。以欧洲语言而论，从古希腊开始的古典修辞学就属于文体、风格研究的范畴。近五十年来，在欧洲出现了一些受过语言学训练的学者，对于研究文体、风格的方法，进行了新的探索，获得了一些结果。
+原：可以称之为法国学派的Bally，Marouzeau, Cressot, Bruneau，Godin, Guiraud等人，依据Ferdinand de Saussure区别语言（lalangue）与言语(laparole）的理论，力图建立新的文体学(la stylistique)，作为现代语言学的一个分支，认为它的任务是“调查有组织的语言[按即全民语言，la langue]中的表达力，着眼点在于语言手段的感染性(contenuaffectif),即语言表达情感又影响情感的性能”，其方法是将现代法语中的各种表达手段加以描叙(“文体学纯粹是描叙性的”)，加以比较(文体学“全部研究的步骤可以归结到一点：比较”),其目的是写出系统的专著，企图在读者面前展开一幅巨大的现代法语的文体地图。他们一般只研究本族语，着重现代全民语言，而在不同程度上排斥各别作家风格的研究。他们的缺点在于割断历史，抹杀作家对于全民语言的影响。
+注原：情感的性能”：Charles Bally, Traité de stylistique française, 2 v., I (Heidelberg, 1909), p. 16.
+注原：是描叙性的”：Charles Bally, Précis de stylistique, (Genève, 1905), p. 10.
+注原：比较”：Bally, Traité, I, p. 28.
+原：可以称之为德国学派的Vossler, Spitzer, Curtius, Auerbach等人以研究外国语（法语、西班牙语等）见长，着重各别作家的语言风格。他们受克罗齐(BenedittoCroce)的“美是形象的直觉”的美学理论的影响，企图通过文体研究(die Stilforschung）来阐释一个民族的精神，其方法是凭研究者的修养、直觉、灵感，从一个作家或一部作品的语言特点寻找共同的心理因素(“the common spiritual etymon, the psychological root”)，亦即是一种连某些英美学者也认为是“不可学”的研究方法，其目的在力求语言与文学的结合，将文体学更紧密地同文学史、艺术史乃至整个文化史联系起来。
+注原：psychological root”：Leo Spitzer, Linguistics and Literary History (Princeton, 1948), p. 11.
+注原：是“不可学”：“Unfortunately, as Professor Spitzer himself is well aware, [his method] is extremely difficult to imitate, since the initial observation and the subsequent synthesis with the total experience of the work depend largely on personal intuition." (R. A. Sayce, Style in French Prose [Oxford, 1953], p. 2.)
+注原：至整个文化史：例如 Ernst Robert Curtius, European Literature and the Latin Middle Ages (New York, 1953) (德文本，Bern，1948)，就是这方面的一部重要著作。
+原：在苏联，文体、风格的研究历史长，理论的探讨多，例如1954—1955年曾在《语言学问题》杂志上展开文体学的范畴和文体划分原则的讨论。在实践中，苏联学者着重全民语言，也不忽略作家风格。就全民语言而论，他们已有了一个大体确定的以描述、比较为主的研究方法，并用它写出了能用于语言教学的俄语及几种主要通用外语的文体学教科书，在英语方面已出版加尔配林独写和库兹涅茨与斯克雷卜涅夫合编的两本，它们虽然由于对象不同而深浅与编排不同，处理则大体相似，即都分章讨论词汇、句法等语言手段的风格作用，列举传统修辞学所着重的主要的修辞格，并且举例划分几种主要的文体。就作家语言风格来说，研究者有.., .. , ..等人。曾研普希、果戈理、陀斯妥耶夫斯基、莱蒙托夫、托尔斯泰等人的语言风格，写有专著与论文，近年来他致力于艺术文体的全面研究，已经写出计划中五部专著的第一部。
+注原：加尔配林独写：,     , .,1958.
+注原：雷卜涅夫合编：, ,.,1960.
+注原：专著的第一部：,    ,.,1959.
+原：除了以上一些主要学派的活动以外，还有从别的科学部门出发来研究文体、风格的，例如从数学统计的角度来研究文学词汇的，如Yule；或企图建立以处理文体、风格为其部分任务的“数学语言学”的，如 Herdan。
+注原：，如Yule：G. Udny Yule, The Statistical Study of Literary Vocabulary (Cambridge, 1944).
+注原：理文体、风格为其部分任务的“数学语言学”的，如 Herdan：Gustav Herdan, Type-Token Mathematics: A Textbook of Mathematical Linguistics (S-Gravenhage, 1960).
+原：但是虽有这半世纪以来的多方面活动，文体、风格的研究还是处在不稳定的状态，有许多问题还待解决。第一，界限与范围。文体学是一个中间学科，一边接近语言学，另一边接近美学和文学批评，界限不明，而本身还有与传统修辞学的关系问题，也是争论之点。第二，研究方法。在处理全民语言的风格性能方面，已经大体有了一个方法，一种共同遵守的程序，然而在研究作家语言风格方面，虽有不少颇多新意的专著，却仍然缺乏一个多数人能够使用的较好方法。第三，具体问题：文体究竟如何划分？社会在发展，文体也在变化，例如公文中的套语已在减少，外交词令也有变化；一体与一体之间总是同多于异，一体之内又有各种情况：同是科学文章，有些学者写得不带情感，有些学者则又谈笑风生，风格上有很大差异，如何去找共同的东西？文体学讨论表达手段，毕竟离不了词和句，语法学讨论词、句也要谈它们的用法与效果，那么二者又有什么差别？文体学与词汇学都要讨论到成语、俚语、行话、方言，都要分析前缀、后缀等等，那么这二者又有什么差别？换言之，在词、句中，除了语音，语法等因素外，有没有一个可以独立的文体因素？等等。
+小题：英美的研究情况
+注原：美的研究情况：本文写于60年代之初，此处讲的情况近来已有很大改变，请参阅本书《英语文体学研究及其他》一文。——1980年作者补注
+原：文体学(stylistics)虽在欧陆活跃一时，在英国则影响不大。个别英国人(Ullmann, Sayce）用文体学的方法研究法语写成了专书，但却始终未见一本有关英语文体学的英文论著。美国情形略有不同。也许是由于受了某些从欧陆移居美国的文体学者如Spitzer等的影响之故，在文体学范围内已有少量著作出版，不久前还出了一本以《语言中的文体》为题的大型论文合集，二十几个撰稿者从三个方面——语言学(主要是结构语言学)，心理学，文学批评—来合力探索文体研究中的主要问题，足见美国学术界对此已有相当广泛的兴趣，同时也透露了这项研究的复杂与困难。
+注原：少量著作出版：René Wellek and Austen Warren, “Style and Stylistics,” Theory of Literature (New York, 1949), pp. 177-189; Leo Spitzer, Linguistics and Literary History (Princeton, 1948); Leo Spitzer, A Method of Interpreting Literature (Northampton, Mass., 1949); Helmut A. Hatzfeld, Literature Through Art (New York, 1952); etc.
+注原：大型论文合集：Thomas A. Sebeok (ed.), Style in Language (M.I.T., 1960).
+原：然而文体学的名义与学科虽未在英美确立，有关文体、风格的研究却一直在进行，所出版的论著与选集也为数不少。下面我们将就几个主要方面(不包括美国英语与美国作家语言）加以叙述。针对我们自己的需要，叙述的重点放在散文方面，所举的书目也是有选择的，时间也不追溯过远，一般限于近三十年来发表的。
+原：在风格总论或英国散文总论方面，人们较多提到的是下列11种，其作者是：Raleigh (1897), Murry (1922), Read (1928), Dobrée (1934, 1964), Graves and Hodge (1943), Grierson (1944), Brooks and Warren (1949), Lucas (1955), Vallins (1956), Sutherland (1957), Warner (1961)。这些书学术价值有高低，材料有新旧，范围与性质也不一致。对于我国学生来说，比较有用的是Read与Warner所著两书。Read的《英语散文风格》写得比较系统，分为“章句”(Composition)与“修辞” (Rhetoric)两大部分，项目较多，连节奏(rhythm)及语音的风格作用也都涉及，举例古今各代作家都有，引文较完整，不过于零星，论评也有新意，文字不难。Warner的《英语风格指南》是最近出版的为初学者写的小书，材料新，对现代英语的特点说得具体清楚，因此也值得翻译者与研究者一读。书分三个部分：第一部分，干净的英语（clean English)，叙述构成好散文的各项因素，其中之一就是节奏，以萧伯纳Pygmalion一剧中卖花女之父Doolittle的一段话作例，说明其有特殊的节奏，这种具体分析对外国学生有用。第二部分，英语风格的发展，论述历代散文名家。第三部分，今天的各体英语，其中有论述美国散文风格的专节。这样的安排——因素，历史，现状——面面俱到，而论述要言不烦。作者竭力提倡“干净的英语”，即朴素、清楚、具体的英语，举出Swift，Cobbett，Shaw等人为这种英语的出色代表。
+注原：是下列11种：Walter Raleigh, Style (1897); J. M. Murry, The Problem of Style (Oxford, 1922); Herbert Read, English Prose Style, 1928 (rev. ed., 1952); Bonamy Dobrée, Modern Prose Style, 1934 (Oxford, 1964); Robert Graves and Alan Hodge, The Reader Over Your Shoulder (1943); Herbert J. C. Grierson, Rhetoric and English Composition, 1944 (Edinburgh., rev. ed., 1945); Cleanth Brooks and Robert Penn Warren, Modern Rhetoric (New York, 1949); E. L. Lucas, Style (1955); G. H. Vallins, Patterns of English (1956); James Sutherland, On English Prose (Toronto, 1957); Alan Warner, A Short Guide to English Style (London, 1961).
+注原：。对于我国学：R. W. Chambers, On the Continuity of English Prose from Alfred to More and his School (1932).
+原：散文的历史发展向来是英美学院中人研究的重要项目，写有这方面的专著或论文的有Chambers1, Croll, Williamson, Wilson 等人，受到学术界的重视，但他们的研究一律着重17世纪以前的散文，问题也比较专门。前面提到过的Warner与Sutherland两书的历史部分，也值得参考。
+注原：，写有这方面的专著或论文的有Chambers1, Croll：M. W. Croll, “The Baroque Style in Prose,” Studies in English Philology, ed. Malone and Rund (Minneapolis, 1929), etc.
+注原：Croll, Williamson：George Williamson, The Senecan Amble (1951).
+注原：Williamson, Wilson：E. P. Wilson, Seventeenth Century Prose (Cambridge, 1960).
+原：在作家语言风格的研究上专书不多。莎士比亚虽然受到较多注意，然而注意集中在他的诗艺方面，论述他的散文的只有Crane一书。对于他的语言的研究，除开几部标准的工具书外，有Bradley，Gordon，Onions，Jespersen，Willcock, Elton, F.P. Wilson，Hulme诸人所写的短文，其中Willcock与Wilson着重莎士比亚语言中的通俗成分，显示近年来部分研究者的一种倾向。属于风格范围内的研究有下列几类：形象的运用，有Spurgeon, Wilson Knight及德国人Clemen 的专著，其中Spurgeon比较机械，Knight则又跑野马，唯Clemen一书值得参考之处较多；修辞术，有Joseph一书；文字游戏的戏剧作用，有Mahood一书。由于莎士比亚对英语发展的巨大影响，看来还有必要用现代语言学的方法对他的语言风格作一个综合的研究。
+注原：ane一书。：Milton Crane, Shakespeare's Prose Chicago (1951).
+注原：标准的工具书：E. A. Abbott, A Shakespearian Grammar (1869); Wilhelm Franz, Shakespeare-Grammatik (1911); A. Schmidt, Shakespeare-Lexicon, 3rd ed. (Berlin, 1902); C. T. Onions, A Shakespeare Glossary (Oxford, 1919).
+注原：人所写的短文：H. Bradley, “Shakespeare’s English,” Shakespeare's England, II, pp. 539-574; George Gordon, Shakespeare's English (Oxford, 1928); C. T. Onions, “Shakespeare’s Language,” Nine Plays of Shakespeare, ed. George Gordon (Oxford); O. Jespersen, Growth and Structure of the English Language, 9th ed., Ch. X. (Oxford, 1948); G. D. Willcock, “Shakespeare and Elizabethan English,” Companion to Shakespeare Studies, ed. Granville-Barker and Harrison (Cambridge, 1934), pp. 177-186; “Shakespeare as a Critic of Language,” Shakespeare Association Pamphlet (London, 1936); “Shakespeare & Rhetoric,” Essays and Studies (Oxford, 1945); “Shakespeare and Elizabethan English,” Shakespeare Survey 7 (Cambridge, 1954); O, Elton, Style in Shakespeare. B. A. Lecture (1936); F. F. Wilson, Shakespeare and the Diction of Common Life. B. A. Lecture (1941); Hilda Hulme, Exploration in the Language of Shakespeare (1962).
+注原：en 的专著：Wolfgang Clemen, The Development of Shakespeare's Imagery (1951) (德文本, 1936); Caroline Spurgeon, Shakespeare's Imagery (1935); Wilson Knight, The Wheel of Fire (1930); etc.
+注原：seph一书：Miriam Joseph, Shakespeare and the Arts of Language (New York, 1947).
+注原：hood一书：M. M. Mahood, Shakespeare's Word Play (1957).
+原：密尔顿的语言虽在30年代引起很大争论，却未见专书研究，只有零碎论述，散见文学批评文章之内，语言学家Wrenn近有短文谈到，语焉不详。18世纪散文作家之中，Johnson，Swift与Gibbon各有专书论述，Fielding的讽刺手法也有人研究。此外有零篇短文，如 Chapman 与Lascelles 论 Jane Austen, David Cecil 论 Hazlitt, Logan P. Smith 论 Carlyle®, Max Beerbohm论 Lytton Strachey’, Dixon Scott 论 Bernard Shaw;大多从文艺欣赏立场出发，偏于印象，语言方面的具体分析嫌少，更无系统描叙可言。
+注原：nn近有短文：C. L. Wrenn, “The Language of Milton,” Studies in English Language and Literature Presented to Karl Brunner (Wien, 1957)，pp. 252-267，但在60年代出版了一本重要专著，即Christopher Ricks, Milton's Grand Style (Oxford, 1963)
+注原：近有短文谈到，语焉不详。18世纪散文作家之中，Johnson：W. K. Wimsatt, Jr., The Prose Style of Dr. Johnson (New Haven, 1941).
+注原：，语焉不详。18世纪散文作家之中，Johnson，Swift：M. Price, Swift's Rhetorical Art (New Haven, 1953).
+注原：8世纪散文作家之中，Johnson，Swift与Gibbon：H. L. Bond, The Literary Art of Edward Gibbon (Oxford, 1960).
+注原：on，Swift与Gibbon各有专书论述，Fielding：A. R. Humphreys, “Fielding's Irony: Its Methods and Effects," Review of English Studies (1942).
+注原：Jane Austen：R. W. Chapman, “Miss Austen's English,” The Novels of Jane Austen, Vol. I (Oxford); Mary Lascelles, “Some Characteristics of Jane Austen’s Style," Essays and Studies (Oxford, 1937), pp. 61-85.
+注原：论 Hazlitt,：David Cecil, “Hazlitt's Occasional Essays," The Fine Art of Reading (1957), pp. 189-199.
+注原：论 Carlyle：L. P. Smith, “The Rembrandt of English Prose,” Reperusals and Re-Collections (1936), pp. 202-221.
+注原：Lytton Strachey’：Max Beerbohm, Mainly on the Air (1957), pp 173-192.
+注原：Bernard Shaw：Dixon Scott, “The Innocence of Bernard Shaw,” Men of Letters (1916).
+原：论述各体文字特点的专门著作极少，唯有W.J.Ball的Conversational English (1953)一书对于口语文体的词汇、句法叙述较详，例句来自日常生活，有实用价值。
+原：近年来有些英国人对纯正英语的前途表示关怀，写文攻击各种他们认为不良的倾向，如journalese，officialese之类。这也是同研究各体文字有关的工作，只不过在英国大多以词的用法讨论的形式出现。这方面的论著出自Chapman，Herbert, Brown, Partridge, Gowers, Evans, Vallins等人之手、其中简明、实用、查阅较易的是Gowers的ABC of Plain Words。英国的政客与记者糟蹋英语，文风确有许多不健康倾向，人们反对是有理由的；但是也要注意在词的用法的讨论中总会出现个人的偏见，暴露的趣味、爱恶与政治观点，有些人反对政治术语实是攻击共产主义。
+注原：ns等人之手：R. W. Chapman, “The Decay of Syntax," The Portrait of a Scholar (Oxford, 1922); A. P. Herbert, What a Word (1935); Ivor Brown, Chosen Words (1955); Words in Our Time (1958); Eric Partridge, A Dictionary of Slang and Unconventional English (1937); Usage and Abusage (1947); Ernest Gowers, Plain Words (1948); ABC of Plain Words (1951); B. I. Evans, Use of English (1949); G. H. Vallins, Good English (1951); Better English (1955); Best English (1960).
+注原：攻击共产主义：这在EricPartridge比较明显。其人出书甚多，如有关俚语的字典。
+原：最后，可以附带一提各体文选（散文）的编纂工作，这与文体、风格的研究也有关系。散文选集颇有几种，早一点的有Saintsbury与Quiller-Couch所编，都偏于“美文”；晚一点的有五卷本的Pelican Book of English Prose (Harmondsworth, 1956)，不取“美文”而取能反映时代思潮的作品，但选文过短，支离破碎，反不及19世纪末年出版的另一多卷选集，即Henry Craik编的English Prose Selections五卷(18901896),其中历代各家都备一格，选文较长较全，每人都由专门研究者写前言介绍。单卷的选本之中，值得一提的有两种、其一是Read与Dobrée 两人合编的The London Book of English Prose (1932, 1949)，选文虽短而较完整，按照叙述文体、科学文体、激情文体(EmotiveProse）三大类排列，共21项，除了习见的如小说、历史、文论、书信之属以外，还有普通选集少见的科学、体育、军事、法律、教诫、随意小品等方面的文章，所选古今作家将近三百人。另一比较实用的选本是James Sutherland 编的The Oxford Book of English Talk (1953),它将古今口语体或接近口语体的文字(其中包括Levellers和宪章派的言论）加以选辑，按时代先后排列，其中有法庭对质，议会辩论，朋友闲谈，广播讲话，等等，这类材料外国研究者得之不易，选本本身也别创一格，很有参考价值。
+注原：ouch所编：George Saintsbury, Specimens of English Prose (1903); Arthur Quiller-Couch, The Oxford Book of English Prose (Oxford, 1925).
+原：我们将英美有关英语散文的研究情况作了一个不完全的观察之后，得到这样一个总印象：文体、风格的研究大体上还停留在文学批评与历史考证的范围之内，一般地不讲究科学方法，不着重系统性。但是由于不纠缠在过分抽象的概念争论中而做具体问题的研究工作，也出了有参考价值的著作。
+小题：关于我们自已
+原：英语文体、风格的研究在我国方在开始。高等院校的外语专业中有“现代英语通论”课，其中有文体、风格的部分；有的外语院系开过“文体论”（实即文体学）或“修辞学”的课程；教师在高年级讲课文、改作文时，也总要涉及文体、风格问题；翻译工作者也不时讨论文体、风格，即使不用这两个名词，实际上谈的是这类问题。
+原：我们在研究英语文体、风格的条件上也有自己的特殊困难，例如我们不容易对活的口语进行详尽的调查而必须多利用书面记录；但也有我们的潜力，因为我们有中国关于汉语修辞风格研究的长远历史和优良传统，多年来又一直在提倡健康的文风，提出了“准确、鲜明、生动”的标准，只要我们努力学习，运用唯物辩证法，一定能够取得良好的成绩。
+原：我们的研究要从中国的实际出发，根据我们自己的需要与条件来安排研究项目，定出主次，先后。有些问题在外国虽然争得热烈(例如风格的最小单位是什么？)，对于我们未必有用；有的项目别人也许不进行（例如现代政论文的风格特点)，对于我们却有实际意义。
+原：在具体研究中，需要英语教师和从事英语工作的译者、编者的合作，需要向中国语文的文体、风格研究者学习。
+原：以下是几点不成熟的意见：
+原：有必要首先研究英语的现状，即现代英语的具体情况，为此要搜集大量语言材料，包括谈话、辩论等等的录音或书面记录，研究近五十年来的英语变化，比较确切、系统地说明现代英语在用词、造句、语音、语调、节奏各方面有哪些新的成分，又有哪些比较稳定少变的成分，以及总的趋势是什么。
+原：既要着重全民语言，着重普遍使用的表达手段，也要给作家语言以恰当的估计。作家使用的各种风格手段仍然出自全民语言，而且反过来给全民语言以程度不同的影响。
+原：既要研究英国英语，也要研究美国英语；要见其同，也要知其异。从两国英语的影响来说，从我们研究上的薄弱点来说，也许美国英语还应是比较着重之点。
+原：既要研究现状，也要适当研究历史。把英语散文发展史上的几条大线索弄清楚(例如Defoe-Swift-Cobbett-Shaw的平易有力的政论文风格传统)，把几个重要时期的散文特点弄清楚，有助于我们更好了解与使用现代英语，有助于在教学上安排教材，在进修里选择读物。
+原：要编出教学上需用的有关文体、风格的教科书，有关各种修辞手段的手册，各种特殊文体的分论，以及综合性的现代英语文体总论。
+原：要有各种文体的读物选本，特别是口语体和各种实用文体的选本。
+原：至于这种研究的名称，称文体学还是修辞学，也许不是一个顶重要的问题。我们自然应该有一个共同接受的名称，但是现在既有争论，学科本身又有许多问题未决，与其争论名称，不如先看有哪些项目应该研究，先去进行，做出成绩，在实践里逐渐解决这种研究的界限何在、这一学科与其他学科的关系如何等等的问题，然后定名也就比较容易了。
+原：1963年

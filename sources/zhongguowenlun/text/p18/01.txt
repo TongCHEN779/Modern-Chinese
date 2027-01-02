@@ -1,0 +1,398 @@
+# 第九章 通俗诗学：南宋和元
+小题：第九章
+原：在《沧浪诗话》中，严羽创立了一种以盛唐诗为永恒标准的模式。他随后注意到他同时代的一些诗人所参照的唐代模式不是取自盛唐而是取自中晚唐。这批南宋诗人与批评家的兴趣中心是律诗那些过分讲究的技巧，他们的影响可以在周弼的《三体诗》中看出。
+注原：[1] 《三体诗》也叫《唐三体诗》、《唐诗三体家法》和《唐贤三体诗法》。
+
+# 周弼《三体诗》
+原：《三体诗》（约编纂于1250年）是一部诗歌选集，它按照七言绝句、五言律诗以及七言律诗这三种类型把494首唐诗编排起来。每种类型又按照结构样式和主题进一步划分。对每一小部分，周弼都附加了说明性的介绍。下文翻译了他对七言绝句与五言律诗的介绍。
+原：12世纪晚期和13世纪，扬子江下游地区的一些大城市，尤其是南宋的都城杭州，渐趋繁荣。在这一时期，商业性的出版物大量涌现，文化也传播开来，诗歌写作成为下层绅士贵族与城市资产阶级最喜爱的消遣方式。出现了诗社与歌会；竞赛时有举行，有时范围很广，同一地区其他诗社的成员也被邀请。关于这类竞赛，流传下来这样一则记录：早在1287年，“月泉吟社”就给同一地区的各个诗社分发了《春日田园杂感》的竞赛诗题。这次竞赛共收到诗歌作品2735首，其中，60位诗人的74首诗歌脱颖而出；这些诗歌加上评论家的评语被结集出版，同时被出版的还有从其他诗作中选出的值得赞扬的对句、诗社的章程、竞赛的规则、参加者讨论感兴趣的诗歌话题的来往信件，以及获奖结果。《三体诗》就诞生于这样的世界。
+原：按照经典的正统诗歌观念，诗歌是内心状态的不自觉的表露，以此来衡量，规范性的诗学，比如写作技巧手册之类，总有那么点儿不合法。另一方面，在诗歌写作中确实有一些适当的准则与规范，违背了它们，就会失败，就会丢面子。因此，一些初学写作的诗人确实希望从教师或写作手册那里得到一些指导。从初唐以来，已经出现了大量技术性诗歌理论作品，以满足这样一种需要（同时，像西方的情况一样，技术能力与更高价值之间的区别也越来越明显)。在12世纪晚期与13世纪，逐渐增长的对诗歌写作的兴趣与精明的出版业结合在一起，产生了一大批这样的著作。《三体诗》就是一个为指导写作而编撰的唐诗选本：读了周弼的注解和例诗，一个老练的杭州商人的儿子也能写出像模像样的诗。
+原：从南宋到清，大知识分子们自然对那些保证写作成功的种种规则和技巧感到不满。这些老练的作家谈写作总是力求简练，概括、点到为止。但通俗诗学作家经常对文学教养极低的读者说话，他们不觉得有任何保留的必要；他们提供的是系统指导，附以大量的例子与分析（就像当代的《X诗人读者指南》这类作品经常毫不含糊地把一首诗的“意思”告诉读者)。通俗诗学作品把传统诗学的某些最基本的假定揭示出来，这弥补了它们微妙与细致不足的缺欠；它们直白地说出了大批评家只是精明地点到为止的内容。
+原：在选集的介绍部分，周弼集中讨论了一个经常被触及但从未被系统讨论过的诗学假定：诗歌建立在“实”与“虚”之间的平衡上。在选集中，周弼把二者的比例系统化了，以显示一定的次序何以会达成一定的效果，以及怎样处理才能创造出一首成功的诗。
+
+# 一、绝句 (The Quatrain in the Heptasyllabic Line)
+小题：A. 实接(Solid Continuation)
+引：绝句之法，大抵以第三句为主。首尾率直，而无婉曲者，此异时所以不及唐也。其法非惟久失其传，人亦鲜能知之。之实事寓意而接，则转换有力，若断而续，外振起而内不失于平妥，前后相应，虽止四句，而涵蓄不尽之意焉。此其略尔，详而求之，玩味之久，自当有所得。
+引：In general we may say that the third line is dominant in the technique (法) of the quatrain. Later ages have not been able to match the Tang in the ability to go straight from the beginning to the end with no subtle turns. Not only has this technique (法 *) not been transmitted for a long time, few people even know of it. There wili be force in the shift (转换) if one continues [ the movement of the poem] with some solid event （实—事*) in which one's concepts （意*)can lodge.It seems to break but still continues. The outside is lively and the inside does not get lost in immobility: beginning and end respond to one another. Though there are only four lines, inexhaustible concepts (意*) are stored up within them. This is the rough outline. If you go into it in more detail and savor it for a long time, you will grasp it quite naturally.
+原：“转”（原文作“转换”，译为“shift”）是一个专门术语，指绝句的第三句以及律诗的第三联。第三句是“主”，是关注的焦点，是诗歌成功 t与否的关键。批评家经常确定主次，确定了“主”，一首诗作的其他因素就各就各位了。在文学理论家那里，“主”经常是一些基本原则：曹丕有“文以气为主”的说法，后来的批评家则提出“以意为主”、“以理为主”或者“以道为主”。在诗歌技法理论的实用世界中，“主”就是给一首诗带米生气的轴心句或轴心联。
+原：所谓“实接”指首联是具体意象（即首联为“实”联），它后面那一联的首句又是“实”句。“实接”与更常见的“虚接”刚好相反：所谓“虚接”即“实”景后面接直白的陈述或情感表达。“实接”直来直去，集中于外在的既定事实，没有任何关系到情感表达的“婉曲”。然而，为了能集中在事实上，必须有某种激发情感的东西（“寓意”)。这样，“实接”还可以起到照应作用，它含蓄地回“应”首联，虽然表面上看只是扩展了描述范围。“若断而续”可能指绝句的结句，如果结句没有得到明确回应，从表面上看，诗作就好像悬面未绝；但正是这种不完整使读者感到客观描述中有一种主观意味（“实续”）。这里对“若断而续”的阐释与传统诗歌理论大体一致，周弼所举的许多例子在第三句出现了续中之断：我们可以看出这里也是若断面实接。把若断之处连接起来，读者就会有“前后相应”之感。
+原：从周弼列举的各种各样的例子看，显然，一首绝句的第三句是“实接”的重点。第三句往往只列举一个地名、一个事物，或一个日子，这一句就起到了点题的作用，然后，第四句提供一个间接关系到首联的评论。例如，在周弼的例子中有一首《枫桥夜泊》，这是8世纪晚期诗人张继的著名作品（我的译文把很长的七言句分为两个半行）：
+引：月落乌啼霜满天，
+引：江枫渔火对愁眠。
+引：姑苏城外寒山寺，
+引：夜半钟声到客船。
+引：The moon is setting, crows cry out,
+引：and frost fills the sky,
+引：River maples and fishermen's fires
+引：face someone who lies here melancholy.
+引：Beyond the walls of Gu-su,
+引：Cold Mountain Temple:
+引：At midnight the sounds of its bell
+引：reach the traveler's boat{[2]
+注号：[2] 欧阳修曾批评这首诗的第二联犯了经验性错误(见第七章)，寒山寺的钟声究竟会不会在半夜响起，遂成为后世诗话作品特别喜爱的一个话题。周弼和欧阳修引用的这组对句在版本上有差异。这里以及后文《三体诗》所引用的诗例，我皆以周弼的版本为准，虽然它们经常不是各种版本中最好的文本。
+原：首联创造了一幅唤起诗人情感的夜景，它从周围的环境转移到处于中心位置的观察者身上。在没有说明诗人忧愁无眠之前，诗句已经通过诗人观察夜景的事实暗示了无眠状态和无眠之苦。这样一幅场景自然让人想到旅途的孤独。
+原：这里的第三句或“转换”句是“实接”。许多时候，在转换句或转换联中，确实发生了语调或观点上的变化。然而，周弼却提倡一种直线结构：主题上的细微变化，是为了扩展而不是改变诗歌的情感。第三句给出了一个寺庙的名字和地点，似乎留下一幅最直接的场景；但在第四句，随着钟声传到客船，寺庙又被带回到身边的情境中。这是一组“实”句，没有直接的主观介人（与第二句“对愁眠”形成了对照)。虽然它看起来只陈述了一个事件，但这个特定事件是有分量的，它与第一组对句形成了对抗关系（“若断而续”）：寺庙的钟声回响在这里，无处不在却无处寻觅；它提醒听者，体验与情感都是虚幻不实的，佛教所云“浮生”就是这个意思，对于一个四处漂泊的人来说，这真是一个意味深长的提醒。第二联的“实”使它好像远离了诗歌首联的主体性；它拒绝从主体上限制“实”景在第二联的表现，这种拒绝却使它表现得更有力了。
+小题：B. 虚接(Empty Continuation)
+引：谓第三句以虚语接前二句也。亦有语虽实而意虚者，于承接之间，略加转换。反与正相依，顺与逆相应，一呼一唤，宫商自谐，如用千钧之力而不见行迹，绎而寻之，有味矣。
+引：An “empty continuation” refers to a case in which the third line continues the preceding two lines with “empty words." There are also cases when the concepts are“empty”(虚*) even though the words are “solid”(实*). In the space hetween receiving (承) and continuing, this somewhat strengthens the shift (转): the result is that forward movement and reversal depend on one another; sequential movement and retrograde movement respond to one another; one calls out and the other shouts back; the notes gong and shang are in harmony. It is as if using enough force to bear a thousand pounds, yet no traces [of artistic manipulation are to be seen. If you look into it thoroughly, you will find plenty to savor.
+原：传统语言学中的“虚语”（以及更常见的“虚字”）相当于我们现在所谓的“虚词”(particle)。然而，传统语言学理论把这类词独立出来，并不是因为它们有什么语法作用，而是因为它们把主体关系渗入到表达之中。按照周弼的说法，一个技术上的“实”句（即没有“虚字”）可能仍是“虚”的，因为其中包含的“意”削弱了它的“实”，增强了该场景中的强烈的主观色彩。周弼所举的对句并非都有“虚词”；但它们在表达情感或看法方面都是“虚”的。“承”专指绝句的第二句和律诗的第二联而言。
+原：这一段假设：在绝句中，“虚”联接在“实”联之后，创造一种反正相依的和谐。第二联中的“应”具有强烈的反作用力的意味，接近英文“reaction”（反应）一词的渐趋埋没的语义力量；似乎后一联的“应”在某种意义上与前一联最初的情感趋向相逆。“虚接”不露形迹，说明它很正常：其结构在预料之中，所以看似自然。
+原：在“虚接”类诗作中，有一首由8世纪晚期诗人秦系所写的打油诗《题僧明惠房》：
+引：檐前朝暮雨添花，
+引：八十真僧饭一麻。
+引：入定几时将出定，
+引：不知巢燕污袈裟。
+引：From dawn to dusk before the eaves
+引：rain increases the flowers,
+引：Here eighty monks of the southland
+引：sup on parboiled sesame;
+引：Now fixed in meditation, when
+引：will they emerge again,
+引：Unaware that nesting swallows have
+引：crapped on their cassocks?
+原：首联完全是描述性的：寺庙外与寺庙内的风景恰相对照：寺庙外是生机勃勃的春天，植物在生长、动物在吃喝排泄；而庙内则一片肃穆，庙内的僧人正在克制一切肉体的需求（虽然他们此时在吃东西，这是对肉体自然要求的让步)。第三句是一个思考行为一一“人定”的和尚对外面的世界怎么能如此无动于衷？因为有思考，这个句子就变“虚”了，它暗示的是诗人的内心活动。虽然提到了外界事物，但它显然采取了一种私入视点。按照周弼的提示，“虚接”使绝句中的两联相互依存（上文引用的张继的绝句就不是这样，尽管两组对句互为补充，但它们彼此并不完全限制，可以分别加以理解）。
+小题：C. 用事 (Use of Reference)
+引：诗中用事，既易窒塞，况于二十八字之间，尤难堆叠。若不融化，以事为意，更加以轻率，则邻于里谣巷歌，可击竹而谣也，凡此皆用事之妙者也。
+引：In any poem, the use of reference can cause obstructions; and this problem is all the greater when you have only twenty-eight words. It is especially difficult to use multiple references. If one does not blend the reference into the poem, and if one makes the references the main point, and further if the references are light and direet, then you will have something close to village ballads and street songs, sung to the tapped rhythm of bamboo sticks. Cases like this represent the most perfect use of references.
+原：这一段的要点好像是说绝句太短，所以不能用老典故来说明现实主题；如果非要用事，“事”本身就应该是诗歌的主题。这里提到的“里谣巷歌”通常指政治讽喻诗，其中的“事”通常显而易见。
+小题：D. 前对(First Couplet Parallel)
+引：接句兼备虚实两体，但前句作对，而其接亦微有异焉。相去仅一间，特在乎称停之间耳
+引：We have given a comprehensive treatment of the two forms that differ regarding the“solidity” or “emptiness” of the third [literally “continuing"] line. When the first couplet is parallel, there is a slight difference in the quality of the third line. Though that difference is small, perfect balance depends on recognizing that difference.
+原：下面是9世纪诗人高蟾所作的《旅夕》，为了不破坏首联的对偶，译文有点笨拙：
+引：风散古陂惊宿雁，
+引：月临荒戍起啼鸦。
+引：不堪吟断无人见，
+引：时复寒灯落一花。
+引：Wind scatters over the ancient slopes,
+引：startling up night-lodging geese;
+引：The moon looks down on the grass-grown fortress,
+引：causing to rising the cawing crows.
+引：Done reciting my poem, I cannot bear
+引：how there's no one around to be seen;
+引：Now and again the cold lamp
+引：lets fall a single spark.
+原：周弼这里所谓“其接亦微有异焉”大概指反差太大，它是由散文化的第三句紧接在高度“艺术化”的首联之后造成的。上面这首诗就在主题上利用了这种反差：当高蟾提到“吟（诗）”的时候，我们可能很容易把它跟前两句联系到一起，那是非常“诗化”(poetic）的对句。最后一句的意象十分随意，与首联形成强烈对照。
+小题：E. 后对(Second Couplet Parallel)
+引：此体唐人用亦少，必使未句，虽对而词足意尽，若未尝对。不然则如半截长律，皑皑齐整，略无结合，此荆公所以见诮于徐师川也。
+引：Tang writers use this form very rarely. Even though the final couplet is parallel, carrying a sense of completion both in the words and the concept, one must make it as if it were not parallel. Otherwise it would be like an eight-line regulated verse cut in half, but with hardly any sense of conclusion [literally "trying together and uniting"]. It was for an error like this that Xu Fu made fun of Wang An-shi.
+原：对偶句有一种内在的完结之感，即周弼这里所谓“词足意尽”。但一首诗的结尾应该是开放的有余韵的，再者，（7世纪中期以后）诗歌很少用对偶句作结，由于这两个原因，以对偶句作结总让人觉得：它是一首更长一点的律诗的一个片段。[3]
+注号：[3] 在（五言）绝句发展的第一阶段，从5世纪晚期到6世纪，以对偶句作结的情况并不少见（这可能跟绝句本来就是联句中的一个单位有关）。
+注原：[4] 村上哲见《三体诗》，第2卷，第427页。
+注原：[5] 这里的“事”与前面“书事”中的“事”是一个字。“书事”指以眼前的“事”为诗歌主题，而“用事”则是一个更常见的技术词，指诗中提到过去发生的事情。
+注原：[6] 括号里这段文字，标准的《历代诗话》本无，但见于《名家诗法汇编》本(序言作于1577年；重印本，台湾，1973)，第92页。
+注原：[7] 前两句括号里的文字也见于《名家诗法汇编》本，《历代诗话》本无。
+注原：[8] 《历代诗话》本遗漏了这一段文字，它见于《名家诗法汇编》本。
+原：周弼在这里选了一首王维的著名诗作《寒食汜上作》：
+引：广武城边逢暮春，
+引：汶阳归客泪沾巾。
+引：落花寂寂啼山鸟，
+引：杨柳青青渡水人。
+引：Beside the walls of Guang-wu
+引：I encounter the end of spring,
+引：A traveler retuming to Wen-yang
+引：whose tears wet his kerchief.
+引：Falling flowers so silent,
+引：birds crying out in the hills;
+引：Willows and poplars so green,
+引：a person crossing the water.
+原：王维在诗中营造了某种不稳定的完美感，但这完全不是周弼所提倡的那种退避式的对句（“若未尝对”）。虽然“渡水人”是一个得体的结句意象，但这个对句的中文句法有严格的程式，并且只适用于律诗的中间两对；也就是说，它引起了对它本身的注意。只有少数几位大诗人才谈得上在“尽”与“不尽”之间保持高度平衡；周弼例举的另外几首诗更适合他的教学需要，因为它们的要求不至太高，有望实现：比如8世纪诗人韩翃的《宿石邑山中》：
+引：浮云不共此山齐，
+引：山霭苍苍望转迷。
+引：晓月暂飞高树里，
+引：秋河隔在数峰西。
+引：The floating clouds do not reach
+引：level with this mountain;
+引：The mountain fogs are bluish grey,
+引：and my gaze grows more uncertain.
+引：The dawn moon for a moment flies
+引：among its thousand trees,
+引：And autumn's star river beyond it lies,
+引：west of its several peaks.
+原：最后两个类目谈音调平衡问题，我在这里把它们省略了。
+
+# 二、五言律诗 (Regulated Verse in the Five-Syllable Line)
+小题：A. 四实(Middle Couplets Solid)
+引：谓中四句皆景物而实。开元大历多此体，华丽典重之间，有雍容宽厚之态，此其妙也。稍变然后入于虚，间以情思，故此体当为众体之首。昧者为之，则堆积室塞，寡于意味矣。
+引：This means that the four middle lines are all things of the scene (景*—物*), thus“solid”. This form is often found in the poetry of the Kai-yuan reign and Da-li reign. It is at its most perfect when there is a relaxed and open manner, while at the same time retaining lushness and canonical gravity. The slightest mutation (变*) will bring you into the “empty,” mixing in thoughts and the affections (情 *—思*). Consequently this form should be given first of all. When someone ignorant uses it, it becomes all piled up and obstructed, and is deficient in the flavor of concept (意“—味*).
+原：把“四实”与“盛唐”（开元、天宝）连在一起，这说明它是五言律诗的标准结构（或“正”）。这里的“正”是《诗大序》意义上的“正”—“正”在文类的理想发展史中居“首位”（primary）（这既指它在历史上居先，也指它的权威性），其他形式都是从“正”中“变”出来的。在五言律诗这部分首先谈“四实”，大概应该最先学习它。在它的完美中也有一种不稳定性：太“堆积”就会造成“窒塞”，太自然了又会变得太“虚”。
+原：周弼举了一个例子，即8世纪后半期的诗人司空曙所作的《过宝庆寺》：
+引：黄叶前朝事，
+引：无僧寒殿开。
+引：池晴龟出曝，
+引：松暮鹤飞回。
+引：古井碑横草，
+引：阴廊画杂苔
+引：禅宫亦消歇，
+引：尘世转堪哀
+引：Among yellow leaves a temple from an earlier reigo,
+引：Monkless now, its chilly halls appear,
+引：Its pools in sunshine, turtles emerge to back,
+引：Its pines shadowed, cranes fly turning back.
+引：By ancient pavements a stele lies flat in the grass,
+引：In verandas' shade paintings are mixed with moss.
+引：Its sites of meditation are lost and gone,
+引：And this world of dust grows ever more mournful.
+小题：B. 四虚 (Middle Couplets Empty)
+引：谓中四句皆情思而虚也。不以虚为虚，以实为虚，自首至尾，如行云流水，此其难也。元和以后用此体者，骨格虽存，气象顿殊。向后则偏于枯瘠，流于轻俗，不足采矣，
+引：This means that the four middle lines all involve affections and thoughts (情 * —思*) and thus are “empty.” The real difficulty here lies in making your “empty”lines not simply "empty"; instead you should make solid lines "empty," so that from beginning to end they are like drifting elouds or flowing water. Among those who used this form since the Yuan-he reign, even though the basic manner [literally“bone structure”，骨 *—格* survived，the atmosphere （气*—象*) suddenly was altered. As time passed, the form tended to be a bare dryness on the one side, and on the other side, drifted into a lightness and low manner. Nothing of this sort is worth anthologizing.
+原：在周弼对“四实”与“四虚”的描述中，暗含着类型变化的理想顺序：从“正”即有活力的实，发展到可以接受的“变”（在那里，“以实为虚”)。变化一旦开始，就不可避免地走向纯粹的“虚”—只描述诗人情思的诗。“虚”的对句有议论化的倾向，容易滑向两种危险：一是“枯瘠”(就情思写情思，不能把情思与感性世界联系起来)；二是“轻俗”(风趣+闲聊+白话虚词)。“四虚”的最初形态、可以接受的变体以及退化后的形式都具有同样的“骨格”：“实”与“虚”各占半。然而，后两种变体所营造的情绪或“气象”却与最初形态完全不同。
+原：戴叔伦（8世纪后期）《除夜宿石头驿》是“四虚”体的一个很好的例子：中间四句是明显的“虚”句，直接点明了主体性。
+引：旅馆谁相问，
+引：寒灯独可亲。
+引：一年将尽夜，
+引：万里未归人。
+引：寥落悲前事
+引：支离笑此身。
+引：愁颜与衰鬓，
+引：明日又逢春。
+引：In this inn none concem themselves with me,
+引：The cold lantem is my only friend.
+引：The night when soon a whole year will be done,
+引：The person’s thousand mile retum not yet made.
+引：In dreariness I grieve at what happened before,
+引：In separation I laugh at this body of mine.
+引：Whose melancholy face and aging hair
+引：Tomorrow morning meet spring once again.
+原：在“四虚”这一条，周弼还选了常建（8世纪中期）的著名作品《题破山寺后禅院》。这首诗大概确实是一个“以实为虚”的好例子。中间两联直截了当，虽然从技法上来说是“实”的，但却暗示出诗人的活动和参与，这就赋予了这首诗一种不同的基调，跟它相比，司空曙那首《过宝庆寺》的中间二联就显得支离破碎了。
+引：清晨入古寺，
+引：初日照高林
+引：竹径通幽处，
+引：禅房花木深。
+引：山光悦鸟性，
+引：潭影空人心。
+引：万籁此俱寂，
+引：但钟磬音。
+引：In the clear dawn I entered the ancient temple,
+引：As first sunlight shone high in the forest.
+引：A winding path led to a hidden spot,
+引：Mediation chamber deep in the flowcring trees.
+引：Mountain light cheers the hearts of its birds,
+引：The pool's reflection void the human heart.
+引：Nature’s million sounds all grow silent here,
+引：I only hear the tones of the temple bell.
+引：(第二联并非完全对偶。)
+引：C. 前虚后实 (Second Couplet Empty， Third Couplet)
+引：谓前联情而虚，后联景而实。实则气势雄健，虚则态度谐婉，轻前重后，剂量适均，无窒塞轻俗之患，大中以后多此体。至今宗唐诗者尚之，然终未及前两体浑厚，故以其法居三，善者不拘也。
+引：This means that the second couplet concens the affections (情*) and thus is empty; the third couplet concens the scene (景 * ) and thus is solid. Where it is solid, the momentum (势 * ) of the qi * is vigorous and sturdy. Where it is empty, the manner is flexible and harmonious. First the light, then the heavy — a perfect balance that gives none of the problems either of obstruction or of lightness and a low manner. This form has been found often in poetry since the Da-zhong reign, and even now it is esteemed by those who take the Tang as their model. But in the final analysis, it cannot match the two preceding forms in richness and undifferentiation; thus I have placed it thind. True masters will not be confined to it.
+原：周弼把“前虚后实”体出现的历史时间确定在“大中以后”，这表明周弼的许多同时代人遵循的是晚唐模式。每种形式都力求达到“实”与“虚”之间的恰当平衡。前两种形式的任务更艰巨：给“实”注人流动性，给“虚”增添某种确定感。“前虚后实”要解决的是平衡的问题，但解决方案却是公式化的；按照这个公式，诗人也可能获得某种程度的成功，但意义不大，不如掌握前两种形式那么有成效。
+引：D. 前实后虚 (Second Couplet Solid， Third Couplet Empty)
+引：谓前联景而实，后联情而虚。前重后轻，多流于弱，唐人此体最少。必得妙句不可易，乃就其格，盖发兴尽，则难于继。后联稍间以实，其庶乎。
+引：This means that the second couplet is of the scene, thus solid; the third couplet is of the affections, thus empty. When you have first the heavy, then the light, you often drift into weakness. This form appears rarely among the Tang writers. Turn to this structure (格*) only when you have perfect couplets that cannot be changed. When the initial stirring (兴*) is ended, it is hard to keep going. It works best when something of the solid is mixed into the third couplet.
+原：这里说唐代诗人很少使用此体，这显然不符合事实。周弼的说法让我们觉得他从观念上比较反感这个形式，好像从“实”到“虚”必然越来越虚弱。既然律诗的第四联即最后一联差不多总是“虚”的（尽管不是在作诗体而是在答诗体里），那么，这个观点（不应该“以虚接实”）就是站不住脚的。
+小题：E. 一意 (Unity of Concept)
+引：唯守格律，揣摩声病，诗家之常。若时出度外，纵横于肆，外如不整，中实应节时，又非造次所能也。
+引：The constant principle for a poet is simply to observe the set pattems and pay heed to tonal faults. If, however, from time to time he exceeds the measure, going wherever he pleases, the exterior may seem improper, but the inner substancc (实) responds to the rhythm. This cannot be done haphazardly.
+原：这段文字并不是说体制完美的律诗就不需要一以贯之的“意”，而是说“意”在展开的过程中，有可能给诗作一种内在的统一性，即使该诗不合体制要求。这一条等于基本承认，不合体制要求也可以成就伟大的诗。这里编选的四首诗的前两首都出自盛唐大诗人之手，这绝非偶然。
+原：在“一意”中选录的第一首诗是王维的《终南别业》。这首诗既违背了对偶原则（第二联)，也不太合辙押韵，以至于它经常被认为是“古风”而不是律诗。周弼把这首诗归人五言律诗部分，说明他所理解的五言律诗比较宽泛——只要“听起来像”律诗就行。
+引：中岁颇好道，
+引：晚家南山陲。
+引：兴来每独往，
+引：胜事空自知
+引：行到水穷处，
+引：坐看云起时。
+引：偶然值林叟，
+引：谈笑无还期。
+引：In my middle years I grew very fond of the Way,
+引：And late made my home by South Mountain's edge.
+引：When the mood came upon me, I'd always go off alone;
+引：I experienced scenic splendors for myself alone;
+引：I walked on to the place where the waters ended,
+引：Sat and looked on the moments when clouds rose.
+引：By chance I would meet an old man of the woods;
+引：We'd chat and laugh, delaying my time of return.
+小题：F. 起句 (The Opening Lines)
+引：发首两句，平稳者多。奇健者，予所见惟两篇，然声大重，后联难称。后两篇发句亦佳，声稍轻，终篇均停，然奇健不及前两篇远矣。故著此为法，使识者自择焉。
+引：The two lines that begin a poem are usually even and steady. I have seen only two pieces in which the beginning was remarkably foreeful. Nevertheless, when the [ initial] sound is too strong, the later couplets have difficulty maintaining balance. In the second pair of poems [of the four ineluded in this section in the anthology], the opening lines are also excellent, but their tone is sonewhat muted; and these poems, as wholes, are in perfeet balance. But in remarkable forcefulness they come nowhere near the first pair of poems. Thus in following this model (法*, “rule”), I suggest that those who understand choose for themselves.
+小题：C. 结句 (The Closing Lines)
+引：结句以意尽而宽缓，能跃出拘挛之外，前辈谓如截奔马。予所得，独此四首，足见四十字，字字不可放过也。
+引：In the closing lines, the concept (意 *) is used up and the poem relaxes; but still the lines are able to leap beyond all boundaries and constraints, Someone of an earlier generation said this was like abruptly halting the movement of a galloping horse. Of the poems I know, only the four following [in the anthology are selected. In each there are forty words, but of those forty words not a single one can be overlooked.
+原：周弼的诗歌鉴赏力经常是有问题的，但很少像编选在这两条中的诗歌这样误导：这些诗歌非常一般，尽管周弼把它们捧得很高。这些诗都出自小诗人之手；在这部选集中其实有许多诗歌的起句与结句都远比它们出色。周弼把“起句”和“结句”单列出来，确实意义重大。起句太强的确容易破坏诗歌整体的平衡；而理想的结句应该让全诗的节奏放缓，既要有结束之感，又不乏暗示性，读后余音缭绕。
+小题：H. 咏物 (Poens on Things)
+引：随寓感兴而为诗者易，验物切近而为诗者难。太近则陋，太远则疏，此皆于和易宽缓之中精切者也。
+引：It is easy to write a poem responding to one's stirrings (感 * —兴 * ), and following the thing in which those stirring find a lodging. But, it is bard to write a poem examine the things themselves and keeping close to them. If too close to the thing, the work is crude; if too far, then the work is too aloof. The following poems all get to the essence in a relaxed and easy manner.
+原：这段解说文字反映了宋人在世间万物中寻找“物性（thingliness）”的情趣：很难就物写物。最方便的选择是较传统的模式：按照那个模式，只有当“物”引发或传递了人类感情时，它才值得关注。物与“感兴”之间的联系经常被说成是“寓”情于物，即借物言情。
+原：这里选编了一首盛唐诗人储光羲的《咏山泉》（又作《山中流泉》），该诗很好地说明了周弼提出的问题。
+引：山中有流水，
+引：借问不知名。
+引：映地为天色，
+引：飞空作雨声。
+引：转来山涧满，
+引：分出水池平。
+引：恬淡无人见，
+引：年年长自清。
+引：There is a stream that flows in the mountain;
+引：One may ask, but I don't know its name.
+引：Shining on ground, it gives the sky's color;
+引：Falling through sky, it makes rain's sound.
+引：It comes bending, more full from a deep brook,
+引：Branches off, level in a small pool.
+引：Limpid and unruflled, seen by none,
+引：Every year it is always pure.
+原：这首诗写山泉；但“山泉”被赋了了呆种特性，这使它可能被视为隐士的象征，的确，本僧人Soin1637年的注释本认为，这里的山泉是智慧的比喻4。也许这样说更恰当：周弼建议咏物诗应介于“物性”与人的实际生活之间。
+原：“三体诗”的第三体是七言诗：周弼对待七言诗的态度与他对待五言诗的态度基本相同。他处处要读者回头参考他在五言诗中的说法；另外再补充…些只适合七言诗的内容：七言诗的长度既限制了绝对的“实”，也限制了绝对的“虚”。
+
+# 杨载《诗法家数》
+原：诗歌写作手册（我们统称为“诗法”）是文论的一种流行形式，属于“低级”批评类型。这一类手册的文本经常讹误迭出，这说明商业出版的草率；作品的归属也往往成问题；它们的内容经常是大杂烩：或者是一些老生常谈式的经验谈，或者是擅自搬用别人的观点，或者二者兼而有之。这一类作品往往精心安排结构，让读者感到它们是有系统的。
+原：尽管有大量缺点，但这一类诗歌于册还是让我们知道了许多关于诗歌学习的情况；阅读与写作是分开的；写作课通常以解释早期诗歌技法为基础。诗法的作者经常以一种权威的、师长式的语气说话；俨然洞悉全部“行业秘诀”—一价值轻重、禁忌、各种变体以及技法。另外，诗歌手册也教给我们若干中国古代晚期诗学中的行话。我下面选译了一部14世纪出现的诗法作品，有许多令人信服的理由说明它的作者是杨载（1271—1323）一—元代创作古诗的重要诗人。这部《诗法家数》算得上诗法类作品的一个代表作。
+原：《历代诗话》包括《诗法家数》，还包括另外两部有关诗歌技法的专著。后两部的作者是范椁（又以“范德机”知名；1272—1330)：一部是《木天禁语》，主要由技法条目和范例组成；另一部是《诗学禁离》，由示范性诗作及其结构分析组成。
+注原：①日本僧人Soin，待考
+
+# 序言 (Introduction)
+引：夫诗之为法也，有其说焉。赋比兴者，皆诗制作之法。然有赋起，有比起，有兴起，有主意在上一句，下则贴承一句，而后方发出其意者；有双起两句，而分作两股以发其意者；有一意作出者；有前六句俱若散缓，而收拾在后两句者。
+引：There are various theories about rules (法) in poetry: exposition (赋), comparison (比*), and affective image (兴*) are all rules in the construction of poetry. There may be an expository beginning, a beginning with a comparison, and a beginning with affeetive image. There are cases when the dominant concept (意*) is in the first line; next will come a line that keeps closely to the first line; and only thereafter does one develop the concept. In other cases, there is a double beginning with a matched pair of lines that divide into two legs which develop the concept. In still other cases, a single concept is developed all the way through. And in still other cases, the first six lines will seem wandering and disparate, but they will be drawn together in the last two lines.
+原：这里讨论了诗句的排列结构。有关“赋比兴”的问题可以参见本书第二章。上文描述的第一种情况似乎是：主题在第一句就表露无遗，然后在第二句受到限制，到第三句开始正式展开。第二种结构类型比较有趣，它是散文与诗歌展开主题的最古老形式：如果A、B两种因素构成了一对复合主题AB（例如“山水”），那么诗歌就可以按下列结构展开：AB，AA，BB……或 AB， AB， AB……
+引：诗之为体有六：曰雄浑，曰悲壮，曰平淡，曰苍古，曰沉着痛快，曰优游不迫。
+引：Poetry has six nomative forms (体*): 1) potent and undifferentiated; 2) resolute melancholy（悲—壮）；3） limpidity（平—淡）；4） hoary antiquity（苍—古）；5) finn, self-possessed, and utterly comfortable; 6) straightforward and carefree.
+原：第一体“雄浑”在司空图《二十四诗品》中也是第一品。最后两体即《沧浪诗话》所说的“其大概有二”。
+引：诗之忌有四：曰俗意，曰俗字，曰俗语，曰俗韵。
+引：The things to be shunned in poetry are four: 1) uncouth concepts, 2) uncouth words, 3) uncouth diction, 4) uncouth rhymes.
+原：参见《沧浪诗话》第三章第一部分。
+引：诗之忌有十：曰不可硬碍人口，曰陈烂不新，曰差错不贯串，曰直置不宛转，曰妄诞事不实，曰绮靡不典重，曰蹈袭不识使，曰秽浊不清新，曰砌合不纯粹，曰徘徊而劣弱。诗之为难有十：曰造理，曰精神，曰高古，曰风流，曰典丽，曰质干，曰体裁，曰劲健，曰耿介，曰凄切。
+引：Ten things are to be waned against in poetry. One may not 1) block up the mouth [i.e., cacophony?]; 2) be overripe and lack freshness; 3) be all topsy-turvy with no continuity; 4) proceed on too straight a course with no graceful swerves; 5) talk wildly about matters that are not factual (事*); 6) write with a sensual delicacy that lacks classical gravity; 7) imitate without knowing how to make good use [of an earlier work; 8) be all with no clarity; 9) pile things up, missing the true essence; 10) be weak, uncertain, and full of hesitation.
+引：Poetry has ten areas of difficulty: 1) informing principle (理*); 2) spirit (精—神*); 3) lofty antiquity; 4) gallantry 风*—流*,a quality combining sensibility, amorousness, and hot-ended belligerence; 5) canonical richness (典—丽*);6) a substantial trunk (质*—干)；7) constructing normative fonm (体*—裁); 8) sturdiness; 9) resoluteness and magnanimity; 10) piercing desolation.
+原：请注意，性质完全不同的问题在这里被不加区分地混在一起，比如般性问题(1—2)，类型问题(3—5，8—10） 以及纯粹的技法问题(6-7)。
+引：大抵诗之作法有八；曰起句要高远；归结句要不著迹；曰承句要稳健；曰下字要有金石声；曰上下相生；曰首尾相应；曰转折要不著力；曰占地步，盖首两句先须阔占地步，然后六句若有本之泉，源源而来矣。地步一狭，譬犹无根之潦，可立而竭也。今之学者，倘有志乎诗，须先将汉魏盛唐诸诗，日夕沉潜讽咏，熟其词，究其旨，则又访诸善诗之士，以讲明之。若今人之治经，日就月将，而自然有得，则取之左右逢其源，苟为不然，我见其能诗者鲜矣！是犹孩提之童，未能行者而欲行，鲜不仆也。
+引：There are eight general rules to consider in composition; 1) the beginning lines should be lofty and far-reaching; 2) the closing lines should not get stuck in their tracks [i. e. , should allow for continuing associations]; 3) the second couplet (承) should be stable and sturdy; 4) you should have the sound of metal and stone in your use of words; 5) what precedes must generate what follows; 6) head and tail should respond to one another; 7) the tuming [转, the third couplet should not show effort; 8) you should have secure mastery of the area through which you move. We may say that the first two lines should first secure a broad area through which to move, and only then will the next six lines be like a spring with a source, pouring from its fountainhead. If the area through which you move is too narrow, it will be like a trickle without any origin; it can dry up in a moment.
+引：Should some modem student set his mind (志*) on poetry, he should first take all the poetry of the Han, Wei, and High Tang, then chant those poems thoughtfully both day and night. When he is thoroughly familiar with their words and has thought seriously about their implications, he may seek out experts in poetry with whom to discuss and elucidate the poems, just as today people study the Classics, As he progresses from day to day and from month to month, if something comes to him naturally then he should use it. He will encounter the sources of poetry all around him. If he does not do this, then rarely, I think, will he succeed in becoming adept at poetry. Such a person is just like a babe in arms who wants to walk but is not yet able; rarely will that babe avoid falling flat on his face.
+原：第二段的前面部分其实只是重新表述了《沧浪诗话》中的学诗程序。
+引：余于诗之一事，用工凡二十余年，乃能会诸法，而得其一二。然于盛唐大家数，抑亦未敢望其有所似焉。
+引：For more than twenty years I have devoted my single-minded efforts to poetry, and now I comprehend all the rules and succeed in one or two. Nevertheless, I stili dare not even hope to reach anything even elose to the masters of the High Tang.
+
+# 诗学正源 (The True Source of the Study of Poetry)
+引：风雅颂赋比兴
+引：诗之六义，而实则三体。风、雅、颂者，诗之体；赋、比、兴者，诗之法。故赋、比、兴者，又所以制作乎风、雅、颂者也。凡诗中有赋起，有比起，有兴起，然《风》之中有赋、比、兴。《雅》《颂》之中亦有赋、比、兴。此诗学之正源，法度之准则。凡有所作，而能备尽其义，则古人不难到矣。若直赋其事，而无优游不迫之趣，沉着痛快之功，首尾率直而已，夫何取焉？
+引：Airs (Feng) Odes (Ya) Hymns (Song) Exposition (Fu) Comparison (Bi*) Stirring (Xing* , affective image).
+引：These are the “Six Principles,” but in fact three are normative forms (体 *) of poems: Airs, Odes and Hynns are the normative forms of poetry; exposition, comparison, and Xing are also means by which one can compose in the forms of Airs, Odes, and Hymns. In all poems, there can be an opening with exposition, an opening with comparison, or an opening with Xing * . All three occur in the Airs; all three occur likewise in the Odes and Hymns. This is the true source for the study of poetry and standard for all rules and regulations. If you can fulfill these principles (义 *) anywhere in your writing, then the ancients are not hard to reach. If you just give straight exposition of some matter, you will lack the excitement (趣 *) of being“straightforward and carefree” of the accomplishment of being “firm, self-possessed, and utterly comfortable” — if all it does is to go straight through from beginning to end, what is worth considering in it?
+原：下面的部分才让我们看到了通俗诗学手册的真正风貌。它们既不是文学理论也不是文学批评，只是文学教学。一系列标题都涉及传统诗歌写作领域。在这些标题之下，我们可以看到一个松散的大杂烩：各种类型、箴言与告戒，以及在恰当的地方随手增添的评论。虽然译文很粗，但仍比原文通顺；在原文中，所有的句子都混杂在标题里。好比老师为学生列出需要记住的条款，并时不时在某处补充一句：“尤其要注意这一点！”
+
+# 作诗准绳 (The Measuring Tape for Writing Poetry)
+小题：立意
+引：要高古浑厚，要气概，要沉着。忌卑弱浅陋。
+引：Establishing the Concept (yi*)
+引：It must be lofty and ancient, rich and undifferentiated, with a standard of qi * ; it must be firm and self-possessed, shunning weakness, shallowness, and baseness.
+小题：炼句
+引：要雄伟清健，有金石声。
+引：Refining Lines
+引：It must be potent and grand, clear and sturdy, having the sound of metal and stone.
+小题：琢对
+引：要宁精毋弱，宁拙毋巧，宁朴毋华。忌俗野。
+引：Polishing Parallelism
+引：It is better coarse than weak, better [honestly clumsy than artful, better plain than flowery; but shun uncouthness and rusticity.
+小题：写景
+引：景中含意，事中瞰景，要细密清淡。忌庸腐雕朽。
+引：Describing Seene
+引：Concept held in reserve within the scene; peering at the scene through some event (事*). It must be fine and dense, clear and limpid; shun the commonplace and overwrought.
+小题：写意
+引：要意中带景，议论发明。
+引：Describing Concept
+引：It must be so that concept bears the scene (景 *) within it; discursiveness clarifies.
+小题：书事
+引：大而国事，小而家事，身事，心事。
+引：Writing of an Event
+引：On a large scale, there are national affairs (事*); on a small scale, there are family affairs, affairs pertaining to oneself, affairs pertaining to the heart /mind.
+小题：用事
+引：陈古讽今，因彼证此，不可着迹，只使影子可也。虽死事亦当活用。
+小题：Use of Reference[5]
+引：Set forth antiquity to criticize (风*) the present; use one thing to prove another; don't show your tracks — it's all right if you give a shadow; though it be a dead reference, it can be used in a lively way.
+小题：押韵
+引：押韵稳健，则一句有精神，如柱磉欲其坚牢也，
+引：Choice of Rhymes
+引：If the choice of rhyme is stable and sturdy, the whole line will have spirit (精—神) — like the base of a column, you want it to be finm.
+小题：下字
+引：或在腰，或在膝、在足，最要精思，宜的当。
+引：Placing Words
+引：It may be in the waist, in the knee, or in the foot [ position within a single line]; most of all think carefully here; it must be just right.
+
+# 律诗要法 (The Essential Rules of Regulated Verse)
+原：起承转合Opening, Continuing, Tuming, Drawing Together
+原：“起承转合”指律诗的四联或绝句的四句，这是根据各句的功能命名的。
+小题：破题
+引：或对景兴起，或比起，或引事起，或就题起，要突兀高起，如狂风卷浪，势欲滔天。
+引：Boaching the Topic (first couplet)
+引：It may begin with a Xing* facing a scene; it may begin with a comparison (比*); it may begin with a reference (事 * , or “an event”, something happening); it may begin by taking up the title. It must heave up high and far, like a hurricane rolling up the weave, its momentum (势 *) ready to sweep over the heavens.
+小题：领联
+引：或写意，或写景，或书事、甲事引证，此联要接破题，要如骊龙之珠，抱而不脱。
+引：Jaw Couplet (the second couplet)
+引：It may describe a concept, or a seene, or an event, or make a reference, or prove something. This couplet should connect to boaching the topic [i. e. , the first couplet. It should be like the pearl of a black dragon, held tight and not allowed to slip away.
+小题：颈联
+引：或写意，写景、书事、用事引证，与前联之意相应相避。要变化，如疾雷破山，观者惊愕。
+引：Neek Couplet (third couplet)
+引：It may describe a concept, or a scene, or an event, or make a reference, or prove something. It responds to but swerves away from the concept of preceding couplet. It should be a transformation, like a sudden peal of thunder breaking over the mountains – all onlookers are startled.
+小题：结句
+引：或就题结，或开一步，或缴前联之意，或用事，必放一句作散场，如剡溪之棹，自去自回，言有尽而意无穷。
+引：Concluding Lines
+引：lt may tie up the topic, may step off in a new direction, may shoot like a stringed arrow back into the concepts of the preceding couplets, or may make a reference. One must set at least one line free as a place for dispersal; like a rowboat on Yen Creek, going off on its own or turning around on its own — the words are over, but the meaning (意) is endless.
+原：É
+小题：七言
+引：声响，雄浑，铿锵，伟健，高远。
+引：The Seven-Character Line
+引：Resonance potent, undifferentiated, ringing, grand and sturdy, lofty and far-reaching.
+小题：五言
+引：沉静，深远，细嫩。
+引：The Five- Character Line
+引：Brooding and still, deep and far-reaching, delicate and tender.
+原：最常见的诗句长度就是五言与七言，杨载这里只简单地列举了它们的传统特性。这些特性有些互补；有些则互相排斥。它们大概是一个学生应该追求的品质，列过这些条目后，杨载简单讨论了一般性的诗歌结构问题
+引：五言七言，句语虽殊，法律则一。起句尤难，起句先须阔占地步，要高远，不可苟且。中间两联，句法或四字截，或两字截，须要血脉贯通，音韵相应，对偶相停，上下匀称。有两句共一意者，有各意者。若上联已共意，则下联须各意，前联既咏状，后联须说人事。两联最忌同律，颈联转意要变化，须多下实字。字实则自然响亮，而句法健。其尾联要能开一步，别运生意结之，然亦有合起意者，亦妙。
+引：诗句中有字眼，两眼者妙，三眼者非，且二联用连绵字，不可--般。中腰虚活字，亦须回避。五言字眼多在第三，或第二字，或第四字，或第五字。
+引：Although lines of five and seven characters have different numbers of words in a line, the same rules apply to both. The opening lines are the hardest, for in the opening line one must secure a broad area through which to move: it must be lofty and far-reaching, and one cannot achieve this improperly. As for the two middle couplets, one may group the characters in twos or fours, but what is essential is that the blood vessels run through them [i.e. , it should lave animate continuity], tat the sounds respond to one another 「i.e., it should achieve tonal balancing and general euphony], that parallel constructions hold one another steady, and that what precedes and what follows be in balance. Sometimes two lines share a single concept (意*); sometimes each line has its own concept. But if the first of the middle couplets shares a concept between its two lines, then the second of the middle couplets must allot a separate concept for each of its lines. If the first of the middle couplets sings of the manner of things, then the second of the middle couplets must speak of some matter (事 *) involving humanity. What should most be shunned is both of the middle couplets being of the same mold. When the “neck couplet" [third couplet turns the concept (转—意 *) and brings about a metamorphosis (变—化), one should use many solid(实*) words: if the words are solid, it will be naturally resonant, and the line construction (句—法) will be sturdy. The final couplet ought to set off in another direction and conclude the piece by infusing it with another life. If this is done and at the same time it is able to draw together with the opening couplet, then this is finesse (妙*).
+引：In a line of poetry there are “eye-words”(字—眼) 「strong words, usually verbs, that carry a special stylistic force. To have a pair of eye words is finesse; but three eye words won't do. And one cannot use binomes in the same way in two couplets; there one should also avoid empty words (虚—字)[i.e., particlesand“active” words (活—字). In a five-character line, the eye is usually in the third position, but it may also occur in the second, fourth and fifth position.
+原：杨载列举了许多诗句，其中的“诗眼”在诗中的位置各有不同。我这里省略了。
+引：杜诗法多在首联两句，上句为颔联之主，下句为颈联之主。
+引：The rule (法 * ) in Du Fu's poetry is that the first line of the first couplet governs the second couplet, while the second line of the first couplet governs the third couplet.
+原：在杨载之前的唐诗语境中，这是杜甫式的正规训练与保守主义的标志。其结构为：AB，AA，BB……
+引：七言律难于五言律，七言下字较粗实，五言下字较细嫩。七言若可截作五言，便不成诗，须字字去不得方是。所以句要藏字，字要藏意，如联珠不断，方妙。
+引：Regulated verse in the seven-character line is more difficult than regulated verse in the five-character line. In the seven-character line, the choice of words tends to be rough and substantial (shi* ); in the five-character line, the choice of words tends to be fine and delicate. If a part of a seven-character line can be cut out to make a five-character line, then the poem is imperfect. A poem is just right only when no word can be deleted. Thus a line should hide its words, and the words should hide their concept (意*). It has the greatest finesse (妙*) when it is like and an unbroken string of pearls.
+
+# 古诗要法 (The Essential of Old-Style Verse)
+引：凡作古诗，体格、句法俱要苍古，且先立大意，铺叙既定，然后下笔，则文脉贯通，意无断续，整然可观。
+引：Whenever one writes old-style verse, both the strueture of the form (体*—格*) and the construction of lines (句*—法 *) must be in the ancient manner. First of all, one establish the overall concept (大—意*); then, only after one has determined how it should be developed, should one set one's brush to paper: then the veins of the writing will be unified (贯—通*), there will be no discontinuities in the concept; and in its correctness, it will be worth consideration.
+小题：五言古诗 (Old-Style Poetry in the Five-Character Line)
+引：五言古诗，或兴起，或比起，或赋起。须要寓意深远，托词温厚，反复优游，雍容不迫。或感古怀今，或怀人伤己，或潇洒闲适。写景要雅淡，推人心之至情，写感慨之微意，悲欢含蓄而不伤，美刺婉曲而不露，要有三百篇之遗意方是。观汉魏古诗，蔼然有感动人处，如《古诗十九首》，皆当熟读玩味，自见其趣。
+引：Old-style poetry in the five-character line may begin with a Xing* , a comparison (比), or with straight exposition (赋). It is necessary that the concepts be lodged deep and far, and that the diction (词 *) be gentle and gracious; it moves back and forth with ease, stately and never pressed. One may be stirred by antiquity and thus think on the present; one may think on others and fell pain for oneself; one may be cool, aloof, and self-content. Deseription of the scene must be graceful (雅 * ) and limpid; one investigate the altimate affections (情 *) of the human mind; one describes the subtle thought (意*) in strong emotions. Sorrow and grief are held in reserve (含—蓄) and no pain is expressed; praise and attack are indirect and not obvious; it is correct when one has the concepts that have come down to us from the Book of Songs. Consider those places in the old-style poems of the Han and Wei that stir people to swelling emotion. Works like the “Nineteen Old Poems” [a group of anonymous works probably dating from the second century] should be read thoroughly and their flavor enjoyed—you will perceive the flair (趣*) in them quite naturally.
+小题：七言古诗 (Old-Style Poetry in the Seven-Character Line)
+引：七言古诗，要铺叙，要有开合，有风度，有迢递险怪，雄俊铿锵，忌庸俗软腐。须是波澜开合，如江海之波，一波未平，一波复起。又如兵家之阵，方以为正，又复为奇，方以为奇，忽复是正。出入变化，不可纪极。备此法者，惟李杜也。
+引：Old-style poetry in the seven-character line should unroll [ a term for linear exposition related to fu ]; it should have its opening and its drawing together; it should have style; it should pass far into the distance, be daring and strange, potent and grand in its ringing. Slun the commonplace, weak, and worm out. It should have wavelike opening and comings together, just like the waves of the rivers and the sea: before one wave is stilled, another rises, Also it is like military formations: first it is normal (正 " ), then unconventional; and no sooner has it become unconventional than it is normal again, Emerging from and entering again into transformation (变 * —化 *), its limits cannot be reckoned. Only Li Bai and Du Fu have achieved the fullness of this rule. 「The opening and drawing together are dazzling; the tones and rhymes are singing; the rules are dark and mysterious; spirit-thought goes far; leaning is full; the argument is transcendent. ][6]
+小题：绝句 (Quartrains)
+引：绝句之法，要婉曲回环，删芜就简，句绝而意不绝，多以第三句为主，而第四句发之。有实接，有虚接，承接之间，开与合相关，反与正相依，顺与逆相应，一呼一吸，宫商自谐。大抵起承二句固难，然不过平直叙起为佳，从容承之为是。至如宛转变化工夫，全在第三句，至于此转变得好，则第四句如顺流之舟矣。
+引：The rules of the quatrain demand sinuousness and cireling, cutting away all unnecessary growth for the sake of concision, with the result that the lines break off [句—绝， inverting the generic name jue-ju ], but the meaning (意*) does not break off. Usually the third line is the dominant, and the fourth line develops it. There is a distinction between the “solid continuation”(实*—接) and the “empty continuation"(虚*—接), and in the relation between the second line (cheng) and the third line (jie), openings are balanced with drawings together, forward motions and reversals depend on one another, sequential movenent and retrograde movement respond to one another, one calls out while another draw in, the notes gong and shang are in harmony. Generally speaking, the first and second lines are the hardest; nevertheless, excellence may be attained by nothing more than opening with a straightforward exposition, after which a relaxed second line is correct. The skill of sinuousness and transformation resides entirely in the third line. If the tun or transfomation (转—变*) is well executed, then the fourth line will like a boat following the current.
+原：参见周弼在“绝句”部分对“虚接”的讨论。
+原：说完绝句之后，杨载用了很长篇幅讨论诗歌不同情况的写作规范和处理方式。下面这一段就是其中一例。
+小题：登临 (Climbing a High Place and Looking Out)
+引：登临之诗，不过感今怀古，写景叹时，思国怀乡，潇洒游适，或讽刺归美，有一定之法律也。中间宜写四面所见山川之景，庶几移不动。第一联指所提之处，宜叙说起。第二联合用景物实说。第三联合说人事，或感叹古今，或议论，却不可用硬事。或前联先说事感叹，则此联写景亦可，但不可两联相同。第四联就题主意发感慨，缴前二句，或说何时再来。
+引：Poems on climbing high places and looking out confine themselves to being stirred by the present while thinking on the past, describing the scene and reacting to the season, thinking of the state and longing for one's home, the dispassionate contentment of rambling, or perhaps criticism to reform a person’s behavior —this form has detenninate rules (法*—律). In such a poem, the poet should describe the scene (景 * ) of the mountains and rivers all around him, virtually to the point that nothing in the scene could be moved. The first couplet makes reference to the places stated in the title, and one should begin by saying something about that. The second couplet uses the things of the scene (景* —物 *), drawing them together in solid (实 *) discourse. The third couplet draws the above together with discourse in muman affairs, or with an emotional reaction to past and present, or with some discursive proposition; one cannot, however, get into strident moralizing. If the second couplet has already treated the emotional reaction to events, then it is all right to describe the soene in the third couplet; but the two middle couplets must not be the same. The fourth couplet gives an emotional response to the dominant concept (主—意 *) of the title, at the same time shooting a connection back into the two preceding lines —— or you can say simply “When will I come again?"
+原：杨载毫不尴尬、直截了当地道出了一种亚文类即“登临诗”的常规组成部分。初学者需要知道在特定情境中该说什么（或不该说什么），这一段刚好满足了这种需要。
+原：最后的《总论》把各种观点汇集在一起，其中许多内容流传一时。
+
+# 总论（选） (General Discussion [Selections])
+引：诗[要有天趣，]不可凿空强作，待境而生自工。或感古怀今，或伤今思古，或因事说景，或因物寄意，一篇之中，先立大意，起承转结，三致意焉，则工致矣。结体、命意、炼句、用字，此作者之四事也。体者，如作一题，须自斟酌，或骚，或选，或唐，或江西。骚不可杂以选，选不可杂以唐，唐不可杂以江西，须要首尾浑全，不可一句似骚，一句似选。
+引：Poetry [should have a natural excitement (趣 *), It] cannot be forced out of pure speculation: it becomes spontaneously well-wrought if one waits for it to arise out of the world at hand (境* )[7]. One may be stirred by the past and think on the present; one may be distressed by the present and long for the past; one may speak of a scene (景*) through some event (事*); one may lodge one's concepts (意*) in some thing (物 *). In a single work, first establish the general idea (意 *), and bring in the concept again and again through all four couplets; if you do this, the work will be finely done. The four tasks of a writers are: 1) constructing form, 2) commissioning concept, 3) refining lines, and 4) choosing words. As for form (体 * ), when you take a topic, you must determine whether it is to be in the Sao mode, or in the Wen Xuan mode, or in the Tang mode, or in the Jiang-xi mode. But the Sao mode cannot be mixed with the Wen Xuan mode; the Wen Xuan mode cannot be mixed with the Tang ; and the Tang cannot be mixed with the Jiang-xi. It must be fused as a whole from beginning to end: you cannot have one line here like the Sao and another line there like the Wen Xuan.
+原：“骚体”指楚辞体；《文选》是最著名的唐前诗文选集。江西诗派是12世纪最重要的诗歌团体，其诗人的创作实践大致遵循黄庭坚的模式。具有讽刺意味的是，黄庭坚自己的创作就是巧妙混合了上述各种模式——而这恰恰是杨载所禁止的。
+引：诗要铺叙正，波澜阔，用意深，琢句雅，使字当，下字响。观诗之法，亦当如此求之。
+引：In poetry it is necessary that the exposition be normative [正*, straight as opposed to inverse], the waves must stretch broadly, the concept must be deep, the refinement of tines must have dignity (ya* ), the use of words must be apt, and the positioning of words must be resonant. In this manner the rules of poetry should be sought.
+引：凡作诗，气象欲其浑厚，体面欲其宏阔，血脉欲其贯串，风度欲其飘逸，音韵欲其铿锵，若雕刻伤气，敷演露骨，此涵养之未至也，当益以学。
+引：In all writing of poetry, the atmosphere (气—象*) should be rich and undifferentiated, the face of the form should be vast, the veins and arteries should be continuous all the way through, the style (风*—度) should drift along calmly without anxiety, the tones and rhymes should ring. If you harm the qi * by excessive craft or expose the bone (骨 *) by blatant exposition, this is because you have not reached the final stage of careful nurturing — it must be ameliorated.
+引：诗要首尾相应，多见人中间一联，仅有奇特，全篇凑合，如出二手，便不成家数。此一句一字，必须着意联合也，大概要沉着痛快优游不迫而已。
+引：In poetry the beginning and the end must respond to one another. One will often see an absolutely marvelous couplet being circulated; but if we consider the coherence of the work as a whole, it seems to come from two different hands. This will not make a master, In every word and in every line , one must pay close attention to unifying —that overall principle that one must be either “firm, self-possessed, and utterly comfortable” or “straightforward and carefree”.
+引：语贵含蓄。言有尽而意无穷者，天下之至言也。如《清庙》之瑟，一唱三叹，而有遗音者也。
+引：In diction value “holding in reserve” (含—蓄). “The words are used up, but the concept never ends" is the most perfect saying in the world. Like the zither in the "Pure Temple” [of the Book of Songs ], “one person sings, and three sigh in response — there are tones that are omitted."
+原：本段前半部分是诗歌理论的一个套话，其源头是著名的《沧浪诗话》；后半部分则摘自《乐记》。
+引：诗有意格。意出于格，先得格也；格出于意，先得意也。意格欲高，句法欲响，只求句字未矣。
+引：Poetry has concept (意*) and manner (格* or “fixed form"). When the concept emerges from ge*, one first of all attains the ge*. When ge* emerges from concept, then first of all one attains the concept. Both concept and ge * should be lofty; the construction of lines (句—法*) should be resonant; the least important thing to do is to seek the words for the line.[8]
+引：诗有内外意，内意欲尽其理，外意欲尽其象，内外意含蓄，方妙。
+引：Poetry has internal and extemal meaning (意*, concepts). The intermal meaning should exhaust principle (理 * ); the external meaning should exhaust image (象*). The greatest finesse (妙*) is shown when both inner and outer meaning are kept in reserve (含—蓄).
+原：“内意”似乎指意思上的连贯；“外意”指实际景物的连贯。
+引：诗结尤难，无好结句，可见其人终无成也。诗中用事，僻事实用，熟事虚用。说理要简易，说意要圆活，说景要微妙。讥人不可露，使人不觉。
+引：The closing of a poem is particularly hard: if the closing is not good, then we see that the person has accomplished nothing. In using references in poetry, recondite references may be used “solidly” (实*), but familiar references should be used“emptily" (虚 ; i.e., touched on lightly and related to a person's thoughts). When principle (理 *) is presented, it should be done simply; concepts (意 *) should be presented in a round [i.e., perfect and lively manner; seene (景*) should be presented subtly. Mockery of someone should not be obvious, so that the person will not be aware of it,
+引：人所多言，我寡言之；人所难言，我易言之，则自不俗。
+引：What others say in many words, I should say in few words; what others find hard to say, I find easy to say — if this is the case then I will avoid uncouthness (俗).
+引：诗有三多：读多，记多，作多。
+引：Three aspects of poetry should be “much": read much, remember much, write much.
+引：句中要有字眼，或腰，或膝，或足，无一定之处。
+引：In a line, one word should be the eye: it may be in the waist, in the knee, or in the foot of the line [positions within the line — there is no fixed place.
+引：诗要苦思，诗之不工，只是不精思耳。不思而作，虽多亦奚以为？古人苦心终身，日炼月锻，不曰“语不惊人死不休”，则曰“一生精力尽于诗”。今人未尝学诗，往往便称能诗，诗岂不学而能哉。
+引：Poetry demands painstaking reflection: if a poem is no good, it's only because the writer didn't give it enough reflection, if you write without reflection, what good does it do to write in quantity? The older poets spent their whole lives in such painstaking reflection, honing and refining their poems for days and months. If it wasn't,
+引：If my lines don't startle others, I'll find no peace in death.
+引：then it was,
+引：For a lifetime the core of my strength has been used up in poetry.
+引：The modems never study poetry, yet they are always claiming to know about poetry. How can a person be good at poetry withoul studying it?
+原：这里使川的《三体诗》是村上哲见的本子；杨载的《诗法家数》辑自《历代诗话》和朱线《名家诗法汇评》本。

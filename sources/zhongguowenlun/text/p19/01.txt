@@ -1,0 +1,395 @@
+# 王夫之《夕堂永日绪论》与《诗绎》（一）
+原：王夫之（1619一1692）的批评著作极为丰富，有序言和书信类正式散文，也有对《诗经》和《楚辞》的评论，有诗歌评选，也有传统的诗话如《诗绎》和《夕堂永日绪论》（以下简称《绪论》，序言标明此书作于1690年)。王夫之是一位经学家、史学家和哲学家，这些文论与批评著述仅仅是他众多学术著述的一部分，所以应当放到他的全部著述中来考察。他的著作生前无人赏识，甚至直到晚清才被人知晓，可是，在那个以天赋、学识和多产而闻名的世纪，他堪称一位集天赋、学识和多产于一身的顶尖人物。
+原：王夫之最犀利的批评和理论文字大多见于他的《诗广传》、《古诗评选》（唐前诗歌的评选）、《唐诗评选》和《明诗评选》。遗憾的是，这些作品不容易展示给英语读者。《诗广传》深深地植根于悠久而复杂的《诗经》学术传统，脱离了这个传统，它所讨论的问题就无法理解（在下文第一条的讨论里，读者对该传统的复杂性可窥知一二)。另一方面，王夫之见于这类作品的评论文字都是针对具体诗篇而发的，不熟悉这些诗篇，很难看出其真正价值所在。[1]跟这些作品相比，《绪论》在思想上有些离经叛道，然而，它不失为“诗话”传统的优秀之作。
+注号：[1] 戴鸿森所著《曹斋诗话笺注》是一个不错的现代注本。它收录了王夫之的《夕堂永日绪论》、评论《诗经》的诗话《诗绎》和另一部散评《南窗漫记》。为了把王夫之散在他处的评论文字辑录在一起，作者常常把选自王集中的一些段落和评论文字附在“诗话”各条目之后。其中一些会在我后面的讨论中出现。
+原：王夫之极端忠于亡明，他僻居幽处，潜心著述，与同时代的学者交流很少；他自视甚高，常发过激之论。他是一位杰出的思想家，却又是颇有偏见之人。他是一位孤独的修正主义者，试图将世俗诗歌的价值统一到他个人对《诗经》所蕴涵的价值的理解之中；像所有孤独的修正主义者一样，他的孤独给予他表达个人立场的权力，在社交气更浓的清代学术圈子里，这种个人立场越来越难以保持了。
+原：虽然像大多数“诗话”一样，《绪论》也是松散的，但有若干相同的价值和关注始终贯穿其中。王夫之首先把《诗三百》情感和意味的不确定性与后世诗歌传统区别开来（同时承认在后世传统中有那么几个特殊的点，尚保持着古诗的某些东西)。《诗三百》被推崇的原因在于它不存在任何单一的确定意旨，相反，后世诗歌被看重的原因在于它的历史可信性——由经验决定的内心、情境和时机的单一统一体。在后世的最佳诗作中，我们应当寻求“那时的真实情况大概是什么样子”。像他的同代人叶燮一样，只是不如前者那么精细，王夫之拿起武器反对脱胎于《沧浪诗话》的美学价值，他反对把诗歌说成是玄思的艺术，或是脱离于具体经验的直接表现。在整个《绪论》之中，王夫之不断重申这样一个前提：美学效果离不开经验事件，也就是诗人的真正所知和所感。
+
+# 夕堂永日绪论
+引：子曰：“小子，何莫学夫诗？诗，可以兴，可以观，可以群，可
+引：以怨。”
+原：《论语·阳货》
+引：He said, “My little ones, why don't you study the Book of Songs? By the
+引：Songs you can stir, you can consider, you can express fellowship, you can
+引：show resentment."
+引：Analects 17. 9
+
+# 第一条
+引：兴、观、群、怨，诗尽于是矣。经生家析《鹿鸣》《嘉鱼》为群，《柏舟》《小弁》为怨，小人一往之喜怒耳，何足以言诗？“可以”云者，随所“以”而皆“可”也。《诗三百篇》而下，唯《十九首》能然。李杜亦仿佛遇之，然其能俾人随触而皆可，亦不数数也。又下或一可焉，或无一可者。故许浑允为恶诗，王僧孺、庾肩吾及宋人皆尔。
+引：“Stir,” “consider,” “express fellowship,” “show resentment”: this says everything there is to say in regard to poetry. Classical scholars interpret “The Deer Cry Out”[of the Book of Songs } as expressing fellowship; they take “Cypress Boat” and“The Small Cap” [of the Songs as showing resentment—as if these were nothing
+引：more than some small-minded person losing himself in joy or ragé. How can you talk about the Songs with such a person? In saying “can by" [Confucius means that]“by” any one [of the Songs all [four functions] “can” be realized. After the Book of Songs only the “Nineteen Old Poems” were able to achieve this. [2] Li Bai and Du Fu will also hit upon something vaguely like this, but it is not all that common that one of their poems is able to produce any of the four [functions] depending on what [situation] a person encounters. On the level beneath Li Bai and Du Fu, sometimes one [of the four] can occur; sometimes none can occur. Thus Xu Hun must be considered a dreadful poet; Wang Seng-ru and Yu Jian-wu [ Southem dynasties poets] and the Song writers are all the same.
+注号：[2] 《古诗十九首》中的第三首就是一个极好的例子。诗中的说话人离开了东汉的大都市，向人们讲述那些有权势的人和富人的宴会与奢华。传统注家无法确定这个说话人的心态：他在抱怨自己被排除在那些宴饮活动之外，还是批评这种奢华生活，还是以忘我的热情参与其中。只要稍微调整一下语气，假设一个代词的具体所指(在中文里，这些是不明说的)，就可以十分自然地读出上述任何一种心态。想要它表现这些矛盾心态的哪一个，取决于在什么情况下演唱它。
+原：这段话提出，《诗经》中的每一首诗都可以读出诗歌四大功能“兴观群怨”中的任何一个，阅读这一段，我们可以比照一个类似段落，也就是《诗绎》中的第二条：
+引：“诗可以兴，可以观，可以群，可以怨。”尽矣。辨汉、魏、唐、
+引：宋之雅俗得失以此，读《三百篇》者必此也。“可以”云者，随所
+引：“以”而皆“可”也。于所兴而可观，其兴也深；于所观而可兴，其
+引：观也审。以其群者而怨，怨愈不忘；以其怨者而群，群乃益挚。出于
+引：四情之外，以生起四情；游于四情之中，情无所窒。作者用一致之
+引：思，读者各以其情而自得。①……人情之游也无涯，而各以其情遇，
+注号：①这里，王夫之列举了两个复杂例子，关于《诗经》之“情”在新语境中被转换成另…种“情”。
+引：斯所贵于有诗。[该段以此作结，作为判断诗人、时代和批评家的
+引：标准。][3]
+注号：[3] 见戴鸿森，第4页。
+原：像以前的许多批评家一样，王夫之这里也想采用孔子的权威声音。孔子说《诗经》可以“一言以蔽之，曰思无邪”（《论语·为政》)。虽然措辞不同，王夫之也摆出了同样的本质主义的（essentialist）姿态，他把诗歌教育精练为一句话：“诗尽于是矣。”孔子有好几次用“始可与言诗”的话表示他对学生的赞许；王夫之这里反用其词，他说那些平庸的经学家不够交谈的资格（“何足以言诗”)。
+原：如果一个立场有偏激之嫌，搬出孔子的声音自然可以增加它的权威性。孔子认为《诗经》中的每一首诗都有四个功能即“兴观群怨”。[4]王夫之承认每一首诗都有它最初所包含的那种影响力或“情”（上引《诗绎》那段文字所省略的两个例子就清楚地说明了这一点)；可是，一旦与读者眼前的情境建立联系，最初的那种“情”就可能转化为其他三种“情”的任何一种。在王夫之看来，这种可以转化的能力是《诗三百》的本质特征。
+注号：[4] 《论语》那段话接着说，《诗经》还可以事父、事君，多认鸟兽草木之名。
+原：王夫之的解释方法并没有脱离漫长的《诗经》解释史，按照那个解释史的说法，对一首诗的解释如果出现矛盾，那是因为它被运用到不同情境之中的缘故。例如，每当注家不能确定一首诗是批评还是赞美，他们会解释说，该诗本来为赞美X王而作，当Y王衰败之世，人们吟诵它是为了表达批评之意（拿Y王统治时期的情况与X王时代对比）。
+原：王夫之的这个立场处在《诗经》解释学史的倒数第二阶段。[5]按照从汉代到唐代的《诗经》解释学的说法，《诗经》中的每一首诗都有一个权威的或删定者（也就是孔子）的意图，这种意图必然引发读者的某种反应。也就是说，如果该诗表达了“怨”情（根据假定的语境，或直接或反讽)，那么，读者的感情就往“怨”情方向塑造，合乎规范的“怨”情以及符合其反应的那种情境就会在读者心上留下烙印。[6]正是基于这样一种假定，把《诗经》视为情感伦理教育的观点才得以建立。自信地假定《诗三百》具有确定的影响力或“情”，这样的自信到宋代渐渐走向崩溃，到朱熹那里彻底瓦解，朱熹试图把《诗三百》那些不确定的伦理内容与孔子关于“无邪”的训诫调和起来，他提供了一个危险的解决办法：诗篇中所包含的美德寄居在读者的美德之中（因此，一个有美德的读者应当能识别出诗篇违背伦理之处，并通过阅读体验强化自己的伦理意识)。读者不再被《诗三百》留下烙印；在《诗三百》固有的影响力和读者的本性之间存在一种平衡的、相反相成的关系。
+注号：[5] 在以下段落里，我从 Steven Van Zoeren 所著《诗歌和个性：传统中国的阅读、注释和解释学)(Poetry and Personality:Reading，Exegesis，and Hermeneutics in TraditionalChina)—书中摘引了—些结论，并追溯了朱熹以来的《诗经》解释学历史。
+注号：[6] 但应当注意的是，那种确定的感染性并非必然是该诗语言的直接“意义”：据说。被假定的“变风”的作者，也就是“国史”（《诗大序》)，希望读者从那些诗里读出反讽意味，希望读者拿它跟读者自己所处的时代环境所激发的理想对比。据说，孔子编诗也是为了产生类似的反讽效果。
+原：王夫之的步子迈得更远。按照他的观点，一首诗所具有的“兴观群怨”之情发生在阅读之中，它不是等待读者去发现的原有特性，而是原有特性与读者所在情境的关系。这个立场与加达默尔（Gadamer）的立场何其相似，在《真理与方法》（Truth andMethod）中加达默尔认同读者的“偏见”(prejudice)，拒绝施莱尔马赫试图恢复文本的原有意图的解释学目标。按照王夫之的看法，我们不必热衷于《诗经》所蕴涵的过去的世界或《诗经》自身的伦理规范设计；其实，过去的世界总是被塑造着，并被引回到目前的情境之中。如果说一首诗确实具有与生俱来的特性，那些特性也只有在与目前情境的关系中才“表现”给我们。而且，正如王夫之在《诗绎》中所说，一种阅读反应总是融合到另一种反应之中：“观”成了“兴”，“兴”成了“观”，“怨”和“群”相互替换。在上引《诗绎》一段的后半部分，诗甚至变成了伦理之“情”的游戏。①
+注号：①这里大概指“人情之游也无涯”。
+原：在《绪论》第一条的最后部分，王夫之讨论了一个严肃问题：蕴涵在《诗经》里的这些终极价值怎样与后世的“世俗”（secular）诗歌传统联系起来。[7]问题在于诗歌文本的含义最终取决干作者的情境（或其他原初情景）还是读者的情境。即使我们认为含义来自二者，但真正有趣的不是这个事实，而是读者怎样看待自已的角色：是倾听他者，还是迅速把诗中的语言运用到自己身上。文学解释传统（与朱熹以后的《诗经》解释传统相反）总是强调作者是最重要的，读者的主要功能是去倾听、去理解他者，去分享。因此，如果一首唐诗是表达“怨”的，那么一个清代读者就应当完全从“怨”方面去理解它。严羽虽提出“诗的意象”(poetic image)，但他仍然没有把阅读体验的重心转移到读者方面，让读者根据自己的情况占用诗歌。如果把含义的重心放到读者根据自己的情况所确定的反应上，就会严重破坏《诗经》以来的诗歌的基础；为避免这种情况，王夫之断言，以读者为中心的诗歌模式到“古诗十九首”之后就儿乎不存在了。因此，以读者为中心的文本虽然一直是诗歌的最高价值所在，但它们始终被完好无损地保留在占董的位置，这使王夫之得以继续用熟悉的语汇来讨论“世俗”诗歌。例如在下一段，他告诉我们诗歌“以意为主”。
+注号：[7] “世俗”用在这里不太恰当；我只是用它来指代一切未获批准进入儒家经典的诗歌。应当注意的是，既然诗歌确实是后来发生的，因此它们对《诗经》模式的背离在某种程度上看也是对完美的背离
+注原：[8] 见戴鸿森，第7页。
+原：我上文提到这里描述的立场代表《诗经》解释传统的倒数第二阶段。王夫之在《诗广传》里迈出的最后步伐相当激进，其现代色彩十分明显。王夫之提出了这样的观点：一首诗的特性是它的原有特性和目前情境的关系，情感在阅读过程中来回移动；在《诗广传》里他甚至提出，这种不断变换的特性不仅仅是发生在阅读过程之中的，其实它就是原诗所固有的：一首诗可以既表现“群”也表观“怨”，二者相反相成。一个占据中心，另一个就“旁寓”，也就是作为潜在的替代者藏在那里，以加强其主要特性。当然，这种由替代者尾随的特性的多样性仅限于《诗经》中的那些古老诗歌。
+引：方其群而不忘夫怨，而其怨也旁寓而不触，则方怨而固不失其
+引：群，于是其群也深植也不昧。夫怨而可以群，群而可以怨，唯三代之
+引：诗人为能，无他，君子辞焉耳。18
+原：现代读者大概多多少少会因为这样一个事实而感到气馁：如此深奥的理论立场非要用“群”“怨”等表达具体范例的术语来表达。一部分原因在于那些术语在《诗经》注疏学传统中获得了丰富意义；另一部分原因在于文言文往往用一个有特权的对偶来囊括某一类概念的各种变体。让我们尝试把王夫之的上段表述翻译成概念化的英文：
+引：If, in presenting one emotion, the writer does not forget other
+引：contradictory emotions and, further, if those contradictory emotions are
+引：submerged and not set in conflict with the first, then they can be present
+引：without disrupting the presentation of the primary emotion. (In contrast, if
+引：both are overt, then one has a state of conflict rather than one emotion
+引：shadowed by latent altenatives.) In this way the primary emotion has a firm
+引：ground in not suppressing the contradictions that attend it.①
+注号：①这段话的意思是：“如果在表现一种情感的时候，作家没有忘记其他的矛盾情感，而且，如果那些矛盾情感与第一种情感构不成冲突，那么，它们就可以被表现出来，而不会干扰第一情感的表现。(如果情况相反，如果二者都是公开的，那么就呈现出冲突状态，而不是一种情感被潜在的替代情感所遮掩。）于是，第一情感具有个稳定的根基，以保证不会压抑与之相伴的矛盾。”
+原：这听起来仍然不太像西方表述，但它的陈述是有说服力的，情感或情绪在该陈述中得到了可信的表现：没有什么情感是一元的，它是各种选择和替代（或欲望或恐惧）的复杂平衡。这些选择并非必然与第一情感构成公开冲突，它们可能“旁寓”在那里。
+
+# 第二条
+引：无论诗歌与长行文字，俱以意为主。意犹帅也。无帅之兵，谓之乌合。李杜所以称大家者，无意之诗十不得一二也。烟云泉石，花鸟苔林，金铺锦帐，寓意则灵。若齐梁绮语，宋人抟合成句之出处，役心向彼掇索，而不恤己情之所自发，此之谓小家数，总在圈绩中求活计也。
+引：No matter whether it is in poetry, song, or writing in long lines 「prose], concept (意*) is always the dominant factor. Concept is like a leader, and troops without a leader are called a mob. The reason Li Bai and Du Fu are acclaimed as great masters is that such [goveming] concept is absent in less than ten or twenty percent of their poems. If such concept is lodged in mists, clouds, streams, stones, flowers, birds, mosses, forests, gilded spreads or tents of brocade, then any of these can become numinous (灵). But when it comes to the florid diction of the Qi and Liang poets or to the “source texts" [ from earlier poets] which Song writers compounded to make their own poetic lines—when Song writers discuss poems they always look for “sources” for every word—then one's mind (心 *) is made a servant in the task of gathering from others and no heed is paid to what one’s own affections (情*) bring forth spontaneously. This makes a person a “minor master” —something like trying to make your living while a prisoner in the stocks.
+原：自从曹丕在《论文》里提出“文以气为主”，又诞生了各种类似说法，每一种说法都自成谱系。“以意为主”的说法最早由史家范晔（398—445)提出，但王夫之在本段开头所使用的兵家隐喻是由诗人杜牧（803一853)最先引入的，杜牧曾为《孙子兵法》作注，并最先警告人们，如果等级秩序得不到维护，就会导致混乱。
+原：这种主从模式本身比决定哪个因素是“主宰”（或宾主之“主”，王夫之在第六条取此）更耐人寻味。中国文学思想往往不是把文本各要素视为一个等级秩序，而是把各要素视为有机整体，即一个过程中的各个方面或阶段：它钟爱有机模式。可是，正如我们所看到的，这种有机模式（与“自然的”，即非自觉的自我展现联系到一起）往往倾向于放弃作者控制权；相反，那种坚决主张控制的要求则促成了主从模式的诞生。对写作过程的本质主义的或本原性的描述总是要确定一个根基（其余部分就从这个根基生长出来)，其实，主从结构只是这类说法的一个变体。二者都声称，只要作家驾驭了一个主导因素，其他因素就会各就其位（王夫之在下一条就是这么做的)；正是相信这种对特有权威的自动驯服，使这一类理论与“低级的”技法诗学和西方修辞理论拉开了距离，后两者皆属于作家完全控制文本的模式。
+原：王夫之这里所使用的“意”是某种打算好的意义或目的。“烟云泉石”等非人的事物本身没有什么价值，但它们应当携带诗人自己的关注。用不着以隐喻的形式，它们只要出场就应当载满诗人的意趣。这里也是一个主从关系：它们作为心的一种功能在诗中露面。它们所获得的“灵”恰恰是人类不同于其他万事万物的特性（“惟人最灵”)：让景物充满“灵”就是把景物人化了。
+原：在王夫之眼中，这些价值与南朝晚期（齐梁）的浮艳诗风和宋诗的互文游戏构成了鲜明对比。但是，这段文字下面掩藏着某种好辩的冲动，这使王夫之的措辞未免夸张，其观点也有点太绝对了，按照他的说法，写作差不多完全由公开的概念意图所决定。所以在下一段文字中，他尝试避开这个局面。他的真正意思并不像他自己所说的那样，我们从他的诗歌评选中可以找到若干段落证实这一点，在那些段落里，他攻击了诗歌“以意为主”的观点。①例如在评论5世纪诗人鲍照的一首诗时，他对宋诗展开攻势，而他那里所攻击的正是他这里所提倡的立场：
+注号：①戴鸿森辨析了“意”字的不同内含，认为王夫之在这样原则性的见解上不存在矛盾，见戴鸿森《鲁斋诗话笺注》，人民文学出版社，1981年，第47页。
+引：全以声情生色。宋人论诗以意为主，如此类直用意相标榜，则与
+引：村黄冠、盲女子所弹唱亦何异哉！[9]
+注号：[9] 见戴鸿森，第46页。
+原：更极端的例子见他的《明诗评选》：
+引：诗之深远广大，与夫舍旧趋新也，俱不在意。唐人以意为古诗，
+引：宋人以意为律诗绝句，而诗遂亡。如以意，则直须赞《易》陈《书》，
+引：无待《诗》也。[10]
+注号：[10] 见戴鸿森，第46页。
+
+# 第三条
+引：把定一题、一人、一事、一物，于其上求形模，求比似，求词采，求故实，如钝斧子劈栎柞，皮屑纷霏，何尝动得一丝纹理？以意为主，势次之。势者，意中之神理也。唯谢康乐为能取势，宛转屈伸，以求尽其意；意已尽则止，殆无剩语：天矫连蜷，烟云缭绕，乃真龙，非画龙也。If a person decides on a certain topic, or person, or event, and then first of all seeks to describe its appearance, or seeks some similitude, or seeks flashy rhetoric, or anecdotes and relevant facts, it resembles nothing so much as hacking at an oak tree with a blunt ax — fragments of the bark seatter all over the place, but you never get even the least sliver of the grain. As concept (意* ) is the dominant factor, momentum (势) follows from it. Momentum is the principle of spirit (神 * —理 *) within concept. Only Xie Ling-yun was able to grasp momentum so that it wound sinuously, contracting and stretehing in such a way that the concept was completely fulfilled. When concept was completely fulfilled, it stopped without any excess of words, It winds and coils, like clouds and vapors intertwining — a true dragon this is, and not painted dragon.
+原：钝斧子砍硬木，不过得些皮屑：只到得其外，未人得其“心”（一棵树的“硬木”部位也是“心”)。“心”字暗含双层所指，“纹理”跟“文理”本质上也没有什么不同。这个隐喻一方面继续了第二条集中讨论的内在之“意”，另一方面也起到调节作用，使后面可以更有机地描述那个不断打开的文本。要寻求的不是外表，而是“心”（“硬木”/“人心”)；即使这个隐喻似乎在这里把“心”放到诗的标题上了，但读者很快就会看到，它是作家的真“心”。
+原：在《文心雕龙》里，“势”有机地跟随在“体”后面。在这里，“势”自然而然地跟随在更具体和更内在的“意”后面。每一“意”都有它自己的“势”，表现为文本的“意”在“势”里展开，直到彻底完成。内在力量从“意”里自然冒出，文本似乎具有活生生的有机生命即“神理”。第二条里的那个主宰和控制意象到这里变成了一个有机中心，它携带着所有的外在之物。“意”是一个被实体化了的整体；借助“势”，它在此时此刻的文本中呈现出时空上的广度。
+原：“画龙”是专务外在的结果，正如开头那个隐喻所描述的，它不能有机地运动。真龙意象代表宛转变化和内在力量；而且真龙游动，带动着变化万端的烟云，同理，一首诗的决定性因素（“意”及其“实”）也牵动着文本外在的那些易于被决定的因素随之宛转。
+原：关于龙的意象，一个非常有名的描述见赵执信（1662—1744）的诗话《谈龙录》的第一条（该诗话的序言作于1709年，但此段是对从前的一次谈话的回忆)。赵执信很可能不知道王夫之的评论：
+引：钱塘洪昉思（升，1646？一1704），久于新城之门矣，与余友。
+引：一日，并在司寇宅论诗。昉思嫉时俗之无章也，曰：“诗如龙然，首
+引：尾爪角鳞鬣，一不具，非龙也。”司寇哂之，曰：“诗如神龙，见其首
+引：不见其尾，或云中露一爪一鳞而已，安得全体！是雕塑绘画者耳。”
+引：余曰：“神龙者屈伸变化，固无定体，恍惚望见者，第指其一鳞一爪，
+引：而龙之首尾完好，故宛然在也。”[11]
+注号：[11] 见赵执信《谈龙录注释》，第6一7页。
+原：这一连串隐喻囊括了三种认识，关于形式以及形式与诗“所表现之物”的关系，这些认识一个比个深奥。洪升的观点常见于通俗诗学（它是王士祯和赵执信这类深奥文人嘲笑的对象)，该观点认为，存在一个固定的形式，由各部分组成，配合着整个“所表现之物”。一首好诗应当把那些“部分”依顺序表现出来。这种诗歌观念的问题在于，这样的诗死气沉沉，因此必然是不完善的，所以才被说成雕塑绘画（“绘”带一点“图示”的性质，“画”更高级一些)。这种静止的表现无法把活生生的精神贯注到文本之中，针对这种不完善，王士祯的回答是，诗人应当有意识地让诗歌保持不完整状态，也就是采用以点带面的提喻法（synecdoche)，让表露在外的部分始终引向那个表面之外的整体。赵执信把这个观点又推进了一步，他提出一种“屈伸变化”的形式，其中，文本的外面部分不断变动，透露出“所表现之物”的千变万化之姿。我们知道古典诗歌关心“心”的活动或“心”对世界的把握，与这种关心联系起来考虑，上面所描述的那些价值就更清楚明白了。王夫之很可能会同意赵执信的观点，同时还会提醒他，诗“龙”不仅仅变化不定，而且还是那些变化所围绕的中心（“意”)。
+
+# 第四条
+引：“池塘生春草”，“蝴蝶飞南园”，“明月照积雪”，皆心中目中与相融浃，一出语时，即得珠圆玉润，要亦各视其所怀来而与景相迎者也。“日暮天无云，春风散微和”，想见陶令当时胸次，岂夹杂铅汞人能作此语？程子谓见濂溪一月坐春风中。非程子不能知濂溪如此，非陶令不能自知如此也。
+引：Pool and Pond grow with springtime plants. (Xie Ling-yun)
+引：Butterflies flutter in the southem gardens. (Zhang Xie)
+引：The bright moon shines on drifts of snow. (Xie Ling-yun)
+引：In each of these, what is in the mind and what is in the eye are fused together. Once they come out in language, we get a perfect sphere of pearl and the moist sensation of jade: what is essential is that in each case the poet looks to what comes from his own heart and to what meets the scene (情 *) at hand.
+引：At the evening of the day no clouds are in the sky,
+引：And springtime breezes spread faint balminess.
+引：In your imagination you can see Tao Qian's state of mind at the moment. One of those alehemists, with his concoctions of mercury and lead, could never write lines like these. Cheng Hao (Neo-Confucian philosopher) claimed to have seen Zhou Dunyi (also a Neo-Confucian philosopher) “sit a whole month in the spring breeze." No one but Cheng Hao could have understood Zhou Dun-yi so well; no one but Tao Qian could have understood himself so well.
+原：戴鸿森指出：“船山似将朱光庭称美程颢的话误记为程颢称美周敦颐的了。”[12]戴还暗示说，王夫之以轻蔑的语气提到炼丹术士是为了肯定陶潜的儒家价值观，而非人们通常所说的陶潜身上的道家价值观；①可是，“夹杂铅汞”一词更像是指陶潜同时代的东晋诗人的诗歌，新道家的炼丹术和精神修炼内容在那些诗歌里扮演了重要角色。
+注号：[12] 见戴鸿森，第51页。
+注号：① 戴的意思似乎与作者的引申略有差距，参考戴鸿森，第51—52页。
+原：王夫之诗话的核心关注是情景完美交融的问题，这个问题到这一段才被论及。他开头所列举的三个例子十分有名（那两句谢灵运的诗比张协那一句名气大得多)，也十分简单。在王夫之看来，这种简单性是它们的自然性的不可缺少的部分：句子过于精致就意味着感知被反思扭曲了。更令人难以捉摸的问题是“情”究竟怎样参与到“景”之中：它需要读者方面具备某种素质，能透过不动声色的描写，看出诗句之中所蕴涵的更深的意味；或许是那些景太动人了，让我们禁不住觉得它们一定包含着某种同样感动诗人的力量。那种感染诗人的力量藏而不露，无声无息，就好像与景色“融”在一起了。同理，陶潜的那个对句所表现的也不仅仅是景色本身，还有陶潜当时的情；那种情在眼前的景中找到了与之相符的性质，内外的完美结合就这样造就了我们所看到的对句。
+原：《绪论》第五条是从那个有名的“推敲”故事生发出来的。唐代诗人贾岛得到一个诗句“僧推/敲月下门”，在“推”和“敲”这两个动词之间，他拿不定注意，应当使用哪一个好。他一边吟诵一边掂量着，路上遇到一个文官，他刚巧是大名鼎鼎的韩愈，贾岛向对方讨教，韩愈说“敲”比“推”好。久而久之，“推敲”就成了一个表示仔细斟酌的标准复合词。
+
+# 第五条
+引：“僧敲月下门”，只是妄想揣摩，如说他人梦，纵令形容酷似，何尝毫发关心？知然者，以其沉吟“推”“敲”二字，就他作想也。若即景会心，则或推或敲，必居其一，因景因情，自然灵妙，何劳拟议哉？“长河落日圆”，初无定景；“隔水问樵夫”，初非想得：则禅家所谓现量也。
+引：“The monk knocks at the gate beneath the moon” is nothing more than mere guessing or false speculation (想), as if trying to describe someone else’s dream. Even if the description seems very lifelike, it doesn’t tnily touch the heart in the least. Those who understand this will recognize that brooding over the choice between “push" and “knock” is mere speculation on behalf of some other. But if the scene (景 *) meets mind (心 * ), then it may be “push” or it may be “knock,”but it will have to be one or the other: since it will follow from scene and follow from state of mind (情*), the line will be naturally (自—然*) numinous and subtle (灵—妙*). There will be none of the bother of debating the right choice.
+引：“Over the long rivers sinks the circle of sun" [a line by Wang Wei] did not start out as a predetermined scene. “Ask the woodeutter on the other side of the river” [Wang Wei] did not start out as something thought up (想—得). This is what the Chan masters call “Presence”.
+原：在《绪论》的这一条和第七条，我们看到了一种非虚构诗学的全部力度。“推敲”诗学是一种建立在咬文嚼字基础上的工匠诗学，许多早于王夫之的批评家都表达过对这种“推敲”诗学的不满；但王夫之第一个尖锐地指出，这个故事与传统文学思想中的一个观点极不协调。为选择一个字如此费神，说明贾岛对当时的情景或者没有真正体会；或者有体会，却纵容自己和他人随意歪曲对它的表现。这样的选择等于纵容不真和惟“文学”标准是从。文辞上的优柔寡断说明出现在诗中的景是造做出来的。王夫之提出的第二个假定是，这样的景根本不会有诗的感染力，因为好诗只有在人情刚好与它的外在对应物相遇的时刻才会诞生。这样的观点不但不能接纳传统西方诗学的虚构性，也排除了浪漫主义对这种虚构性的改造，前者允许诗人为他没有体会到的情而造景，后者允许诗人为真情而造景。按照王夫之的看法，如果贾岛在现场，他就应当知道那个僧人（很可能就是贾岛本人，因为他来京城之前一度做过僧人）是“推”还是“敲”，无论僧人是推是敲，倘若他对该动作没有真切体会，它就不能有效地出现在诗里。对这种经验事实的要求，既包括内在的也包括外在的，就产生了诗歌意义上的“现量”。
+
+# 第六条
+引：诗文俱有主宾，无主之宾，谓之鸟合。俗论以比为宾，以赋为主；以反为宾，以正为主，皆塾师赚童子死法耳。立一主以待宾，宾无非主之宾者，乃俱有情而相浃洽。若夫“秋风吹渭水，落叶满长安”，于贾岛何与？“湘潭云尽暮烟出，巴蜀雪消春水来”，于许浑奚涉？皆乌合也。“影静千官里，心苏七校前”，得主矣，尚有痕迹；“花迎剑佩星初落”，则宾主历然，镕合一片。
+引：In both poetry and prose there is a host ( 主, translated earlier as “dominant factor) and there are guests. Guests without a host are known as a “mob." In popular poetics, writers may take comparison (比 *) as the guest and unfigured exposition (赋) as the host; or they may take movements of reversal as the guest and straightforward movement as the host. All of these are “dead rules”(死—法 *) by which village schoolmasters hoodwink little boys. When there is a host to attend to the guests, and when all the guests are indeed guests of that host, then for everyone the states of mind (情 * ) [proper to each member in the relation] are fused together [i.e., the state of mind of being a guest or host exists only in that reciprocal relation].
+引：Consider a couplet like [Jia Dao]
+引：Autuun winds blow over the Wei,
+引：And falling leaves fill Chang-an.
+引：What does that have to do with Jia Dao?! Or [Xu Hun's]
+引：The clouds are gone from the pools of the Xiang, the evening mists
+引：emerge,
+引：When the snow melts to the west in Sichuan, springs floods come down. How is that involved with Xu Hun? Both couplets are “mobs." But [Du Fu's]
+引：This shadow calms among the thousand officers,
+引：The heart revives before the seven ranks.
+引：There is indeed a host here, but it still shows the traces [ of conscious craftsmanship]. [Consider Cen Shen's]
+引：Flowers greet the sword-hung sash just as the stars are setting.
+引：Here the relation between guest and host is perfectly clear, fused into a single piece.
+原：王夫之大概感到他上文关于“意”的说法（既是“主导”之“主”也是“主宾”之“主”）有可能被滥用，在关于“势”那一段里，他试图调整他的观点，从一个更有机的观点来看待诗里的各个因素。这里，他又提出了一种新形式的“主”，它不同于军官的“统帅”。在这里，主人为宾客着想，宾客服从主人的意志：两个角色相互依存，或按王夫之的说法，二者“相浃洽”（融为一体)。从他所列举的例子里，我们可以清楚地看出，在恰当的主宾关系之中，“主”也就是“意”，不是抽象概念而是诗人内心的事物。“意”不仅确保真实性，它还提供一种身份意识，告诉我们“谁是诗人”。下面这段出自王夫之《唐诗选评》中的文字说的就是这个意思：
+引：诗之为道，必当立主御宾，顺写现景。彼疆此界，则宾主杂还，
+引：皆不知作者为谁。意外设景，景外起意，亦如赘疣上生眼鼻，怪而不
+引：恒矣。[13]
+注号：[13] 见戴鸿森，第55页。
+注原：[14] 一般认为，本段文字的原始出处见宋末范晞文所作《对床夜语》卷二。他以杜诗为例，指出诗中的情、景、景中情、情中景，情景交融交替的情况，并因此证明它们是无法区分的。
+注原：[15] 见戴鸿森，第72—73页。
+注原：[16] 所引这两联只是八行律诗的中间两联。
+注原：[17] “可是，必须注意的是，代表激情的词语，在极大程度上，不能给我们激发出任何程度上的激情，它所激发的只是对相关环境的想法。”见David Hartley，《论人的名声、义务和期望》（Observations on Man，His Fame，His Duy，and His Expectations)，第276 页。
+注原：[18] 古汉语中的武器之“锋”的隐喻类似英文中的“making a point”（立论、得分)，虽然后者来自剑术用语。“杜更藏锋不露，抟合无垠”一句，王夫之的意思是说，杜甫在诗里不显露他的用意、他的所指，而是容纳各色事物，以隐约传递那个“锋”即要点。
+注原：[19] 刘义庆《世说新语》，Richard Mather译，第118页。
+原：一个缺少“主”的对句就是不含诗人的对句。显然，它在很大程度上取决于读者对一句诗读进去多少：第四条开头提到的例子树立了一个情景交融的完美榜样，表面看来，再也没有什么句子比“秋风吹渭水，落叶满长安”更直接地关注其诗人了，的确有许多传统批评家觉得贾岛这个对句非常美，而且个性色彩极强。
+原：只有一个标准可以怀疑贾岛和许浑的对句，那就是二者都提到了当时感知经验之外的事物（参考《绪论》第五、第七和第八条）。虚构的“谎言”（甚至包括贾岛在心里遍览长安而后做出的小小推断）使诗中的一个对句或一行成了“艺术产品”，因此是不可信的。最奇怪的是，岑参的那个如此矫饰的句子却成了最可信的诗句的代表。虽然王夫之的判断和他所举的例子经常是成问题的，可是，凭着一股难得的勇气和思想上的激进，他常常把传统诗学的某些核心假定引向它难以逃避的结论。这一点在下一段表现得淋漓尽致。
+
+# 第七条
+引：身之所历，目之所见，是铁门限。即极写大景，如“阴晴众壑殊”，“乾坤日夜浮”，亦必不踰此限。非按舆地图便可云“平野人青徐”也，抑登楼所得见者耳。隔垣听演杂剧，可闻其歌，不见其舞；更远则但闻鼓声，而可云所演何出乎？前有齐梁，后有晚唐及宋人，皆欺心以炫巧。
+引：What one has passed through with one's own body, what one has seen with one's own eyes—these are iron-gated limits. Even when deseribing scenes of the greatest magnitude, such as [Wang Wei's description of the vista of a mountain range],“Some in shadow, some in sun—its many valleys differ," or [Du Fu looking over the vastness of Lake Dong-ting], “Heaven and Earth float day and night," one still must not transgress these limits. It was not by examining some map that Du Fu could write, “The level wilderness goes off into Qing and Xu”; rather, this is simply what he saw when climbing high in a building. If one listens to an opera being performed on the other side of a wall, one can hear the songs but cannot see the dances. If one is still further away, one can hear the sound of the drums, but can't even tell what play is being performed. The first case describes the poetry of the Qi and Liang; the second case describes the late-Tang and Song poets. But both deceive the mind with their dazzling clevemess.
+原：如果真情和真景确实互为条件，谁也离不开对方，如果换句话说，二者确实是相互界定的关系，那么本段提出的激进观点就是必然的了。一个造景完全依附于诗人的“情”，既然不能独立存在，它也就不可能产生出那个“情”来（见《绪论》第八条）。这样的造景会让读者看出，它是有意为之而非不期而遇。一首诗能让我们感怀靠的是诗人在实际的和历史的体验中的偶然遭遇，这是古典中国诗歌的一个核心主张，这个主张在情景相互依存的关系里看得最清楚不过了。这个假说与西方传统那些深藏而不露的关于情感的假定十分不同，但前者或许可以给后者提供某些真知灼见：没有真情就没有真景；可信的内在现实和对外在世界的遭遇是水乳交融的。
+原：我们应当首先注意到，这是对诗歌价值的理论建构，而不是对诗歌常态的描述；而且这个主张表达得如此直白（早期理论中那些未明说的假定所享有的至尊地位与之形成了鲜明对照），这表明诗歌确实在朝另一个方向发展，对“艺术”的追求可能胜过了实际的和历史的体验。若不是不真实、不可信在威胁着诗歌，就不能如此直白地诉求真实可信。虽然它是在诗歌蜕变为不可信的艺术之际产生的，但作为一种价值观，它仍是十分重要的。
+原：王夫之居然选择戏剧来比喻直接或间接体验，他这个十分不恰当的选择就是诗歌蜕变的一个标记。像西方的情况一样，中国的戏剧也假造情绪和体验；如果说中国诗歌是真实艺术，那么中国京剧的唱腔几乎就是与之恰相对照的不真实或虚拟艺术，其中的人物面对不真实的情景抒情歌唱。用隔墙听戏或在远处听戏来比喻反思性的或问接体验或许是恰当的，可是，如果我们以此来类推某人直接看戏的情况，结果就变成了对某种假造物的直接体验和真实反应了，而这个结果正是王夫之所说的不可能的事情。在西方文学传统中，很早以来，戏剧就十分重要，所以才产生出以虚构为基础的文学理论；而戏剧在中国的诞生要晚得多，它的通俗普及性以及它不可否认的感染力，给传统诗歌理论及其非虚构价值提出了严峻挑战。大概主要是因为它们的虚构性，戏剧或叙事虚构作品才不被纳人“文学”名下。
+原：王夫之这里的敌人是一位晚唐诗人，他先写出了一个好对子，然后等作出一首诗，再把对子放进去（参考欧阳修的《诗话》第十一条）。令王大之担心的是，这样的诗歌会像戏剧一样打动读者，我们明白戏剧里的情感是假的，可一首抒情诗里的虚假句子却被我们当真了。为克服这个忧虑，王夫之必然要重复《孟子·公孙丑下》里的说法：“被辞知其所蔽。”也就是说，如果我们知道怎么阅读，不真实的诗歌（例如贾岛和许浑的诗）就会暴露其不真实性；不真实被暴露了，就无法真正感动人心了。
+
+# 第八条
+引：一诗止于一时一事，自《十九首》至陶谢皆然。“夔府孤城落日斜”，继以“月映获花”，亦自日斜至月出诗乃成耳。若杜陵长篇，有历数月日事者，合为一章，《大雅》有此体。后唯《焦仲卿》、《木兰》二诗为然。要以从旁追叙，非言情之章也。为歌行则合，五言固不宜尔。
+引：A single poem is limited to one time and to one event (事 *). From the “Nineteen Old Poems" to Tao and Xie, it was always that way. When Du Fu wrote, “On Kui-zhou's solitary walls the setting sun slants," and followed it by the line “The moon shines on the reed blossons," the poem was completed between the time that the sun set and the time when the moon came out. But in Du Fu’s longer poems, there are some events (事*) that occur within the space of several days or months, joined within a single work. Such a form can also be found in the “Great Odes” [of the Book of Songs . Thereafter only essential that sueh poems be related from the outside; they are not works which articulate the affections (情*). This works well in songs, but it is not at all acceptable in poetry in pentasyllabie lines.
+原：王夫之抓住“现量”和真实性问题不放，在这一段他谈起了叙事诗，而叙事诗这种诗体自然要超出他所谓的“一时”。对真实而非对逼真的追求使他要求统一的时间和事件，这是准亚里士多德的要求。可是，存在一种超越统一时间的叙事诗。一个不太长的时间跨度，比如王夫之所引杜甫《秋兴》第二首的诗行，按照创作时间或统一体验（从日落到月出）的观点，也可以说符合“一时”的要求。面对时间跨度更长的诗歌，王夫之只好求助于《诗经》“大雅”中的先例作为权威。这使他不得不坚持分类原则：不同的类有不同的约定，也就是说，在有些诗歌形式中，说话人跟被说的不直接的事物可以具有某种“从旁追叙”的关系。请注意，他所说的类的约定是有严格限制的：一种再现模式在一种形式中是可行的，但它绝不可以僭越到其他形式里。王夫之的真正兴趣在于那种直接性诗歌，他想保护它，以免距离的不真实威胁到它的安全。
+
+# 第九条
+引：古诗无定体，似可任笔为之，不知自有天然不可越之集矮。故李于鳞谓唐无五古诗，言亦近是；无即不无，但百不得一二而已。所谓渠矱者，意不枝，词不荡，曲折而无痕，成削而不竞之谓。若于鳞所云无古诗，又唯无其形埒字句与其粗豪之气耳。不尔，则“子房未虎啸”及《玉华宫》二诗，乃李杜集中霸气灭尽和平温厚之气耳，何以独入其选中？
+引：Since old-style poetry has no predetermined form (体* ; i. e. , no tonal restrictions, no demands for parallelism, and no set length), it seems that it is something one can write however one pleases. Such an attitude fails to understand that the form has its own restrietions which are natural to it and cannot be transgressed. It was for this reason that Li Pan-long said that there were no [ true] old-style poems written in the Tang — and what he said is close to the truth. It is not that there weren't any at all but rather that scarcely one or two in a hundred [ were worthy of the category “old-style"]. The restrictions that I referred to are as follows: that [the development of] the concept (意*) not divide into branches, that the diction (辞*) not get swept away, that the twists show no traces [of conscious crafismanship], and that there be no struggle in the construction. When Li Pan-long said that the Tang lacked old-styled poetry, he was referring only to its not having the form and line construction [of earlier old-style poetry] and to its lack of the rough and bold qi * . If this were not the case, why would Li Bai's [poem with the line] “Zi-fang has not yet given his tiger's roar” and Du Fu's “Yu-hua Palace" —poens which, in the collected works of both poets, have an attitude (意*) that involves overweening qi*, ohliterating all harmonious calm and gentleness.
+原：尽管古诗的诗行有固定的长度，在一行的固定位置有停顿，对句讲押韵，但跟清规戒律甚多的律诗相比，古诗显得无比自由。王夫之所考虑的不是古诗仍保留的那些形式上的限制，但他确实感觉古诗具有一些不应侵犯的内在标准。王夫之采取了批评家通常的做法，他从最早具备这种形式的作品中寻找到一种类型特征的意识，古诗之规范或“体”似乎是被唐以前的古诗确定的；唐代的古诗难免要体现出在唐代过程中发生的巨大变化，因此，它们似乎总是缺乏这一类所具有的那些“体”。
+原：王夫之对古体诗的描述很有意思，我们尤其要注意它怎样关系到唐人对诗技的认识，也就是“词不枝”的要求。唐代律诗的形式允许“划分”(技术修辞学意义上的)，也就是说一个题目可以被划分为各个组成部分，那些构成对比的要素在对偶句中被同时展现，对题目的这种划分就是“枝”。由于古体诗较长，还由于该诗体早期的一些特点，它的时间跨度更长。但是，按照唐代诗人的修辞训练，诗人作古体诗经常追随成对的枝权。这些枝权可能会分散诗人的力气，而真正的古体诗应当具有统一的和线性的气势。
+
+# 第十一条
+引：以神理相取，在远近之间。才着手便煞，一放手又飘忽去：如“物在人亡无见期”，捉煞了也；如宋人咏河鲀云：“春洲生荻芽，春岸飞扬花。”饶他有理，终是于河鲀没交涉。“青青河畔草”与“绵绵思远道”，何以相因依，相含吐？神理凑合时，自然恰得。
+引：When something is achieved with the principle of spirit (神*—理*), it lies in the space between what is remote and what is close at hand. No sooner does one put his hand to it than it is finished; but if one lets it loose, it fleets away. For example, the line “The things remain, the person has perished, never to be seen again” [Li Qi] has tried to grasp [the topic] too tightly. In contrast, when the Song poet [Mei Yao-chen] writes of the blowfish,
+引：On springtime sandbars the sprouts of reeds appear,
+引：The springtime shores fly with willow blossoms,
+引：The couplet touches natural principle (理*) abundantly, but ultimately has nothing to do with blowfish. When in the folk ballad "Watering My Horse by the Great Wall," the opening line “Green, green the grass by the river" is joined with“Continuing on and on, I think of the one on a far road," how is it that they so depend on one another, each holding the other within and producing the other? When they are fused by the principle of spirit (神*—理 *), then the poet has it just right naturally (自—然).
+原：在前两个例子里，王夫之关注的是词语和诗人所写对象的关系。在第三个例子里，也就是在《饮马长城窟行》开头两行里，他主要关注的是这两行之间的关系。在中国文学理论里经常遇到参照系随意变动的情况，这里的关注中心不是具体关系而是关系自身，它从一个相对抽象的层面上着眼。一个好的关系介于远近之间，王夫之所谓“远”指没有什么关系是一目了然的，而“近”则是明显的，近在手边的。我们似乎听到了司空图“冲淡”品（见第六章）的声音“握手已违”，当诗人试图给某个情景一个过于确定的表达，它反而飘忽而去了。唐诗人李顾这句十分呆板的诗曾被王夫之作为优秀范例使用过。梅尧臣河豚诗的开头两句也不是一个恰当的例子，它与论题根本无“交涉”。王夫之显然没读过或没想起欧阳修的《诗话》（见第七章），否则他不会不知道那些诗句其实与河豚有“交涉”。话说回来，即便如此，王夫之也会驳斥梅尧臣的诗句，因为它们与题目的关系涉及的是当地的菜肴，而不是“神理”。
+原：王夫之在寻找一种看似自然和必然的关系，但它逃避过于确定的定义。关于《饮马长城窟行》开头两行之间的关系，你可以提出许多选择：例如，绵绵青草就像说话人的绵绵思念；又如目光随绵绵草地投向远方杳无踪迹的旅人；或者自然生机再次回归，而说话人与爱人的隔离却光秃秃，了无结果；没有一种解释可以穷尽二者无尽的关系。一种必然但不确定的关系是有“神理”的，因为一目了然的必然性超越了人的理解力：它让人觉得这关系是此情此景所固有的，而不是诗人有意加给它的。
+
+# 第十二条
+引：太白胸中浩渺之致，汉人皆有之，特以微言点出，包举自宏。太白乐府歌行，则倾囊而出耳。如射者引弓极满，或即发矢，或迟审久之：能忍不能忍，其力之大小可知已。要至于太白止矣。一失而为白乐天，本无浩渺之才，如决池水，旋踵而涸；再失而为苏子瞻，萎花败叶，随流而漾，胸次局促，乱节狂兴，所必然也。
+引：All the Han poets had the kind of vast and far-reaching sentiments that we find in Li Bai's breast; what is remarkable in their work is the way in which they indicate those sentiments with subtle words, thus making them grand and all-encompassing. In Li Bai's Yue-fu [ imitation folk ballads and songs, the words pour forth as if
+引：emptied out of a bag. For example, when an archer draws his bow to the fullest extent, he may either shoot at once or wait a long time, giving [ the shot] slow consideration; by his ability to hold back and maintain his position, one can tell whether he has great strength or not. That capacity reached its ultimate with Li Bai. It then fell a level and became Bai Ju-yi, who showed an essential lack of that vast and far-reaching talent: just as when you block water to form a pool, you find that in a short space it dries up. It then fell another level and became Su Dong-po, fallen flowers and broken leaves rippling in the current: his feelings were so constrained that it was inevitable [ he would become a person of] erratic principles and mad excitements (兴*)
+原：诗人的情怀在诗里要有所节制，这一直是中国诗学传统所推崇的价值观。可这里所说的节制既不标志因过苦而压抑，也不表明尊严或羞涩；毋宁说它显示了力量，也就是节制力量的释放，让它在最合适最有效果的时刻爆发。用射箭比作诗是一个老调（宋代诗人和批评家黄庭坚、清代批评家金圣叹等都使用过)，箭在弦上张力极大，但容易控制，它不是那种明显表现在语言中的张力，而是一种推断，来自于假定的紧张和实际上的松弛所构成的反差。白居易的情况是，力量被用尽了；而苏东坡的情况是，弓箭手的胳臂撑不住，开始发抖了。
+
+# 第十三条
+原：不择南州尉，高堂有老亲。
+引：楼台重蜃气，邑里杂鲛人。
+引：海暗三山雨，花明五岭春。
+引：此乡多宝玉，慎莫厌清贫。
+原：岑参《送张子尉南海》①
+注号：①此诗不见《夕堂永日绪论》，为作者所加
+引：“海暗三山雨”接“此乡多宝玉”不得，迤通说到“花明五岭春”，然后彼句可来，又岂尝无法哉？非皎然、高棵之法耳。若果足为法，乌容破之？非法之法，则破之不尽，终不得法。诗之有皎然、虞伯生，经义之有茅鹿门、汤宾尹、袁了凡，皆画地成牢以陷人者：有死法也。死法之立，总缘识量狭小。如演杂剧，在方丈台上，故有花样步位，稍移一步则错乱。若驰骋康庄，取途千里，而用此步法。虽至愚者不为也。
+引：You made no objection to this far southerm post:
+引：In your high hall you have aged parents.
+引：Its towers and terraces, layered vapors, mirages
+引：In its towns and hamlets mermen mix with men.
+引：The ocean is dark with rain from Triple Mountain,
+引：But blossoms are bright when spring comes to the Five Ridges.
+引：This land is rich in precious jade,
+引：So take care not to resent your pure poverty
+引：Cen Shen, “Sending Master Zhang on
+引：his Way to the Post of Chief Clerk
+引：in South Seas County"“The ocean is dark with rain from Triple Mountain” could not sueceeded directly by "This land is rich in precious jade." Only after bending away by saying “But blossoms are bright when spring comes to the Five Ridges," can he bring in the latter line. Of course there is a rule (法*) here, but it is not at all “rule" the sense that the tern is used by Jiao-ran [ late-eighth-century critic] or by Gao Bing [fifteenth-century anthologist of Tang poetry]. If we took such things as our“rules," they would not allow us to freely develop a poem. A rule of no rules lets us develop a poem. A rule of no rules lets us develop a poem inexhaustibly, and finally we can find no rule. Jiao-ran and Yu Jin jin poetry, Mao Kun, Tang Bin-yin, and Yuan Huang in classical studies — all these men mark off a space as a corral in which to trap people: these are “dead rules"(死—法*). The establishment of dead rules generally derives from narrow capacity for understanding. As when a play is performed, since one is on a small stage, there are all kinds of [formalized] foot movements; if a foot movement is just a little off, everything is thrown into confusion. But for hurrying along a busy highway on a joumey of a thousand leagues, not even the biggest fool in the world would use [stage rules of foot movement.
+原：虽然文学精英们经常提出一些写作的一般性原则，并无情批判诗歌评判的堕落（与17世纪晚期和18世纪的一些英国批评家十分相似），但深奥的批评家通常蔑视通俗诗歌教育所标榜的这个“法”或那个“法”。王夫之从岑参的一首诗人手，指出需要从海上风暴的场景先过渡到明丽春光的场景，然后才能在诗的最后表达安慰之情。既然王夫之觉得这首诗里的这个过渡是必要的，所以他承认在某种意义上诗歌的发展脉络确实受制于“法”。可是，这样的“法”是从该诗的具体情况中产生的，它不能被普遍化，成为作诗的法则或律令。关于一般的“法”需要量体裁衣地运用到一首具体诗作的具体情况之中，王夫之的同代人叶燮提出了一些真知灼见。王夫之的主要目标是攻击作诗法的俗见，在这么做的时候，他已经背离了他最初的直觉认识——“法”的概念与指导作诗的通俗之“法”不是一回事。他自相矛盾，以打倒一切法则的轻率论调把问题给打发了。
+
+# 第十四条
+引：情景名为二，而实不可离。神于诗者，妙合无垠。巧者则有情中景，景中情。景中情者。如“长安一片月”，自然是孤凄忆远之情；“影静千宫里”，自然是喜达行在之情。情中景尤难曲写，如“诗成珠玉在挥毫”，写出才人翰墨淋漓，自心欣赏之景。凡此类，知者遇之；非然，亦鹘突看过，作等闲语耳。
+引：Affection (情 *) and scene (景 *) have two distinct names, but in substance they cannot be separated. Spirit (神*) in poetry compounds them limitlessly and with wondrous subtlety (妙 *). At the most artful there is scene-within-affections and affections-within-scene. An example of affections-within-scene is [Li Bai's] “A sheet of moonlight in Chang-an." This is naturally (自—然*) the sentiment (情*) of lodging alone and recalling someone far away. [Du Fu’s] “My shadow calms among the thousand officers" is naturally the sentiment of delight on reaching the provisional capital [ after escaping the territory held by the rebel forces of An Lu-shan]. Scene-within-affections is particularly hart to describe precisely; for example [ Du Fu’s] “The poem completed, pearls and jade lie in the flourished brush” describes the seene of a free-flowing manner in the brushwork of a person of talent and the poet's appreciation of it. All cases of this sort will be encountered only by those who truly understand; otherwise a person will read over [ such passages carelessly, taking the words as if written unthinkingly.
+原：关于情景合一，最充分和最佳表述见《绪论》第十七条。虽然王夫之想维护这两个概念的不可分割性（《绪论》第十七条对此作了很好的论证），但在这里，二者的合一是一个目标而不是已实现的事实。即便作为目标，二者也保留了区别，或者是“情中景”或者是“景中情”，这两个复合词已经有一段不短的历史了。4]传统批评经常提到“景中情”，王夫之前面所赞美的诗句差不多都具有这个特性，也就是说，对景物所作的具体的语言描述似乎完美体现了诗人面对此景之情。多数西方读者可能看不出那些诗句本身体现着这样的情感；但在中国阅读传统中，读那些诗句不能不同时考虑情感，不能脱离那些意象所引发的公认联想，也不能脱离那些诗句所寄身的诗篇以及围绕在那些诗篇周围的情境。因此，李白那句诗要放在整个诗篇《子夜歌》之中来听，《子夜歌》本来是一个古老的民谣，这是李白的版本：
+引：长安一片月，万户捣衣声。
+引：秋风吹不尽，总是玉关情。
+引：何日平胡虏，良人罢远征。
+原：不幸的是，为了与“景中情”对称，王夫之还得拿出“情中景”。究竟什么是“情中景”，有不少人试图把它解释清楚，可王夫之的解释十分独特，虽然这个解释迫使他不得不赞同虚构意象，而那是他在其他地方所激烈反对的。“情中景”变成了一个隐喻之景，它来自诗人的真实情感；可它儿乎违背了王夫之的信条：“身之所历，目之所见。”例如杜甫那句诗就是隐喻之景，要证明它没有违背经验真实的原则，王夫之可以说：它是一首应景诗中的一句，它有环境的支持。另一个因素是它不假装自己是真景：以“珠玉”比写作，这是一个已被用滥了的隐喻，以至王夫之不得不警告他的读者不要“看过”，要细心读，要把它们看成可见之景。但值得注意的是，王夫之在《绪论》第十六条提供了一个非隐喻的“景中情”的例子，它也是杜甫的诗句：“亲朋无一字，老病有孤舟。”请看王夫之的解释：“自然是登岳阳楼诗。尝试设身作杜陵，凭轩远望观，则心目中二语，居然出现，此亦情中景也。”
+原：王大之在他的批评选集中经常提到情和景二者的关系。例如：
+引：语有全不及情而情自无限者，心目为政，不恃外物故也。“天际
+引：识归舟，云间辨江树。”隐然一含情凝眺之人呼之欲出。从此写景，
+引：乃为活景。故人胸中无丘壑，眼底无性情，虽读尽天下书，不能道一
+引：句。司马长卿谓读于首赋便能作赋，自是英雄欺人。15]
+原：“心目”一词的通常用法与英文中的“the mind's eye”类似，它基本上是虚拟的。但在这里，王夫之显然用它指那种注意模式：人所看到的东西和他观看的方式都受环境的制约。
+
+# 第十七条
+引：近体中二联，一情一景，一法也。“云霞出海曙，梅柳渡江春。淑气催黄鸟，晴光转绿蘋”，“云飞北阙轻阴散，雨歇南山积翠来。御柳已争梅信发，林花不待晓风开”，皆景也。何者为情？若四句俱情，而无景语者，尤不可胜数。其得谓之非法乎？夫景以情合，情以景生，初不相离，唯意所适，截分两橛，则情不足兴，而景非其景。且如“九月寒砧催木叶”，二句之中，情景作对；“片石孤云窥色相”四句，情景双收：更从何处分析？陋人标陋格，乃谓“吴楚东南坼”四句，上景下情，为律诗宪典，不顾杜陵九原大笑。愚不可瘳，亦孰与疗之？
+引：To have one couplet of affections (情*) and one couplet of scene (景 *) in the middle couplets of a regulated verse is one nule (法 * ). [But consider middle couplets such as Du Shen-yan's]:
+引：Dawn with white and rose clouds emerging from the lake,
+引：Spring with plums and willows crosssing the river.
+引：The pristine air hastens the orioles,
+引：And the clear light makes the green duckweed coil.
+引：Or [Li Teng's heptasyllabic quatrain]:
+引：Clouds fly from the northem palace gates, their pale shadows dispersing,
+引：And the rain ends on South Mountain, a mass of foliage comes forth.
+引：Already willows by the royal moat race the first plums to come forth,
+引：And flowers in groves do not wait on the wind of dawn to blossom. All of these are lines of scene (景*); not one of them could be called a line of the affections (情 *). And other cases in which the middle four lines are all lines of the affections with no scene phrases are particularly numerous. Yet ean any of these be called contrary to the nules?
+引：Scene is put together (和) by the affections, and the affections are generated by the scene. Initially they are not distinguished and are nothing more than what coincides (适) with one's thoughts (意*). If you separate them into two independent categories, then the affections will not be adequate to stir (兴 *), and the scene will not be one's own scene. Take, for example, the two lines [of Shen Quan-qi, beginning]:
+引：The cold pounding blocks of late autumn hasten the leaves on the trees,
+引：[Ten years of campaign and garrison—she remembers the man in Liao-
+引：Yang.]
+引：In these lines [the statement of the affections (情*) and the scene are set in opposition. Or the four lines [of Li Qi’, beginning: ]
+引：In the single stone, in the lone cloud, glimpse the color of his face,
+引：[ Moon gleaming on the clear pool reflects his heart of·Chan.
+引：At the commanding wave of his monk's staff, flowers fall from heaven;
+引：He sits and reclines in his peaceful cell, ad springtime plants grow
+引：deep.]
+引：Here the affections and the scene each gather the other in. And at what point could they be analyzed separately? If a dolt wanted to set up a doltish structural model (格) as his standard, then he would claim that the four lines [of Du Fu],
+引：Wu and Chu split to the southeast,
+引：[Heaven and Earth float day and night.
+引：From friends and kin not a single word,
+引：Old and sick now, I have this lonely boat, ]
+引：with their first couplet of scene and with their second couplet [stating] the affections set the canonical standard for all regulated verse;l6] and such a person would not pay any attention to the gales of laughter that would come from the grave of Du-ling {i. e., Du Fu. Such stupidity cannot be eured, and no one would even try to cure it.
+原：某些中国批评家在这些例子的顺序上做精细文章，王夫之或许比较明智地避开了任何顺序上的考虑。他列举的例子经常给他的理论观点造成疑问，或者使本来精细的观点变得更粗糙了，本条的例子属后一情况。不管怎样，藏在本条深处的内核是关于情景关系的理论陈述，它的表述十分充分。
+原：我们这里看到的是场合和环境模式中的主一客二分的观点。主体和客体取决于它们的相反相成的关系：我的情借助于决定性媒介也就是景而产生，与此同时，我所感知到的景的形成是我的心理的产物。这并不是说自我和世界缺乏实存、确定性以及不以二者的遭遇为前提的既有的特性；但自我和世界总是在与环境有关的遭遇之中实现。
+原：按照王夫之的说法，情与景“合”。“合”暗示合成一体，甚至融在一起：景是外在世界，由情而“作”。或者按照他前面的说法即“心目为政”：感知根据具体的情来组织外在世界。像中国文学批评通常的情况一样，王夫之并不区分诗里的景和作为经验世界之一部分的景，这样，他就等于说二者本质上是同一的。景暗示着视点，既是内部的也是外部的：它是一个特定的人所理解的世界的一个特定方面。因此，一个景的一个特定之整体就是一个特定之人的“境”或“心理”（二者都是情）的产物。
+原：与此同时，一个特定的心理是由人对世界的感知生发出来的；它作为它自己所“作”的那个景的产物而存在。相互界定的“情”和“景”同时发生。为追本溯源，王夫之确实把优先权给了心：这二者“唯意所适”，“意”就是思想或概念，我们不会忘记前文说“以意为主”。在王夫之的设计中，“意”的功能与《诗大序》里的“志”的功能十分相像。“意”兼有“心思”和“看待事物的方式”这两层意思；但在这里，最重要的事实是，“意”是某种超越了情的场合和环境层面、也超越了即刻的巧合也就是“情一景活动”的东西。在王夫之的表述背后藏着一个常用的复合词“适意”，也就是“顺着某人”，“符合某人的想法/打算”。因此，情景相合就是“顺看”人的心思，它是一种带方向的注意力，它的方向和力度取自“意”的癖好，超越了一时一地的癖好。
+原：一旦情景二者完全自立，那么情就不足以“兴”了，可王夫之的说法让人吃惊。我们本以为他会说：假如二者分离，情就再不能激发读者的反应了；可他的说法比这有趣得多。假如缺少与外在世界的相互界定，一个关于情绪、心理或情感的陈述就成了景，一个纯粹的客体。[17王夫之在这里触及到一个有关读者的本质问题（既然这里的“兴”就是诗歌应当对读者产生的作用)。情必然在自我之中，一个真实的情总是自己的情。如果说情是纯粹的客体，它就不是它自已了；它只能存在于恰当的领地，也就是“内”。因此，他人（即诗人）之情只能以一种特殊的方式存在于诗中，也就是说，它既是“自家所有”，又要被“认作他人”；被同时分享。既为自家所有又把它视作他人，支撑这种情的那个内在根基只能发生在情的再生之中；而这种再生离不开特定的景。因此，能充分分享他人之情的唯一方式就是体验诗中所表现的相同的景。诗中的景是一种相互界定关系的固定形式；遭遇它，读者就可以“站”在诗人曾经站立的地方。所以说，王夫之的观点十分精确：只有依附于景，他人之情才能够激发我。
+原：划分情和景的第二个结果不像第一个那么难懂。“其景”中的“其”作为第三人称代词的所有格形式，经常带有显示性力量。无情之景，也就是在景的构成中缺乏适当的个体心境的参与，此景疏远了经验的具体性：它变成了一个不真实的景的幻影，它无法显示那时或现在的世界的样子，因为它无法显示任何一个具体的个人所认识的世界。
+原：现代诗歌理论家或许要指责王夫之未能适当考虑规范性语言和既成性语言的中介作用，指责他认识不到诗歌是在部族（tribe）的公用词语之内对私人经验的修改。而且，中国传统诗人通常不像西方诗人那样，用极端扭曲部族词语的方式来表明其经验的私人性。对这样的批评，王夫之或许能明白，因为他毕竟意识到以往诗歌的力量以及“发前人之所未发”等问题。站在17世纪中国理论家的角度，假设他如何回答20世纪西方文学理论家的质疑，这实在是一件靠不住的事情，我们不如作这样的推测：王夫之很可能坚持着传统中国文学理论家的一个共同的堂吉诃德式的信念：一个强烈、真实的个人之所见会把它的个性特征永不磨灭地印在公共语言上，正如说话人的个性也会印在口头语言上。
+原：王夫之所列举的例子关注作为诗歌话语模式的情和景的表现问题，虽然它们常常让他远离了核心理论，而不是说明了那些理论。你不需要机械替换这两种模式，因为只要它们是真实表现，它们就是一个有机整体。无论按惯例人们会把这句诗归人情类还是景类，在真实的诗作中，它们必定既是情也是景。
+
+# 第十八条
+引：起承转收，一法也。试取初盛唐律验之，谁必株守此法者？法莫要于成章；立此四法，则不成章矣。且道“卢家少妇”一诗作何解？是何章法？又如“火树银花合”，浑然一气；“亦知戍不返”，曲折无端。其他或平铺六句，以二语括之；或六七句意已无余，末句用飞白法开，义趣超远：起不必起，收不必收，仍使生气灵通，成章而达。至若“故国平居有所思”，“有所”二字虚笼喝起，以下曲江、蓬莱、昆明、紫阁，皆所思者，此自《大雅》来；谢客五言长篇，用为章法；杜更藏锋不露，抟合无垠：何起何收？何承何转？陋人之法，鸟足展骐骥之足哉！近世唯杨用修辩之甚悉。用修工于用法，唯其能破陋人之法也。
+引：Opening（起），continuing（承)，tuming（转），and closing（收）—that is one rule (法 *). But if you try testing this out against the regulated verse of the early Tang and High Tang, you won't find any poet who feels he must adhere rigidly to this rule.
+引：Nothing is more important in rules than giving a complete [structure to the] unit (章*). f you set up this rule of four-part structure, you won't have a complete unit. How are we to understand a poem like [Shen Quan-qi’s “Alone Not Seeing," which begins] “Young wife of the house of Lu"? What is the “rule of unit composition” (章 *—法 *) here? A poem like [Su Wei-dao's “On the Fifteen Day of the First Month," which begins] “On firetrees { fire-works) silver blossom/sparks merge” is a single, undifferentiated breath (气 * ). [Du Fu’s “Preparing Winter Clothes, " which begins] " I understand that the man on frontier duty does not tum home” has fine turmings with no definite origin or end. In other poems there may be straightforward exposition for six lines, with everything drawn together in the last two lines; or in the sixth or seventh line the concept (意 *) may be [finished with nothing remaining, but then the last line or lines may use the “flying white” rule [of calligraphy] to soar off again, so that the principle (义*) and interest (趣*) in the lines are carried afar.
+引：When the opening does not necessarily open and the conclusion does not necessarily conclude, then the qi* of life will get through magically (灵—通*); the unit (章 *) will be complete and attain its ends. [When in the fourth of his "Autumn Meditations" Du Fu writes, “There is something on my mind, of homeland and the life 1 knew," those words "there is something" speculatively (虚*, literally “emptily") encompasses things and calls them up, so that reference later {in the sequence ] to the Twisting River, to Peng-lai Palace, to Kun-ming pool, and to Purple Tower Mountain are all “what was on his mind." This comes from the “Greater Odes” [of the Book of Songs ]. In his longer poems, Xie Ling-yun had used this same form as his “rule for unit composition” (章 * —法 *), but Du Fu did the sharp point even more effectively [ than Xie and did not let it become obvious, gathering things together limitlessly.is」 Where is the “opening”? Where the “closing”? Where does it “continue”? Where does it “turn”? The notion of “rules” held by jackasses will never permit a famous steed like Qi-ji to let his hooves run free. In recent times only Yang Shen has given a thorough analysis of this, and his skill in the use of the rules lay entirely in his ability to break free of“rules” as they have been conceived by jackasses.
+原：本条再现出17世纪比较优秀的批评家对通俗诗学的条条框框的标准反应，所谓通俗诗学就是那些在地方学校教授并在诗歌手册中流传的诗学。通俗选集经常选择那些符合“法”所规定的条条框框的例子，它加固了这样一个假象——唐代诗人严格遵循那些法。王夫之从那些选集里小心谨慎地挑选出一些片段，以攻击那些陈腐僵硬之见。
+
+# 第二十三条
+引：王子敬作一笔草书，遂欲跨右军而上。字各有形埒，不相因仍，尚以一笔为妙境，何况诗文本相承递邪？一时一事一意，约之止一两句；长言永叹，以写缠绵悱恻之情，诗本教也。《十九首》及《上山采蘼芜》等篇，止以一笔入圣证。自潘岳以凌杂之心作芜乱之调，而后元声几熄。唐以后间有能此者，多得之绝句耳。一意中但取一句，“松下问童子”是已。如“怪来妆阁闭”，又止半句，愈入化境。近世郭奎“多病文园渴未消”一绝，仿佛得之。刘伯温、杨用修、汤义仍、徐文长有纯净者，亦无歇笔。至若晚唐馆凑，宋人支离，俱令生气顿绝。“承恩不在貌，教妾若为容。风暖鸟声碎，日高花影重。”医家名为关格，死不治。
+引：Wang Xian-zhi wrote calligraphic pieces in “grass script” without ever lifting his brush from the paper (——笔), thus hoping to excel [his father Wang Xi-zhi [generally considered the greatest calligrapher of all time]. Every character had its proper form and its own boundaries, and none pressed on any of the others; yet still he was able to make a wondrously subtle world (妙 * -境*) without ever lifting his brush from the paper-to be able to do this is even more applieable to the basic processes of continuation and succession in poetry and prose. A single moment, a single event, or a single idea (意 * ) should be kept within no more than one or two lines; yet the essential lesson of poetry is to make words last long and extend sighs in order to describe brooding feelings (情 *) all wound up inside a person. Poems like the “Nineteen Old Poems," “ 1 Climbed the Mountain to Pick Greens," and some others manage to show perfection precisely by “never lifting the brush from the paper." Those primordial sounds have become virtually extinet ever since Pan Yue produced his turbulent melodies out of the tumult of his heart. Since the beginning of the Tang, there have occasionally been poets capable of this, and they usually achieve it in quatrains. [Jia Dao's]
+引：Beneath the pines I asked his servant boy;
+引：[He said the master's gone off to piek herhs.
+引：He's right here on this mountain,
+引：But the clouds are so deep I can't tell where]
+引：is an example of using only one line for each idea (意 *). {In a quatrain on the cast-off consort Ban Jie-yu,]
+引：Strange—how her dressing chamber is closed
+引：[When the women leave court, they don't greet her,
+引：But all go off to within the spring gardens 5
+引：Among the flowers, sounds of talk and laughter,
+引：[Wang Wei manages it in half lines, and moves into a world of transformation (化* —境*), even more than in the preceding poem.
+引：In more recent ages Guo Kui's quatrain that begins, “So sick now in the Wen Garden, my thirst not yet gone” catches some semblance of it. There are some pure moments of it in the work of Liu Ji, Yang Shen, Tang Xian-zu, and Xu Wei; the brush does not stop on the paper. But when it comes to something like the decorative glitter of the late Tang or the incoherence of the Song writers, both cause the breath of life to stop instantly. [Consider Du Xun-he's “Resentment in the Spring Palace":]
+引：Royal favor is not on the face,
+引：Which makes me unable to adorn myself.
+引：The wind is warm, voices of birds shatter,
+引：The sun is high, the shadows of flowers heavy.
+引：Doctors call this a "closed case" --death beyond cure.
+原：这里，王夫之的注意力集中到动力的和有机的整体感上，它是一种连贯整一的运动，其中，所有组成部分（书法里的字或诗歌中的一时、一事、一意）都保持独立。在诗歌和散文批评中，它经常被称作“一气”。正像王大之在他的批评中不断重申的一样，这种理想状态见于最早的诗歌，后来则每况愈下。
+
+# 第二十四条
+引：不能作景语，又何能作情语邪？古人绝唱句多景语，如“高台多悲风”，“蝴蝶飞南园”，“池塘生春草”，“亭皋木叶下”，“芙蓉露下落”，皆是也，而情寓其中矣。以写景之心理言情，则身心中独喻之微，轻安拈出。谢太傅于《毛诗》取“订谟定命，远猷辰告”，以此八字如一串珠，将大臣经营国事之心曲，写出次第；故与“昔我往矣，杨柳依依；今我来思，雨雪霏霏”，同一达情之妙。
+引：If one cannot write the language of scene, how then can one write the language of the affections? The finest lines of the older poets are the lovely language of scene. For example,
+引：On high terraces the melancholy winds are strong (Cao Zhi)
+引：Butterflies flutter in the southerm gardens (Zhang Xie)
+引：Pool and pond grow with springtime plants (Xie Ling-yun)
+引：On the flood plain, leave fall from the trees (Liu Yun)
+引：The lotus collapses beneath the dew (Xiao Que)
+引：Are all examples of this, and the affections are lodged within them. When one articulates the affections through the principle (心 * —理 *, [ literally “mind-principle”]) of describing scenes, then the most elusive and singular figurings of
+引：what lies in mind and body are lightly drawn out. The Grand Tutor Xie An chose these lines from the Book of Songs :
+引：With grand counsels he makes mandates mixed,
+引：With far-reaching plants, makes propitious declarations.
+引：He considered these eight words to be a strong of pearls, describing the fine tuns of mind (心 — 曲) of a great officer managing state affairs. For this reason it was the same in communicating the affections as Book of Songs :
+引：Long ago when we left
+引：The willows were light and waving;
+引：Now when we return
+引：The snow is thickly falling.
+原：王夫之提到《世说新语》中的一个著名故事：谢安问他的侄子谢玄，《诗经》最好的句子是哪儿句，谢玄提出“昔我往矣……”一段，而谢安以“计谟定命……”句反驳之。[19]
+
+# 第二十五条
+引：有大景，有小景，有大景中小景。“柳叶开时任好风”，“花覆千官淑景移”，及“风正--帆悬”，“青蔼入看无”，皆以小景传大景之神。若“江流天地外，山色有无中”，“江山如有待，花柳更无私”，张皇使大，反令落拓不亲。宋人所喜，偏在此而不在彼。近唯文徵仲《齐宿》等诗，能解此妙。
+引：There are scenes on a large scale; there are scenes on a small scale; and these are scenes on a small scale within scenes on a large scale. [The lines]
+引：As willow leaves open, they give themselves to the fine breeze. (Du Shen-yan)
+引：Flowers cover the thousand officers, the pure light shifts. (Du Fu)
+引：The wind bears straight on, a single sail hung far. (Wang Wan)
+引：and
+引：Blue haze—look in and [the mountain is] not there. (Wang Wei)
+引：are all scenes on a small scale that convey the spirit of a scene on a large scale.
+引：The river flows out beyond Heaven and Earth,
+引：The color of the mountain between presence and absence. (Wang Wei)
+引：Mountains and rivers as if awaiting someone,
+引：But flowers and willows show no private favors. (Du Fu)
+引：Couples like these are grandiose; and in contrast to the previously cited examples] their unrestrained self-sufficiency is achieved at the cost of intimacy. Song writers were particularly fond of the latter type rather than the former, whose subtleties (妙 *) bave been understood in recent times only by Wen Zheng-ming in “Spending the Night in My Library" and other poems.
+
+# 第二十六条
+引：情语能以转折为含蓄者，唯杜陵居胜，“清渭无情极，愁时独向东”，“柔舻轻鸥外，含悽觉汝贤”之类是也。次又与“忽闻歌古调，归思欲沾巾”更进一格，益使风力道上。
+引：Du Fu alone holds supreme mastery in his ability to have the language of the affection (情 *) twist into a reserve of feeling (含—蓄). Examples of this kind of writing are
+引：The clear Wei lacks any feeling at all—
+引：It heads east on its own, in spite of my sorrow.
+引：and
+引：The agile prows lie beyond the light gulls,
+引：Restraining my gloom, I recognize your nobility.
+引：A couplet like
+引：Suddenly I hear an old tune sung,
+引：Longing for home makes me want to soak my kerchief with tears.
+引：take this mode (格 *) one level further, making its affective foree (风 * —力) even stronger.
+
+# 第二十七条
+引：含情而能达，会景而生心，体物而得神，则自有灵通之句，参化工之妙。
+引：若但于句求巧，则性情先为外荡，生意索然矣。松陵体永堕小乘者，以无句不巧也。然皮陆二子差有兴会，犹堪讽咏、若韩退之以险韵、奇字、古句、方言，矜其恒辏之巧；巧诚巧矣，而于心情兴会一无所涉，适可为酒令而已。黄鲁直、米元章益堕次障中。近则王谑庵承其下游，不恤才情，别寻蹊径，良可惜也。
+引：If the affections kept in reserve (含—情*) can be effectively communicated; if one meets the scene (会—兴*; i,e., if one discovers in the scene the counterpart of one's own concerns) and this gives rise to mind (生—心 ; i.e., generates thoughts and feelings); and if fusther one embodies things (体 * —物 *) and attains their spirit (神* ) —then there will be lines that communicate magically（灵*—通*） and that participate in the wondrous subtlety (妙) of the work of transformation (化*). But if one seeks only artfulness (巧) in a line, then one's nature and affections (性*—情) will be swept along beforehand [i.e., before they can emerge spontaneously] by mere] extemals, and the concepts (意*) generated will be dull and lifeless. The Song-ling style (体*) [of the late-Tang poets Pi Ri-xiu and Lu Gui-meng always falls into the secondary tradition [literally the “lesser Vehicle" of Buddhism] because every line is artful. Nevertheless Pi Ri-xiu and Lu Gui-meng have oceasions of genuine stirring (兴*—会) and one can still chant their works. But in case like that of Han Yu, who vaunts his artfulness with a flashy variety of difficult shymes, strange words, archaic lines, and regional expressions—artful it may be, but it does not have the least thing to do with the human affections (心* —情*) and occasions of being stirred (兴—会). Such writing is appropriate only for compositions at drinking bouts. Huang Ting-jian and Mi Fu suceumbed to this failing even more, and in recent times Wang Si-ren has continued its worst aspects. It is truly a pity that such writers care nothing for talent and feeling (才 *—情 *) and seek an entirely separate path.
+
+# 第三十五条
+引：“落日照大旗，马鸣风萧萧”，岂以“萧萧马鸣，悠悠旆旌”为出处邪？用意别，则悲愉之景原不相贷，出语时偶然凑合耳。必求出处，宋人之陋也。其尤酸迂不通者，既于诗求出处，抑以诗为出处考证事理。杜诗：“我欲相就沽斗酒，恰有三百青铜钱。”遂据以为唐时酒价。崔国辅诗：“与沽一斗酒，恰用十千钱。”就杜陵沽处贩酒，向崔国辅卖，岂不三十倍获息钱邪？求出处者，其可笑类如此，
+引：Setting sunlight shines on the great banners,
+引：Horses whinny in the shrill wind. (Du Fu)
+引：The source for this should not be sought in the lines [ from the Book of Songs ]:
+引：Horses cry out, shrill,
+引：Pennons and standards swing.
+引：Since the concepts (意*) operating in these two cases are distinct, these two scenes—one of sorrow and one of exnltation—do not involve any borrowing whatsoever; Du Fu's lines represent only a chance coincidence of phrasing. The need to find a source for everything is the stupidity of Song writers. But the most painfully absurd and incomprehensible situations are when, having looked for sources in a poem, one then uses the poem itself as a historical source to investigate the way things really were (事 * —理 *, “the principle behind events”). There is Du Fu's couplet;
+引：I want to go there to buy a gallon of wine:
+引：I have just three hundred coins of green bronze.
+引：Then one takes that as evidence of the cost of wine in the Tang. Next we read Cui Guo-fu's poem:
+引：I want to buy a gallon of wine,
+引：And use exactly ten thousand coins.
+引：If we went to Du Fu's wineshop to buy wine, then sold it to Cui Guo-fu, we could make a three thousand percent profit. This is a good example of how ridiculous it is to go hunting sources.
+原：借用旧诗文里的词语表达新意思，这种诗文之间的借用被时人视为标准做法，但王夫之这里采取了攻击的立场。我们知道王夫之的一个最独特最坚定的立场是：同样的诗句可以用来表达不同的甚至相反的情感，本条最值得注意的地方正在于它与这个立场构成了抵特。
+
+# 《诗绎》选
+
+
+# 第三条
+引：“采采芣言”，意在言先，亦在言后，从容涵泳，自然生其气象。即五言中，《十九首》犹有得此意者，陶令差能仿佛，下此绝矣。“采菊东篱下，悠然见南山”，“众鸟欣有托，吾亦爱吾庐”，非韦应物“兵卫森画戟，燕寝凝清香”所得而问津也。
+引：[In the poem from the Book of Songs that begins ] “We keep gathering the plantain," the concept (意") is there before the words, and it is there after the words; it moves leisurely and soaks through the words, so that it naturally (自—然*) generates the atmosphere (气*—象) of the poem. Among poems in five-character lines, the “Nineteen Old Poems” still were able to use concept this way; and Tao Qian catches a bit of the semblance; but afterwards it is gone. [Couplets by Tao Qian like]
+引：I pick chrysanthemums beneath the eastem hedge,
+引：Then, far in the distance, catch sight of South Mountain
+引：or
+引：The flock of birds rejoice in having a place to lodge,
+引：And I, too, love my own cottage
+引：—these are not lines that a poet like Wei Ying-wu, with lines like
+引：The guards, a dark mass of painted pikes,
+引：As we feast reclining, a clear scent hangs in air,
+引：could ever grasp and ask the way to proceed.
+原：不太清楚王夫之所谓“意在言先，亦在言后”究竟是什么意思。它的意思似乎是说，诗自然而然地从某种“意”中冒出来，读者吟诵这首诗之后，那种“意”仍在继续；诗文只是二者的纽带和交流的工具。韦应物的名联差强人意，它破坏了那个感觉：诗是诗人从“意”里自然生出的。如果诗句看上去不是自然产生的，它们就不会对读者产生自然效果。
+
+# 第四条
+引：“昔我往矣，杨柳依依；今我来思，雨雪霏霏。”以乐景写哀，以哀景写乐，一倍增其哀乐。知此，则“影静千官里，心苏七校前”，与“唯有终南山色在，晴明依旧满长安”，情之深浅宏隘可见矣。况孟郊之乍笑而心迷，乍啼而魂丧者乎？
+引：Long ago when we left
+引：The willows were light and waving;
+引：Now when we return
+引：The snow is thickly falling.
+引：To write one’s miscry in a seene of joy, or to write one's joy in a scene of misery, doubles the misery and doubles the joy. [Du Fu's]
+引：This shadow calms among the thousand officers,
+引：The heart revives before the seven ranks.
+引：And [Ii Zheng's]
+引：All that remains is the color of Zhong-nan Mountains,
+引：As ever clear brightness fills Chang-an.
+引：—here the depth or shallowness of feeling (情 *), the expansiveness of narrowness of feeling is obvious. Even more consider Meng Jiao who at one moment laughed, his heart led astray, and at another moment cried out, his spirit vanishing.
+原：出自《诗经》的诗句描写征战，征战之人回忆在本该欢乐的春天时节离别时的悲苦，如今在阴沉的冬季又体验着归家的欢欣。杜甫的诗句谈的是他到达皇帝临时寝宫的感受，此前，他绝望地逃离京城，而后又被安禄山的叛军俘虏。李拯的诗句描绘了黄巢叛乱洗劫之后的长安周围的景象。在所有这些例子里，诗句的力量都因作诗背景而加强了。这种反衬鲜明的诗歌与孟郊的诗作恰相对照，后者进士不第，则有绝望悲苦之作，终于及第之后，则有狂喜之作。王夫之之所以对这种反衬的张力感兴趣，与他关于“群”和“怨”的理论有密切关系，关于后者，请参考我对《绪论》第一条的解说的最后部分。
+
+# 第五条
+引：唐人《少年行》云：“白马金鞍从武皇，旌旗十万猎长杨。楼头少妇鸣筝坐，遥见飞尘入建章。”想知少妇遥望之情，以自矜得意，此善于取影者也。“春日迟迟，卉木萋萋；仓庚喈喈，采繁祁祁。执讯获丑，薄言还归。赫赫南仲，猃犹于夷。”其妙正在此。训诂家不能领悟，谓妇方采蘩而见归师，旨趣索然矣。建旌旗，举矛戟，车马喧阗，凯乐竟奏之下，仓庚何能不惊飞，而尚闻其喈喈？六师在道，虽曰勿扰，采蘩之妇亦何事暴面于三军之侧邪？征人归矣，度其妇方采蘩，而闻归师之凯旋，故迟迟之日，萋萋之草，鸟鸣之和，皆为助喜；而南仲之功，震于闺阁。室家之欣幸，遥想其然，而征人之意得可知矣。乃以此而称“南仲”，又影中取影，曲尽人情之极至者也。
+引：A “Ballad of Youth” by the Tang poet [Wang Chang-ling] goes:
+引：On white horse with gilded saddle, he's gone off with Emperor Wu,
+引：Banners and flags in the tens of thousands, they hunt at Chang-yang.
+引：High in the building his youthful wife sits playing her zither,
+引：She sees the dust flying far away, entering Jian-zhang.
+引：We can imagine the feeling (情*) of the youthful wife as she gazes into the distance, and this shows mastery in catching the shadow of her pride and satisfaction. The subtlety of the following stanza from the Book of Songs lies in exactly the same thing:
+引：The days of spring are lengthening,
+引：The grass and the trees flourish,
+引：The orioles are warbling,
+引：Women pick artemisia in crowds.
+引：With captive warbands to be tried,
+引：We make our way homeward.
+引：Glorious is Lord Nan-zhong —
+引：The Xian-yun tribes are quelled.
+引：The exegetes of the classics could not fully understand these lines, claiming that the wives saw the returning army as they were picking artemisia; this makes the import and interest (旨— 趣 *) of the lines dreary. With pennons and banners flying, with halberds and pikes raised, with the din of horses and chariots, and with the victory music played everywhere, how is it that the orioles don't fly up and away, and much less how could one still hear their warbling? When the grand army is on the march—and let us grant that they were not causing trouble -— why would these women picking artemisia boldly show their faces right next to the columns? The troops are on their way home, and they guess that their wives will be pieking artemisia and will hear the victory songs of the retuming army; thus the lengthening daylight, the flourishing of the grasses, and the harmony of the birds singing all add to their delight; and the achievements of Lord Nan-zhong will resound in the women's chambers. From afar they imagine how it will be, with delight in good fortune in the houses. And we can understand the satisfaction of the troops on the march. Then, in all this, to [ imagine the women] praising Lord Nan-zhong is to eatch a shadow in a shadow and treat in the finest detail the limits of the human affections.
+原：“影”暗示那种靠不直接的证据证明其存在的东西。王昌龄不必直说那个少妇为她丈夫置身皇家队伍而感到自豪；有了远景的描写，那意思就暗含其中了。她看不见远处的队伍，但她看得见马蹄扬起的灰尘，那是他们走近建章宫的“影”，也是她急切关注该景象的“影”。出自《诗经》的那些诗句更极端地发挥了这种通过写景以暗示心理的手法：那些诗句描写的是推测之景，征人想像他们归家的情景。值得注意的是王夫之怎样以经验为根据来驳倒标准解释：队伍归来的喧闹必然搅扰诗开头的宁静。王夫之首先把该诗确定为归家将士的内心活动，然后他又进了一层：本来，由士兵自己来歌颂南仲是更合理的，可王夫之说对南仲的赞美是妻子唱出来的，因为他觉得那是士兵在想像妻子们将以什么方式迎接他们——她们会称颂他们的领主。他简直被这个念头迷住了。
+原：这里的推测是好的，而《绪论》第五条所说的贾岛那个推测则是糟糕的，比较一下二者的不同，一定很有意思。贾岛的推测是纯粹的作诗行为，而这里的推测发自真实情感，虽然景是“空的”、想像中的，但景与情的关系是真实关系。僧人应当“推”还是“敲”可以根据实际情况来确定，也就是说在实际情景中到底发出了哪个动作，这是一种方法；还有一种方法就是让景在内心自动浮现出来，这里的推测之景就属后一种情况。这种来自推测的景仍然可以说是自然现实；只不过它是内心现实。跟《绪论》第十四条的那些例子不一样，这种推测之景可以恰当地称之为“情中景”。

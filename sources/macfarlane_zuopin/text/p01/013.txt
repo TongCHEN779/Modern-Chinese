@@ -1,0 +1,186 @@
+# 地名翻译对照表
+
+原：（按正文出现顺序）
+原：哈里亚纳邦 Haryana
+原：塔本洞 the Tabun Cave
+原：温哥华岛 Vancouver Island
+原：昆布冰瀑 the Khumbu Icefall
+原：湖区 the Lake District
+原：东格陵兰岛 East Greenland
+原：凯恩戈姆山脉 the Cairngorm mountains
+原：落基山脉 the Rockies
+原：苏格兰高地 the Scottish Highlands
+原：绒布冰川 the Rongbuk glacier
+原：协格尔宗 the Dzongpen of Shekar
+原：拉巴拉山坳 the Lhakpa La
+原：南伽峰 Nanga Parbat
+原：科什坦套山 Koshtan-Tau
+原：安纳普尔纳峰 Annapurna
+原：戈勒克布尔 Gorakpur
+原：采尔马特谷 the Zermatt valley
+原：马特洪峰 the Matterhorn
+原：拉金霍恩峰 the Lagginhorn
+原：米沙伯尔山脉 the Mischabel range
+原：魏斯米斯山 the Weissmies
+原：厄尔布鲁士山 the Elbruz range
+原：勃朗峰 Mont Blanc
+原：高加索山脉 the Caucasus
+原：安第斯山脉 the Andes
+原：乌什巴峰 Ushba
+原：波波卡特佩特山 Popocatépetl
+原：钦博拉索山 Chimborazo
+原：卡兹别克山 Kazbek
+原：干城章嘉峰 Kanchenjunga
+原：加舒尔布鲁木峰 Gasherbrum
+原：莱芒湖 Lac Leman
+原：伦巴第平原 the Lombardy Plains
+原：辛普朗山口 the Simplon Pass
+原：马焦雷湖 Lake Maggiore
+原：皮埃蒙特区 the Piedmont
+原：亚平宁山脉 the Apennines
+原：贝里克海岸 the Berwick coast
+原：瓦尔帕莱索城 Valparaíso
+原：德文港 Devonport
+原：佛得角群岛 the Cape Verde Islands
+原：巴塔哥尼亚高原 Patagonia
+原：基约塔山谷 Valley of Quillota
+原：基约塔钟峰 the Bell of Quillota
+原：科迪勒拉山系 the Cordillera
+原：火地岛 Tierra del Fuego
+原：奈西谷 Strath Nethy
+原：斯塔克-安-伊奥莱尔山 Stac-an-Iolaire
+原：雄鹰崖 the Crag of the Eagle
+原：拜耐克莫尔山 Bynack More
+原：拜耐克贝格山 Bynack Beg
+原：莱姆里吉斯 Lyme Regis
+原：伊德里斯峰 Cadair Idris
+原：尼亚加拉瀑布 the Niagara Falls
+原：乌拉尔山 the Urals
+原：象牙海岸 the Ivory Coast
+原：非洲之角 the Horn of Africa
+原：阿留申海沟 the Aleutian Trench
+原：爪哇海沟 the Java Trench
+原：马里亚纳海沟 the Marianas Trench
+原：本·劳尔斯峰 Ben Lawers
+原：齐纳尔罗特罗山 the Zinalrothorn
+原：亚得里亚海 the Adriatic Coast
+原：布雷顿海岸 the Breton coast
+原：维苏威火山 Vesuvius
+原：霞慕尼 Chamonix
+原：蒙坦弗特山 the Montanvert
+原：斯塔法岛 the Isle of Staffa
+原：芬戈尔洞 Fingal's Cave
+原：巴肯的布勒崖 the Buller of Buchan
+原：斯科费尔山 Scafell
+原：沃斯代尔海德 Wasdale Head
+原：科特峰 the Mur de la Côte
+原：育空河 Yukon River
+原：魏斯峰 the Weisshorn
+原：尤斯顿 Euston
+原：巨人冰川 the Glacier du Géant
+原：高僧峰 Le Grand Capucin
+原：巨人之齿 La Dent du Géant
+原：本内维斯山 Ben Nevis
+原：奥尔特穆维林谷 the Allt a’Mhuilinn
+原：卡恩莫德亚格山 Carn Mor Dearg
+原：亚瑟王座山 Arthur's Seat
+原：冰海冰川 the Mer de Glace
+原：巨人山口 the Col du Géant
+原：格林德瓦冰川 the Grindelwald glacier
+原：布瓦冰川 the Glacier du Bois
+原：波松冰川 the Glacier des Bossons
+原：塞尔沃兹 Servoz
+原：罗讷河 the Rhône
+原：贾丁 the Jardin
+原：天山山脉 the Tian Shan
+原：伊内里切克冰川 the Inylchek glacier
+原：波别达峰 Pik Pobeda
+原：伯尔尼 Bern
+原：萨朗什 Sallanches
+原：博讷维尔 Bonneville
+原：阿尔沃河 the River Arve
+原：塞加拉 Saqqara
+原：阿德布雷肯 Ardbraccan
+原：萨伏依 Savoy
+原：坦博拉火山 Tambora
+原：温特拉冰川 the Unteraar glacier
+原：兰贝里斯 Llanberis
+原：温德米尔 Windermere
+原：科西嘉岛 Corsica
+原：戈尔纳冰川 the Gorner glacier
+原：兹姆特冰川 the Zmutt glacier
+原：塔雷弗雷冰川 the glacier of Talèfre
+原：贝尔尼纳峰 the Piz Bernina
+原：比昂科格拉特山 the Biancograt
+原：蒙特勒 Montreux
+原：阿罗拉 Arolla
+原：密迪齿峰 the Haute Cime of the Dents du Midi
+原：阿拉达格山脉 the Ala Dag range
+原：瓦莱地区 the Valais region
+原：图尔特曼塔尔 Turtmanntal
+原：怀特岛 the Isle of Wight
+原：布拉文峰 Bla Bheinn
+原：斯凯岛 the Isle of Skye
+原：阿勒山 Mount Ararat
+原：特内里费岛 Tenerife
+原：塞尼山 Mont Cenis
+原：旺图山 Mont Ventoux
+原：沃克吕兹省 Vaucluse
+原：比利牛斯山脉 the Pyrenees
+原：艾格莫尔特 Aigues Mortes
+原：博尔塞纳湖 the lake of Bolsena
+原：埃特纳火山 Etna
+原：岩洞山 Grotto Hill
+原：什罗普郡 Shropshire
+原：坎布里亚郡 Cumbria
+原：纳德尔峰 the Nadelhorn
+原：兰斯峰 the Lenspitze
+原：温德约赫 the Windjoch
+原：佩雷林斯冰川 the Glacier des Pèlerins
+原：南针峰 the Aiguille du Midi
+原：伊塞克湖 Lake Issyk-Kul
+原：桑塔什山口 the Santash pass
+原：卡拉科尔 Karakol
+原：汗腾格里峰 Khan Tengri
+原：道拉吉里峰 Dhaulagiri
+原：科摩林角 Cape Comorin
+原：少女峰 the Jungfrau
+原：艾格峰 the Eiger
+原：皮拉图斯山 Mount Pilatus
+原：毗斯迦山 Mount Pisgah
+原：西奈山 Sinai
+原：迪森蒂斯 Disentis
+原：布尔尼亚 Purnea
+原：比埃冰川 the Glacier du Buet
+原：阿特拉斯山脉 the Atlas mountains
+原：月亮山 the Mountains of the Moon
+原：南非里克岭 the Rik range of South Africa
+原：中国梅岭 the Mei-Ling Ridge
+原：萨瓦山 the Savoy Alps
+原：波蒂略雪原 the Portillo snowfields
+原：大圣伯纳德山口 the Great St Bernard Pass
+原：西姆拉 Simla
+原：江孜村 Gyantse
+原：蒂尔伯里 Tilbury
+原：圣维森特角 Cape St. Vincent
+原：直布罗陀巨岩 the Rock of Gibraltar
+原：内华达山脉 the Sierra Nevada
+原：塞得港 Port Said
+原：锡金 Sikkim
+原：则里拉山口 Jelep La
+原：帕里 Phari
+原：岗巴宗 Kampa Dzong
+原：马卡鲁峰 Makalu
+原：定日 Tingri Dzong
+原：东绒布冰川 the East Rongbuk glacier
+原：加利波利半岛 Gallipoli
+原：东卡拉山口 the Donka La
+原：比斯开湾 the Bay of Biscay
+原：罗温山 the Hill of the Rowan
+原：阿乔瑞恩峰 Beinn a’ Chaorainn
+原：拉根湖 Loch Laggan
+原：莫纳利亚山脉 the Monadhliaths
+原：诺伊德特半岛 the Rough Bounds of Knoydart
+原：拉达尔山 Ladhar Bheinn
+原：布伊德山 Meall Buidhe
+原：卢因纳山 Luinne Bheinn

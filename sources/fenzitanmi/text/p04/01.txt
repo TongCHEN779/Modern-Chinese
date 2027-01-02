@@ -1,0 +1,6 @@
+# 致谢
+原：在撰写本书的过程中，我曾查阅过大量资料，并同许多人交谈过。为了找到这些资料，我常求助于伦敦Novartis基金会的媒体资源服务系统(MRS)，该基金会是由兰利(Chris Langley)、伊曼斯(Jan Pieter Emans)和利明(Janice Leeming)管理的。
+原：我所做的大部分工作都是由报刊编辑们委托的，其中有些人还成了我真正的朋友。他们包括克拉克(Tim Clark)、法菲尔德(Dick Fifield)、胡克(Victoria Hook)、柯比(Ron Kirby)、金(Chris King)、彭德伯利(David Pendlebury)、奥德里斯科尔(Cath O'Driscoll)、雷德福(Tim Radford)、理查森(Karen Richardson)、罗森(Gill Rosson)、史蒂文森(Rick Stevenson)和威尔基(Tom Wilkie)。
+原：我在帝国学院化学系现在和过去的同事们，特别是托尼·贝雷特(Tony Barrett)、杰克.贝雷特(Jack Barrett)、克雷格(Don Craig)、吉布森(Sue Gibson)、格里菲斯(Bill Griffith)、琼斯(Tim Jones)、利(Steve Ley)、菲利普斯(David Phillips)、朗布尔斯(Garry Rumbles)和已故的威尔金森(GeoffreyWilkinson)，他们给予我的精神上的支持，以及与我进行的有关生命的意义和化学在其中的角色问题的有益讨论，使我受益匪浅。
+原：本书是按照“分子展览馆”的形式组织的，这一想法可以追溯到我与巴德(Alfred Bader)的友谊，他不但是一个非常成功的化学家，而且是一个收藏颇丰的艺术品收藏家。
+原：《分子探秘》（Molecules at an Exhibitoon)也要献给不断给予我支持的出版商罗杰斯(Michael Rodgers)，当然，我还要感谢格雷戈里(Jane Gregory)娴熟的编辑技巧，以及读过本书初样的朋友及其家人们，是他们向我指出了书中让他们难以理解的地方。在原稿阶段，格林伍德(Norman Greenwood)也提供了令人心悦诚服的帮助，他指出了原稿中存在的一些错误，并建议我增加一些非常有用的内容。对于内容以及文体上存在的任何错误，以及任何仍没发现的科学上的错误，我将承担全部责任。

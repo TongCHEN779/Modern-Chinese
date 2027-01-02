@@ -1,0 +1,234 @@
+# 第八章 严羽《沧浪诗话》
+原：在诗话类作品中，严羽的《沧浪诗话》（早至13世纪中期）名头最响、影响力最大。虽然《沧浪诗话》有部分章节是真正的“诗话”，但从整体上看，它仍是各种批评形式的混合体：无论在结构上还是在腔调上，它都为随后发展起来的元明时期的“诗法”提供了榜样。《沧浪诗话》对后世诗学著作产生了巨大影响，虽然有些是明显的，有些是不易觉察的。第一章“诗辨”中的若干段落在随后儿个世纪的诗歌理论中广泛流传，而严羽在立场上的各种变体都被奉为真理。严羽对此一定感到再自然不过：是他自已谦逊地宣称，他的说法将一劳永逸地概括一切时代的诗歌本质，他的著作一出，千百年的纷争和谬论便销声匿迹了[2]。《沧浪诗话》出现不久，它的第一章的一个版本就被收人13世纪的批评论集《诗人玉屑》中[3]。到了14世纪，《沧浪诗话》的一些术语、句子及观点就已经成了老生常谈了。严羽的影响首先表现在非正式批评和通俗诗歌教学；但我们发现，《沧浪诗话》很快闯人到更权威的批评文体如序言和论说文中。
+注原：[1] “沧浪”是严羽的别号。
+注号：[2] 见郭绍虞《沧浪诗话校释》所收严羽《答出继叔临安吴景仙书》。
+注号：[3] 该版本有 Klöpsch的译文，见 Klöpsch 译《诗人玉骨》（Die Jadesplitter der Dichter).
+原：《沧浪诗话》的流行产生了一个严重后果（或许是最严重的)，那就是把盛唐诗经典化了，盛唐诗从此成为诗歌的永恒标准，其代价是牺牲了中晚唐诗人[4]。虽然盛唐代表诗歌高峰的信念可以一直追溯到盛唐时代，但严羽给盛唐赋予一种特殊的权威，一种类似禅宗之正统的文学之正统[5]。绝对的诗歌价值存在于过去的某个历史时刻，这种观念，或好或坏，一直左右着后世读者对诗歌的理解[6]。以盛唐诗为正统的观念时不时受到谨慎地限定或激烈地反对，但它始终是一种约定俗成的认识，其他见解都围绕着它做文章。严羽的“诗歌课程”（poetic curriculum）以盛唐及早期诗歌典范的研究为基础，明代复古主义者奉之为法典并大加发挥[7]。更重要的是，严羽建立了“诗歌课程”这样一个观念：“学诗”从此有了严格规定；它以文学史为基础，并且直接承袭了经学的学习模式。
+注号：[4] 另一个后果是恢复了唐以前诗人的重要性；而在宋代，除了诗人陶潜，大多数唐前诗人被忽视。这个后果在严羽的著作中只是埋下了伏笔，到了明代复古主义者手中才得以完成。
+注号：[5] 参见林理章(Richard Lynn)《正统与启蒙——王士祯的诗歌理论及其前身》( “Orthodoxy and Enlightenment —Wang Shih-zhen's Theory of Poetry and its Antecedents”), 见Wm. Theodore de Bary编《新儒家的演变》（The Unfolding of Neo-Confucianism)，第217—268页。在本章我采取了这样一种立场：《沧浪诗话》最有影响的方面既不在于严羽所使用的概念，也不在于这些概念的谱系，而在于他的批评语气以及他展开概念的方式。在概念的讨论方面，我的处理与林理章有重叠之处。林理章无疑是英语世界里严羽及其遗产的最博学和最细致的阐释者。有关严羽的更全面的讨论，我建议读者参考林理章的各种相关著述。
+注号：[6] 在某种程度上，《诗经》一直是这样一种永恒标准，但它并没有成为当代诗歌实践的另-种严肃标准。对于8和9世纪的一些作者来说，“古风”不失为一种在历史上得以实践的标准，但它始终只是反对而从来未能真正取代当代诗歌实践。
+注号：[7] 参见林理章的《正统与启蒙》；以及林理章《思考明代诗学理论之自觉的另一种方法》( “Altemate Routes to Self-Realization in Ming Theories of Poetry”)，见 Bush 和Murck 编《中国艺术理论》（Theories of the Arts in China)，第319—340页。
+原：一种文学思想传统与其说是若干立场的总和，不如说是一种使立场得以落实的理解形式与话语结构。立场的重要性来自于它被使用的方式以及它与那部分看起来不那么重要的话语的联系。仔细思考严羽使用概念的方式，我们发现《沧浪诗话》最深远的影响是它的否定性。价值与权威靠什么来维护？严羽的回答是：抨击异已。盛唐的权威是靠诋毁后世诗歌出现的所有变化来维护的，而严羽个人观点的权威则是靠嘲笑一个又一个假想敌来支持的。为了拉拢读者，它一方面许下动听的诺言（只要听话，就会成功)，另一方面让读者感到，如果有任何不忠，都将受到嘲笑。本来有许多可供选择的风格，一旦信奉《沧浪诗话》，正确的选择就只剩下一个了。这种画地为牢的意识形态到明代复古主义者那里又变本加厉了；严羽的蔑视修辞术（rhetoric of contempt）成为中国文学理论话语的一个永久性特征，甚至后来大力提倡价值历史相对论的批评家如叶燮，也没有摆脱这个特征[8]
+注号：[8] 这种反击式的价值表述最早可以追溯到正统论元老韩愈(768—824)；但韩愈的作品从整体上看还是宽容的，这种宽容使得他的复古主义价值观很难从任何一种严格意义上被实践。这种蔑视修辞术表现在一些诗话里，最明显的是那些被归于王安石名下的诗话作品。王安石是一个极端不容异己的人。
+原：严羽在通俗诗学与上流学者的诗学中都-直影响很大（虽然比较起来，他对前者的影响更持久）。《沧浪诗话》对极其老练的王士祯（1634—1711）的批评观产生了巨大影响。王士祯所关注的不是严羽那部分正统的“学诗”观念，而是他关于盛唐诗如何妙不可言的说法，王上祯努力追求的正是那种妙不可言的美。
+原：《沧浪诗话》共分五章，本书翻译了第一章和第三章。第一章《诗辨》是一系列关于学诗与诗歌价值观的短论，中间也穿插了一些典型的“诗法”材料。第二章《诗体》悉数列举了一切可称之为“体”的东西，但这些“体”又划分为各种文类（genres）、时代风格（period styles）以及个人风格（individual style）等等（这显示出作者意识到这些概念之间的重要区别)。这种列清单的做法使这一章差不多属于“诗法”了。第三章名曰《诗法》，它按照典型的“诗法”形式列举了各种清单，关于诗歌的妙处与禁忌以及一些实用建议。第四章《诗评》收集了各种关于特定时期、诗人及诗作的随意评论；虽然“诗法”也经常包含这类内容，但它们依然是典型的“诗话”素材。最后一部分是《考证》，处理若干文献问题以及作品的归属问题；这些素材更适合“诗话”而不是“诗法”。
+原：行话连篇、拿腔做调以及禅宗文字那种做作的白话风格是第一章的主导风格。许多世纪以来，严羽的批评者们一直乐于指出严羽对禅宗的误解(而他的辩护者则坚持认为严羽对禅宗有深人领悟)。以禅喻诗的现象在严羽的时代就已经很常见了，但直到今天，它依然是学者津津乐道的话题，也是《沧浪诗话》最折磨人的最没意思的方面[9]。其实更有意思的地方是，严羽为了冒充禅宗大师的权威强调，对诗禅说作了独特的引申。由此产生的风格是一个趣味问题：如果放到英文语境里来考虑，它大概最接近侦探小说中那种“硬汉子”（toughguy）的一贯腔调；为领悟严羽风格的某些特性，美国读者可以想像一个散文作家用雷蒙德·钱德勒（Raymond Chandler)①笔下的主人公的语气说话，时不时冒出一些半懂不懂的德国形而上学术语——就像我刚才说过的，这是个趣味问题。
+注号：[9] 关于以禅喻诗的起源以及它在早期诗歌中的表现形式，已有丰硕的学术研究成果。英语世界对该问题的讨论可以参见Wixted《论诗诗》(Poems on Poetry)，第239—241页。关于这个问题的中文经典论文是郭绍虞的《（沧浪诗话〉以前之诗禅说》，该文收录在《照隅室古典文学论集》第一册。两位学者都把注意力集中在这一类比在宋代的前驱上。王梦鸥在《严羽以禅喻诗试解》一文中把诗禅说的一些因素追溯到唐代，该文见他的《古典文学论探索》。
+注号：① Raymond Chandler (1888—1959)，美国侦探小说家。
+原：《沧浪诗话》在很大程度上属于宋代最后一个世纪的特有产物；它的广泛影响说明弥漫在该作品中的那种危机感与失落感触及到后世古典诗学的心弦。上几个世纪的传统诗歌曾许下宏伟的诺言：诗歌让他人看到人心的内在真实，它创造文化上的不朽，它显现宇宙的潜在原则。在整个宋代弥漫着一种越来越强烈的走错了方向的感觉：透过那个刺眼的乐观主义面具，我们读出了一种强烈的焦虑：诗人从唐代前辈的高峰上一落千丈。[10]
+注号：[10] 关于这个问题的讨论，参见Jonathan Chaves《非诗之道：宋代的经验诗学》( “Not the Way of Poetry: The Poetics of Experience in the Sung Dynasty”), 见 《中国文学) (Chinese literature: Essays,Articles, and Revieus) 4. 2 (1982); 尤其要参考 Stuart Sargent《后来者能居上吗？宋代诗人与唐诗》(“Can Latecomers Get There First? Sung Poets and T'ang Poetry”)，见《中国文学》(Chinese literature: Essays,Articles,and Revieus)4.2 (1982)。
+注原：[11] 张健《沧浪诗话研究》，台北，1996年，第11页。
+注原：[12] 《沧浪诗话》的第一章有几种编排办法。这里采用了郭绍虞在《沧浪诗话校释》的编排顺序。郭绍虞《试测（沧浪诗话）的本来面目》对该文作了详细讨论，见《照隅室古典文学论集》第二册。
+原：唐代诗学的绝大部分内容或者得意地重申已有的真理，或者谈论职业技巧（《文镜秘府论》中有一段文字诚恳地建议诗人要保持充足的睡眠，不要在疲倦的时候写诗)，或者提醒诗人如何避免尴尬的错误。宋代的诗学越来越关心如何创作伟大的诗歌。兴趣的转移大概说明了自信的丧失。在《沧浪诗话》那种程式化的自负与刺耳的腔调下面，有一种与郎吉努斯的《论崇高》相似的怀旧和忧郁，在《论崇高》的结尾，郎吉努斯引用了一个不知名的哲学家的一段话：“词语的普遍贫瘠居然如此这般地控制了我们的生命。”( “To such a degree has some universal barrenness of words taken hold of life”）这两部作品都向往过去诗歌那种消逝了的、难以言喻的魔力，它们都试图提供一些重振诗歌的技巧，都属于技法诗学范畴（即创作手册)。这两部作品都宣称，只要一个学生努力遵循他们开的处方，就能达到有意识的努力所达不到的理想目标。严羽提供的阅读与写作方案据说可以让学生进人“人神”状态，这种状态超越了自我意识的控制与逻辑分析的解释。这大概就是《沧浪诗话》吸引后代读者之处。严羽毫不讳言诗歌的辉煌已成过去，他直面这个事实，同时又宣称，有抱负的诗人可以在他的作品中寻找到重获一小部分辉煌的方式。
+原：我们对严羽本人知之甚少。他留下一个诗集，有诗作150首左右，这些诗好像当初与《沧浪诗话》一起流传。我们可以把13世纪仅存的一点良好的诗歌趣味归功于严羽的诗作与《沧浪诗话》的分离。按照现代学者张健的审慎评价：“读严羽的诗作，[我们感到]他其实并没有遵循自己的理论。”！
+
+# 第一章 诗辨 (Making the Right Distinctions in Poetry)
+引：夫学诗者以识为主：入门须正，立志须高。以汉魏晋盛唐为师。不作开元天宝以下人物，若自退屈。即有下劣诗魔入其肺腑之间。由立志之不高也。行有未至。可加工力：路头一差。愈骛愈远。由入门之不正也。故曰。学其上。仅得其中。学其中，斯为下焉。又曰。见过于师。仅堪传授。见与师齐。减师半德也。工夫须从上做下。不可从下做上。先须熟读《楚辞》，朝夕讽咏以为之本。及读古诗十九首。乐府四篇。李陵苏武汉魏五言皆须熟读。即以李杜二集枕籍观之。如今人之治经。然后博取盛唐名家。酝酿胸中。久之自然悟入。虽学之不至。亦不失正路。此乃是从顶鞭上做来。谓之向上一路。谓之直截根源，谓之顿门。谓之单刀直入也。
+引：Judgment (识*) is the dominant factor (主) in the study of poetry. The beginning must be correct (正*) , and your mind (志) must be set on the highest goals. Take for your teacher the poetry of Han, Wei, and High Tang; don't act the part of those after the Kai-yuan [713—741] and Tian-bao [742-755] reigns. If you retreat from this in the least, the vilest poetry demon will enter your breast-and this will be because your mind was not set on the highest goals.[13] If you haven’t yet reached your goals, you can always try harder; but if you err in your direction at the beginning, the more you rush on, the farther you will get off course. This will be because your beginnings were not correct. If you study the very best, you will reach only the middle level; but if you study the middle, then you will come out on the bottom. Furthermore, you can get instruction only from a teacher whose perception surpasses your own; if your perception equals that of your teacher, it reduces the teacher's value by half. You have to work from the beginning{[14]. First of all, you should read the Songs of Chu (i.e. Chu-ci) until you are thoroughly familiar with thenı and chant them day and night to have them as your basis (本 *). Next read the “Nineteen Old Poems,” the four principal “Ballads” (yue fu), Li Ling, Su Wu, and the pentasyllabic poems of the Han and Wei — you should read these until you are thoroughly familiar with them 5. Then consider these works piled side by side with the collected poems of Li Bai and Du Fu — just as people study the classies nowadays. Only after that should you pick and choose widely among the other famous writers of the High Tang, letting them ferment in your breast. Finally, after a long time, you will spontaneously (自 然*) achieve enlightened insight (悟入)[16]. Even though you may not yet have reached the full fruition of your studies, at least you won't have lost the proper road. This is what I mean by “working from the very top." This is called the "highest road”; this is called “entering directly to the source"; this is called "the gate of sudden [enlightenment]”; this is called “going straight in with a single blade.” [17]
+注号：[13] “退屈”一词常见于佛教文本，指通向“悟”境的过程。根据情况的不同，有时提到“退屈”，有时不提。虽然这一段采用了禅宗大师的特有语气，但在我所见过的禅宗文本里，没有一个提到“退屈”造成的完全失败。严羽这段话的潜台词可能根本不是禅宗，而是《孟子·梁惠王上》的一段著名文字。孟子举了这样一个例子：士兵临阵脱逃，虽然距离不等，但应该受到同等处罚。他用这个例子说明，美德的标准是绝对的，不论程度之别。“诗魔”是诗歌创作激情的通俗说法，通常与不好的或冗长的写作联系在一起。
+注号：[14] 字面意思即“从上做下”，正好对应着历史走下坡路的规律。但这里并没有暗示学习的最后一课即盛唐比开头低。
+注原：[15] 由于汉乐府的作品很多，因而不能确定这里指哪些作品。在《沧浪诗话校释》中，郭绍虞采纳了王运熙的观点，认为它们指五臣注《文选》中的四首古老的乐府诗。
+注号：[16] “悟入”是佛教表达启蒙、领悟的术语，字面意思是“明白和进入”，一种直接进入事物中心的领悟。
+注号：[17] 这些都是禅宗表达顿悟学说的行话。
+原：“大学诗者以识为主。”“主”的字面意思是“host”或“master”（即“主人”)，确定“主”是中国文学理论的一个常规做法[18]。批评者假设在文学作品的各种因素之间存在着固定的等级关系，只要抓住这个“主导因素”，其他因素就会自动各司其职；有意味的是，严羽这里提出以“识”(判断或认识）为“主”。这样一来，诗歌的“主导因素”就从作品的内在要素（例如“气”或“意”）转移为一种作者独有的能力；而且，这种能力把作者主要视为读者——首先是其他诗人之作的读者，然后才是他本人之作的读者。虽然严羽在本章的后文谴责了宋诗的学究气，可是，这位宋代批评家第一句话便提出：读诗是写诗的必要基础。应该把“识”的必备能力与更为笼统的“知”清楚地区分开来；“识”还包括运用已有的知识在具体情况下正确分辨事物。严羽并不主张以种抽象的理论意识去理解诗歌；他建议按历史顺序读诗，以理解或判断什么是最好的诗。事实上，这样的判断没有什么明确的理论根基：严羽想当然地认为，只要按顺序阅读，正确的判断就会出现，最终，诗歌实践（“知道如何做”）中的正确判断也会随之而来[19]。
+注号：[18] 如曹丕《论文》有“文以气为主”的说法，王夫之《夕堂永日绪论》有“以意为主”的说法等。
+注号：[19] 林理章在《正统与启蒙》中指出，至少严羽所描述的学诗的正路与程颐关于学习儒家经典的说法存在相似之处。严羽的学诗法与宋人关于经学的说法确实存在大量类似之处：比如段与段的对比阅读，阅读自然产生判断，以及把判断自然而然内化到实践之中。
+注原：[20] 关于浪漫派历史论诗学的一个好例子，见弗雷德里克·施莱格尔(Friedrich Schlegel) 的“Epochen der Dichtkunst”一文，该文见他的 Gesprüch Über die Poesie。，在这段的结尾，德国诗人迫不及待地以歌德为榜样，将前代诗歌当作一系列可能性全部加以吸收消化。
+原：“人门须正，立志须高。”诗歌的学习“课程”被概括为一次旅程，一次穿越诗歌历史的旅程。这样的旅程有两个必须遵守的规则：必须选择正确的目标（最高目标是盛唐)；必须从头走起。按照严羽的说法，诗歌史的发展顺序是预先注定的：一点点走向顶峰，然后迅速衰落。此时的严羽正处在创作力日衰的晚年，他建议读者从开花走向结果，然后就停步。这样的计划似乎可以让有抱负的诗人一劳永逸地置身于完美的光辉之中，但严羽承认，即使到了这个时刻，学生/读者其实已经落人余辉：“学其上，仅得其中。”
+原：从某些方面看，严羽是17世纪的叶燮那种真正的史家诗学(historicist poetics）的前躯。在17世纪的中国，就像德国浪漫派的史家诗学一样，批评家寄希望于通过对文学史的理解把作者从历史宿命论中拯救出来：借助对诗歌的历史变迁的了解，史家诗人就有希望在自身之内把各种历史可能性整合起来，或者超越它们20。严羽也相信了解诗歌史的必要性；但不同于价值的历史相对性（如叶燮主张的），严羽相信只有一个完美的时刻，它是一个始终不让我们捕捉住的目标。他的最初说法十分悲观，他警告那些踌躇满志的诗人：“学其上，仅得其中。”其后，他又没有放弃一朝顿悟的可能性，好像那个目标还有望实现。
+原：不论悲观与否，严羽坚持认为13世纪不可能再写出伟大的诗歌。他不问避诗歌在当代的悲惨处境，他试图分析其中的症结。按照他的观点(至少他起初是这么认为的)，问题不在于完全没有这个能力，而在于缺少“识”：人们不知道怎样写一首好诗，而“知道怎样写”的前提条件是必须知道什么是伟大的诗。严羽给读者提供的不是一些基本原则，而是完整的诗歌教育。一个学诗的学生—到了13世纪，我们才可以用“学诗的学生们”这个说法——从学诗之初就只读最优秀的诗，他的榜样都是最好的榜样。它寄希望于一个有抱负的诗人只要不接触宋代那些失败的堕落的诗歌，就不会被“传染”。
+原：在激励作家写盛唐诗“那样的”诗歌时，严羽严重背离了儒家对诗歌的那个古已有之的假设：诗歌表现了它自身之外的历史时刻（这个问题并没有逃离严羽的注意)。《沧浪诗话》是一种反儒家的诗学，这不是因为它以禅喻诗，而是因为它为了给已经存在的反儒学诗学寻找权威，借用了禅宗的比喻以及旁门左道的行话。严羽一定希望诗歌是一个封闭世界：它有自己的历史，独立于人类历史的发展进程。如果没有一个自治的艺术史作前提，严羽的诗歌教育课将是一场空：一个宋代后期的诗人虽然读诗只读到盛唐，但他依然是宋代后期的诗人。并且，更具有讽刺意味的是，南宋的知识界也迫切希望表达这样的见解：诗歌是自足的，它不依附于完整的文明史。随着当时学科的日趋专业化，大部分读者都愿意承认，有必要限定各个研究领域的专业范围。
+原：汉魏与盛唐的诗歌是“正”的，即“proper”（正确的）或“orthodox”(正统的)。严羽极其简略地描述了诗歌发展的历史（虽然这个谱系看起来很连贯，但在魏晋与盛唐之间仍有四个世纪的空缺)，他按照佛教与新儒家传递教派衣钵的模式宣布文学史的正统。然而，不同于佛教与新儒家的代代相传的观念，诗歌的正统观假设在诗歌史上有那么一个时刻，它体现了诗歌之“完美”或“极致”（就好比一个事物渐趋成熟、完美，然后就开始走下坡路了)[21]。细想一下，这是一种多么奇怪的模式：它假定存在某种类似于亚里士多德针对文类提出的“entelechy”（圆满实现），或者假定一种以生命中的每个阶段都是全盛期的生物模式。虽然不可理喻，可大多数中国文学史家与许多西方文学史家仍然想当然地认同这种文学史模式。从一种“自然的”诗歌史描述模式来衡量，它根本站不住脚，但作为价值判断的一种历史体系，它却造成了极大影响。换句话说，虽然不存在任何一种内在的或“自然”的诗歌价值观念，判定宋诗不如唐诗，但盛唐正统地位的确立却强化了以盛唐诗为圭臬的价值评判模式；只要采用这个模式，宋诗永远别想高过唐诗[22]。
+注号：[21] 明代的诗歌正统观认为，不同的体裁在不同的历史时期臻于完美。
+注号：[22] 这个模式在理想的诗歌史与读者大众的实际判断之间造成了可笑的偏差；例如，按照这个文学史观，盛唐诗人例如李顾应该高于晚唐诗人李商隐，但李商隐的诗显然阅读面更广，更受赏识，影响也更大。即使在今天，许多中国文学史对盛唐小诗人与中晚唐大诗人的关注仍然不成比例。
+原：诗歌的变幻莫测与诗歌价值的历史相对性让人感到害怕，所以才希望建立文学史的正统论，把一套单一而持久的价值观强加于诗歌之上。基于这样一种愿望，这种正统论既是注定的也是十分有吸引力的。同样而对过去诗歌的辉煌，席勒树立了一套双重标准：“素朴的”和“感伤的”(sentimental)。①尽管席勒试图使“感伤的”变成一个非历史的概念，但它基本上仍是一套新的价值观：有了它，后来出生的诗人，例如在盛唐以后出生的诗人，就可以跟前辈一样伟大甚或更伟大了。严羽不接受席勒的第二个标准：当代诗人绝不可能与古代诗人平起平坐。严羽并没有向我们承诺，只要通过正统的诗歌学习课程，我们就能成为李白或杜甫；他的意思不过是说，通过这番学习，我们就不至于成为丢人的水平最糟的诗人了，我们只能把堕落控制到一定范围之内。我们一直努力奋斗，力图做得更好一点；但我们的盛唐老师——正是他们的卓越使我们得以学习和提高—是我们永远不可企及的。这是一个极其忧郁和悲观的开头，无论这部作品多么勇敢无畏、振振有辞。
+注号：① 关于席勒的“素朴的”诗和“感伤的”诗，参考第四章（文赋）第191行解说文字中的脚注。 2
+原：严羽的诗歌课程不只包括位于顶峰的盛唐诗歌，它包括朝顶峰迈进的最好的诗歌的整个历史。让我们看看“正”（“正确”或“正统”）的概念是如何发生变化的：在《诗大序》里，“正”是开端，然后出现了“变”(变化)。在《沧浪诗话》里，“正”是一条长长的变化谱系，在盛唐到达巅峰，然后滑向“变”（变化或衰变)。这里的“正”与“变”已失去了它们在《诗大序》中所包含的文化和伦理维度：现在它们只属于诗歌史[23]
+注号：[23] 关于这些术语以及中国文学史一般理论的优秀讨论，参见Maureen Robertson《艺术的阶段性以及中国文学的变化模式》（“Periodization in the Arts and Patterns of Change in Traditional Chinese Literary History”)，见 Bush 和 Murek 编《中国艺术理论》，第3—26页。
+原：由于严羽改变了“正”的概念，诗歌之“正”的本原即《诗经》就被排除在这个课程之外了。在《文心雕龙·宗经》以及其他篇章，所有世俗的文学形式都因为可以追溯到儒家的这一或那一经典，才获得权威性。严羽以《楚辞》开始他的课程，这样一来，在“经”与“世俗”诗歌之间就设置了一道屏障。严羽说，学习诗歌应该“就像”学习经典一样；可是，这个类比的前提条件却是这二者属于互不相通的两个领域[24]。
+注号：[24] 也许有人会拿较早的（1186—1206年之间）佚名作品《漫斋语录》中的“学诗”说法与此比较。请注意《漫斋语录》并没有提到学习诗学史，并且对最终理解的鸿沟也没有很强的意识（下面的译文反映了这本著作的口语特性）：“When you want to study poetry, you've got to read the old poets thoroughly and look for the spots where they paid particular attention — there’s harlly a careless line or a careless phrase, After reading like this, you've got to put your own brush to paper and try to emulate them. It doesn't matter whether you succeed or not — just study like this, and after a time you'lì get it right. I'm afraid it's absurd, the way in which people these days won't either study or watch the way the old writers handled things-and yet they still want to be as famous as the old writers. .."
+原：学生开始读古诗，读着读着，在某个时刻会发生理解的飞跃。严羽用一些词语把理解的飞跃与禅宗的顿悟联在一起。但是，它用禅宗的新瓶装的仍然是旧酒，即中国最古老的认知模式，其根基是伦理学、政治权术与经学。知识不断被吸收消化，直到在某个时刻它变成了“第二白然”。早期儒家与道家思想家都深切关注“知”（knowing）与“是”(being）之间的鸿沟，或者“知道什么是善的”(knowing what is good)，甚或“行善”(doing good) 与“是善的”(being good) 之间的鸿沟。有自我意识的知识与自然的没有自我意识的知识之间的对立，一向是中国思想史的一个主要关注点。儒家思想从这里生发出一套关于学习的说法：长期的学习与自我修炼会逐渐造就自然而然的行动方式。最著名的例子就是孔子所谓“七十而从心所欲，不踰矩”（《论语·为政》）——天性与正当性的重新统一。
+原：经过禅宗的改造，这个学习模式与种种清规戒律联系起来，它在发生顿悟的时刻终止：一阵突如其来的狂喜，此后，一切清规戒律都被超越了。那个鸿沟（gap）即一种彻底的断裂的概念清楚地表明“知”与“是”之间的绝对断裂被意识到了。严羽的诗歌教育正是建立在这个禅宗的模式之上：它的目标不是模仿或恢复早期诗歌，而是穿越早期诗歌，一直通向对诗歌本质的吸收性理解。
+原：严羽描述的文学史与这个传统的认知模式在结构上相同。按照这里的描述，文学史的发展过程与学习过程刚好相反。“知”与“是”之间在学习上的鸿沟转变成文学史的断裂，它发生在有学习意识的“现在”与无意识的“那时”（盛唐）之间。诗歌史是从完美无缺状态即无自我意识的顿悟状态发展到后来的有欠缺的状态即有自我意识的状态；学习过程与之刚好相反，首先要通过学习确认这个目标，吸收消化它，然后在某个顿悟的瞬间，超越历史的障碍，跳回到过去。就像《庄子》里的自然人经常是原始人，严羽大概也想让那些诗歌新手学着做很久以前的诗人。
+原：这是一个“自然悟人”的活动。它不是意志活动，也不能是有意志的活动：它只能处在准备中。“悟”的意思很多，但在严羽这里，它首先是“知”与“是”的统一；也是一种超越部分与阶段性修辞（比如“诗法”的说法）、回归整体的方式。“自然悟人”是学习课程的最后一步，正像后文（第三条）一个“入神”就结束了一长串法则和品格。后世诗人希望从多元与分裂回归到统一；从言说回归到不可言说；从实用主义的、霸道的以及有偏见的回归到玄妙的与幻觉的(visionary)。严羽把技术的与近乎神秘的东西调和在一起，这令人禁不住想起另一本批评著作—《论崇高》，它也为文学的堕落而忧心忡忡，并试图回归古代作家的伟大。
+引：诗之法有五：曰体制，曰格力，曰气象，曰兴趣，曰音节。
+引：Poetry has five nules (法“): 1) construction of form; 2) force of structure; 3) atmosphere (literally qi-image); 4) stirring and excitement; 5) tone and rhythm.
+
+# 三
+引：诗之品有九：曰高，曰古，日深，曰远，曰长，曰雄浑，曰飘逸，曰悲壮，曰凄婉。其用工有三：曰起结，曰句法，曰字眼。其大概有二：曰优游不迫，曰沉着痛快。诗之极致有一，曰入神。诗而入神，至矣，尽矣，蔑以加矣！惟李杜得之，他人得之盖寡也。
+引：Poetry has nine categories: 1) lofty; 2) ancient; 3) deep; 4) far; 5) long; 6) potent, undifferentiated; 7) drifting aloof; 8) noble grief; 9) gentle melancholy. There are three areas that demand care: 1) the opening and closing; 2) the rules for constructing lines (句—法*); 3) the “eye” of the line [a position in a line usually occupied by a verb or descriptive, which bears special stylistic force].
+引：There are two overall situations: 1) straightforward and carefree; 2) firm, self-possessed, and at ease.
+引：There is only one supreme accomplishment: divinity (入—神*).
+引：Where poetry has “divinity" it is perfect and has reached its limit; there is nothing to add to it. Only Li Bai and Du Fu attained this; the others achieve it only imperfectly.
+原：第一部分论学诗的过程，下一部分确立诗与禅的类比，上面这些条目就插在这两部分中间，它们表现出唐以来的通俗诗学手册的典型特征。这一类条目经常出现在“诗法”、“诗格”和“诗式”类作品中。当代《沧浪诗话》研究者喜欢把这类条目放在一起加以比较；但这样的比较往往揭示不出什么问题。其实，这种列单子的热情本身就是有趣的：这些单子俨然给文学的某个方面提出权威的、无所不包的纲要；可事实上它们既不是权威的也不是无所不包的。严羽的“九品”显然是为了凑足“九”这个数；他其实可以同样容易地给出七、十二其或二十四品。重要的不是实际的数字而是不同项目的排列顺序：从“九品”依次降到三、二、一，一步步靠近本质即包含切差别的那个统一体。
+原：“五法”与其说是诗歌之“法”，还不如说它们把诗歌分割成了五种不同要素；有了这些要素以后，才可以讨论“法”[25]。“体制”大体上指符合文类或亚文类要求的主题与结构形式（不同的亚文类大致相当于不同的主题类型)。让我们举西方文学侦探小说的例子来说明它：侦探小说必须具有一连串合乎文类规范的事件，以及这些事件的一整套活动因子即人。“体制”强调作品在规范上的独立性与整体性。“格力”指作品在线性结构上的完整；这里可以再使用一下侦探小说的例子：一部侦探小说必须具备一整套相互联系的活动因和事件；但只有完整的活动因和事件还不足以保证情节的完整；后一方面即情节的展开，就是“格力”。
+注号：[25] 应当指出，这些术语是非常含混的，它们究竟指什么，可以有不同的解释。
+原：“气象”指品质的完整，或针对作品的整体或针对某一部分；它是文本留给读者的整体印象，但不包括线性结构留下的印象。西方文学批评中的那种印象主义的说法就通常属于“气象”：我们可以继续使用侦探小说的例子，你可以说它既是机智的又是诙谐的，或自然主义的，或冷静的，你也可以说它让我们感到邪恶无所不在、到处潜伏。西方文学批评中有一种分析美学，对这一类“气象”式的评论不以为然；然而，不论学院派的批评理论怎样忽视它、贬损它，这种“气象”式的鉴赏仍然是文学阅读的必要组成部分。
+原：从读者的角度谈文本的特质就是“兴趣”：它是一种感染力，它激活了文本，同时抓住了读者。就侦探小说而言，“悬念”是“兴趣”的次一级类型：一部作品可能围绕“悬念”组织起来（它的“格力”），并且具有引发悬念的“气象”，但这二者本身并不保证作品具有真正的悬念。通过抓住读者、让读者与作品保持一种活生生的关系，“兴趣”就激活了文本，使它少一些匠气；因此，传统理论家经常把“兴趣”比作精神或灵魂。
+原：“音节”是诗歌的听觉因素，它把纯粹的“音”和节奏（节）组合在句法单位里。例如，同样是七言句，有时只有一个谓语，有时基本由二字并列复合词组成，二者的韵律完全不同。值得注意的是，中国传统批评理论明确区分第一和第二种“法”、第三和第四种“法”，而西方批评理论通常不这样做。
+原：所谓“九品”即九种风格或风貌，其实一点儿不精当。两种非常普通的风格类型“高古”和“深远”被分成四种单独的品。“长”基本可以理解为“远”（far）或“冗长”（long-winded）：在“九品”这样的单子里本来不该有它们单独的位置。后面那儿个复合“品”都很普通，其中第六品和第七品已经出现在《二十四诗品》中。
+原：“其用工有三”都是“诗法”类批评中的常见主题，而“大概有二”不过重复了那个老生常谈的“动”与“静”的对立。所有这些最后都汇集为一个“入神”。“入神”是一个常用的赞美词，在这里被提升为诗歌的最高价值[26]。而达到这个最高境界的只有李白与杜甫，他们二人属于那个短暂的巅峰期即盛唐。
+注号：[26] “动静”通常用来指文学或其他艺术形式，其实它出自《易经·系辞传》。
+
+# 四
+引：禅家者流，乘有小大，宗有南北，道有邪正；学者须从最上乘，具正法眼，悟第一义。若小乘禅，声闻辟支果，皆非正也。论诗如论禅：汉魏晋与盛唐之诗，则第一义也。大历以还之诗，则小乘禅也，已落第二义矣。晚唐之诗，则声闻辟支果也。学汉魏晋与盛唐诗者，临济下也。学大历以还诗者，曹洞下也。大抵禅道惟在妙悟，诗道亦在妙悟。且孟襄阳学力下韩退之远甚，而其诗独出退之之上者，一味妙悟而已。惟悟乃为当行，乃为本色。然悟有浅深，有分限，有透彻之悟，有但得一知半解之悟。汉魏尚矣，不假悟也。谢灵运至盛唐诸公，透彻之悟也；他虽有悟者，皆非第一义也。吾评之非僭也，辨之非妄也。天下有可废之人，无可废之言。诗道如是也。若以为不然，则是见诗之不广，参诗之不熟耳。试取汉魏之诗而熟参之，次取晋宋之诗而熟参之，次取南北朝之诗而熟参之，次取沈宋王杨卢骆陈拾遗之诗而熟参之，次取开元天宝诸家之诗而熟参之，次独取李杜二公之诗而熟参之，又取大历十才子之诗而熟参之，又取元和之诗而熟参之，又尽取晚唐诸家之诗而熟参之，又取本朝苏黄以下诸家之诗而熟参之，其真是非自有不能隐者。倘犹于此而无见焉，则是野狐外道，蒙蔽其真识，不可救药，终不悟也。
+引：In the tradition of Chan Buddhism there are the Greater and Lesser Disciplines; there is a northem patriarchate and a southem patriarchate; there is the orthodox (正*) Way and a heterodox Way. The student must follow the very highest discipline, perfect the orthodox “eye of the Law” (法*—眼) and become enlightened to the primary Truth[27]. Neither the lesser vehicle of Chan's enlightenment by “merely hearing the Word” nor enlightenment by “self-realization”are orthodox.
+注号：[27] “法眼”是佛教术语；正是通过“法眼”，你才能正确认识“达摩”的运行，“达摩”是统治佛界的法则
+引：Considering poetry is just like considering Chan. The poetry of the Han, Wei, Jin, and High Tang is the “primary truth.” The poetry since the Da-li reign [766 779 is the lesser discipline of Chan and has fallen into the “secondary truth." The poetry of the late Tang is enlightenment by merely hearing the Word “ or by " self-realization. To study the poetry of the Han, Wei, Jin, and High Tang is to be under the Lin-ji School; but to study the poetry since the Da-li reign is to be under the Cao-dong Sehool.
+引：Speaking generally, the Way of Chan is concerned only with enlightenment. The strength of Meng Hao-ran's leaming is far below that of Han Yu; but the reason that his poetry stands singularly above Han Yu's is simply the fact that Meng's poetry is consistently enlightened, Enlightenment is, indeed, the necessary procedure, it is the “original color” (本—色*)[28]!
+注号：[28] “本色”是一个非常重要的批评术语。指事物固有的特性。出现任何变异，都属于脱离了本然状态
+引：Still, there are distinetions of depth in enlightenment: there is limited enlightenment and a fully penetrating enlightenment; there is enlightenment that achieves knowledge of only one thing and partial comprehension. The Han and Wei are superior-they did not need enlightenment, From Xie Ling-yun to the High Tang masters there is fully penetrating enlightenment. Although there is some enlightenment among the others, in no case is it the “primary truth." My criticism here is not excessive, and my analysis is not in error. There are those in the world who can be disregarded as persons but whose words cannot be disregarded. Such is the Way of Poetry; and if you think it is not so, you do not have broad experience of poetry, and you have not reflected fully on poetry.
+引：Try taking the poems of Han and Wei and reflecting on them fully; then do the same with the poetry of the Jin and Liu-Sung; then again with the poetry of the Northem and Southem Dynasties. Then take and do the same with Shen Quan-qi, Song Zhi-wen, Wang Bo, Yang Jiong, Iu Zhao-lin, Luo Bin-wang, and Chen Zi-ang early Tang poets; then take the masters of the Kai-yuan and Tian-bao reigns; then take Li Bai and Du Fu; then take the Ten Masters of the Da-li reign; then take the poetry of the Yuan-he reign [the mid Tang], then take all the masters of the late Tang; and then take the various writers of our own dynasty from Su Shi and Huang Ting-jian on. In doing so, it is impossible to cancel what is truly right and what is not. And if, by some chance, you still cannot see it from this, then some weird, outlandish Way has obscured your capacity for genuine judgment: there is no saving you, for you will never be enlightened.
+原：上文已经说过，诗与禅的类比在13世纪已经司空见惯；在该传统中一直存在一些含糊不清之处：诗如禅是指诗在本质上与禅类似，还是指在学习方式上与禅宗的修炼（即悟的过程）相似？这种含混性就隐含在“悟”这个概念上：“悟”既指暗藏在蒙昧世界并随时可能爆发的事件，也指一种与蒙昧世界无关的存在状态。经过严羽的发挥，这一对状态与事件之间的矛盾以及它最初的规定就被突出了。毫无疑问，严羽的出发点是禅宗修炼与诗歌学习都与悟有关——在顿悟的时刻，规定被超越了，“知”与“是”就融为一体了。然而还有一个问题没有解决：就达到悟的状态而言，诗歌之悟与禅宗之悟是相像还是一样？
+原：林理章（Richard Lynn）正确地指出，诗与禅的类比既然是类比就不是同一[29]。可是，既然类比关心方法、准则，那么，它们以各自的方法所要实现的目标是否一致，仍是一个没有解决的问题。这个问题可以简化为是否存在两种不同的悟：诗悟与禅悟？既然二者的蒙昧世界不同，其方式也自然不同，但从禅宗的观点看，存在一种特别的“诗悟”，这样的说法是很荒唐的；除非你的意思是说：“诗悟”是一种在蒙昧世界显现悟的状态的特别的活动领域。
+注号：[29] 参见《正统与启蒙》，第222页：
+原：严羽所说的诗与禅的关系大概可以分成这样三个层面。在第一层即最低层，他的意思可能完全限定在过程上：即禅宗修炼与诗歌学习都指向同一个目标，即它们都以自己的方式达到一种直觉的、先于反思(prereflective)的理解。严羽说汉魏诗人“不假悟”大概就是这个意思。既然这些诗人是非自觉的（就像席勒所说的“素朴的”诗人，他们“就是”自然的)，他们不需要经过从蒙昧到启蒙即悟的过程[30]。
+注号：[30] 可以参见严羽的前辈对这一问题的意见；例如吕本中（1084—1145）这样评论曹植：“曹子建《七哀诗》之类，宏大深远，非复作诗者所能及，此盖未始有意于言语之间也。”转引自胡仔《苕溪渔隐丛话》前集卷49。
+原：第二层以过程的类比为基础，但更进一层。这一层类比发生在禅悟状态与诗“悟”状态之间（我把后一个“悟”放在引号里，因为它不是宗教意义上的真正的悟；而是某些独特的只能用禅悟的比喻才能描绘出来的状态)。在这种情况下，已经悟了的诗人所展现的诗景就具有玄妙的(elusive)、先于反思的“正确性”(rightness)，就像按照佛家之悟的指引，你会理解整个世界一样。
+原：到了第三个层面，严羽将断定诗悟与禅悟状态在本质上是一致的：悟只有一种状态，它有可能通过诗歌获得并在诗歌中显现。规定是相似的，结果也是一样的。虽然中国批评家经常指出禅宗的不立文字与诗人的文字世界是不可比的，但对严羽来说，诗歌的本质特征恰恰是那些“言外”的东西。严羽以孟浩然为“妙悟”诗人的代表，跟韩愈的学究诗相对照，这种选择明显说明，严羽的所指是诗与禅之间的更根本的联系，而不仅仅是获得悟境的过程（如果选择李白与韩愈作比较，会有很大差别)。但我们仍不能确定，严羽的意思是指诗悟与禅悟状态一致还是类似。
+原：以禅喻诗的核心—…诗悟在某种程度或某种方式上“像”禅悟—虽然含糊不明，但它确实是有内容的，无论内容多么少。严羽使用了一个公认的类比（诗如禅）并加以发挥，以发现新的类似点，然后把它引申为一种帮派门户之见。既然达到诗的悟境与禅悟有类似之处，那么学诗之途自然也免不了禅宗教派的等级次序。
+原：我们可能会好奇地问：严羽为什么不把类比建立在烹调上——大小传统，南派北宗，想做一个好厨师必须学“最好的”等等。在这个层面上，他对他的说法只是略作修饰：诗歌界也像宗教界一样，其各种宗派显示出一种（大概）不言自明的价值等级。然而，我们还是不免思考，为什么选择禅宗就那么自然贴切？在禅宗与严羽的诗学里，在相互较量的方法（或方式）与超越所有方法的统一目标（所有的方法都说自己是最有效的）之间，有一种深刻的矛盾。在多元选择和单一目标之间进退两难，提出“正道”再现了在充满选择和差别的世界中追求统一与真理的愿望。
+原：从批评语调的角度看，急躁任性是这段文字最有意思的地方，因为急躁任性，所以才听起来那么刺耳，那么滔滔不绝。严羽预感到他的说法可能会受到攻击（尽管13世纪确有一些人推崇中晚唐诗人，可盛唐诗人的至尊地位早就是一个无人质疑的共识了，所以，几乎不可能有什么强烈的反对意见)；他甚至担心别人觉得他无足轻重，不买他的账。他以《论语·卫灵公》中的一段话反击他的假像敌：“子曰：君子不以言举人，不以人废言。”严羽似乎已经嗅到了读者的讥笑。
+原：为了避免别人不信任以至对他进行人身攻击，严羽改变了他的诗歌课程：他再次告诉我们要阅读诗歌史；可我们已经对他缺乏信任了，他再谆谆教导，保护我们不受低级诗歌的污染，已经不值得了。他告诉我们继续往下读，接着盛唐之后读，读过之后，我们自会看出诗歌的衰落简直是不言自明的。先前，“识”意味着只知道什么是好的；而现在“识”则意味着通过好坏之间的差异，知道好的也知道什么是坏的。
+原：可是，假如我们按照这个教程阅读了，读过之后，我们并不觉得好坏之别是不言自明的；想到这一点，他十分气愤，他以汉语作品少有的叫嚣结束了这一段—如果你不相信我，你就是一个不可救药的傻瓜。文章开头那种装模作样的师长腔调现在变成了要求权威的叫嚣；如果与他意见相左，他就用羞辱来惩罚你。人们常说严羽是诗歌正统之父；其实在他之前早已有大家心照不宣的正统了；严羽只不过采用了一种新的腔调和令人不快的形式，因为不把握，所以才要求绝对服从；严羽所标榜的正统向人们发出威胁：如果不相信就要受到嘲弄和羞辱。奇怪的是，一方面严羽试图与我们建立一种强烈的个人关系——主人和坚定不移的忠实信徒，另一方面，他的诗歌观念具有很强的非个人性，难以接近，结果，这两种力量相互抵消了。[31]
+注号：[31] 这种类似权威与权威的超越之间的互动关系也可以在禅宗里发现。禅师也要求学徒坚定不移地服从他—但禅师并没有预感到学徒会不服从，他也不“过分要求”伸张他的权威。
+引：7
+引：夫诗有别材，非关书也；诗有别趣，非关理也。然非多读书，多穷理，则不能极其至。所谓不涉理路，不落言筌者，上也。诗者，吟咏情性也。盛唐诸人惟在兴趣，羚羊挂角，无迹可求。故其妙处透彻玲珑，不可凑泊，如空中之音，相中之色，水中之月，镜中之象，言有尽而意无穷。近代诸公乃作奇特解会，遂以文字为诗，以才学为诗，以议论为诗。夫岂不工，终非古人之诗也。盖于一唱三叹之音，有所歉焉。且其作多务使事，不问兴致；用字必有来历，押韵必有出处，读之反覆终篇，不知着到何在。其末流甚者，叫噪怒张，殊乖忠厚之风，殆以骂詈为诗。诗而至此，可谓一厄也。然近代之诗无取乎？曰，有之，吾取其合于古人者而已。国初之诗尚沿袭唐人：王黄州学白乐天，杨文公、刘中山学李商隐，盛文肃学韦苏州，欧阳公学韩退之古诗，梅圣俞学唐人平淡处。至东坡、山谷始自出已意以为诗，唐人之风变矣。山谷用工尤为深刻，其后法席盛行，海内称为江西宗派。近世赵紫芝、翁灵舒辈，独喜贾岛、姚和之诗，稍稍复就清苦之风；江湖诗人多效其体，一时自谓之唐宗；不知止入声闻辟支之果，岂盛唐诸公大乘正法眼者哉！嗟乎！正法眼之无传久矣。唐诗之说未唱，唐诗之道或有时而明也。今既唱其体曰唐诗矣，则学者谓唐诗诚止于是耳，得非诗道之重不幸邪！故予不自量度，辄定诗之宗旨，且借禅以为喻，推原汉魏以来，而截然谓当以盛唐为法，虽获罪于世之君子，不辞也。
+引：Poetry involves a distinct material (材 *) that has nothing to do with books. Poetry involves a distinet interest (趣*) that has nothing to do with natural principle (理 * ). Still, if you don't read extensively and learn all there is to know about natural principle, you can't reach the highest level. But the very best involves what is known as “not getting onto the road of natural principle ” and “not falling into the trap of words"[32]
+注号：[32] 这里引用了《庄子·外物》篇中那段关子语言的著名文字：“筌者所以在鱼，得鱼而忘筌；蹄者所以在兔，得兔而忘蹄；言者所以在意，得意者而忘言。吾安得夫忘言之人而与之言哉。”“To sing what is in the heart”，即“吟咏情性”，引自《诗大序》。
+引：Poetry is “to sing what is in the heart"[33]. In the stirring and excitement (兴—趣 ) of their poetry, the High Tang writers were those antelopes that hang by their homs, leaving no tracks to be followed. Where they are subtle (妙*), there is a limpid and sparking quality that can never be quite fixed and determined-like tones in the empty air, or color in a face, or moonlight in the water, or an image (象 *) in a mirror — the words are exhausted, but the meaning is never exhausted.
+引：The writers of recent times show a forced clevemess in their understanding; they make poetry out of mere writing, they make poetry out of mere leaming, they make poetry out of discursive argument. Of course, such poetry is good in the sense of being well-wrought, but it is not the poetry of the older writers. It may well be that there is something lacking in the tones (音) of their work, that quality which,“when one person sings, three join in harmony."[34] In their writing, they often fell obliged to make references (事 *) with no regard to stirring and excitement (兴*—趣); they fell that whatever words they use must have a tradition of previous usage and that the rhymes they choose must have a souree in some earlier text. When you read such poems and reflected on them as a whole, you have no idea what they are getting at. The last and least of such poets rant and rave extravagantly, completely at odds with the poetic tradition (风.*) of courtesy and generosity, even to the point where they make poetry out of snarling insults. When poetry reaches this level, we may consider it to be in grave danger. If this is true, should we then leam nothing from recent poetry? No, there are things worth leaming, but only those things which coincide with the older writers.
+注号：[34] 参见《乐记》，第53页。
+引：The poets at the beginning of our dynasty still followed in the footsteps of the Tang writers: Wang Yu-eheng learned from the poetry of Bai Ju-yi; Yang Yi and Lju Yun leamed from Li Shang-yin, Sheng Du leamed from Wei Ying-wu; Ou-yang Xiu learned from the old-style poetry of Han Yü; Mei Yao-chen leaned from the moments of serene limpidity (平淡) in the Tang writers[35]
+注号：[35] 关于“平淡”的讨论可以参见Chaves《梅尧臣》（Mei Yao-chen)，第114一125页，以及Egan《欧阳修》（Ou-yangXiu)，第82—85页、读者不可能不注意到，严羽这里提到的每一个诗人不是中唐的就是晚唐的。而王安石这位盛赞盛唐诗人杜甫的人，却设有被提到。
+引：When we come to Su Shi and Huang Ting-jian, we begin to have poets who first form their own conceptions (意 *) and then make a poem out of them. At this point the influence (风*) of the Tang writers underwent a mutation (变 *). By dint of great efforts, Huang Ting-jian achieved some really striking effects, so that afterwards his evangelical methods drew a spate of followers, who were called by everyone in the world the “Jiang-xi School." In more recent times writers such as Zhao Shi-xiu and Weng Chuan have found unique enjoyment in the poetry of Jia Dao and Yao He, and to a certain extent brought back the “clear and bitter" manner (风*) practiced by some Tang writers. Poets of the Jiang-hu School generally imitate this form, and these days they call themselves the "Tang tradition"! They don't realize that they are doing nothing more than tasting the fruits of "merely hearing the word" and “ self-realization" -— it is certainly not the " greater discipline", the orthodox “eye of the law" of the High Tang masters.
+引：For a long time now the orthodox “eye of the law" has not been transmitted. Though the true explanation of Tang poetry has not been proclaimed, it may be that someday the Way of Tang poetry will become manifest. Since they the Jiang-hu School now proclaim their version of Tang poetry as [the true Tang poetry, those who study poetry may think that Tang poetry goes no farther than this. For this reason, I have not been deterred by my own [limited] capacity and have hastily set out the true values of poetry; moreover, I have used Chan as illustration, tracing the origin of poetry back to the Han and Wei and claiming decisively that one should take High Tang as one's rule (法*). Even though J may be blamed by the gentlemen of this age, I retract nothing.
+原：这一段的开头部分非常著名，经常被人引用和注解；而且这部分确实提出了不少问题。首先，头两句的意思很难确定：或者解释为诗歌的本质有一部分与“书”和“理”无关，或者作更激进的解释，即诗歌的本质特性和诗歌的鼓动性完全与学识和思考无关（这里的“有”十分含混，可以作二解）。如果是第一种意思，我们可以翻译为“In poetry there is a distinct material...”(在诗歌里有一种别材……)；如果是第二种意思，应该译为“Poetry has its own distinct material ...”(诗歌有它自己特殊的材……)。我的译文试图把关键的异义悬置起来。①显然，严羽认为“别材”是诗歌最重要的问题和最本质的“诗性”(poetic)。
+注号：①这里，作者把“诗有别材，非关书也；诗有别趣，非关理也”一句译作“Poetryinvolvesa distinet material that has nothing to do with books. Poetry involves a distinct interest that bas nothing to do with natural principle.”字面意思是：“诗歌关系到一种与书本无关的材料；诗歌关系到一种与自然原理无关的趣味。”
+原：第二个问题是“材”（这里译为“material”）的确切所指。“材”指某物就使用或付诸实践而言的内在“材质”。“材”作“才”时，经常指人，意思与“天分”相近，即内在的成就能力；作“材”时，指事物的有用的“材料”（material)。“材”“才”二字经常可以互换，基本上是一个词。“材”起初主要（尽管并非总是）用于数量意义上的材料，也就是说，你可以问“有多少材”。
+原：“天分”意义上的“材”经常与学识相连，学识是用于写作的“材料”(在西方传统中，我们不该忘记《圣经·马太福音》第25章第14—30行关于“才干”的格言，②按照这一格言，赚钱的才能是精神才能的永久象征)[36]。如果你拥有的多，你就可以用得多；“才”通常与写得快、写得多联系在一起。在英文中，诗歌的“talent”（才）是一种抽象能力，但中文的“才”从没有完全脱离“材料”（或是学识或是别的东西），“材料”是作者脑中的东西，可供作诗时使用（参照第11章叶燮以建房子的比喻对“材料”的讨论）。
+注号：[36] 在通俗诗学中，“材”不过指一个诗人可以使用的“材料”。例如，在《唐子西语录》中写道：“凡作诗，平居须收拾诗材以备用”转引自何汶《竹庄诗话》(1206)，常振国、绛云点校，第7页。
+注号：②“天国又好比一个人要往外国去，就叫了仆人来，把他的家业交给他们：按着各人的才干，给他们银子：一个给了五千，一个给了二千，一个给了一千，就往外国去了……”结果，前二人用这些钱分别赚了同样数目的钱，得到主人的赏赐，第三人把银子埋在地里，结果，遭到主人的惩罚，把钱收回。这就是所谓著名的“马太效应”：“因为凡有的，还要加给他，叫他有余；没有的，连他所有的也要夺过来。”
+原：通过“别材”这个词，严羽把主要是数量意义上的“材”转变成了一个主要是质量意义上的“材”；并且，通过把它与学识分开，他不允许我们再轻易地把作为纯粹能力的“才”与诗歌“材料”的一个资源（a capital）等同起来。大多数注家和译者把“材”解作“天才”（即“诗有别才”），这一段确实含着“天才”的意思。但我把它译作“malerial”（材料)；尽管“材”是诗人的，但它在这里主要指从诗歌中感觉到的某种东西（就像“趣”一样，虽然在二者中都有表现，但主要是在诗歌中被感觉的)。这里所讨论的与其说是人的才能即“才”，还不如说是那些知觉对象(visionary percepts)，它们成为诗歌的真正“材料”。
+原：严羽关于“书”的说法也引发了一个有趣问题。郭绍虞以很长的篇幅讨论此句常被错误地引作“与学无关”（以“学”代替“书”）。这个错误的引用说明人们把“书”理解为“学”；而且它也比严羽的措辞更为激进了：它一方面直接消解了“学”的神圣性，另一方面又给这里增添了异端邪说的紧张感。如果把“书”理解为“所写的东西”，把全句译作“has nothing to do with what is written in the text”(与诗中所写的东西无关)，似乎很吸引人，而且完全符合诗在言外的意思。可是，严羽在本章的开头确实使用了“学”字，而且阐发了“学”字的意思，所以我们不能把这里的“书”理解为“所写的东西”，而必须理解为以前的文学作品。
+原：翻检一下本段开头部分的各种注释，我们发现后世读者对严羽这里的说法反应强烈。有热情支持的，有恶毒攻击的；但没有人觉得这个话题无需讨论。反响强烈是我们意料之中的：严羽要求诗的自律，不仅要求诗歌史的自律，也要求任何一首诗的本质的“诗性”（poetic）部分的自律。显现在一首诗的真正诗“材”中的“才”不单单显示着世界的自然法则(理)，面且，一首诗的真正诗“材”也不是被诗歌传统所确定的，虽然它独立于一般的历史[37]。这种纯粹的“诗性”主张与中国文学理论传统是背道而驰的。至少从这方面看，我们不得不承认，严羽的急躁、傲慢和好斗确实是必要的，如果不摆出这样的姿态，他的主张就无法被别人听到。
+注号：[37] 读到这里，我们可能会想起陆机的《文赋》在诗歌的两个根基（外在世界与写作传统）之间摇摆是左右《文赋》结构的一组对立关系。
+注原：[38] 对“理”的类似态度也见于唐代，例如司空图《诗赋赞》第一句（在最通行的版本中)：“知道非诗。”严羽也可能想到了这句话（尽管并不像）。司空图的措辞十分含糊（虽然二者在力度上不相上下），不会招致反对。没有一个有理性的人会说“知道”与诗是一回事。严羽的措辞更激进，因为他的措辞更明确。
+原：“理”的观念与文学学习的角色在宋代都发生了重大变化。对这些变化的一定程度的不满使得至少一部分读者有可能欢迎严羽这类异端邪说(这种欢迎在以前是不大可能的)。在宋代之前，“理”的意思就是“万物运行的道理”：把诗歌从“理”中分离出去就等于否定它的真理性，否定它以自然和人类世界为基础38。即使不考虑“理”的阐释在宋代的复杂变化（这些变化与严羽的立场无关），可以说，到了严羽的时代，“理”已经与哲理思辨紧密联系在一起，这密切关系到宋代以议论为诗的现象，严羽强烈反对这种现象。一方面是古老的“理”的观念（万物运行的道理），一方面是以议论为诗的创作实践，因为不能对二者分别看待，严羽就全盘拒绝诗歌以“理”为本的观点。盛唐诗人认为自己的诗歌完美地体现了“事物当时的样子”（即“理”的古老观念），可严羽却在同一首诗中发现了某种“诗性”光芒，它完全不同于“理”，无论是古代的意义上的“理”，还是宋代意义上的“理”。
+原：在把“理”从诗中分离出来的同时，严羽精心选择了“趣”这个概念。在诗歌所有的非形式因素中，“趣”最容易游离于“理”。严羽提醒我们，最优秀的诗歌所提供的不是理解而是参与(engagement）；它是艺术特有的兴奋剂，它是“sui generis”（别具一格的)[39]。
+注号：[39] 读者应该注意到西方美学如何清楚地把审美趣味与理解区分开来。这种区分早在康德《判断力批判》中就是一个必要的理论前提，并在Johann Gottlied Fichet的《论哲学中的精神与学问》(“On the Spirit and Letter in Philosophy”) 中被进一步划分为审美驱动力与理解驱动力，译文见David Simpson编《德国美学与文学批评》(German Aesthetic and Literary Criticism)。这不是——个很容易解答的问题，也不能因为我们的不赞同而忽视不管。加达默尔(Hans-GeorgGadamer)在1964年的论文《美学与解释学》(“Acsthetic and Hemencutics”)的开头，重申了严羽大致勾勒出的二者的差别：“如果我们把解释学的任务确定为连接思想与思想（既是个人的也是历史的）之间的桥梁，那么艺术经验将完全脱离它自己的领域，”参见加达默尔《哲学解释学》(Philosophical Hermeneutics), David E. Linge 译，第 95页
+原：严羽从诗歌传统的主要成分中把纯粹的“诗”分离出来，这既比严羽同代人所理解的那个平庸的“学诗”观念复杂得多，也与之不可分割。在唐代，年轻人读诗，可能学会了一些技巧，然后就开始写诗。没有一个唐代诗人对诗歌的理解能脱离学习与阅读前人之作：阅读与写作之间的必要联系是不言而喻的，不成问题的。但到了13世纪，“学诗”成了一项刻意的、形式化的、自觉的活动，跟唐代的经验完全是两样。
+原：到了13世纪，非正式的诗歌批评理论（具体表现在“诗话”中）以及正在形成的诗文评点传统，促成了这样一种情况：一个受过教育的读者首先注意一首诗的文学渊源以及它与早期诗歌文本的互文游戏(intertextuālplay)。基于这一点，《沧浪诗话》的注家都不可避免地要提到实力强大的江西诗派，该诗派的一个主要宗旨就是互文游戏。虽然江西诗派“无一字无来处”的教条确实是严羽的一个主要攻击对象，但是，迷恋互文（intertextuality）是 12 和 13世纪诗歌领域的普遍现象。
+原：严羽自己所拟订的“学诗”计划并没有能够完全摒弃宋人的书卷气；但他改变了它，强化了它，然后超越了它。对他来说，以前的诗歌和诗集既是可爱的也是可憎的，既是必要的也是不必要的。严羽的学生要从大量的阅读开始（江西诗派对过去的诗歌不分年代先后，严羽的阅读方案是遵循历史顺序的)；但是，这个课程终归是为了使学生超越学习——在顿悟的时刻，真正的诗歌才开始露面。像“理”的情况一样，可能是为了拒绝宋代“学诗”风气的转变，才使严羽把诗歌的本质从互文性中分离出来；只不过他表达得很激进。
+原：严羽刚一提出了两个激进的主张，就赶快往回收，并修正了其中的一些异端邪说的成分：学诗者当然要“多读书、多穷理”。但是，即使他承认“理”和诗歌传统的重要性，我们当然知道他的真正意义是：“它们是写诗所必需的，但与诗歌中的诗性’没有关系。”严羽的读者清楚地明白他的意思，因此，被读者记住并经常引用的是本段开头部分的激进说法，而不是他随后的合理让步（除非那些想为严羽辩护的人才引用后者来证明他并非那么激进)。他遭到攻击是为那些异端邪说，他受到赞扬也是为那些异端邪说：他提出了某种类似于“纯诗”的可能性。在文学理论的传统语境中，这样一种可能性是完全不合正统的，严羽却公然以“正”来包裹自己。
+原：随着严羽从异端的立场往回撤，他又为学习和理解“理”留出了位置，他试图通过引用《诗大序》的一句老生常谈即“诗者，吟咏情性也”，来重新确立自己的经典的权威地位。虽然后来的批评者总能记住严羽引用了这一句，但完全不把它当作严羽想要表达的意思一它其实是一个借口，一种遮掩[40]。除了这一处，在本章再也找不到任何一句与“吟咏情性”沾边的话。相反，他对诗歌阅读所体验到的诗的玄妙之美以及实现这种美的方式却很感兴趣。这样一种难得的瞬间体验明显不同于《诗大序》所描述的诗歌的普遍的、外在的根基。
+注号：[40] 严羽的影响确实大到了一定程度，这个短语经常被当作严羽自已的话而不是严所引用的话
+原：然后，严羽提出了那个著名的、惊人的羚羊意象，为了隐藏踪迹，它把角挂在树上。郭绍虞在《沧浪诗话校释》里引用了禅宗《传灯录》的几则语录，揭示了这个意象在禅宗里的用法。严羽在使用这个意象的时候一定想到了它在禅宗里的用法，但读者不可能不注意到，该意象在这里是多么不合适，而且，由于带着这些禅宗意味，它很难与前面引自《诗大序》的“吟咏情性”的句子协调起来。它确实应该融到“无迹可求”（即没有明显的人工痕迹）这样的批评套语里；但羚羊的意象指一种隐藏，希望不被发现：被藏起来的是一种动物，或者用它的类比意义来说，被藏起来的是活生生的有性情的诗人，那些“性情”正是诗人要“吟咏”的内容。禅宗和严羽都在寻找不可言说的“真相”(the presence of truth)；只要认出了这种“真”，就可以允许尚不够完美的阶段(任何不完美的东西都是显示“迹”的中介)。但“真”自身并不允许特别性与个人性，这恰好与诗歌传统概念（“吟咏情性”）相左；因为“吟咏情性”与诗人的个性以及诗人所在的特定环境是不可分割的。这样，我们就有了两套把读者引向对立方向的价值系统。
+原：接下来的几个意象清楚地显示了严羽真正的兴趣所在：每一种意象一一空中之音，水中之月，镜中之象—都是触摸不到的东西，难以界定的东西。严羽在寻找某种纯粹的、玄妙的“诗歌意象”；它不是那种强有力地传递人类思想感情的东西，而是某种不确定的、总是不可企及的东西，就像在西方思想传统中，有关美和崇高的理论的核心完全放在读者体验了：生产性诗学（productive poetics）被简化为如何制造美或崇高的效果问题。但严羽所关注的体验与崇高或美相距甚远。崇高涉及某种超越的标记（index of the transcendent)，美则离不开具有确定形式的体验。而吸引着严羽的审美体验是“妙”(the wonderously subtle)。在严羽之前，戴叔伦曾把诗景描述为“可望而不可置于眉睫之前”（见司空图《与极浦书》），严羽这一连串关于“妙”的著名比喻就属于这个传统。
+原：这里有背景一—空间，表面，水，镜子（它们大致相当于诗歌的语言文字)，但背景不是诗歌本身。诗是微妙地悬浮在诗歌背景之上或之内的难以捕捉的东西。背景是必要的，也就是说，由诗歌语言或诗歌所再现的确定场景是必要的；但它并不是诗，就像镜子不是它所反射的影子一样。有一样东西是确定的，那就是诗中的文字；它能被捕捉住，也会结束；但另一样东西即诗，却总是逃避结束[41]。
+注号：[41] 在《谈艺录》（增订本）的第306—307页，钱钟书提供了佛教典籍使用这几种意象的先例、也可以参见陈国球《论诗论史上一个常见的象喻：镜花水月》，见《古代文学理论研究》9(1984)
+原：简单说明了诗歌的终极价值之后，严羽继续对宋诗展开最致命的攻击。这攻击确实是致命的，而且也是真实的（如果你接受了严羽的价值判断)，人们对宋诗失去兴趣达近四个世纪之久，责任主要在于这场攻击。具有讽刺意味的是，正是植根于宋代文学理论的价值标准导致了对宋诗的蔑视，它在宋代出现的道德打击中达到巅峰。
+原：严羽指控宋代作者抓住了一些不是诗的东西，并试图从中造出诗来，这个指控强化了严羽的理论观点。他假定存在某种纯粹属于诗的东西即“诗性”(thepoetic)。任何不是“诗性”的东西都与诗格格不人。以《诗大序》为基础的传统价值观念有很强的包容性，能接纳中国诗歌史所发生的种种变化，包括宋诗；严羽的诗歌理论却不是这样。严羽并不认为诗歌就是“情性”，尽管他引用了《诗大序》的句子。“吟咏情性”的说法使诗歌不过成了一种显现某种独立存在于诗歌之外的东西的中介。从严羽的观点看，苏轼诗歌的机智和议论实在算不上“诗”；而这种风格正是苏轼的“情性”，对苏轼来说，“以议论为诗”确实是“吟咏情性”：正是因为这一点，苏轼的诗歌才如此伟大，如此受人喜爱。严羽提出了一种新的价值观：苏轼的诗虽然真实可信，但不是诗。
+
+# 第三章诗法 (Rules of Poetry)
+引：学诗先除五俗：一曰俗体，二曰俗意，三曰俗句，四曰俗字，五曰俗韵。
+引：In the study of poetry you must first eliminate five kinds of uncouthness: 1) uncouth form, 2) uncouth concepts, 3) uncouth lines, 4) uncouth words, 5) uncouth rhymes.
+原：有不少读者认为，唐代的诗歌语言接近口头语言，这个观点是错误的；然而，与唐代相比，古语与白话之间的差距在宋代确实大得多。原因是多种多样的：第一，文人渐趋使用半口语化的书面语言（这也是《沧浪诗话》的部分特征)；第二，文学教学发生了若干变化，导致书籍被普遍使用；第三，诗歌风格混杂不一，并产生了广泛影响，黄庭坚以及后来的杨万里就是明显的例子，他们的风格往往变幻不定，反差十分明显，忽而是“高级的”或“诗的”，忽而是“低级的”或上文所谓“俗”的。
+原：一切因为历史或地域原因而远离规范写作的群体在学习写作的时候都必须首先“去俗”，严羽所谓“除五俗”也是这个意思。美国学生学习书面英语也不过是这种方式。教学的过程主要依赖不断纠正语法错误和“去俗”来完成。按照这样一种历史状况来教授写作必然是一种负面教学，它必然是一个反复责难的过程，教导学生不要满足于那些随意的但却属于“俗”的语言[42]。
+注号：[42] 戒俗是诗话的常见内容；例如，南宋初期的作家徐度在他的《却扫编》中引用了崔德符教育年轻诗人陈与义的一段话：“凡作诗工拙所未论。”摘引自王大鹏等编《中国历代诗话选》第537页。虽然人们经常认为《沧浪诗话》与江西诗派针锋相对，但“去俗”的原则却是江西诗派的一个基本宗旨。
+原：所谓“先除五俗”等于说“诗歌的各个方面都要避免俗”。我们弄不清楚严羽提出这五个方面究竟是怎么想的—如果他确实（但看起来不太像）认真思考过这几个方面的话。“俗体”可能指那些本来就“俗”的体裁，因而应该避免；也可能指一个诗人应该避免模仿黄庭坚（他自己也努力抨击“俗”）之类的诗人；它也可能指某种有“俗”之嫌的作诗方式。“俗韵”究竟指那种打油诗（Hudibrastic rhymes）或陈腐的韵律（比如以“moon”对“June”，在中文里以“人”对“春”之类)，还是指那些宋人最欣赏但却不被唐人欣赏甚至接受的韵律（虽然严羽早期反对每韵必唐韵的主张)？总之，严羽提醒那些严肃学诗的学生，不要让诗歌的任何部分落“俗”。
+引：有语忌，有语病。语病易除，语忌难除。语病古人亦有之，惟语忌则不可有。
+引：Poetry has offenses in language and errors in language. Errors in language are easy to eliminate, but offenses in language are very difficult to eliminate. Even the ancients made errors in language, but offenses in language they would not allow.
+原：究竟什么是“病”，什么是“忌”，并不是十分清楚。技术上的错误经常被称作“病”，“忌”则常用于描绘那些容易造成“俗”的失误。这段话似乎提醒读者注意，有一些潜在欠缺远比形式上的错误史糟糕。
+
+# 三
+引：须是本色，须是当行
+引：lt must be the original color; it must show expertise.
+原：“本色”与“当行”是13世纪诗歌理论套语的固定组成部分。“本色”是一个老术语，起源于把文学作品比作纺织品。“当行”基本上只用于具有类型特征的问题(如散文、诗歌或词)。这两个术语侧重点不同，但意思相同：任何一种文学样式都具有自己的“本来的”特性。一个作者能成功地运用一种特定文学类型就意味着他掌握了它的特性；他的作品就是“行家”之作，他必然是熟读并精研该类型的发展史的专家。
+
+# 四
+引：对句好可得，结句好难得，发句好尤难得。
+引：It is easy to get good parallel couplets [ in a regulated verse], but hard to get a good closing couplet. But a good opening couplet is the hardest of all.
+
+# 五
+引：发端忌作举止，收拾贵在出场
+引：It is an offense to overdo it in the opening; at the conclusion, it is important to leave space for the exit.
+原：用“杂剧”比喻作诗，以前的宋人也使用过，郭绍虞引用了一些这方面的例子。“举止”，这里译作“overdoit”（做作），它的确切意思不能确定：它的常见意思是“行为（behavior）”或“行动（action）”；但在戏剧比喻中，它暗示了一种程式化的动作，它属于中国戏剧全套程式的一部分。严羽好像建议开头悠闲一点，不要急于进人诗歌正题。第二个分句则提醒诗人不要草草收尾；必须留下一点同味的余地。
+
+# 六
+引：不必太着题，不必多使事。
+引：One need not stick to the topie too closely. One need not use many references.
+原：“题”（译作“topic”）也是诗歌的题目。太拘泥于诗歌的题目会使诗歌看起来就像在做练习，就像初学写作的学生就一个题目逐一展开其各个组成部分；而与“题”保持某种不即不离的关系则给人以个性感与真实感。郭绍虞引用了朱熹《语类》中的一段话：“古人做诗不十分着题，却好。今人做诗愈着题，愈不好。”具有讽刺意味的是，避免“使事”是中晚唐五言律诗的一个写作诀窍，不“使事”的风格在严羽的时代被大量模仿，这也是严羽强烈反对的风格。
+
+# 七
+引：押韵不必有出处，用字不必拘来历。
+引：One should not have textual sources for the rhymes one uses. One need not be confined to particular precedents in using words.
+原：就像郭绍虞所指出的，这一条可以直接追溯到黄庭坚最早提出的所谓“无一字无来处”的说法，当时它是针对杜甫的诗歌与韩愈的散文而发的，后来成了一个陈词滥调。“无一字无来处”的说法与文学评论的一种风格有密切联系。该风格是在南宋发展起来的，可以一直追溯到李善《文选》注，它主要靠把一个句子中的用语所使用的材料都注出来。宋诗密切关注前人的用法（以及用韵的出处一—只有唐与唐以前的用法是可以接受的)，这与江西诗派有密切关系。我们或许注意到，如果诗人不使用有出处的字句与韵律，他就要一下子而临落“俗”的危险。
+
+# 八
+引：下字贵响，造语贵圆。
+引：Euphony is important in the choice of words; “roundness" is important in diction.
+原：中国文学理论，在这个阶段，居然不用精确区分语言的语义因素和纯粹的形式因素（语音、句法——虽然在韵律与声调平衡中也有例外）。这样一来，一种风格类型如“响”（译作“euphony”）就可以同时兼有语音与语义这二者，产生某种圆融的“和谐”感“好听”。自从声音与意义在西方文学理论中被割裂开来，聪明的批评者一直试图把它们重新统一起来；但仍有人想当然地认为诗歌具有一种纯粹声音的层而。按照这样的思路，你不难想像英文诗的情况，例如英文诗中的“dung”就声音而言是好听的，但就意思而言却很刺耳；①所以，这样的词就不“响”。“圆”暗示“完美”，表示光滑与圆润的风格特性：诗人瓦莱里的语言是“圆”的，而邓恩的语言明显“不圆”。
+注号：①英文“dung”即“粪”
+注号：①瓦莱里（Paul Valéry，1871—1945)，法国象征派诗人、评论家，代表作有长诗《年轻的命运女神》等；邓恩（John Donne，1572—1631)，英国玄学派诗人的代表、著名作品有《歌与短歌集》、宗教长诗《灵魂的进程》等。
+
+# 九
+引：意贵透彻，不可隔靴搔痒；语贵脱洒，不可拖泥带水
+引：In concept (意 *) value the pellucid—you can't scratch what itches through boots. In diction (语), value the hrisk and aloof—don't drag it through water and mud.
+原：《沧浪诗话》时不时有些亲切、实在的意象，它们给作品增加了一些亮点和魅力；这些意象常常出自禅宗，例如这里的“隔靴搔痒”、“拖泥带水”。第一句直接攻击晦涩与过度修饰：在严羽的批评中有一种“古典主义”的尺度，虽然它的表达方式更接近本·琼森式的粗糙而不是高乃依式的细腻。②
+注号：②本·琼森（Ben Jonson、1572—1637)，英国剧作家、诗人、评论家，有剧作《炼金术士》等：高乃依（Pierre Comeille，1606—1684)，法国古典主义悲剧的奠基人，代表作有四大悲剧《熙德》、《赫拉斯》、《西拿》、《波里耶克特》等。
+
+# 十
+引：最忌骨董，最忌趁贴。
+引：The greatest offense of all is to be arcane; the greatest offense of all is preciousness.
+
+# 十一
+引：语忌直，意忌浅，脉忌露，味忌短，音韵忌散缓，亦忌迫促。
+引：Directness is an offense in diction (语). Shallowness is an offense in concept (意*). It is an offense to leave the veins of a poem exposed. Shortness is an offense in flavor, Languor is an offense in tone and rhyme (音—韵); here, a nervous haste is also an offense
+原：内容应该“清楚透明”，但用语不能太直。与此大约同时，对宋词也有类似要求（比如在当时出现的宋词写作指南《乐府指迷》中就有）。一首诗的“气”靠“脉”来传导，它应该渗透到整体中，而不是暴露在外表。你可以在新手的文章中发现露“脉”的情况：“在说完X以后，现在我要说了。”
+
+# 十二
+引：诗难处在结裹。譬如番刀，须用北人结裹，若南人便非本色。
+引：The hardest thing in poetry is the successful tempering. Take a Manchurian knife as an example: it must be a northerner who tempers; if it's a southerner, it is not the“original color”(本*—色 *).
+
+# 十三
+引：须参活句，勿参死句。
+引：One must practice vital lines (活 -句)，not dead lines (死—句).
+原：“活句”与“死句”原本都是禅家语汇，在南宋时被普遍用于诗歌批评。这一组对语很快就越出了禅宗的界限，引申出语言和文学意味，有所谓“活字”与“死字”、“活法”与“死法”的说法[43]。严羽显然试图回到“死”与“活”在禅宗的源头去，但他无法阻挡它们在文学理论中已经获得的许多联想意义。按照人们对这两个词的讨论，似乎它们的意思是可以确定的；事实上，它们基本上属于效果（affect）范畴；大部分解释不过确定了若于获得该效果的手段。在禅宗那里，它可能指禅师的生动话语，与宗教典籍中的“死字”形成对照。在诗歌中，它指各种传达生命力的技法，如幽默，也就是使用一些小品词，以显示口语效果，以及使用一些取自日常生活的意象。可是，这一类技法以及与“活法”关系最紧密的宋代诗人都是严羽谴责的对象。
+注号：[43] J. D. Schmidt《杨万里》(YangWan-li)，第 56—57页。
+
+# 十四
+引：词气可颉颜，不可乖戾。
+引：In phrasing (词*), qi* can have vigorous flexibility, but [it should not [reach the extreme ofarrogant and swaggering willfulness.
+原：“颉颅”与“乖戾”是描述行为举止的复合词，二词并置在一起，形成了一个递进过程，从一个正面特征变成了一个极端负面的特征。
+
+# 十五
+引：律诗难于古诗；绝句难于八句；七言律诗难于五言律诗；五言绝句难于七言绝句。
+引：Regulated verse is more difficult than old-style verse. Quatrains are difficult than octaves [i. e., eight-line regulated verse]. Heptasyllabic regulated verse is more difficult than pentasyllabic. Pentasyllabic line quatrains are more difficult than quatrains in heptasyllabic lines.
+原：这一类貌似权威的比较以及比较性判断正是诗歌教学的主要内容，它们合在一起形成了一种等级次第。
+
+# 十六
+引：学诗有三节：其初不识好恶，连篇累牍，肆笔而成；既识羞愧，始生畏缩，成之极难；及其透彻，则七纵八横，信守拈来，头头是道矣。
+引：Studying poetry has three stages. At first one doesn't recognize what's good and bad: one lets the brush go, filling up whole stacks of paper. Once thc capacity of recognizing quality is attained, one becomes embarrassed and, for the first time, draws back in anxiety: at this stage it’s really hard to finish anything. At last when everything becomes pellucid, one acts with bold independence, trusting to whatever the hand touches, and yet follows the Way of poetry every time.
+原：在《沧浪诗话》中，这一条最突出地体现了古典时代晚期的诗学教育；自觉意识与无意识在“第二自然”这一概念中被协调起来。起初，诗人处在一种不考虑判断标准（“不识好恶”）的无意识的自发阶段。了解标准之后，诗人不免局促不安，这说明他有能力站在外面看自己，把自己作为“他者”加以判断，认识到自我是“有限”的。在这个阶段，自我在焦虑中有点畏缩，不再愿意出示自己的作品，惟恐被别人品头论足、挑出毛病。正是在这个阶段才有所谓“学诗”之说：诗人学习规范，在实践中消化吸收，直到发生顿悟，一旦顿悟，一切原本外在于自我的规范都变成了“第二自然”。
+
+# 十七
+引：看诗须着金刚眼睛，庶不眩于旁门小法。
+引：In observing a poem, one must fix upon it “metal-hard eyes," so that you may not be dazzled by secondary sects and lesser rules.
+原：严羽自己解释说，“金刚眼睛”是来自禅家的说法。“金刚眼睛”如同“法眼”，是一种冷静的洞察力，有了它，事物的真实本性就清晰可见了。
+
+# 十八
+引：辨家数如辨苍白，方可言诗。
+引：When one can distinguish the masters in the same way that one can distinguish grey from white, then one can speak of poetry.
+原：“白”也是光洁金属的“银色”光泽，知道这一点，你会觉得本段的说法更有力量。这里有一则注释（可能是严羽自己注的）：据说，在批评文学作品时，王安石首先考虑文章的体制，然后才考虑文章的工拙。这个注释似乎证明了本条的观点：应该先判断体制，然后再进一步辨别苍白。
+
+# 九
+引：诗之是非不之争，试以已诗置之古人诗中，与识者观之而不能辨，则真古人矣。
+引：One need not engage in disputes about what is right and wrong in poetry. Just place your poems among the poems of the older writers. f someone with a capacity for judgment can’t tell the difference, then you yourself are a genuine “older writer”.
+原：严羽试图设计一些永恒的诗歌准则，以拒绝《诗大序》以来的儒家诗学的历史论；这个计划确实很诱人，但它注定是一个失败的计划。像在前面一样，在这一段，严羽诉诸于某种在阅读过程中不言白明的东西。然而，一个越来越明显的问题是，虽然当代读者也许不能把一首新诗与古人的诗歌区分开来，但后来的读者一定能轻而易举地看出其中的分别：明代读者很容易看出一首真正的盛唐诗和一首按盛唐标准写的宋诗的区别；同时，明代诗人觉得自已的“盛唐风格”的诗歌已经抹去了历史痕迹。然而，清代读者会清晰地看出真正的盛唐诗歌与明人所作的以盛唐为准则的诗歌之间的差别。
+原：严羽期待一种停留在“永恒的春天”里的诗歌语言，在那“永恒的春天”里，当代诗人的作品可以跟古代诗人的作品混在一起，在那里，存在着一种没有诗歌史的诗歌。他知道这个时刻尚未到来，所有现存的诗歌语言都刻上了历史变迁的印记。《沧浪诗话》的下一段，也就是《诗评》的第一段，刚好与本段构成了鲜明对照。
+引：大历以前，分明别是一副言语；晚唐，分明别是一副言语；本朝诸公，分明是一副言语，如此见，方许具一只眼。①
+注号：①此段系《沧浪诗话》第四部分即“诗评”的第一段。
+引：Before the Da-Li reign [i. e, , in the High Tang ], there is clearly one kind of language; in the late Tang, it is clear that there is another kind of language; and in the various masters of our own dynasty, it is clear that there is yet another kind of language. When you see things this way, then we can allow that you have perfected the “Dharma-eye” [capable of making proper judgement].
+原：这个鲜明的对照体现了一种张力，它贯穿《沧浪诗话》的始终：不知怎么一来，一种专横的正统居然变成了一种对正确的直觉；埋头诗歌史以及对各种差别的精确判断，居然把我们从诗歌史和那些差别中引导出来，让我们进人到一个特别的时刻，在那个时刻，把你的诗歌与古人的诗歌放在一起，“与识者观之而不能辨”。
+原：这里依据的底本是郭绍虞《沧浪诗话校释》

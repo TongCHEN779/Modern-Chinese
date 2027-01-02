@@ -1,0 +1,29 @@
+# 第114章
+引：The ideal pendulum consists of a very thin wire, which will not hinder flexion and torsion, of length L, with the weight attached to its barycenter. For a sphere, the barycenter is the center; for the human body, it is a point 0.65 of the height, measuring from the feet. If the hanged man is 1.70m tall, his barycenter is located 1.1om from his feet, and the length L includes this distance. In other words, if the distance from the man’s head to neck is 0.60m, the barycenter is 1.70—1.10＝0.60m from his head, and 0.60—0.30＝0.30m from his neck.
+引：The period of the pendulum, discovered by Huygens, is given by:
+引：T(seconds)＝(2π/√g)√L　(1)
+引：where L is the length in meters, π＝3.1415927. . . , and g＝9.8m/sec². Thus (1) gives:
+引：T＝(2×3.1415927/√9.8)√L＝2.00709√L
+引：or, more or less:
+引：T＝2√L　(2)
+引：Note: T is independent of the weight of the hanged man.(In God’s eyes all men are equal…)
+引：As for a double pendulum, one with two weights attached to the same wire… If you shift A, A oscillates; then after a while it stops and B will oscillate. If the paired weights are different or if their lengths are different, the energy passes from one to the other, but the periods of these oscillations will not be equal…This eccentricity of movement also occurs if, instead of beginning to make A oscillate freely by setting it in motion, you apply a force to the system already in motion. That is to say, if the wind blows in gusts on the hanged man in asynchronous fashion. After a while, the hanged man will become motionless and his gallows will oscillate as if its fulcrum were the hanged man.
+引：——From a private letter of Mario Salvadori, Columbia University, 1984
+引：理想的摆，包含一长度为L之细线，以免妨碍其弯曲和扭转，而重量应系在其重心处。摆球的重心是在中央；人体的重心是在高度的零点六五那一点，由脚量起。如果吊在垂线上之人的身高为一百七十公分，他的重心便是在由脚量起的一百一十公分处，而L长度也包括这个距离。换句话说，如果由此人的头到颈部的距离为六十公分，重心更是170－110＝60公分，由和60－30＝30公分，由颈算起。
+引：海更斯发现，摆的时间可由下列公式得出：
+引：(一) T(秒)＝(2π/√g)√L
+引：其长度L以公尺计，π＝3.1415927……，而g＝9.8m/秒²。因此(一)又得出了：
+引：T＝(2×3.1415927/√9.8)√L＝2.00709√L
+引：或者，大致是：
+引：(二) T＝2√L
+引：注：T与吊在垂线上之人的体重并不相关（在上帝眼中，人人平等……）
+引：至于一个双重摆，也就是同一条垂线上挂有两个重量的摆……如果你移动A，A会摆动；过了一会儿，A会停止，轮到B摆动。如果这两个重量并不相等，或是其长度有差异，能量会由一点传到另一点，只是摆动的时间并不会相等……如果不使A自由摆动，而在已经开始动的这个体系上再加以某种力量的话，这种怪异的移动也会发生。也就是说，如果风在非同时的方式一阵阵地吹着这垂吊者，过了一段时间后，那垂吊者会变得静止，而他的绞首台却会摆荡，仿佛其垂吊者成为其杠杆支点。
+引：——摘自马利欧·萨尔瓦多的一封信，哥伦比亚大学，一九八四年
+原：眼看一切已将落幕，我趁着混乱之际移到了葛拉姆的铜像旁。
+原：雕像的台座仍是敞开的。我爬进去，爬下一道窄梯，下到一处由一盏灯泡照亮的小梯间；一螺旋状的石梯便由此开始。爬下这石梯后，我来到一个幽暗的通道，上面为较高的拱形顶。起初我不知自己身在何处，也听不出我所听到的淙淙水声是自哪里传来的。然后我的眼睛适应了：我是在一处下水道中，扶手栏杆防止我堕入水中，却不能防止我吸入一股半化学半有机体的臭味。至少我们的故事中有一部分是真实的：巴黎、寇尔堡、方托玛和高斯的下水道系统。
+原：我沿着最大的水管前行，决定不走那些较暗的分枝，只希望会有某些记号告知我何处可结束我的地底逃亡。总之，我是已经逃离了科技博物馆了，而巴黎的地下水道与那黑暗的王国相比，却可说是一种解脱，自由、干净的空气，光明。
+原：我脑中只有一个影像：贝尔勃的尸体在唱诗班席次上空划出的象形图案。那是什么象征呢？它符合另一个什么象征呢？我想不出来。现在我知道那是一个物理法则。这里，现在，在贝尔勃的乡村宅邸中，在他的许多笔记中，我找到了某人在回答他的问题而写给他的一封信，告诉他摆的原理，以及摆的垂线上若挂有第二个重量，对摆会有什么影响。这么说来，贝尔勃一直将摆视为一西奈山（上帝授予摩西十诫之处）和一骷髅地（耶稣基督被钉十字架之地）天晓得已有多久了。他并不只是最近造出之“计划”的受害者；他对他的死早已有准备，在不知道他的想象力比他更有创作力的想象中，便计划着那死亡的现实了。
+原：贝尔勃的死，其实便是他的胜利。或者，他宁可搏此一命而以那惟一的方式获胜，也不愿全盘皆输吗？如果他并不了解这胜利是一种不同的胜利，那他便失去了一切。只是在那个星期六晚上，我尚未发现这一点。
+原：我茫然地在那隧道中前行，像卜士托一样，或许也迷失在相同的黑暗中，然后，我突然看到了记号。一盏较明亮的油灯挂在墙上，为我照出另一道临时的梯子，通向上方的一个木板活门。我爬上去，试开了门后，发现自己置身于一个装满了空瓶的地下室，接着是条有两间厕所的走廊，一间门上画有一个小男人，另一间门上画有一小女人。我又回到活人的世界中了。
+原：我气喘吁吁地停下脚步。直到这时我才想到了萝伦莎。我忍不住哭泣。但她已渐渐流逝，离开我的血流，好似从未存在过一般。我甚至想不清她的脸。在那死人的世界中，她死得最为透彻。
+原：在走廊尽端，我来到另一道阶梯，一扇门。门后，是一个乌烟瘴气，味道难闻的地方，一间酒店，小酒馆，东方式的吧台，黑人侍者，汗臭的顾客，油腻的肉叉和一杯杯的啤酒。我的出现，如一个刚去上了一号回来的普通客人。没有人注意到我。也许付账台后的那个男人看到我自后侧抵达，对我几乎无法察觉地示意，眯了眯眼，仿佛是说：是的，我明白，请便，我什么都没看见。

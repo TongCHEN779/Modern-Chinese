@@ -1,0 +1,542 @@
+# 第七章 20世纪（上）
+原：20世纪至今已进入90年代。回顾一下，这是一个变动巨大的时代。英国经历了两次世界大战，殖民帝国体系的解体，经济的大萧条与重振，科技的飞速发展，生态环境问题的日趋严重，近年来北爱尔兰局势继续恶化，而欧洲一体化的进程则明显加快。
+原：英国散文也在变动。除了上述大事件的各种影响，还有文化或文学内部出现新事物的影响，使得英国散文在继续保持传统的优点之外，又增加了新的品质。
+小题：萧伯纳的散文特点
+原：是些什么新事物呢？按出现的先后来说，首先是新戏剧运动。
+原：戏剧中有好散文，这在过去已然，哈姆雷特关于“人是怎样了不得的一件杰作”的一段台词就是散文的杰作。但是现在，由于萧伯纳（George Bernard Shaw，1856——1950）的出现，散文不再从属于戏剧而变成了戏剧的主宰，这就是一种不同的情况了。萧伯纳大力介绍了易卜生的作品，使得英国人放大岛民眼光，看向北欧的现实主义新戏剧，这是知识和情感天地的一种扩展；等到萧伯纳自己动手写起剧本来，他们又经历了一次思想和艺术趣味上的震撼，因为萧的剧本不是英国人习见的那一类，几乎没有多少情节，而以讨论社会问题为主，舞台变成了讲坛，人物在不断辩论，这就需要剧作家拿出散文的全部能耐，才能吸引住观众。用萧自己的话来说，这样的剧作家需要“无拘无束地自由运用演说家、传道士、辩护律师和行吟诗人的全部修辞和抒情的技巧”（《易卜生主义精华——主要论文集》，第146页）。
+原：萧本人恰恰具备这些条件。他是雄辩的街头演说家，社会主义的传道士，新文艺的辩护律师，他不写诗，但有行吟诗人的听众意识和韵律感；他不仅会修辞，而且也会抒情，而在这一切之上，他又是一个尝过失业滋味的爱尔兰人。
+原：他几乎什么都是，但有一点不是：没有唯美主义的气味。他曾说过一句话：“如果仅仅为艺术，那我是连写一句话的劳力也不肯花的。”（《人与超人》前言，企鹅1948年版，第xxxvii页）
+原：因为他生活在一个下层人民因受剥削而极端困苦的时代。为了找到解救的方案，1882年左右他读了马克思的《资本论》，“从那一刻起，我变成了一个在世界上有所作为的人”(A.亨特生：《萧伯纳：花花公子与先知》，伦敦，1932年，第155页）。当然，他接着变成了一个费边主义者，可是就在1884年他写的费边社第二号小册子里，他也满怀激情地宣告：“我们宁愿面对内战，也不能忍受像现在这样的一个苦难的世纪了！”
+原：对于这样的一位作家，散文风格就不是有些文人所标榜的美丽而又神秘的东西。萧自己就说过：
+引：Effectiveness of assertion is the Alpha and Omega of style. He who has nothing to assert has no style and can have none. . . . Your man of letters thinks he can get Bunyan's or Shakespear's style without Bunyan's conviction or Shakespear's apprehension, especially if he takes care not to split his infinitives. .  . All this academic art is far worse than the trade in sham antique furniture.
+引：(Man and Superman, Preface)
+引：强调得有效果就是风格的始终。一个没有什么可以强调的人没有风格，也不可能有风格。……你们的文人以为他会得到班扬或莎士比亚的风格而无需班扬的信仰或莎士比亚的敏感，只要注意不犯语法错就成了。……这类学院式的艺术比做假古木器买卖还要坏得多。
+引：（《人与超人》前言）
+原：这就有力地回答了所有美文家关于风格的种种议论：谈什么风格，先得真有话说。
+原：然而同样有话可说，萧似乎比别人说得更有吸引力，更动听，这当中仍然有说法问题，或者说艺术问题。
+原：拿萧的任何一段台词、一节文章来看，我们会发现：他力求把事情说清楚，他的语言是平易而又文雅的普通话，没有学院气，但也不俚俗；不特别现代化，但又没有过时；句子有时很长，容纳得了各种随时涌上心头的想法，但又层次分明，读起来顺口。他常辩论抽象道理，而比喻和例证则生动、具体。在这些地方，他是斯威夫特风格的出色的继承者。
+原：清澈见底的明晰是他的第一特点，其次才是有力的强调，而强调不止一途，例如这样说富人在统治一切：
+引：Money talks: money prints: money broadcasts: money reigns; and kings and labor leaders alike have to register its decrees, and even, by a staggering paradox, to finance its enterprises and guarantee its profits.
+引：(The Apple Cart, Preface)
+引：说话的是钱，印书出版的是钱，在无线电台广播的是钱，统治着国家的是钱；而国王们和工党领袖们同样地必须听命于钱，而且最为矛盾，叫人目瞪口呆的是：他们还必须出钱去维持富人们所办的企业，保证他们的利润。
+引：（《苹果车》序）
+原：或者这样地点出英国人的伪善：
+引：There is nothing so bad or so good that you will not find Englishmen doing it; but you will never find an Englishman in the wrong. He does everything on principle. He fights you on patriotic principles; he robs you on business principles; he enslaves you on imperial principles.
+引：(The Man of Destiny)
+引：没有一件特坏或特好的事你会不发现英国人在干，但你永远不会看见英国人认错。他做什么事都有原则：同你打仗是为了爱国原则，抢你的钱是为了商业原则，奴役你是为了帝国原则。
+引：（《风云人物》）
+原：以上的写法像狄更斯，也是利用重复来强调。然而又不是简单的重复，因为论点是一步一步推进的，在过程里还产生了讽刺效果。
+原：他也善于对比，通过对比来揭出事情的荒谬或者真实的原因：
+引：When a stupid man is doing something he is ashamed of, he always declares that it is his duty.
+引：(Caesar and Cleopatra, Act III)
+引诗：当一个笨人做一件使他感到羞耻的事，他总
+引诗：宣称他在执行任务。
+引：（《恺撒与克莉奥帕特拉》，第3幕）
+引诗：He who can does, he who cannot teaches.
+引：(Maxims for Revolutionists)
+引诗：能动手的做事，不能动手的教人。
+引：（《给革命者的格言》）
+引：The reasonable man adapts himself to the world: the unreasonable man persists in trying to adapt the world to himself. Therefore all progress depends on the unreasonable man.
+引：(Maxims for Revolutionists)
+引：讲理的人使自己适应世界，不讲理的人坚持要世界适应自己，所以一切进步得靠不讲理的人。
+引：（同上书）
+引：Home is the girl's prison and the woman's workhouse.
+引：(Maxims for Revolutionists)
+引诗：家是姑娘的牢狱，女人的教养院。
+引：（同上书）
+引：The fickleness of women I love is only equalled by the infernal constancy of the women who love me.
+引：(The Philanderer, Act II)
+引：我爱的女人水性杨花，而爱我的女人却穷凶极恶地忠诚，两者恰可相等。
+引：（《荡子》，第2幕）
+原：有时他也直接点出：
+引：Assassination is the extreme form of censorship.
+引：(The Rejected Statement, Part I)
+引诗：暗杀是检查制度的极端形式。
+引：（《被拒绝的声明》，第1部分）
+引：The greatest of evils and the worst of crimes is poverty.
+引：(Major Barbara, Preface)
+引诗：最大的恶和最凶的罪是贫穷。
+引：（《巴巴拉少校》序）
+引诗：All great truths begin as blasphemies.
+引：(Annajanska, 1919)
+引诗：所有伟大的真理开始都是离经叛道之言。
+引：（《安娜绛斯卡》，1919）
+原：这些也就是萧的警句。同也是爱尔兰人，而且大体同时的王尔德的警句相比，词锋一样犀利，而思想更为深刻。
+原：萧又以颠倒之言（Paradox）出名，剧本里大大小小颠倒的场面也所在都是。其实颠倒是不合理的社会的真相，话虽颠倒，其中却包含了真实：
+引：The more things a man is ashamed of, the more respectable he is.
+引：(Man and Superman, Act I)
+引：一个人感到羞耻的事越多，他就越是体面。
+引：（《人与超人》，第1幕）
+引：There are two tragedies in life. One is not to get your heart's desire. The other is to get it.
+引：(Man and Superman, Act IV)
+引：人生只有两个悲剧，一个是不能如愿，一个是如愿。
+引：（《人与超人》，第4幕）
+引：The English have no respect for their language, and will not teach their children to speak it. . . . It is impossible for an Englishman to open his mouth, without making some other Englishmen despise him.
+引：(Pygmalion, Preface)
+引：英国人不尊重他们的语言，不肯教他们的孩子们好好说它。……一个英国人一开口，不可能使别的英国人不鄙视他。
+引：（《匹克梅梁》序）
+原：以上所引证的都是强调的手段：重复，对比，一语破的，颠倒；但还不能尽萧之所长。还有重要的特点没有谈到，例如他行文的速度。速度是难以用短的引文来作例的，更不必说译成汉语了。但这一特点的存在又是事实，而且是伴同一些矛盾现象出现的，例如萧在议论风声的时候，常常插入许多临时涌现的想法，或者谈了一面又赶紧补充另一面，因此句子往往很长。但这类句子看起来虽长，实际上是若干短句的串联，不仅可以拆开分立，而且由于在意义上有对照，有呼应，而在节奏上又缓急相间，听起来从容，读起来顺口，所以文章虽长而层次分明，有连接，有发展，作者的思想从头到尾是活跃的，反而给人一气呵成的感觉。萧的剧本之前往往有一篇长序——这些序实际上是萧对于戏剧艺术创新的一个方面，是他的文学创作的一个组成部分——然而读起来并不觉得长，反而使人感到新见迭出，妙语连珠，想要一看到底，欲罢不能，这就是萧行文的速度所造成的效果。
+原：试以《人与超人》一剧的序言为例。此序采取了致《泰晤士报》戏剧评论员A.B.华尔克利的公开信的形式，其开始部分如下：
+引：My dear Walkley:
+引：You once asked me why I did not write a Don Juan play. The levity with which you assumed this frightful responsibility has probably by this time enabled you to forget it; but the day of reckoning has arrived: here is your play! I say your play, because qui facit per alium facit per se. Its profits, like its labor, belong to me: its morals, its manners, its philosophy, its influence on the young, are for you to justify. You were of mature age when you made the suggestion; and you knew your man. It is hardly fifteen years since, as twin pioneers of the New Journalism of
+原：7that time, we two, cradled in the same new sheets, began
+原：an epoch in the criticism of the theatre and the opera
+原：house by making it the pretext for a propaganda of our
+原：own views of life. So you cannot plead ignorance of the
+原：character of the force you set in motion. You meant me to
+原：épater le bourgeois; and if he protests, I hereby refer him
+原：to you as the accountable party.
+原：I warn you that if you attempt to repudiate your
+原：responsibility, I shall suspect you of finding the play too
+原：decorous for your taste. The fifteen years have made me
+原：older and graver. In you I can detect no such becoming
+原：change. Your levities and audacities are like the loves and
+原：comforts prayed for by Desdemona: they increase, even
+原：as your days do grow. No mere pioneering journal dares
+原：meddle with them now: the stately Times itself is alone
+原：sufficiently above suspicion to act as your chaperone;
+原：and even The Times must sometimes thank its stars
+原：that new plays are not produced every day, since after
+原：each such event its gravity is compromised, its platitude
+原：turned to epigram, its portentousness to wit, its propriety
+原：to elegance, and even its decorum into naughtiness by
+原：criticisms which the traditions of the paper do not allow
+原：you to sign at the end, but which you take care to sign
+原：with the most extravagant flourishes between the lines. I
+原：am not sure that this is not a portent of Revolution. In
+引：eighteenth century France the end was at hand when men bought the Encyclopedia and found Diderot there. When I buy The Times and find you there, my prophetic ear catches a rattle of twentieth century tumbrils.
+引：(Man and Superman, Epistle Dedicatory)
+引：亲爱的华尔克利：
+引：有一次你问我为什么不写一个关于唐璜的剧本。这是一个责任大得可怕的问题，而你当时出之以轻浮，到现在大概已经忘了；可是清算的日子来了：这就是你要的剧本！我说是你的，因为遣人作犹己作也。剧本的赢利，如同它的写作之劳，是我的；剧本的寓意、态度、哲学、对青年的影响，则归你去辩护。你对我提出建议的时候已经年纪不轻，而你对于我这个人是清楚的。时间过去不到十五年，当时我们两人是新报刊文学的一对开路人，以同样的新闻纸为发迹的摇篮，开始了戏剧和歌剧评论的新纪元，方法是以评论为借口去宣传我们自己的人生观。所以你无法说对你发动的那股力量的性质不清楚。你是有意要我去触怒布尔乔亚；布尔乔亚如果抗议，我谨此声明该交代的一方是你。
+引：我警告你，如果你企图推卸责任，那我会疑心你是觉得我这剧本写得太正派了，不合你的口味。十五年过去，使我变得老了，也庄重了。可是在你的身上，我看不出这种恰当的变化。你的轻浮和你的放肆有似黛斯德蒙娜所祈求的爱和安慰：它们随着你的年岁而增长了。已经没有任何一家仅仅有开创精神的刊物敢于同你发生纠葛，只有稳重的《泰晤士报》一家才因名声无可指责，能做保护你的清白的老伴娘；但甚至《泰晤士报》也得感谢上苍，幸亏不是每天都有新剧上演，因为每有上演，它的庄严就受到损害：它的套话变成了警句，它的板重变成了机智，它的拘礼变成了文雅，甚至它的正经变成了放荡，由于登出了你的戏剧评论；虽然《泰晤士报》的老规矩不让你在评论的末尾署名，但你却设法在字里行间用最放肆的笔姿写下了你的姓氏。我不知道这是不是革命的预兆。在18世纪的法国，当人们买一套百科全书而发现其中有狄德罗，末日已经临近了。当我买一份《泰晤士报》而发现其中有你，我的有预感的耳朵也听到了20世纪押送死刑犯的车轮滚动的声音。
+原：这段话真是写得笔酣墨饱，毫无顾忌地但又文雅地开华尔克利的玩笑，又回忆了同他的友谊，表示“我们两人都是新评论的开路人”，讽刺的真正对象是伦敦《泰晤士报》，而在讽刺的过程里又间接地颂扬了华尔克利的优点。文中提到黛斯德蒙娜也得体，因为华尔克利也常评论莎士比亚戏剧的演出，把他比她显得滑稽，却只会令他高兴。倒是最后说到革命是奇峰突起，但又把华尔克利比作狄德罗，故意小题大做，正是萧的本色。
+原：这封公开信是用小品文的笔调写的，但又不同于19世纪的小品文，即：行文的速度更快，这就是不同的一点。试看第二段No mere pioneering journal（“已经没有任何一家仅仅有开创精神的刊物……”）起始的一个长句内有八个从句，共计100字，但长而不乱，层次井然，从意义上讲必须一口气读完，从节奏上讲也使人乐于顺畅地一念到底——这就是萧的速度的魅力。
+原：从这里我们可以进而讨论萧的散文的另一特点：节奏。许多英国演员乐于演萧的戏剧，原因之一是觉得他写的台词好念也好记，这当中就有节奏因素。爱拉提琴的大科学家爱因斯坦也说过：萧的剧本里的一个字就像莫扎特乐曲里的一个音符（亨特生：《萧伯纳：花花公子与先知》，第31页）。实际上，萧是用歌剧手法来写剧本，场面安排得像是对唱、三重唱、四重唱等等的交替。他可以说是在戏剧里加入了他所熟知的古典音乐的成分。他的散文也是富于音乐感的散文——这一点会使那些以为他的剧本只有干巴巴的说教而没有艺术的滋润的人感到意外。节奏需要耳朵来听，用文字来谈是不易的，但是我们可以用下面这段台词为例：
+引：Keegan: In my dreams it is a country where the State is the Church and the Church the people: three in one and one in three. It is a commonwealth in which work is play and play is life: three in one and one in three. It is a temple in which the priest is the worshipper and the worshipper the worshipped: three in one and one in three. It is a godhead in which all life is human and all humanity divine: three in one and one in three. It is, in short, the dream of a madman.
+引：(John Bull's Other Island, Act IV)
+引：我梦想的天堂是一个国家，里面政权就是教会，教会就是人民，三位一体，一体三位。它是一个共和国，里面工作就是游戏，游戏就是生活，三位一体，一体三位。它是一座大庙宇，里面祭司就是礼拜者，礼拜者就是受礼者，三位一体，一体三位。它也是一种神格，里面一切生命都有人性，而一切人都有神性，三位一体，一体三位。总而言之，它是一个疯人的梦想。
+引：（《英国佬的另一个岛》，第4幕，林浩庄译文）
+原：即使我们只读译文，也会感到这里有明显的节奏：重复而又变化，每一变化带来新的思想，这节奏是与意义密切结合的，不只是语词的节奏，同时也是心灵的节奏。
+原：萧的节奏并无固定模式，而是随着人物身份、性格而变，随着剧情而变，有伸展，有对照，一场一幕中都有若干层次，整个剧本的结构如歌剧。《匹克梅梁》之所以那样容易改编成为歌剧《我的美丽夫人》，而且取得巨大成功，一个原因就在于原剧有这种内在的音乐结构。
+原：由于上述种种，萧的作品不仅给人以教育，而且给人以乐趣。他的剧本，他的大量散文——从论著、序言到一挥而就的明信片——都能够强烈地吸引读者，使人一看无法放下。
+原：在这一切背后，有他的生活体验，他的智慧和艺术修养，而把它们融合为一的则是他的热情和想象力。萧有非凡的智力，但也有激情，而且是大的激情。这激情见于他对贫苦姑娘沦为娼妓的愤怒，见于他对于欧洲变成“伤心之家”的焦虑，见于圣女贞德在死前的觉悟：
+引：I will now go out to the common people, and let the love in their eyes comfort me for the hate in yours.
+引：(Saint Joan, Scene V)
+引：我现在要到普通人民当中去，让他们眼里的爱代替你们眼里的恨来安慰我。
+引：（《圣女贞德》，第5场）
+原：这难道不是最深切的情感？而在1950年出版的最后剧本《波扬家的亿万财产》里，已到生命尽头的萧还使我们了解另一种激情：
+引：And who dares say that mathematics and reasoning are not passions? Mathematic perception is the noblest of all the faculties! This cant about their being soulless, dead, inhuman mechanisms is contrary to the plainest facts of life and history. What has carried our minds farther than mathematical foresight?
+引：(Buoyant Billions, Act IV, The End)
+引：谁敢说在数学和理智的运用当中就没有激情？数学的洞察力是人类最高贵的才能！说数学和推理没有灵魂，说它们是死的、无人性的机械东西之类的胡诌完全违反了人生和历史的最基本的事实！试问有什么能比数学的预见力把人的思想推进得更远？
+引：（《波扬家的亿万财产》，第4幕）
+原：在这里，萧的智慧和想象力的触须就越过文学而进入现代科学的领域了。这样的话也正是玻耳等20世纪大科学家说过的。在人的努力的最高层，文学与科学发现难分彼此，同样是人的想象力的最辉煌产物。
+原：所以尽管萧饱受现代派的揶揄——艾略特说他是“一个从青春发育期起就已不再成长的艺术家”（《标准》杂志，1926年1月号），另一位评论家甚至说他“将易卜生当作私生子来维持他自己感情上的野蛮主义”（《标准》杂志，1934年10月号）——真正现代的、站在人类智慧和想象力的前沿的是他。
+原：而且他的头脑始终活跃，不断使人们感到惊奇。他不只熟知易卜生，他也了解契诃夫，《伤心之家》就是仿契诃夫之作。他不掉书袋，然而对于整个欧洲的古今重要名著都曾涉猎。他注意哲学和科学的新思潮，自己也创了一个“创造进化论”。他对音乐更是有内行的了解，自已弹过多年钢琴，写报刊文章是以卓越的音乐和歌剧评论起家的。他不常品评文学作品，但偶然谈起总能打破学院旧说，发现新的意义和新的深度，例如济慈在《伊莎贝拉》一诗里的一节谈“算账的人们”的诗：
+引诗：Why were they proud? . . .
+引诗：. . .Because red-lined accounts
+引诗：Were richer than the songs of Grecian years?
+引诗：他们何必骄傲？……
+引诗：…可是因为有红格账本
+引诗：比希腊时代的诗歌更动听？
+原：使他感到这是用英国人习惯的语言说出了《资本论》里关于剥削的道理。而当他把班扬和莎士比亚加以比较，指出两者人生观的巨大差别——“时髦作家”莎士比亚的英雄们“在世上只看见个人目标”，而“野地讲道者”班扬则写人能在面对死亡、回顾艰苦斗争的一生旅程而仍然说“我还是不悔”——又有哪位莎学者能够反驳？
+原：自然，像萧这样一位一生不断在说话——不论在作品里，还是在生活里——的人，不可能没有说过错话、过火的话、自我鼓吹的话；他所谈到的政治、经济、社会见解，有不少早为时间淘汰；他的作品也是良莠不齐，有些近乎开玩笑的剧本（如《她怎样向丈夫说谎》之类）会使任何作者事后汗颜。他是英国现代最引起争议的作家之一；由于活得太长，在过了中年之后已经有人厌腻他，等到1950年去世，又出现了一般作家常有的名声低落时期。但是这个时期也已过去了。从60年代起，《圣女贞德》、《鳏夫的房产》等剧相继重演，1969年国家剧院演出全部《回到麦修色拉》；到了70年代中期，萧的全部主要剧本，除了《安乔克里斯与狮子》是唯一例外，都在伦敦舞台上重新演出了。这是一次非同小可的重新认识。萧的智慧、幽默、才情，通过对话，也就是通过他的无可比拟的散文，把喜悦送进了另一代观众的心田里。这样的作家，这样的散文，在整部英国文学史上都是不多见的。
+小题：作为散文家的罗素
+原：勃特伦·罗素（Bertrand Russell, 1872——1970）在现代思想史上占有重要位置。他活到98岁，长长的一生中著述极多，其特点是：1.他是一个苏格拉底式的“市场”（而不是“书斋”）哲学家，关心当代大事，参加政治活动，因反对第一次世界大战而坐牢，晚年又因反对原子武器而发起抗议运动，后来又反对越南战争。2.在哲学本门中，他既是英国传统的发扬者，又是现代数理逻辑的奠基人。3.他的散文也写得极好。
+原：他曾于1921年来中国，在北京大学等处讲学，“度过远离欧洲紊乱的十分快乐的一年”。中国哲学界也有张申府、金岳霖等人专门研究过他的哲学。
+原：作为一个散文家，他力求想得清楚，说得准确，曾经写道：
+引：I have tried to extend the exact and demonstrative methods of mathematics and science into regions traditionally given over to vague speculation. I like precision. I like sharp outlines. I hate misty vagueness. For some reason I do not profess to understand, this has caused large sections of the public to think of me as a cold person destitute of passion. It seems to be supposed that whoever feels any passion must enjoy self-deception and choose to live in a fool's paradise on the ground that no other sort of paradise is attainable. I cannot sympathise with this point of view.
+引：(Portraits from Memory, 1956, p. 56)
+引：我试着把数学和科学的准确的演示方法带到一向只有模糊的推测的领域里去。我喜欢准确，轮廓分明，而恨迷雾般的模糊。不知为什么——我自己不懂原因何在——这使公众中一大部分人把我看成一个缺乏热情的冷淡的人。似乎人们以为一个热情的人必须陶醉于自我欺骗，愿意生活在一种愚人的天国中，由于没有任何其他天国可得。我不能同情这种观点。
+引：（《记忆中的画像》，1956，第56页）
+原：其实他是一个热心的人，相信世界是会变好的：
+引：. . . But by whatever arduous road, I am convinced that the new wisdom which the new world requires will be learnt sooner or later, and that the best part of human history lies in the future, not in the past.
+引：(Ibid., p. 17)
+引：但是不论路途如何崎岖，我深信新世界迟早会学到它所需的新智慧，而历史的最好部分也在将来，不在过去。
+引：（同上书，第17页）
+引诗：关键在于知识和爱：
+引：The good life is one inspired by love and guided by knowledge. . . . Although both love and knowledge are necessary, love is in a sense more fundamental, since it will lead intelligent people to seek knowledge, in order to find out how to benefit those they love. . . . Delight without well-wishing may be cruel; well-wishing without delight easily tends to become cold and a little superior.
+引：(Basic Writings, pp. 372–373)
+引：美好生活由爱来激励，受知识指导。……尽管爱与知识都必要，但在某种意义上爱更重要。因为爱会引导聪明的人去寻求知识，看看怎样能使他们所爱的人得益。……没有善良愿望的喜悦可能是残酷；没有喜悦的善良愿望容易变得冷漠和有那么一点高人一等。
+引：（《基本文集》，梅仁毅译文，第372——373页）
+原：他不是冷漠的，倒是很有风趣，只不过不能容忍荒谬。他举了一个例子：
+引：. . . for instance, the nuns who never take a bath without wearing a bathrobe all the time. When asked why, since no man can see them, they reply, “Oh, but you forget the good God." Apparently they conceive the Deity as a Peeping Tom, whose omnipotence enables Him to see through bathroom walls, but who is foiled by bathrobes. This view strikes me as curious. (“An Outline of Intellectual Rubbish”, Basic Writings, p. 76)
+引：譬如说那些修女，她们洗澡时总要穿着浴衣。当有人提出，既然没有男人能看见她们，为什么还要穿呢？她们的回答是：“喔，但你们忘记了善良的上帝。”很显然，她们把上帝想象成偷看的汤姆了。上帝是万能的，他可以透过澡堂的墙壁看见里面的活动，却在浴衣前面毫无办法。这种看法令我惊讶。
+引：（《基本文集》，梅仁毅译文，第76页）
+原：他又进而论述教会人士对于“罪过”的看法的荒谬：
+引：The whole conception of “sin” is one which I find very puzzling, doubtless owing to my sinful nature. If “sin”consisted in causing needless suffering, I could understand, but on the contrary, sin often consists in avoiding needless suffering. Some years ago, in the English House of Lords, a Bill was introduced to legalize euthanasia in cases of painful and incurable disease. The patient’s consent was to be necessary, as well as several medical certificates. To me, in my simplicity, it would seem natural to require the patient's consent, but the late Archbishop of Canterbury, the English official expert on sin, explained the erroneousness of such a view. The patient's consent turns euthanasia into suicide, and suicide is sin. Their Lordships listened to the voice of authority, and rejected the Bill. Consequently, to please the Archbishopand his God, if he reports truly,—victims of cancer still have to endure months of wholly useless agony, unless their doctors or nurses are sufficiently humane to risk a charge of murder. I find difficulty in the conception of a God who gets pleasure from contemplating such tortures; and if there were a God capable of such wanton cruelty, I should certainly not think Him worthy of worship. But that only proves how sunk I am in moral depravity. (“An Outline of Intellectual Rubbish”, Basic Writings, p. 76)
+引：我对整个“罪过”的概念感到不解，这当然是由于我本性有罪。如果“罪过”在于引起不必要的痛苦折磨，我可以理解；但恰恰相反，“罪过”往往在于避免不必要的痛苦折磨。几年前在英国上院，有一提案，主张遇到痛苦的不治之症时，采用无痛苦致死术是合法的。当然要取得病人的同意，还需要几份医生证明。对我这样一个头脑简单的人来说，取得病人同意是理所当然的，但已故的坎特伯雷大主教，在“罪过”问题上的英国官方专家，指出这种看法是荒谬的。病人的同意使无痛致死术变成自杀，而自杀是一种罪过。上院的爵爷们听从权威的意见，否决了提案。于是，使大主教——和他的上帝，如果他是真实地反映了上帝的看法的话——高兴的是癌症患者只好忍受好几个月完全没必要的痛苦折磨，除非他们的大夫或护士十分仁慈，甘冒杀人的罪名。我难以设想有一个从观看这种折磨中得到乐趣的上帝；如果确有一个上帝会残酷到这样不讲道理的地步，我肯定认为他不值得崇敬。不过这只能说明我在道德上已堕落到何种程度。
+引：（《基本文集》，梅仁毅译文，第76页）
+原：这里罗素运用了反讽手法，颇有斯威夫特之风。
+原：而他也真是以斯威夫特为散文楷模，原来他一直追求明晰精练的风格：
+引：I wish to say everything in the smallest number of words in which it could be said clearly. . . . I would spend hours trying to find the shortest way of saying something without ambiguity, and to this aim I was willing to sacrifice all attempts at aesthetic excellence.
+引：A style is not good unless it is an intimate and almost involuntary expression of the personality of the writer, and then only if the writer's personality is worth expressing. But although direct imitation is always to be deprecated, there is much to be gained by familiarity with good prose, especially in cultivating a sense for prose rhythm.
+引：(Basic Writings, p. 65)
+引：我希望用最少的字把每件事讲清楚。……我常常花上好几个小时，寻找一种最简短的办法来清楚表达一件事。为了这个目的，我宁愿放弃对文章优美的要求。
+引：只有当风格直接地、几乎是不自觉地表达作者的个性时，这种风格才算是好的，当然也只有当作者的个性是值得表达的。虽然直接模仿一直被认为是不可取的，但熟读好的散文使人得益不浅，特别在培养散文的节奏感方面。
+引：（《基本文集》，梅仁毅译文，第65页）
+原：在另一地方，他又说：
+引：Gradually, . . . I have come to prefer the 18th century to the 17th, but it is still the early 18th century that I like best—Swift, and (in his way) Defoe. From the age of about 16 onwards, I formed the habit, in thought, of turning a sentence over and over in mind, until I had a combination of beauty, clarity, and rhythm. I would do this with every idea that came into my head. Brevity, especially, I always greatly desired.
+引：(Life, p. 504)
+引：逐渐地，……我喜爱上了18世纪而不是17世纪，但我最喜爱的是18世纪初期——斯威夫特，以及（在一定程度上）笛福。从十六岁起，我就在思想上形成一种习惯，在脑子里对一句话反复思考，直到取得一种优美、清晰和韵律的统一。我对头脑里出现的每一思想都如此对待，尤其追求简洁。
+引：（《罗素生平》，梅仁毅译文，第504页）
+原：这就清楚表明，平易散文的那条线从笛福、斯威夫特一直延伸到罗素。
+原：用了这样的散文，平易、简练而又风趣地，罗素不仅讲哲学，还谈人生、艺术、文学、历史，评论时局，回忆过去，有许多深刻的观察、精辟的见解。仅在他晚年所写的《记忆中的画像》一书里就有许多好例子：
+引：The world of Odyssey is attractive. One sails from island to island and always finds a lovely lady ready to receive one. But nowadays immigration quotas interfere with this sort of life.
+引：(p. 15)
+引：奥德赛（荷马史诗）的世界是有吸引力的。一个人可以从一个岛驶向另一岛，而每处都有美丽的女士准备接待他。可是现在有移民限额，这就干扰了这种生活。
+引：（第15页）
+引：I think the essence of wisdom is emancipation, as far as possible, from the tyranny of the here and the now.
+引：(p. 162)
+引：我以为智慧的要素在于尽可能从此时此地的压制下解放出来。
+引：（第162页）
+引：I think children need a fixed routine, though there should be days when it is not carried out. I think also that, if a person when adult is to be able to fit into a society, he must learn while still young that he is not the centre of the universe and that his wishes are often not the most important factor in a situation. I think also that the encouragement of originality without technical skill, which is practised in many progressive schools, is a mistake. There are some things that I like very much in progressive education, especially freedom of speech, and a freedom to explore the facts of life, and the absence of a silly kind of morality which is more shocked by the utterance of a swear-word than by an unkind action. But I think that those who have rebelled against an unwise discipline have often gone too far in forgetting that some discipline is necessary. This applies more especially to the acquisition of knowledge.
+引：(p. 14)
+引：我以为儿童需要一种固定的生活制度，不过有些日子可以不执行。我也以为一个人如果要在长大时适合社会，那么小时候就应该了解他不是宇宙的中心，他的愿望也往往不是一个场合里最重要的因素。我还觉得在许多进步学校里所实行的鼓励独创性而不注意技术训练是一个错误。进步教育里有些东西我很喜欢，特别是说话自由，可以无拘束地探索人生的实际，没有那种把说一个脏字眼看得比干一件不仁慈的事更坏的可笑的道德观。但我又认为那些反抗不明智的纪律的人往往又做得太过分，忘记了某些纪律是必要的，特别在知识的获取方面。
+引：（第14页）
+引：It is commonly urged that a point of view such as I have been advocating is incompatible with vigour in action. I do not think history bears out this view. Queen Elizabeth I in England and Henry IV in France lived in a world where almost everybody was fanatical, either on the Protestant or on the Catholic side. Both remained free from the errors of their time and both, by remaining free, were beneficent and certainly not ineffective. Abraham Lincoln conducted a great war without ever departing from what I have been calling wisdom.
+引：(p. 163)
+引：常有人说，我所提倡的那种观点使得行动无力。我以为历史并不支持这种说法。英国的伊丽莎白女王和法国国王亨利四世都生活在一个几乎人人都是狂热分子的世界里，不是站在新教立场就是站在天主教立场，而他们两人都能避免他们时代的错误，由于这样反而做了有益的事，而且肯定不是没有力量的。亚伯拉罕·林肯领导了一场大规模战争，而片刻也没有离开我所称的智慧。
+引：（第163页）
+原：这里所说的他的观点是明智而带点怀疑主义的人生哲学，正是狂热的反面。然而罗素又承认有英雄主义的行为，有伟大的品质，有戏剧性的事件，真正该反对的是平庸和一律化：
+引：Heroic lives are inspired by heroic ambitions, and the young man who thinks there is nothing important to be done is pretty sure to do nothing important.
+引：(p. 187)
+引：英雄的生涯是受英雄的壮志激励的，一个认为没有大事可干的青年必定成不了大事。
+引：（第187页）
+原：罗素像斯威夫特一样，注意把恰当的词放在恰当的位置上，总是把最警策的一句放在一段的最后，有时是小结前面所谈，有时是奇峰突起似的端出新见。
+引：All forms of greatness, whether divine or diabolic, share a certain quality, and I do not wish to see this quality ironed out by the worship of mediocrity.
+引：(p. 188)
+引：一切形式的伟大，不论属于神或属于魔，都有某种品质；我不愿看到这种品质被对于平庸的崇拜所削平。
+引：（第188页）
+引：People go to the movies, or listen to the radio, or watch television. They indulge a curious passion for changing their position on the earth’s surface as quickly as possible, which they combine with an attempt to make all parts of the earth's surface look alike.
+引：(p. 189)
+引：人们看电影，听广播，瞧电视。他们又沉浸于一种奇怪的爱好，喜欢尽快地变动他们在地球表面上的位置，而同时又力图使地球表面的所有部分都显得一个样子。
+引：（第189页）
+原：这最后一段话是指现代西方世界的人喜欢旅行，而所到之处又竭力移植他们自己的生活方式，说法的巧妙增加了它的讽刺力量。
+原：罗素对于历史著作的今昔之别，也发表过看法。我们记得，他本人写的《西方哲学史》就是历史著作。
+引：The decay in the writing of great histories is only part of the decay in the writing of great books. Men of science nowadays do not write books comparable to Newton's Principia or Darwin's Origin of Species. Poets no longer write epics.
+引：(p. 190)
+引：伟大历史著作的衰落只是伟大著作衰落的一部分。今天的科学之士写不出可同牛顿的《原理》或达尔文的《物种起源》相比的书。诗人们也不再写史诗。
+引：（第190页）
+引：Carlyle said about his history of the French Revolution that his book was itself a kind of French Revolution. This is true, and it gives the book a certain abiding merit in spite of its inadequacy as a historical record. As you read it, you understand why people did what they did, and this is one of the most important things that a history ought to do for the reader.
+引：(p. 183)
+引：卡莱尔谈到他的法国革命史时说那部书本身就是一次法国革命。这话是对的；正因这样，此书有一种持久的优点，尽管作为历史记录它并不合格。你读着它，就会了解人们为什么做了他们所做的，这正是一本历史书应该使读者做到的。
+引：（第183页）
+原：罗素也关心文学，不少作家是他的朋友。他也写下了一些对他们的看法。关于萧伯纳，他的评价是：
+引：Excellent as he was in controversy, he was not nearly so good when it came to setting forth his own opinions, which were somewhat chaotic until in his last years he acquiesced in systematic Marxism. Shaw had many qualities which deserve great admiration. He was completely fearless. He expressed his opinions with equal vigour whether they were popular or unpopular. He was merciless to those who deserve no mercy—but sometimes, also, to those who did not deserve to be his victims. In sum, one may say that he did much good and some harm. As an iconoclast he was admirable, but as an eikon much less so.
+引：(p. 75)
+引：他在辩论中十分出色，但表达自己的意见差一点，有点乱，到他晚年服膺系统的马克思主义才有所不同。他有许多值得大大赞美的品质。他完全无畏，总是有力地说出自己的看法，不论这看法是否受人欢迎。他无情地对待那些不值得怜悯的人，但是有时也同样对待一些不该受他攻击的人。总起来看，我们可以说他做了很多好事，但也造成一些损害。作为一个偶像的破坏者，他值得称赞；作为偶像本身，他就远不是那样值得称赞了。
+引：（第75页）
+原：而对于劳伦斯（《恋爱中的女人》、《查泰莱夫人的情人》等书的作者），他指出了其人的要害在于：
+引：He had a mystical philosophy of blood’which I disliked. There is', he said, another seat of consciousness than the brain—and nerves. There is a bloodconsciousness which exists in us independently of the ordinary mental consciousness. One lives, knows and has one's being in the blood, without any reference to nerves and brain. This is one half of life belonging to the darkness. When I take a woman, then the blood-percept is supreme. My blood-knowing is overwhelming. We should realize that we have a blood-being, a blood-consciousness, a blood-soul complete and apart from a mental and nerve consciousness.' This seemed to me frankly rubbish, and I rejected it vehemently, though I did not then know that it led straight to Auschwitz.
+引：(pp.106-107)
+引：他有一种关于“血液”的神秘哲学是我所不喜欢的。他说：“除了脑——和神经——之外，还有一个感觉中心，独立存在于一般的心的感觉之外。一个人生活，思想，存在于血液之中，同神经和脑子毫无关系。这是生命的一半，属于黑暗。当我占用一个女人，这血的感觉就变得至高无上，我的血的知觉也超越一切。我们应该认识我们有一个血的存在，血的感觉，血的灵魂，完整而独立于脑和心的感觉之外。”我认为这完全是胡说，曾经猛烈反对，不过当时我还不知道它会直接引向奥斯威辛（纳粹集中营）。
+引：（第106——107页）
+原：这最后一语——劳伦斯的思想如果发展下去最终会成为法西斯主义——是说得很重的，会有人赞成，但又显然会引起F. R.李维斯那样的文论家的激烈反对。
+原：他用同样锐利的笔法来品评他的同行哲学家。关于散他扬那——一位极有文才、在美学和哲学都有重要著作的思想家——他这样说：
+引：Santayana never seems to have felt that his loyalty to the past, if he could have caused it to become general, would have produced a lifeless world in which no new good thing could grow up. . . . What remains indubitable is that the new is never as mellow as the old, and that therefore the worship of mellowness is incompatible with the new excellence. It is for this reason that Santayana's merits are literary rather than philosophical.
+引：(p. 91)
+引：散他扬那似乎从来没有觉察到，如果他能把对过去的忠诚变得普遍，就会产生一个无生命的世界，任何新的好东西都无法在里面生长。•.••至今仍无疑问的是，新的东西永远不能像旧的东西那样成熟，因此崇拜成熟就无法适应新的卓越成就。这就是为什么散他扬那的优点是文学上的，而不是哲学上的。
+引：（第91页）
+原：如果说这是谈老一代的哲学家，那么对于50年代流行于英国的新的哲学流派，罗素也有批评。这一流派的人大部分是牛津大学教师，他们认为用普通语言就可说清哲学问题，无需专门术语，因此被称为“普通语言”派。罗素对他们的主张表示不能赞同，提出五条理由：1.这个理论不是真心话；2.它会被用来替那些只有古典语文教育而不懂数学、物理、神经学的人作辩护；3.提倡它的人口气中总有一点唯我独正的味道，像是谁反对它就是反对民主；4.它使哲学变得琐碎；5.它几乎不可避免地会使普通道理的含混糊涂在哲学家之间永久化。接着罗素写道：
+引：But let me take an example which is less unfair, say the question of immortality. Orthodox Christianity asserts that we survive death. What does it mean by this assertion? And in what sense, if any, is the assertion true? The philosophers with whom I am concerned will consider the first of these questions, but will say that the second is none of their business. I agree entirely that, in this case, a discussion as to what is meant is important and highly necessary as a preliminary to a consideration of the substantial question, but if nothing can be said on the substantial question it seems a waste of time to discuss what it means. These philosophers remind me of the shopkeeper of whom I once asked the shortest way to Winchester. He called to a man in the back premises:
+引：Gentleman wants to know the shortest way to Winchester.'
+引：Winchester?'an unseen voice replied.
+引：Aye.'
+引：Way to Winchester?
+引：Aye.'
+引：'Shortest way?'
+引：Aye.'
+引：Dunno.'
+引：He wanted to get the nature of the question clear, but took no interest in answering it. This is exactly what modern philosophy does for the earnest seeker after truth. Is it surprising that young people turn to other studies?
+引：(p. 157)
+引：让我们举一个比较公道的例子，如不朽问题。正统的基督教断言我们能超越死亡。这一断言是什么意思？在什么含义下（如果有任何含义的话）这一断言是真的？我所谈的那些哲学家会考虑第一个问题，而说第二个问题与他们无关。我完全同意：在这种情况下讨论一句话是什么意思是重要的，作为考虑实质问题的前奏也是十分必要的，但是如果对实质问题不置一词，那么讨论一句话是什么意思就是白费时间。这些哲学家使我想起一个商店老板，有一次我问他去温彻斯特最近的路怎样走，他向店堂后面一个人高声喊道：
+引：“一位顾客问去温彻斯特的最近的路。”
+引：“温彻斯特？”一个看不见的人回答。
+引：“是。”
+引：“去温彻斯特的路？
+引：“是。”
+引：“最近的路？”
+引：“是。”
+引：“不知道。”
+引：这个人想把问题的性质弄清楚，但对于回答问题本身不感兴趣。这就是现代哲学如何对待寻求真理的人。能怪青年人转而研究别的学问么？0（第157页）
+原：这是一段别开生面的文章。有趣的是，不少这些“普通语言哲学家”实是罗素一度的门生或门生的门生，而他用来批评他们也是用了完全不含术语的“普通语言”。
+原：罗素涉及的方面广，成就大，散文也确是写得简洁、透彻，然而他却常有寂寞之感。这也在《记忆中的画像》一书里有多处流露。
+原：他这样写第一次世界大战宣告停战那一天的情景：
+引：At eleven o’clock, when the armistice was announced, I was in Tottenham Court Road. Within two minutes, everybody in all the shops and offices had come into the street. They commandeered the buses, and made them go where they liked. I saw a man and a woman, complete strangers to each other, meet in the middle of the world and kiss as they parted. The crowd rejoiced and I also rejoiced. But I remained as solitary as before.
+引：(p. 34)
+引：十一点，停战协定宣布的时候，我正走在托顿姆考特路上。在两分钟之内，所有店铺和办公室的人都涌到街上。他们截住了公共汽车，要它们开向他们要去的地方。我看见一个男人和一个女人互不相识，在街心遇到，彼此亲吻又走开。群众欢庆，我也欢庆。但我仍然同以前一样感到寂寞。
+引：（第34页）
+原：这寂寞是有哲学根子的：
+引：Always the sceptical intellect, when I have most wished it silent, has whispered doubts to me, has cut me off from the facile enthusiasms of others, and has transported me into a desolate solitude.
+引：(p. 38)
+引：总是有怀疑主义的智慧，在我最希望它静默的时候，向我低声诉说着它的疑心，这就把我从别人的轻易的乐观分割开来，把我带进一个荒凉的寂寞境地。
+引：（第38页）
+原：只是到了第二次世界大战前夕，这情况才有所好转：
+引：Underlying all occupations and all pleasures, I felt from early youth the pain of solitude. This feeling of isolation, however, has grown much less since 1939, for during the last fifteen years I have been broadly in agreement with most of my compatriots on important issues.
+引：(p. 39)
+引：在所有的工作和乐趣下面，我从青年早期起就感到寂寞的痛苦。只是从1939年起，我的孤立感大为减少了，因为在最近十五年里我在大问题上同多数同胞的意见大体一致。
+引：（第39页）
+原：这话是在1954年写的。之后，罗素又工作和抗争了16年。这是他参加反对原子武器、反对越南战争、同萨特等人组织国际战争罪犯审判法庭的并不平静的岁月。寂寞或不再感到孤立，正确或错误，他在晚年仍然是一个热切关心人类命运的哲学家。
+小题：布卢姆斯伯里街上的高层知识圈
+原：大约1905年左右，即在萧已经写了从《鳏夫的房产》到《巴巴拉少校》等十几个剧本，新戏剧已经发展成为一股力量的时候，伦敦英国博物馆附近布卢姆斯伯里街上一座房子里常有一批高层知识分子在谈艺论文。屋子的主人是思想史家莱斯利。斯蒂芬的一对女儿，姐姐是画家，妹妹是小说家兼文评家，即后来出名的弗琴尼亚·吴尔夫，座上客中有经济学家凯恩斯，传记作家斯屈奇，小说家E.M.福斯特，艺术史家罗杰·弗赖，艺术评论家克赖夫·贝尔，社会学家莱昂纳特·吴尔夫，等等，全与剑桥大学有点关系，全奉行剑桥哲学家G. E.摩尔所说的：“最有价值的东西是人的交往的乐趣和对美的东西的享受。……这两者形成社会进步的合理的最终目的。”
+原：凯恩斯描述过这些人当时的精神状态，说摩尔的影响对他们是“一个文艺复兴的开始，在新大陆上开辟了新天堂，而我们则是新的制度的前驱，我们什么也不怕。……除了精神状态之外，一切都不重要。……这种精神状态包括在无限的、热烈的沉思默想和感情交流之中，与过去和将来没有多大联系。……热烈的沉思默想和感情交流的合适对象是心爱的人，美和真理。一个人生活的主要目的是爱，美的创造和享受，以及对知识的追求。在这三者中间，爱绝对是第一位的”（《我早期的信仰》）。
+原：这些人全有才，不少在本门业务里达到极高造诣，合起来代表英国资产阶级知识界在20世纪初期的最高文明层。
+原：他们追求艺术上的新颖表现，同当时正在横扫欧洲大陆的哲学、建筑、绘画、音乐、舞蹈、诗歌等等的新潮是合流的。他们多数是能文之士，写起文章来也反对维多利亚时期的一套，追求新的内容和新的表现方法。
+原：当然各人表现不一，我们就从凯恩斯说起。
+原：约翰·梅纳德·凯恩斯（John Maynard Keynes，1883——1946）是大经济学家，至今影响未灭，但又不同于一般的经济学家，十分关心新思潮、新艺术。上引文章中所说的“精神状态”首先就是他自己的。他有绝好的文笔，写经济文章能够做到文字精练，通俗易懂，如这样论述节俭与进取精神的关系：
+引：It has been usual to think of the accumulated wealth of the world as having been painfully built up out of that voluntary abstinence of individuals from the immediate enjoyment of consumption, which we call Thrift. But it should be obvious that mere abstinence is not enough by itself to build cities or drain fens. The abstinence of individuals need not increase accumulated wealth;it may serve instead to increase the current consumption of other individuals. Thus the thrift of a man may lead either to an increase of capital-wealth or to consumers getting better value for their money. There is no telling which, until we have examined another economic factor. Namely, Enterprise. It is Enterprise which builds and improves the world's possessions. . . . Thus Thrift may be the handmaid and nurse of Enterprise. But equally she may not. And, perhaps, even usually she is not. . . . For the engine which drives Enterprise is not Thrift, but Profit.
+引：(A Treatise on Money, 1930)
+引：通常认为当今世界的财富是由于个人自愿进行节制，放弃眼前的消费而小心积累起来的，这也就是我们所说的节俭。应该看到，单纯的节制本身不能建造城市，也不能排干沼泽。个人的节制并不必然地增加财富的积累；它很可能有助于别的人增加当前消费。因此，一个人的节俭可能导致资本财富的增加，也可能导致消费者花同样的钱买更多更好的东西。只有在研究了另一个经济因素，即进取精神之后，我们才能讲结果会是前者还是后者。进取精神建造了、改善了世界上的财产。……所以说，节俭可以是进取精神的仆人和护理人，同样地，也可以不是。也许，更为经常的则是不是。……因为进取精神的动力不是节俭，而是利润。
+引：（《论货币》，梅仁毅译文，1930，本节下同）
+原：他不只会写经济文章，还善于描绘人物，见于《人物小传集》，也散见《巴黎和会的经济后果》等书，所写的有政界、经济学界的著名人物和他在剑桥大学国王学院的朋友，等等，写得既生动，又有深度。如这样写第一次世界大战前的英国首相阿司奎斯即牛津勋爵：
+引：Lord Oxford possessed most of the needed gifts of a great statesman except ruthlessness towards others and insensitiveness for himself. One wonders whether in the conditions of the modern age a man so sensitive as he was will ever again be robust enough to expose himself to the outrages of public life. Lord Oxford protected his sensitiveness by silence, by totally refraining from retort or from complaint. He absolutely rejected the aid or the opportunities of the venal press. He could be the leader of a nation or of a party; he would hasten to protect a friend or a colleague, but he disdained to protect himself to a degree scarcely compatible with the actual conditions of contemporary life. Yet it was probably this course of behaviour, this element of character, which, increasingly with years, moulded for him the aspect of dignity, the air of sweetness and calm, the gentle ruggedness of countenance, which those who knew him after he had finally left office will carry in their memories as characteristically his.
+引：(Essays in Biography, Collected Writings, X, p. 38)
+引：牛津勋爵具备了一个伟大政治家所需要的大部分才能，但他缺少两样：一是对别人不够狠，二是脸皮不够厚。人们要问在现今时代的条件下，像他这样对外界看法敏感的人怎么还能坚强到再去经受政治生活的凌辱。牛津勋爵用沉默，决不驳斥，也不埋怨，来保护他的敏感。他绝对拒绝求助于可以收买的报纸，也不屑利用它们。他可以领导一个国家或政党，可以立即保护一个朋友或同僚，但却讨厌保护自己，达到与现代生活的实际几乎不相适应的程度。然而，也许就是这种行为方式，这种性格特点，随着时间的推移，塑造了他庄重的神色，镇定、亲切的风度，温和而又坚毅的表情。在他最后卸职以后，人们仍然记得这些专属于他的特点。
+引：（《人物小传集》，《全集》，第10卷，第38页）
+原：这种写法，着重性格分析，从中也透露出英国政界的情况，而不谈个人私事，格调高，而文笔则典雅，也常有警句，但又超乎一般的舞文弄墨之上，着眼在准确与深刻。他也善于对比，常有妙喻，例如这样论述两位经济学家的区别：
+引：Jevons saw the kettle boil and cried out with the delighted voice of a child; Marshall too had seen the kettle boil and sat down silently to build an engine.
+引：(Collected Writings, X, p. 195)
+引：杰文斯看见壶开了，高兴得像孩子似的叫了起来；马歇尔也看见壶开了，却悄悄地坐下来造了一部蒸汽机。
+引：（《全集》，第10卷，第195页）
+原：更有名的，是他对于1919年巴黎和会四巨头特别是美国总统威尔逊的描述：
+引：When President Wilson left Washington he enjoyed a prestige and a moral influence throughout the world unequalled in history. His bold and measured words carried to the peoples of Europe above and beyond the voices of their own politicians. The enemy peoples trusted him to carry out the compact he had made with them; and the allied peoples acknowledged him not as a victor only but almost as a prophet. In addition to this moral influence, the realities of power were in his hands. The American armies were at the height of their numbers, discipline, and equipment. Europe was in complete dependence on the food supplies of the United States; and financially she was even more absolutely at their mercy. Europe not only already owed the United States more than she could pay; but only a large measure of further assistance could save her from starvation and bankruptcy. Never had a philosopher held such weapons wherewith to bind the princes of this world. How the crowds of the European capitals pressed about the carriage of the President! With what curiosity, anxiety, and hope we sought a glimpse of the features and bearing of the man of destiny who, coming from the West, was to bring healing to the wounds of the ancient parent of his civilisation and lay for us the foundations of the future! . . .
+引：The disillusion was so complete that some of those who trusted him most hardly dared speak of it. Could it be true? they asked of those who returned from Paris. Was the Treaty really as bad as it seemed? What had happened to the President? What weakness or what misfortune had led to so extraordinary, so unlooked-for a betrayal? . . .
+引：The Old World was tough in wickedness, anyhow; the Old World's heart of stone might blunt the sharpest blade of the bravest knight-errant. But the blind and deaf Don Quixote was entering a cavern where the swift and glittering blade was in the hands of the adversary.
+引：(Collected Writings, X, p. 20)
+引：威尔逊总统离开华盛顿时，他在世界上所享有的声望和道义的影响，历史上从未有过。他大胆而审慎的讲话，超过欧洲各国政治家的声音，传到各国人民耳中。敌对国人民信任他，相信他能执行达成的协议。同盟国人民不仅把他当成胜利者，而且几乎视为先知。除了道义的影响，他还握有现实的力量。美国军队在数量上、纪律上和装备上都处于顶峰。欧洲完全依赖美国的粮食供应；财政上更是听由美国摆布。欧洲不仅对美国的债务已经大大超过其偿还能力，而且只有靠美国提供更大量的援助，才能避免饥饿和破产。从来没有一个哲学家拥有这么多的武器，可以使世间的王公们就范。欧洲各国首都的民众拥向总统的坐车，这是多么动人的情景啊！我们又是带着什么样的好奇心、焦虑和希望，想看一眼这个命运之神的身影和外貌。这个来自西方的命运之神是来医治他自己国家文明的古老母亲的创伤的，是来给我们奠定未来基础的！……
+引：人们彻底失望了。某些最信任他的人都不敢谈起此事。这可能是真的么？他们问巴黎回来的人。条约真的像所说的那样坏么？总统怎么啦？究竟是什么导致这种惊人的、意想不到的背叛？……
+引：不管怎么说，旧世界的邪恶是根深蒂固的。旧世界的铁石心肠可以挫钝最勇敢的骑士游侠的最锋利的宝剑。而这个又瞎又聋的堂·吉诃德却是在敌人手握闪闪发光的锋利的宝剑的情况下，走进洞穴的。
+引：（《全集》，第10卷，第20页）
+原：这里将威尔逊所引起的希望之高写得充分，后来他的失败也就更加显得是一大悲剧，最后一段则是写他如何斗不过老奸巨猾的劳合·乔治之类，写法虽然文学化了一些，但用意不在炫耀，堂·吉诃德是一个人人都知的现成例子，借用来形容威尔逊单枪匹马想以他的理想主义改造旧世界而终于不敌旧世界的邪恶，也是适合的。
+原：＊＊＊
+原：凯恩斯写的短篇传记着重人物性格分析，虽然生动、警辟，基本上还属于17世纪著作里的人物特写（characters）的传统。打破这个传统，把传记写成艺术精品的则是同他一样出入布鲁姆斯贝里街上那所屋子的斯屈奇。
+原：里顿·斯屈奇（Lytton Strachey，1880——1932）写的作品不少，传记就有三部，一是成名作《显要的维多利亚时期人物》（1918），一是巩固他的声誉的《维多利亚女王传》(1921），第三部《伊丽莎白与艾撒克斯》（1928）则因虚构较多，渲染也过分，反为人病。不过三书都写得生动有趣，可读性极高。
+原：能够做到这一点，主要原因在于：所挑选的人物代表社会生活的一个重要方面，而且各有性格特点，例如《显要的维多利亚时期人物》包括一个红衣主教，一个改革英国贵族中学教育的学者，一个去克里米亚前线救护伤兵的名门闺秀，一个镇压过太平军后来死在苏丹人矛下的英国将军。其次是作者利用弗洛伊德的学说对人物作了细微深入的心理分析，揭出他们秘密的动机和愿望，透露他们的弱点，例如红衣主教霸道，名门闺秀仗势欺人，而将军则私下贪杯，这就同以前的英雄崇拜式的“正式”传记不一样，显出布鲁姆斯贝里高层知识分子的反偶像精神。
+原：至于斯屈奇的文笔，除了会叙述经过，会描绘细节，最大的特点是能在字里行间传达一种嘲讽口气。
+原：例如在《维多利亚女王传》（Queen Victoria,1921）里，在写到女王的丈夫阿尔伯特亲王的时候，有这样一段：
+引：A royal commission was about to be formed to enquire whether advantage might not be taken of the rebuilding of the Houses of Parliament to encourage the Fine Arts in the United Kingdom; and Peel, with great perspicacity, asked the Prince to preside over it. The work was of a kind which precisely suited Albert; his love of art, his love of method, his love of coming into contactclose yet dignifiedwith distinguished men—it satisfied them all; and he threw himself into it con amore. Some of the members of the commission were somewhat alarmed when, in his opening speech, he pointed out the necessity of dividing the subjects to be considered into “categories”—the word, they thought, smacked dangerously of German metaphysics; but their confidence returned when they observed His Royal Highness’s extraordinary technical acquaintance with the processes of fresco painting. When the question arose as to whether the decorations upon the walls of the new buildings should, or should not, have a moral purpose, the Prince spoke strongly for the affirmative. Although many, he observed, would give but a passing glance to the works, the painter was not therefore to forget that others might view them with more thoughtful eyes. This argument convinced the commission, and it was decided that the subjects to be depicted should be of an improving nature. The frescoes were carried out in accordance with the commission's instructions, but unfortunately before very long they had become, even to the most thoughtful eyes, totally invisible. It seems that His Royal Highness's technical acquaintance with the processes of fresco painting was incomplete.
+引：(ch. IV)
+引：为了研究是否可以利用重建国会两院的机会鼓励联合王国的艺术的问题，即将成立一个皇家委员会。首相庇尔凭他的敏锐的判断力，邀请亲王担任委员会主席。这正是一项适合阿尔伯特的工作：他爱好艺术，他办事讲究方法，他喜欢接触——密切而又不失身份地——显要人物，这些都能在这工作里得到满足。果然，他带着热爱投入了它。他在委员会第一次会的开场白里说到该把要讨论的题目分成“范畴”，有的成员有点害怕了，因为他们认为这一名词带有德国形而上学的危险色彩。但当他们看到亲王殿下对于壁画的技术过程有非凡的专门知识，他们的信心恢复了。在讨论到装饰新屋墙面的美术品是否应起道德作用的时候，亲王强烈地主张应该这样。他指出，虽然许多人对于这些装饰品不过顺路看一眼，画家却不应因此就忘了还有别的人会带着思考的眼光来审视它们。这一理由说服了委员们，于是决定画上的题材必须是能促人上进的一类。按照委员会的指示，壁画完成了，可是不幸的是，没过多久它们就变得——即使对于最富于思考的眼光——完全看不清了。似乎亲王殿下对于壁画的技术过程的专门知识还不够全面。
+引：（《维多利亚女王传》，第4章）
+原：最后一句话的嘲笑口吻是清楚可闻的。嘲笑的对象首先是那位来自德国的阿尔伯特亲王，笑他不甘寂寞，爱插手英国事务；表面上似乎懂得很多，实则一知半解，壁画之终未成功即是明证。但也附带嘲笑了为博女王欢心而迎合亲王的首相庇尔，也把委员会成员的狭窄和小心翼翼的神情烘托出来了，而关于装饰品是否该起道德作用的整个讨论是如何保守、可笑而最后完全枉费心机，作者只提壁画根本看不清这一事实，让读者去自己咀嚼。
+原：对于维多利亚女王本人，作者着力写的是她在感情上是一个普通人，特别在她登基之初是一个天真的小姑娘，碰上她的首相墨尔本勋爵（即下面引文中的M.勋爵）是一个老练的政客，二者之间的对照是这部传记的最有趣的章节之一，摘引一段于下：
+引：With youth and happiness gilding every hour, the days passed merrily enough. And each day hinged upon Lord Melbourne. Her diary shows us, with undiminished clarity, the life of the young sovereign during the early months of her reign—a life satisfactorily regular, full of delightful business, a life of simple pleasures, mostly physical—riding, eating, dancing—a quick, easy, highly unsophisticated life, sufficient unto itself. The light of the morning is upon it; and, in the rosy radiance, the figure of “Lord M." emerges, glorified and supreme. . . . One sees them together still, a curious couple, strangely united in those artless pages, under the magical illumination of that dawn of eighty years ago: the polished high fine gentleman with the whitening hair and whiskers and the thick dark eyebrows and the mobile lips and the big expressive eyes; and beside him the tiny Queen—fair, slim, elegant, active,
+原：in her plain girl's dress and little tippet, looking up at him
+原：earnestly, adoringly, with eyes blue and projecting, and
+原：half-open mouth. So they appear upon every page of the 2Journal; upon every page Lord M. is present, Lord M. is
+原：speaking, Lord M. is being amusing, instructive, delightful,
+原：and affectionate at once, while Victoria drinks in the
+原：honeyed words, laughs till she shows her gums, tries hard
+原：to remember, and runs off, as soon as she is left alone, to
+原：put it all down. Their long conversations touched upon a
+原：multitude of topics. Lord M. would criticize books, throw
+原：out a remark or two on the British Constitution, make
+原：some passing reflections on human life, and tell story
+原：after story of the great people of the eighteenth century.
+原：Then there would be businessa dispatch perhaps from
+原：Lord Durham in Canada, which Lord M. would read. But
+原：first he must explain a little. “He said that I must know
+原：that Canada originally belonged to the French, and was
+原：only ceded to the English in 1760, when it was taken in
+原：an expedition under Wolfe; a very daring enterprise,' he
+原：said. Canada was then entirely French, and the British only
+原：came afterwards. . . . Lord M. explained this very clearly
+原：(and much better than I have done) and said a good deal
+原：more about it. He then read me Durham's dispatch, which
+原：is a very long one and took him more than 1/2 an hour to
+原：read. Lord M. read it beautifully with that fine soft voice
+引：of his, and with so much expression, so that it is needless to say I was much interested by it." And then the talk would take a more personal turn. Lord M. would describe his boyhood, and she would learn that “he wore his hair long, as all boys then did, till he was 17 (how handsome he must have looked!)."Or she would find out about his queer tastes and habits—how he never carried a watch, which seemed quite extraordinary. ""I always ask the servant, what o’clock it is, and then he tells me what he likes,' said Lord M."Or, as the rooks wheeled about round the trees, “in a manner which indicated rain," he would say that he could sit looking at them for an hour, and “was quite surprised at my disliking them. . . . Lord M. said, The rooks are my delight.”
+引：青春和快乐给每一时刻镀了金，日子过得十分开心，而每个日子都跟着墨尔本勋爵转动。她的日记至今仍然清晰地让我们看到这位年轻君主在登基最初几个月里的生活——令人满意地有规律，充满了有趣的公务，同时又有简朴的乐趣，主要是骑马、吃东西、跳舞之类的切身享受，总之是一种节奏快、自在、绝少时髦社会习气的生活，本身就完全充实，无须外求了。早晨的阳光照在日记的册页上，而在这玫瑰花般的光圈里出现了“M.勋爵”的身影，比实际更光彩，至高无上。……我们至今还看到他们在一起，奇妙的一对，在日记的朴实无华的册页里奇幻地双双出现，被八十年前黎明的光照得神奇地发亮：一个是仪表修整的高层绅士，须发灰白，浓眉，灵活的嘴，善于表情的大眼；在他旁边是小个儿女王——白皙，苗条，文雅，活泼，穿着朴素的姑娘服装和小披肩，抬头看着他，热切地，崇敬地，张着蓝色的凸眼，嘴唇半开着。他们就这样出现在日记的每一页，每一页上都有M.勋爵，M.勋爵在说话，M.勋爵在开玩笑，给人教益，同时又愉快而体贴，而维多利亚则吮进他每一句甜言，笑得露出了牙肉，尽力想记住每个字，等人一走就立刻跑去记在日记本上。他们的长时谈话接触到许多题目。M.勋爵评论书籍，讲一两句对于英国宪法的看法，顺便也谈人生，并且一个接一个地讲18世纪伟人的故事。当然还谈公事——也许是加拿大总督德仑勋爵来了报告，M.勋爵就当面念起来。但首先他得稍加解释：“他说我应该知道加拿大原属法国，1760年才由于伍尔夫率军远征而割让给英国。那是一个大胆的举动，他说。加拿大原来全归法国人，英国人后来才去。……M.勋爵解释得很清楚（比我这里写的清楚得多），还说了许多别的有关的话。然后他就把德仑勋爵的报告念给我听。报告很长，他念了半小时之久，念得很好，声音柔和悦耳，而且常带表情，不用说我是感到了很大兴趣。”谈完公事，也谈私事。M.勋爵谈过他少年时代，她听他说“那时他留长发，当时小伙子都这样，直到他17岁——(他在那年龄该是多么英俊呵！)”她也发现了他的一些奇怪习惯和趣味——例如从不戴表，真是特别！“M.勋爵说：我总是问我的佣人什么时刻了，他就随他的意思回答我。”有一次，看见乌鸦在绕着树飞，“像是要下雨了”，他说他可以坐着看乌鸦一小时也不厌，“而听我说我不喜欢乌鸦感到惊奇……M.勋爵说：‘乌鸦是我的乐趣。”
+原：这里展现的其实不只是天真与老练的对照，还有一些属于英国王室和贵族的特殊东西，其一就是英国老成的政治家怎样训练年轻的君主——墨尔本勋爵实际是首相兼师傅。他在女王面前既要表现自己的风趣，同时又在各种场合给她以政治教育。文中大量引用女王的日记增加了传记的可信性，但完全是经过作者精心挑选的——这当然是从18世纪鲍斯威尔起就已开始的办法。
+原：斯屈奇的文名今不如昔。所谓“新传记”的反偶像精神在1920年左右颇为耸动，今天则视为平常了。为了嘲讽，他选用的细节，虽然生动有趣但未必真实，如他说戈登将军贪杯就有人驳斥。他的文笔确有“艺术”，但好的散文是虽有艺术而不显，而雕琢过甚，只能引起反感。剩下的还有他讲故事的本领和模拟人物口吻的技术，再加他所写的人物有其本身的吸引力，也许他的少量最好作品今后还会有读者喜爱的。
+原：＊＊＊
+原：弗琴尼亚·吴尔夫（Virginia Woolf,1882——1941）在1941年投河自杀之后，文名也曾一度低落，但近来又受到注意，地位似乎更高了。一方面，这是由于她是女权主义运动的先驱，她的一本小书《一间自己的房间》（1929）从文学创作的角度说明了妇女的天才怎样受到男性中心社会的压抑，她认为女作家想要有为，首先得有经济独立和生活上不受干扰，才能去“写你想写的东西，这才是唯一重要的事情”，对此作任何让步就是“最卑鄙的背叛”。另一方面，人们发现她的小说艺术还不能简单归结为“意识流”一点，而另有其他更经受得住时间冲蚀的优点，例如她是用诗的笔法来写小说，文字轻捷、活泼、流动，这就给通常写得过于繁杂的现代小说文体添加了一种灵秀之气，而同时她又能写得十分实在，如写伦敦市区的街景和过往行人就是这样，只不过总是伴随着观察者（往往是女性）无时不在变化的内心情绪的描写，使得景物有了生命，人物也增加了深度。
+原：又如她小说的结构，也是颇见匠心的。以长篇小说《到灯塔去》（To the Lighthouse,1927）为例，它分成三部分：第一部“窗”，最长，写的是拉姆齐夫人想带孩子们——特别是六岁的詹姆斯——去海上灯塔，而因天气变了没有去成；第二部“岁月流逝”最短，以几个人物就寝始，又以他们就寝终，但房舍依然而人事已非，十年过去，中间爆发了第一次大战，拉姆齐夫人的一个儿子阵亡，她本人也死了，但是人们忘不了她；第三部“灯塔”，长度介乎一、二部之间，写拉姆齐先生终于带了已经长大的詹姆斯和堪姆姐弟去到灯塔，完成了他妻子生前的愿望。三部之间的联系是一位叫做丽莉的女画家，在拉姆齐父子到达灯塔的一刻，她那多年没有完成的画也终于完成了。
+原：交响乐乐章式的结构，形体上匀称的比例感，文字上的雅洁，这部小说似乎是过分艺术化了——然而中心却是人生，而这是通过人物的塑造表现出来的。中心的中心是拉姆齐夫人。她善良、能干，有绝好的风度，但为丈夫、儿女、朋友而活。丈夫是一位大学者，“当前最好的形而上学哲学家”，但是脾气大，难服侍；八个儿女活泼、任性，她注意每个人的健康发展，特别爱护最小的詹姆斯；朋友里面多怪人，有尖刻的青年学者，不得意的老诗人，对政治有兴趣的老头，还有就是那位女画家和一对青年男女。拉姆齐夫人要使每个客人都在她的度假别墅里过得心满意足，“她把一切都归纳到纯朴……这个、那个、又这个，她把那些可怜的无聊纠纷和小小恩怨化成一种……一种叫你难以忘怀的东西，几乎像一件艺术珍品”。在第一部分之末，作者写一次晚餐，花了很大篇幅（第35页），比整个第二部分（第22页）还长许多，十年岁月的消逝抵不过一次饭桌上的闲谈！然而这却正是布卢姆斯伯里圈子里人的精神所寄。因为这别墅里的人都是高雅的知识分子和他们的亲人，饭桌上的谈吐体现了他们所最珍视的东西：人与人之间交流感情、增进理解的文明生活。
+原：几十年后我们再读吴尔夫的小说，不免感到她的笔触过细，写心理变化过长，有时显得小题大做；然而我们却能看得下去，原因一是她能将诗情与现实感奇妙地结合起来，二是她的散文风格。
+原：凡接触过她的文字的人，几乎没有一个不认为她写得美。这美当然不是传统的华丽辞藻所构成的，甚至不是她的朋友里顿·斯屈奇的那种讲究章法的美，而是她自己在《一间自己的房间》里提倡的“女性的句法”之美：清澈、灵活、清新，在这些背后则是有新思想的头脑。
+原：以上这些品质也许在她的随笔式的文论里更能看得清楚。
+原：她的文论不仅评论，而且转述书的内容，模拟作者的口吻，引用作者的警句，有些段落写得如同作者的内心独白：
+引：Doctors and wise men may object, but let us leave doctors and wise men to their own dismal philosophy. For ourselves, who are ordinary men and women, let us return thanks to Nature for her bounty by using every one of the senses she has given us; vary our state as much as possible; turn now this side, now that, to the warmth, and relish to the full before the sun goes down the kisses of youth and the echoes of a beautiful voice singing Catullus. (The Common Reader, 1st Series, Penguin ed. 1925, p. 74)
+引：医生和智者可能反对，那就把他们赶回他们的阴沉的哲学去吧。让我们这些凡人感谢大自然的恩赐，用她赋予我们的每一感官，尽可能变动我们的生活，这里转一下，那里瞧一下，走向温暖，在日落之前尽情享受青年的亲吻，聆听歌唱卡土鲁斯爱情诗的美丽声音。
+引：（《普通读者》，第1集，企鹅版，第74页）
+原：这是转述蒙田《随笔》的内容，用蒙田自己的口气说出他的享乐主义。
+原：她也善于比较，而且写法也是异常形象化：
+引：After all, in the whole of literature, how many people have succeeded in drawing themselves with a pen? Only Montaigne and Pepys and Rousseau perhaps. The Religio Medici is a coloured glass through which darkly one sees racing stars and a strange and turbulent soul. A bright polished mirror reflects the face of Boswell peeping between other people's shoulders in the famous biography. But this talking of oneself, following one’s own vagaries, giving the whole map, weight, colour, and circumference of the soul in its confusion, its variety, its imperfection this art belonged to one man only: to Montaigne.
+引：(Ibid., p.67)
+引：在全部文学之中，有几个人曾经用笔成功地描绘了他们自己呢？只有蒙田、彼比斯，也许还有卢梭。勃朗的《医生的宗教》只是一块有色玻璃，通过它我们只能模糊地看到有星斗在奔驰和一个奇特的、激动的心灵。在鲍斯威尔的著名传记中，他的脸倒是在一面明亮光滑的镜子里出现，不过也只是在别人的肩膀之间偷看我们而已。但是谈论自己，追踪自己的各种行为，描出灵魂的整幅地图，包括重量，色彩，圆周线，混乱的、变化多端的、不完美的灵魂——这艺术只属于一个人：蒙田。
+引：（同上书，第67页）
+原：对比包含判断，有时是颇有分量的断言：
+引：And yet obviously Butler is at least as careful of our pleasure as Stevenson; and to write like oneself and call it not writing is a much harder exercise in style than to write like Addison and call it writing well.
+引：(Ibid., p. 214)
+引：很明显，勃特勒同斯蒂文生一样地致力于取悦我们；按照自己本色写作，而不把它称为文章，这比模仿艾狄生的样子写作而称为好文章是困难得多的风格演练。
+引：（同上书，第214页）
+原：显然，她推崇勃特勒（《众生之路》的作者）的朴实有力的自然风格，而不喜欢斯蒂文生（《宝岛》的作者）的艾狄生式的优雅风格。这似乎同布卢姆斯伯里圈子中人的醉心“文明”有点矛盾，实则不然，因为他们对文明的看法又高于一般文人，容不得陈旧的辞章而追求新颖。
+原：但又不是唯新颖是尚。弗琴尼亚·吴尔夫反对陈腐，是另有理由的。她曾强烈地表示对于当时几位著名小说家如高尔斯华绥、班纳特、威尔斯等人的不满，说了这样一番话：
+引：If we tried to formulate our meaning in one word we should say that these three writers are materialists. It is because they are concerned not with the spirit but with the body that they have disappointed us, and left us with the feeling that the sooner English fiction turns its back upon them, as politely as may be, and marches, if only into the desert, the better for its soul.
+引：If we fasten, then, one label on all these books, on which is one word, materialists, we mean by it that they write of unimportant things; that they spend immense skill and immense industry making the trivial and the transitory appear the true and the enduring.
+引：(Ibid., pp. 146, 147)
+引：如果试着把我们的意思用一个字说出来的话，我们就会说：这三位都是物质主义者。由于他们只注意肉体而不注意精神，所以使我们失望，并给我们一种感觉，即英国小说越快拒绝他们，不管用什么客气的方式，越快另走一路，哪怕走进沙漠，就越对它的灵魂有益。
+引诗：……
+引：所以如果我们在他们的作品上挂一个标记：“物质主义者”，我们的意思是：他们写的是不重要的东西。他们用了绝大的本领和绝大的辛勤，却只为了使琐碎的过眼烟云式的东西显得是真实的和持久的。
+引：（同上书，第146、147页）
+原：“物质主义者”未必是一个恰当的词，但她所指出的却是这些人真正的缺点：不够真实。
+原：她并不止于指摘，而还提出希望所在。她提出哈代、康拉德、赫德森，还有一个新名字：詹姆斯·乔伊斯。当时乔伊斯的《尤利西斯》还在写作，只在一本杂志上发表了几个片段，但足以使吴尔夫看出作者“更接近生活，更诚挚地、准确地保存使他们发生兴趣和感动的东西，为此不惜舍弃小说家经常遵守的大部分规范”。
+原：乔伊斯还有这样那样的缺点，而作为更完美的小说范本，吴尔夫选择了俄罗斯的作品。这正是康斯登丝。迦耐特大量译介俄国小说的年月，许多英国作家读了惊为一大发现，吴尔夫更是完全被契诃夫、托尔斯泰、陀斯妥耶夫斯基等人征服了。这些人的深刻在于他们善写内心，或者用她自己的话说，灵魂：
+引：Indeed, it is the soul that is the chief character in Russian fiction. Delicate and subtle in Tchekov, subject to an in finite number of humours and distempers, it is of greater depth and volume in Dostoevsky; it is liable to violent diseases and raging fevers, but still the predominant concern.
+引：(Ibid., p. 177)
+引：确实，俄国小说的主角是人的灵魂，在契诃夫是微妙、幽深的灵魂，随着无穷的喜怒哀乐而变化；在陀斯妥耶夫斯基则是更深更广的灵魂，它可以突染恶疾或忽发高烧，但仍然是作品中心。
+引：（同上书，第177页）
+原：而托尔斯泰呢？这位难以企及的作家写的是英国人熟悉的东西，是人生：
+引：Life dominates Tolstoi as the soul dominates Dostoevsky. There is always at the centre of all the brilliant and flashing petals of the flower this scorpion, “Why live?”
+引：(Ibid., p. 181)
+引：人生控制了托尔斯泰，一如灵魂控制了陀斯妥耶夫斯基。在花朵的中心，光彩耀目的花瓣之中，总有一条蝎子，在问：“为什么要活着？”
+引：（同上书，第181页）
+原：因此又是不同于高尔斯华绥、班纳特、威尔斯等人所写的人生，在根本意义上是“极端悲哀的”，没有结论的，使人感到绝望的，总之是远比这些矫揉造作的英国小说家写得真实的人生，因此她的结论是：
+引：The most elementary remarks upon modern English fiction can hardly avoid some mention of the Russian influence, and if the Russians are mentioned one runs the risk of feeling that to write of any fiction save theirs is waste of time.
+引：(Ibid., p. 152)
+引：要对现代英国小说发表几句最起码的议论的话，那就无法不谈俄国人的影响，而一谈俄国人我们就不能不冒风险，说出一种感觉，即如果写小说而不写俄国式的，那就是浪费时间。
+引：（同上书，第152页）
+原：这也就点明，在英国现代主义的实验性小说——包括她自己所作——的形成中，俄国人是投加了重大影响的。
+原：但是吴尔夫又并不把俄国人的成就看成艺术上的终极。她的情感深处——她的“灵魂”之内——还响着16、17世纪英国诗剧的韵律。《普通读者》里有一篇题为《读一个伊丽莎白朝剧本的笔记》的文章，可能是她最好的文论了，写得既精辟，又有深度，而且涉及不同文学体裁——戏剧与小说，诗与散文——的根本区别。她从约翰·福特的剧本《可惜她是一个娼妇》说起，认为剧中女主角安娜贝拉有情感而无性格：
+引：She is always at the height of her passion, never at its approach. Compare her with Anna Karenina. The Russian woman is flesh and blood, nerves and temperament, has heart, brain, body, and mind, where the English girl is flat and crude as a face painted on a playing card; she is without depth, without range, without intricacy. But as we say this we know that we have missed something. We have let the meaning of the play slip through our hands. We have ignored the emotion which has been accumulating because it has accumulated in places where we have not expected to find it. We have been comparing the play with prose, and the play, after all, is poetry.
+引：The play is poetry, we say, and the novel prose. Let us attempt to obliterate detail, and place the two before us side by side, feeling, so far as we can, the angles and edges of each, recalling each, so far as we are able, as a whole. Then at once, the prime differences emerge; the long leisurely accumulated novel; the little contracted play; the emotion all split up, dissipated and then woven together, slowly and gradually massed into a whole, in the novel; the emotion concentrated, generalised, heightened in the play. What moments of intensity, what phrases of astonishing beauty the play shot at us!
+引：O, my lords,
+引：I but deceived your eyes with antic gesture,
+引：When one news straight came huddling on another
+引：Of death! and death! and death! still I danced forward; or
+引：You have oft for these two lips
+引：Neglected cassia or the natural sweets
+引：Of the spring-violet: they are not yet much wither’d With all her reality, Anna Karenina could never say
+引：“You have oft for these two lips
+引：Neglected cassia." Some of the most profound of human emotions are therefore beyond her reach. The extremes of passion are not for the novelist; the perfect marriages of sense and sound are not for him; he must tame his swiftness to sluggardry; keep his eyes on the ground, not on the sky: suggest by description, not reveal by illumination. Instead of singing
+引：Lay a garland on my hearse
+引：Of the dismal yew;
+引：Maidens, willow branches bear;
+引：Say I died true, he must enumerate the chrysanthemums fading on the grave and the undertakers' men snaffling past in their fourwheelers. How then can we compare this lumbering and lagging art with poetry? Granted all the little dexterities by which the novelist makes us know the individual and recognise the real, the dramatist goes beyond the single and the separate, shows us not Annabella in love, but love itself; not Anna Karenina throwing herself under the train, but ruin and death and the
+引：. . . soul, like a ship in a black storm,
+引：. . . driven, I know not whither.
+引：So with pardonable impatience we might exclaim as we shut our Elizabethan play. But what then is the exclamation with which we close War and Peace? Not one of disappointment: we are not left lamenting the superficiality, upbraiding the triviality of the novelist's art. Rather we are made more than ever aware of the inexhaustible richness of human sensibility.
+引：(Ibid., pp. 61-63)
+引：她总是处于激情的高峰，而不是出现在激情初起时。拿她同安娜·卡列尼娜比一下吧。那个俄国女人有血有肉，有神经和脾气，有心，脑，身体，智慧，而这个英国姑娘是平面的，粗糙的，像是扑克牌上画的一张脸，没有深度，广度，没有曲折。但我们这样说时，我们又清楚我们遗漏了什么。我们让剧本的意义溜走了。我们忽略了正在积累起来的情感，因为它积累在我们未曾预料的地方。我们是在把剧本同散文相比，而剧本毕竟是诗。
+引：剧本是诗，我们说，而小说是散文。让我们把二者放在一起，棱角对梭角，回忆一下，尽量把每个当作整体来考虑。这样一来，它们之间的主要差别就出现了：一个是篇幅很长，有充分时间来从容构筑的小说；一个是短小、紧缩的剧本。在小说里，情感被分成小块，撒开去，又编织起来，慢慢地形成一个大整体；在剧本里，情感集中，普遍化，高昂化。多少强烈的时刻，多少叫人吃惊的美丽词句，从剧本里向我们射来！
+引：哦，老爷们，
+引：我不过是用怪诞的姿势欺骗你们的眼睛，
+引：当消息一个紧接一个传来了
+引：死，死，死！而我还跳着舞上前，或者
+引：你常为了这两片嘴唇
+引：忽略了肉桂和紫罗兰的
+引：天生的芳香；这红唇还没有凋谢。
+引：而完全真实的安娜。卡列尼娜，决不会讲
+引：“你常为了这两片嘴唇
+引：忽略了肉桂”……有些最深的感情是她所达不到的。极端的激情不是小说家能有的，音与义的完美结合也不是他能有的；他必须约束他的快步，使自己习于拖沓；必须眼睛朝地，而不是抬头看天；通过描写来暗示，而不是电光闪耀似地启发；不是唱着
+引：把一个花环放在我的
+引：阴沉的紫杉木棺上；
+引：姑娘们，佩起柳枝；
+引：说我死而忠贞，而必须一一写出墓上凋谢的菊花和殡仪员坐着四轮马车抽鼻子而过。我们又怎能把这种笨重、迟缓的艺术同诗相比？诚然，小说家有许多小聪明的手法能使我们知道这是一个个人，认识那是一件真事，戏剧家则超越个别，不是让我们看到安娜贝拉在恋爱，而是看到爱情本身；不是安娜。卡列尼娜跳进车轮之下，而是毁灭，死亡，以及
+引：……灵魂像黑色风暴中的船
+引：……漂向无人知道的地方。
+引：这样，我们是带着可原谅的急切的喊声而闭上我们的伊丽莎白朝剧本的。那么，我们又是带着什么样的喊声闭上我们的《战争与和平》呢？不是失望的喊声；我们并不叹息小说家艺术的肤浅，也不责备它的琐碎。我们倒是更加认识到人的感觉的无穷无尽的丰富。
+引：（同上书，第61——63页）
+原：而到了文章之末，又来了这样一段：
+引：So we ramble through the jungle, forest, and wilderness of Elizabethan drama. So we consort with Emperors and clowns, jewellers and unicorns, and laugh and exult and marvel at the splendour and humour and fantasy of it all. A noble rage consumes us when the curtain falls; we are bored too, and nauseated by the wearisome old tricks and florid bombast. A dozen deaths of full-grown men and women move us less than the suffering of one of Tolstoi's flies. Wandering in the maze of the impossible and tedious story suddenly some passionate intensity seizes us; some sublimity exalts, or some melodious snatch of song enchants. It is a world full of tedium and delight, pleasure and curiosity, of extravagant laughter, poetry, and splendour. But gradually it comes over us, what then are we being denied? What is it that we are coming to want so persistently, that unless we get it instantly we must seek elsewhere? It is solitude. There is no privacy here. Always the door opens and some one comes in. All is shared, made visible, audible, dramatic. Meanwhile, as if tired with company, the mind steals off to muse in solitude; to think, not to act; to comment, not to share; to explore its own darkness, not the bright-lit-up surfaces of others. It turns to Donne, to Montaigne, to Sir Thomas Browne, to the keepers of the keys of solitude.
+引：(Ibid., pp. 65–66)
+引：就这样我们漫步穿越伊丽莎白朝戏剧的丛林。就这样，我们同皇帝、小丑、珍宝商、独角兽结伴而行，笑着，欢跃着，惊奇于这一切的光彩，幽默，奇幻。一种高贵的怒火在烧着我们，幕布降下了。同时我们又感到厌烦，那些老一套的技巧和浮夸的辞藻更使我们恶心。十二个成年男女的死还不及托尔斯泰的一只苍蝇的痛苦使我们感动。游荡在这些不能成立的、冗长无比的故事的迷宫里，突然一种强烈的激情抓住了我们，一种崇高感使我们向上，一曲动听的歌使我们迷醉。这是一个充满沉闷和愉快、乐趣和好奇心、放纵的笑声、诗和彩光的世界。可是慢慢地，我们又想问：还有什么没让我们得到？还有什么是我们越来越想得到，如果不能得到就要立刻到别处去寻的呢？这就是孤独。这里个人不受打扰不能独处而总是有门在开，有人在进来，一切是共有的，看得见，听得出，戏剧化了。而我们的心像是厌倦于老同别人在一起，偷偷地溜走了，去孤独地沉思，去思想而不是去行动，去议论而不是去分享，去探索自己的黑暗，而不是别人的亮闪闪的表面。我们的心转向多恩，蒙田，汤玛斯·勃朗爵士，转向那些替孤独守着钥匙的人。
+引：（同上书，第65——66页）
+原：好像一切评说都是多余的了。文章写到这种地步，我们这些普通读者也就放下一切，只顾默默地分享它的透彻和它的完美了。
+小题：世界大战；现代主义
+原：战争是一种催发剂。第一次世界大战之前，现代主义已在西欧艺术界出现；到了战后，它又成为文学上一大潮流。
+原：1922年在英国文坛上是现代主义的“奇迹年”，两本书先后出版：艾略特的长诗《荒原》（T.S.Eliot, The Waste Land),乔伊斯的长篇小说《尤利西斯》（James Joyce, Ulysses）。这两本书并无关联，两个作者的见解也不一致，但都被认为是现代主义的奠基之作。
+原：我们的题目是散文。这两人对于英国散文又起了什么作用？
+原：《荒原》是诗，但艾略特也以文论著，而且影响颇大。今天看起来，他当初也有语不惊人誓不甘休的时候，如对于弥尔顿的论断就是粗暴的，他自己后来也声明收回了。但他对于玄学派诗人和16、17世纪英国诗剧的论述却仍然是精彩的，而关于但丁的论文则属于英国最好的文论之列。
+原：艾略特也曾提出过某些理论，如认为作家必须具有历史感：
+引：. . and the historical sense involves a perception, not only of the pastness of the past, but of its presence; the historical sense compels a man to write not merely with his own generation in his bones, but with a feeling that the whole of the literature of Europe from Homer and within it the whole of the literature of his own country has a simultaneous existence and composes a simultaneous order. This historical sense, which is a sense of the timeless as well as of the temporal and of the timeless and the temporal together, is what makes a writer traditional. And it is at the same time what makes a writer most acutely conscious of his place in time, of his own contemporaneity.
+引：(T. S. Eliot, Selected Essays, 1946 reprint, p. 14)
+引：历史感牵涉到一种认识，不仅认识到过去的过去性，还认识到过去的现在性。历史感使一个人写作时不仅骨子里有他自己的一代，还有从荷马以来的整个欧洲文学，其中包括他自己国家的整个文学，它们同时存在，组成一个同时的秩序。这种历史感既能感到超越时间的，也能感到暂时存在的，而且能把两者放在一起来感觉——这样的历史感使得一个作家成为传统的作家，而同时又使他敏锐地意识到他自己在时间中的地位，意识到他的当代性。
+引：（《文选》，1946年重印本，第14页）
+原：这就是他关于传统和创新的关系的论述，认为在一部好的作品里两者是并存的。这与一般前卫派扬言与传统坚决决裂不同，实际上也说明了艾略特自己的作品：在新奇的形式之下，《荒原》中确是有过去传统与当今感觉并存的。只不过他所谓的传统是西欧古典文化和天主教组成的，而他所厌恶的当今包括了他在《荒原》中所说的“在无边原野上狂奔”、“用布蒙住脸的暴民”，即苏联和东欧的革命者。
+原：他也创过少量名词，如“客观关联物”：
+引：The only way of expressing emotion in the form of art is by finding an"objective correlative"; in other words, a set of objects, a situation, a chain of events which shall be the formula of that particular emotion; such that when the external facts, which must terminate in sensory experience, are given, the emotion is immediately evoked.
+引：(Essays, p. 145)
+引：用艺术形式来表达情感的唯一办法是找到“客观关联物”，就是说一些物体，一种情景，一串事件，足以成为代表这一特殊情感的公式，只要这些外界事实最后形成感官经验，那么一旦提出就立刻能唤起这一特殊情感。
+引：（同上书，第145页）
+原：而莎士比亚的《哈姆雷特》之所以是“确定无疑的艺术上的失败”，就因为缺乏这个“客观关联物”，即没有能把哈姆雷特的感情恰如其分地通过“外界事实”表达出来。这话是1919年说的，引起了许多反驳，但他在1933年写的《诗的用途与批评的用途》一书内还在坚持说：莎士比亚也有失败的时候，而他说此话时是把莎翁的全部剧作考虑在内的。
+原：引起争论最大的也许是他关于英国文学史上17世纪发生“感觉的脱节”的一说：
+引：In the seventeenth century a dissociation of sensibility set in, from which we have never recovered; and this dissociation, as is natural, was aggravated by the influence of the two most powerful poets of the century, Milton and Dryden. Each of these men performed certain poetic functions so magnificently well that the magnitude of the effect concealed the absence of others. The language went on and in some respects improved; the best verse of Collins, Gray, Johnson, and even Goldsmith satisfies some of our fastidious demands better than that of Donne or Marvell or King. But while the Language became more refined, the feeling became more crude. The feeling, the sensibility, expressed in the Country Churchyard (to say nothing of Tennyson and Browning) is cruder than that in the Coy Mistress.
+引：The second effect of the influence of Milton and Dryden followed upon the first, and was therefore slow in manifestation. The sentimental age began early in the eighteenth century, and continued. The poets revolted against the ratiocinative the descriptive; they thought and felt by fits, unbalanced; they reflected. In one or two passages of Shelley's Triumph of Life, in the second Hyperion, there are traces of a struggle toward unification of sensibility. But Keats and Shelley died, and Tennyson and Browning ruminated.
+引：(Essays, p. 288)
+引：在17世纪出现了感觉的脱节，直到现在我们还未恢复过来。而很自然地，这一脱节由于那个世纪两位最有力的诗人——弥尔顿和特莱顿——的影响而更糟。这两人每位都卓越地完成了诗歌的某些任务，效果之大掩盖了他们没能完成另外一些任务的事实。语言在发展，在某些方面有了改进。考林斯、格雷、约翰逊，甚至哥尔斯密的最好的诗满足了我们的某些严格要求，胜过多恩、马韦尔、金的诗。可是语言虽变得更加精致了，感觉却粗糙起来。《墓园哀歌》所表现的感觉（更不必说丁尼生和勃朗宁了）就比《致他的娇羞的女友》粗糙。
+引：弥尔顿和特莱顿的影响所产生的第二个后果出现在第一个后果之后，因此过了一段时间才明显。感伤主义开始于18世纪早期，况且持续了一阵。诗人们反对推理和描写；他们一阵子思想，一阵子感觉，失去了平衡，于是而反思。在雪莱的《生活的胜利》和济慈的第二首《海庇里安》里，有一、二节诗露出一种努力走向统一的感觉的痕迹，可是雪莱和济慈死了，而丁尼生和勃朗宁只在沉思默想。
+引：（同上书，第288页）
+原：“感觉的脱节”也是艾略特所创的少数名词之一，其主旨就是语言与感觉之间的脱节，而牵涉到的范围很广，包括了英国诗史的一大部分。他的意思是：在17世纪早期的诗和诗剧里，感觉同语言是统一的，所以好诗迭出；到了17世纪后期，感觉与语言分家，所以诗歌不振。而所以如此，是由于弥尔顿和特莱顿的影响，弥尔顿尤其是罪魁祸首。
+原：这个论点是在1921年一篇书评里提出的，引起了轩然大波，于是艾略特1947年在英国学士院以弥尔顿为题作公开演讲时，作了一些修改，如认为脱节的原因比他初想复杂，应当追溯到英国内战，有许多非文学的因素，不能只怪弥尔顿，只是因为当时他要诗具有散文的优点，并要诗写现代题材，而在这两方面弥尔顿的榜样无助于诗歌的现代化。如今情况不同了，学习弥尔顿仍然有益于诗歌创作。然而对于“感觉的脱节”这一论点本身，他仍然认为是不错的。
+原：英国文论家对于弥尔顿是一直有争论的，大多着眼于他的思想，或重其革命节操，或嫌其过激，加上《失乐园》中撒旦的形象究竟是英雄，还是阴谋小人也不易确定，更增纠纷。现在艾略特却从诗艺和语言入手，来动摇这位史诗作者在文学史上的崇高地位，尤其是提出了“感觉的脱节”这样一个新奇口号，当然博得许多趋时的人和本来就不喜欢弥尔顿的人的鼓掌。用现在流行于美国学界、评论界的话来说，这是一次修改文学史内容、重新确定谁是重要作家名单的企图，但却以失败告终了。
+原：似乎更值得重读的还是艾略特对于玄学派诗和伊丽莎白朝诗剧的评论，例如：
+引：Tennyson and Browning are poets, and they think; but they do not feel their thought as immediately as the odour of a rose. A thought to Donne was an experience; it modified his sensibility.
+引：(Essays, p. 287)
+引：丁尼生和勃朗宁是诗人，也会思索；但是他们不能感觉到他们所思，其直接如同闻到玫瑰的香气。一个想法对于多恩却是一种经验，经验又改变了他的感觉。
+引：（《文选》，第287页）
+原：这当然也是为了提出“感觉的脱节”论而说的，但不因那个论点有问题而失去其力量。
+原：艾略特还有一种本领，即善于从所论作品中抽出几行诗或一段台词来说明他的论点，例如：
+引：On the other hand, some of Donne's most successful and characteristic effects are secured by brief words and sudden contrasts:
+引：A bracelet of bright hair about the bone, where the most powerful effect is produced by the sudden contrast of associations of“bright hair” and of “bone”. This telescoping of images and multiplied associations is characteristic of the phrase of some of the dramatists of the period which Donne knew: not to mention Shakespeare, it is frequent in Middleton, Webster, and Tourneur, and is one of the sources of the vitality of their language.
+引：(Essays, p.283)
+引：另一方面，多恩的最成功、最典型的效果却是由短词和突然的对照造成的：
+引：金发如镯绕白骨这行诗里最强烈的效果来自“金发”和“白骨”的联想突然形成的对照。这种形象与形象的套叠和联想的多层是多恩所熟悉的一些剧作家用词的特点，常见于密特尔顿、韦伯斯特、顿纳——更不必说莎士比亚的作品中，也是他们语言的活力的一个源泉。
+引：（同上书，第283页）
+原：又如这样论述17世纪剧作家汤玛斯·海伍德：
+引：Heywood's is a drama of common life, not, in the highest sense, tragedy at all; there is no supernatural music from behind the wings. He would in any age have been a successful playwright; he is eminent in the pathetic rather than the tragic. His nearest approach to those deeper emotions which shake the veil of Time is in that fine speech of Frankford which surely no men or women past their youth can read without a twinge of personal feeling:
+引：O God! O God! that it were possible
+引：To undo things done; to call back yesterday. . . .
+引：(Essays, p. 181)
+引：海伍德写的是关于普通生活的戏剧，不是最高意义的悲剧；没有超自然的仙乐从舞台两侧传来。他在任何时代都会是一个成功的剧作家，他长于写得哀婉动人，而无悲剧感。他最接近深刻感情、那种足以震撼时间的面纱的感情的例子只有弗兰克福特的一段动听的台词，任何已过青年的男女读了都会在心上突然一震的：
+引：哦，上帝！哦，上帝！要是能够
+引：不做已做的事，把昨天叫回就好了！
+引：（同上书，第181页）
+原：这样的引句，加上这样的解释，至少起了一个作用：使读者惊讶，于是立刻去读原著。一个文论家能做到这一点，应该说是达到了他的主要目的。
+原：＊＊＊
+原：乔伊斯在英国散文史上又处于什么地位？
+原：他的散文是为他的小说艺术服务的，而从小说艺术说，他有下列特点：
+原：1. 他开始是现实主义者，这在他的短篇小说集《都柏林人》（1914）当中可以看得清楚。这里的15篇小说都是写他所熟悉的爱尔兰当地人的，写法则是兼有莫泊桑与契诃夫之风，其中一篇较长的《死者》更是公认的杰作。
+原：2. 他进而写《尤利西斯》（1922），书的情节是1904年6月16日一天都柏林市民勃鲁姆和他的青年朋友斯蒂芬两人的生活和思想，用的是意识流技巧，最后以勃鲁姆的妻子莫莉睡在床上的内心独白作结，几十页无段落，无标点，只到结束处才出现了一个句点。然而这书的文字还是可懂的，写法基本上还是现实主义的，而且创新里还含有一个古老的成分，即在小说结构上仿照希腊荷马史诗《奥德赛》，史诗有某一情节的一章，小说里也有相应的一章，亦步亦趋，但古今异势，史诗英雄尤利西斯在海上漂泊的冒险换成了现代广告经纪人勃鲁姆穿越都柏林市街道回家的行程；尤利西斯回到家园，发现妻子潘尼罗披用计挫败了逼她改嫁的社会恶势力，仍在苦守着他，而勃鲁姆则明知妻子莫莉同另一个男人有不正当关系，却不敢过问，在街上走路也生怕碰上她的情夫而改道。这当中有对照，有无言的评论，古代的英雄主义让位于现代社会的灰色人生了。然而乔伊斯并不简单化。勃鲁姆不是一个丑角，而是有一定正义感的好心人；他的感情、趣味有其精细、高尚的一面，因此当他看到人们在一家餐馆饕餮大吃，其状有如荷马史诗中的食人兽的时候，他就觉得无法忍受，立即饿着肚子跑出餐馆。莫莉也不是一个荡妇，她充满了同情心，爱好花草、色彩，一切流动的美丽东西；她虽有外遇，却又嫌她那情夫粗鲁、庸俗，到头来还是她那老实的丈夫是可信托的。而青年斯蒂芬——这个永恒的知识分子，永恒的艺术家和思想家——提供了现代人的另一典型，脆弱、敏感、落落寡合，然而又真正地坚强，不是任何社会势力所能轻易地一笔勾销的。
+原：3.等到他来写《芬尼根守灵夜》（1939），试验性写作达到了极限。大量的陌生词、特创词涌现在纸面上，读者想了解它们得看学者们的各种注释，读书变成了苦刑。然而当我们要把它扔掉的时候，乔伊斯本人却灌了一张唱片，用他自己的都柏林当地发音读了关于利菲河的一节，我们就能听懂一些内容了，原来是两个女人在河边洗一对夫妇的脏衣服，边洗边聊天，而美丽的利菲河就在她们身边流过去，时间也在悄悄流逝，终于天黑了，水边一片迷茫，看不清人脸，听不真声音了。毫无疑问，乔伊斯在这里倾注了他对故土的爱，特别是对利菲河的恋情，这部书里是有诗情、音乐、欢乐的，耐心细读是会有收获的；但是对于普通读者，它毕竟是难于了解，因此也就不受欢迎的。
+原：4.在所有这些阶段，乔伊斯都表现出对语言的非凡敏感。他进行的最大试验也在语言方面。在《尤利西斯》第14章里，作者举行了一个各体文字的风格展览，每体他都仿作一段，让它们互相比较，突出讽刺的效果。他的试验其实远远超出个别词句或音韵上的丰富变化，超出无处不见的双关语和双声叠韵之类，而是致力于使语言变成小说的主角，靠语言的各种效果推进故事。由于他在语言上的无穷创造，把语言从传统写法的牢笼里解放出来，使语言敢于作新的冒险，开新的玩笑，他也就替小说带来了活泼的生机和喜剧精神。
+原：乔伊斯的影响又如何？有各种不同看法，但在一点上却是多数同意的，即他重振了莎士比亚和狄更斯运用活的语言的本领，在他之后，小说家的笔获得了一种新的自由。
+原：在乔伊斯自己，这自由的获得是逐步的。
+原：当他写《都柏林人》，他用的是传统的语言，虽然已经可以满含诗意：
+引：A few light taps upon the pane made him turn to the window. It had begun to snow again. He watched sleepily the flakes, silver and dark, falling obliquely against the lamplight. The time had come for him to set out on his journey westward. Yes, the newspapers were right: snow was general all over Ireland. It was falling on every part of the dark central plain, on the treeless hills, falling softly upon the Bog of Allen and, farther westward, softly falling into the dark mutinous Shannon waves. It was falling, too, upon every part of the lonely churchyard on the hill where Michael Furey lay buried. It lay thickly drifted on the crooked crosses and headstones, on the spears of the little gate, on the barren thorns. His soul swooned slowly as he heard the snow falling faintly through the universe and faintly falling, like the descent of their last end, upon all the living and the dead.
+引：(“The Dead”, Dubliners)
+引：玻璃上叮叮几声轻响使他翻过身来朝着窗子。外面又下雪了。他困倦地望着银白和灰暗的雪花在街灯映照下纷然倒坠。是该他动身往西走一趟的时候了。对，报上说得对：全爱尔兰普遍降雪。它落到中部平原的遍地黑土上，落到不见树木的荒丘上，轻轻落入艾嶙沼泽，再往西，还轻轻落进善农河汹涌澎湃的浊浪中。它也落到山头上埋着迈可·富瑞的那个墓园的每个角落。它稠密地飘积在弯弯曲曲的十字架和歪歪斜斜的墓碑上，飘积在小小园门的一排栅栏尖顶上和贫瘠的荆棘地上。他听着雪花寂然无声地穿过广宇，就像它们的最后归宿一样，寂然无声地落向一切生者与死者，他的灵魂慢慢地昏沉入梦。
+引：（赵少伟译文）
+原：这是《死者》的结尾。一位丈夫刚在一次宴会上成功地施展他的社交本领，兴高采烈，无意中发现妻子在未嫁他前在家乡有过一个热爱她的小伙子；她虽然离开家乡走了，小伙子也因失望而死了，但她至今难忘他站在雨中要同她见最后一面的情景。这一夜她听见一支民歌，正是那小伙子爱唱的，因此又想起他来。丈夫感到她的这种爱是他从来没有得到过的，虽然他们的婚姻在世人的眼光里也是美满的。然而这不是妒忌，而是超越妒忌的更深更广的感情。夜深了，他睡在妻子旁边，不能成眠，发现外面下雪了，越下越大，像是一副清凉剂，使他同雪化成一块，下在爱尔兰大地和河流上，下在一切不幸者的坟地上，生者和死者都裹在同样的迷茫里。
+原：这是一段又有实况又有高远意境的好文章，包含了许多对人生的领悟，也就更深刻了。
+原：然而乔伊斯不以此为足，他还要追求更新的表达法。于是在《尤利西斯》里，写法起了根本性革新，语言也起了大变化，在句子与句子之间实现了无阻隔的流动，宛如心里一个念头与另一个念头之间的流动：
+引：. . . a quarter after what an unearthly hour I suppose theyre just getting up in China now coming out their pigtails for the day well soon have the nuns ringing the angelus theyve nobody coming in to spoil their sleep except an odd priest or two for his night office the alarmclock next door at cockshout clattering the brains out of itself let me see if I can doze off 12 345. . . the day we were lying among the rhododendrons on Howth head in the grey tweed suit and his straw hat the day I got him to propose to me yes first I gave him the bit of seedcake out of my mouth and it was leapyear like now yes 16 years ago my God after that long kiss I near lost my breath yes he said I was a flower of the mountain yes so we are flowers all a woman's body yes that was one true thing he said in his life and the sun shines for you today yes that was why I liked him because I saw he understood or felt what a woman is and I knew I could always get round him and I gave him all the pleasure I could leading him on till he asked me to say yes and I wouldn’t answer first only looked out over the sea and the sky I was thinking of so many things he didn't know . . . O and the sea the sea crimson sometimes like fire and the glorious sunsets and the figtrees in the Alameda gardens yes and all the queer little streets and pink and blue and yellow houses and the rosegardens and the jessamine and geraniums and cactuses and Gibraltar as a girl where I was a Flower of the mountain yes when I put the rose in my hair like the Andalusian girls used or shall I wear a red yes and how he kissed me under the Moorish wall and I thought well as well him as anóther and then I asked him with my eyes to ask again yes and then he asked me would I yes to say yes my mountain flower and first I put my arms around him yes and drew him down to me so he could feel my breasts all perfume yes and his heart was going like mad and yes I said yes I will Yes.
+引：(Ulysses)
+引：……几点一刻什么缺德钟点大概中国那边人们现在正起床梳辫子准备开始一天的生活吧我们这里修女们快敲晨祷钟了她们睡觉倒没有人进去打扰除非偶然有一两个教士去做夜课要不然隔壁的闹钟鸡一叫就闹当啷啷简直要把它自己的脑袋都震破了我来试一试看是不是还能睡一会儿一二三四五……那是我们在豪思山头上躺在杜鹃花丛中的那一天他穿的是灰色花呢套服戴着那顶草帽我就是那天弄到他求婚的真的我先还嘴对嘴给了他一点儿芝麻饼那是一个闰年和今年一样真的十六年过去了天主呀那一吻可真是长差点儿把我憋死真的他说我是一朵山花真的我们女人就是花朵全是花朵女人的身体真的他这辈子总算说出了一个真理还有太阳今天是为你放光真的我就是因为这个才喜欢他的因为我看得出他懂女人体贴女人而且我知道我能让他听我的那天我尽给他甜头引他开口求我答应可是我不愿马上回答一个劲儿地望着海望着天空心里想到许许多多他不知道的事情……还有海洋深红的海洋有时候真像火一样的红嘿夕阳西下太壮观了还有阿拉梅达那些花园里的无花果树真的那些别致的小街还有一幢幢桃红的蓝的黄的房子还有一座座玫瑰花园还有茉莉花天竺葵仙人掌少女时代的直布罗陀我在那儿确是一朵山花真的我常像安达卢西亚姑娘们那样在头上插一朵玫瑰花要不我佩戴一朵红的吧好的还想到他在摩尔城墙下吻我的情形我想好吧他比别人也不差呀于是我用目光叫他再求真的于是他又一次问我愿意不愿意真的你就说愿意吧我的山花我呢先伸出两手搂住了他真的我把他搂得紧紧的让他的胸膛感到我的乳房芳香扑鼻真的他的心在狂跳然后真的我才开口答应愿意我愿意真的。
+引：（金隄译文）
+原：这是《尤利西斯》全书的结束，说话的是莫莉，她因睡不着觉而想起勃鲁姆向她求婚那天的情况。作者用的是纯粹的口语体，虽然无标点，但是读起来句子是可以断开的，意义也是清楚的，只不过莫莉的思想敏捷，联想也丰富，需要这流动的写法。而且我们读着读着，又会发现她爱美丽、活跃的东西，对色彩、花草、建筑、风景之美都很敏感，同时她爱好生活，了解男人的心情，也慷慨地愿意为好心的男人拿出她那温暖、芳香的年轻身体，一切是那么美，宛如读《圣经·雅歌》中的某些段落。无怪乎这段话成为现代小说中最有名的结束，使莫莉不朽，也使她的创造者乔伊斯不朽了。
+原：但是乔伊斯还不知足，还要涉足于更新的艺术和语言领域。如果说，在《尤利西斯》里语言变化主要是在流动即句子与句子的联系方面，那么到了《芬尼根守灵夜》，语言的变化深入到了文章的肌理：
+引：Ah, but she was the queer old skeowsha anyhow, Anna Livia, trinkettoes! And sure he was the quare old buntz too, Dear Dirty Dumpling, foostherfather of fingalls and dotthergills. Gammer and gaffer we’re all their gangsters. Hadn’t he seven dams to wive him? And every dam had her seven crutches. And every crutch had its seven hues. And each hue had a differing cry. Sudds for me and supper for you and the doctor's bill for Joe John. Befor! Bifur! He married his markets, cheap by foul,I know, like any Etrurian Catholic Heathen, in their pinky limony creamy birnies and their turkiss indiènne mauves. But at milkidmass who was the spouse? Then all that was was fair. Tys Elvenland! Teems of times and happy returns. The seim anew. Ordovico or viricordo. Anna was, Livia is, Plurabelle's to be. Northmen's thing made southfolk's place but howmulty plurators made eachone in person? Latin me, that, my trinity scholard, out of eure sanscreed into oure eryan! Hircus Civis Eblanensis! He had buckgoat paps on him, soft ones for orphans. Ho, Lord! Twins of his bosom. Lord save us! And ho! Hey?What all men. Hot? His tittering daughters of. Whawk?
+引：Can't hear with the waters of. The chittering waters of. Flittering bats, fieldmice bawk talk. Ho! Are you not gone ahome? What Thom Malone? Can't hear with bawk of bats, all thim liffeying waters of. Ho, talk save us! My foos won't moos. I feel as old as yonder elm. A tale told of Shaun or Shem? All Livia’s daughter-sons. Dark hawks hear us. Night! Night! My ho head halls. I feel as heavy as yonder stone. Tell me of John or Shaun? Who were Shem and Shaun the living sons or daughters of? Night now! Tell me, tell me, tell me, elm! Night night! Telmetale of stem or stone. Beside the rivering waters of, hitherandthithering waters of. Night!
+引：(Finnegans Wake)
+原：这就无法提供译文了——国内好像也未见译文。
+原：但仍然值得开口朗读一下。一朗读，有很多地方是可以了解的。
+原：乔伊斯的语言大革新带来了自由，但也产生流弊。首先，没有他的根底、不深知英语性能的人容易以他为前例而任意创词造句，不是增进英语而是糟蹋英语。其次，这类的自由创造好坏难辨，无从判别高下，也无助于后人。
+原：但是影响已经形成：好的和坏的，直接和间接的。以英国当前作家而论，安东尼·伯吉斯就是受乔伊斯影响的一人——虽然正是他，认为乔伊斯的影响是不大的。写《撒旦的诗篇》的撒尔蒙·卢熙地似乎也是一个，他写的英文——伯吉斯称之为“全盘语言”——也是恣意挥洒的一类。
+原：而在另外一个对20世纪后半有重要关系的领域里，乔伊斯却又是一个先行者，这个领域就是由电影、广播、电视的迅速普及而势不可挡的“口头散文”。
+原：＊＊＊
+原：然而在小说本身，我们又看到：乔伊斯的影响是有限的。
+原：在英国本土，更有影响的也许是劳伦斯（D. H.Lawrence, 1885——1930）。劳伦斯也是一个革新小说艺术的人，他把新的内容带进了英国小说——例如新的男女关系观，而这是与他对于现代西方社会的病症所在的透视连在一起的——他的小说是写得深刻的，令人激动甚至不安的，然而文字上并不追求新奇。他倒是善用现成的词来写出一种新的感觉，例如：
+引：But they had one tight place of anxiety in their hearts, one darkness in their eyes, which showed all their lives,
+引：(Sons and Lovers)
+引：但是他们的心里有一个焦灼的紧张点，眼睛里有一片黑暗，一生都显露着。
+引：（《儿子们和情人们》）
+引：Therefore the dusky, golden softness of this man's sensuous flame of life, that flowed off his flesh like the flame from a candle, not baffled and gripped into incandescence by thought and spirit as her life was, seemed to her something wonderful, beyond her.
+引：(Sons and Lovers)
+引：这个男人的生命的感官之火，黑黝黝而又闪着金光，柔和地从他的身体流溢出来，就像从一根蜡烛射出火焰一般，不是像她自己的生活那样被思想和精神隔住而激发成为白炽光，因此使她感到神奇，无法理解。
+引：（同上书）
+原：这两段都是现代小说里的好文字：一段写矿工内心的痛苦，一段写一个女人为一个男人所吸引，所用的词是普通的，现成的，比喻也是从古以来人们常用的，没有一点做作之处，反而使人感到新鲜，感到劳伦斯笔下有一种感情，像他所写的人那样不用言词而用身体传达的。
+原：应该说劳伦斯走的路是古往今来作家走的大路。20世纪虽是一个炫奇夸异的时代，小说家也进行各种试验，但多数作家在语言上没有走乔伊斯的路，而走劳伦斯的路。
+原：这对于散文是有利的。散文也欢迎各种试验，但是不愿变成创词表演，因为它得顾到读者，得首先把内容说清楚。不过分浸淫于语言摆弄，反而可以在内容上多下工夫。
+原：这一点，还在二次大战以来的诸家散文中得到证实。

@@ -1,0 +1,5 @@
+# 缩略语
+表头：缩略语｜文献
+表行：Best. D｜《伏尔泰：通信及相关文件》Voltaire：correspondence and related documents, ed. Theodore Besterman, in The complete works of Voltaire (Geneva: Institut et Musée Voltaire and Banbury/Oxford: The Voltaire Foundation, 1968~1977)
+表行：Kehl｜《伏尔泰全集》Oeuvres complètes de Voltaire, ed. Condorcet et al., (Kehl, 1784~1789)
+表行：Moland｜《全集》Oeuvres complètes, ed. Louis Moland (Paris: Garnier, 1877~1885)

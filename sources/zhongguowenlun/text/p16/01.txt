@@ -1,0 +1,329 @@
+# 第七章 诗话
+原：在11世纪之前，中国的文学理论与文学批评主要见于“高级”文类(书信、短文、序言与诗歌)，或者见于技法手册那类较为“低级”的文类[1]。许多今人奉为杰作的诗歌理论作品（例如出现在6世纪20年代以来的《文心雕龙》、钟嵘的《诗品》），都不属于中国批评话语的常用文类。
+注号：[1] 无论“高”与“低”的区别在今人听起来多么刺耳；在中国传统中（西方传统也是如此)，文类与风格确实存在强烈的等级意识。它标志地位的高下，依据这个等级高下，区别出各种各样的价值对比：严肃的与轻浮的，重要的（即值得保存的）与不值得保存的，古语的、用典的与白话的，公共的与私人的，雅的与俗的。种种比较性的说法决不意味着“高”比“低”好；它不过反映了某种相对差别，它来自最约定俗成的文化标准。而且，在中国文学与文化传统中确实有那么一种经久不衰的张力：或明或暗地坚持“低”优于“高”。
+原：到了11世纪，一种新的批评文类“诗话”出现了。诗话是一种以“非正式散文”为特征的文类：它既不像诗歌技法手册那样“低级”，也不像正式散文那样“高级”[2]。虽然这种非正式散文以及它在文学评论中的使用与唐和唐前的轶事趣闻是一脉相承的，但它是到了宋代文体家手里才形成为一种与众不同的形式，并带有精心安排的悠然自得、独一无二的魅力和权威性。
+注号：[2] 关于欧阳修文学著作的总体研究，读者可以参考Ronald C. Egan 的优秀著作《欧阳修的文学作品》（The Literary Works of Ou-yang Xiu)。Egan 所谓“非正式散文”(informalprose)指那些可能被收入作者正式文集中的作品，如序吉、书信。我这里所说的“非正式散文”指那些通常不被收入作者正式文集的文类如杂记、随意的批注以及非正式信件等。
+原：第一部诗话出自欧阳修（1007—1072）之手，大概起初只叫《诗话》(后来以《六一诗话》闻名，“六一”是欧阳修的一个号)。这部作品由28则简短的条目构成，包括轶事、对诗歌的见解以及朋友之间的话旧与讨论。欧阳修是好几类非正式散文的第一位大师，他也是当时创作“高级”散文的主要代表。欧阳修本人在文坛享有很高的声望，再加上诗话自身的内在魅力，两相结合，带动了一系列类似作品的出现，于是，诗话作为一种文类被确立起来。司马光（1019—1086）模仿欧阳修创作了第二部诗话即《续诗话》。除了那些在标题中带有“诗话”等字眼的作品之外，在大量宋代笔记与轶事集中也可以发现一些与诗话类似的文字。
+原：像许多文类一样，诗话起初是一种口头的和社交的话语形式，后来才变成书面形式；它记录了口头创作与社交场合的情况，或者试图再现对这些场合的印象。虽然诗歌评论一贯与艺术实践相伴随，但从8世纪晚期以来，文坛上出现了某种固定的社交盛会，文学家们聚在一起，探讨诗歌的妙处，谈论文学轶事，为诗人们提出建议并描述诗人的风格。这种文学聚会还蔓延到宋代更广阔的文学社会群体之中，并不断发展。欧阳修的《六一诗话》回忆和记录了对诗歌的门头评论；不同于那些逗趣的轶事，《六一诗话》往往带有种和缓忧伤的语调，这种语调增强了它的魅力。许多早期诗话以及后来出现的一些最好的诗话皆以轶事和对诗歌的口头评论为基础。后世许多诗话中的那种感情用事的文学争吵也是从该传统中派生出来的，虽然它们是朝负面发展的。总之，诗话追求直接的风格。
+原：随着诗话这种文类走向稳固，它的口头性与社交性就变得越来越不重要了：作家们开始把他们自己对各种文学问题的见解记录下来，在恰当的时候编辑出版。这类汇集成册的诗话有时看起来确实很随意，试图保持诗话最初的那种漫谈风格；从南宋开始，越来越多的诗话或者以松散的年代顺序，或者按类别，或者以二者兼而有之的方式编辑起来[3]。随着诗话越来越体系化，它原来的审美价值与“本色”就渐渐丧失了。在以“诗话”为名的诗话中，13世纪的《沧浪诗话》算得上最有影响的著作，可是，它失去了太多的“本色”，很难再配得上“诗话”这个名称。它是由几种批评文类混合而成的，只有最后两章还算得上“诗话”。
+注号：[3] 参见 Jonathan Chaves《葛立方对诗歌的精妙批评》(“Ko Li-fang's Subtle Critiques on Poetry," Bulletin of Sung-yüan Studies 14: 39-49 [1979])。
+原：《沧浪诗话》以及南宋的一些诗话所表现出的体系化，应该放在南宋后期与元代前期文学研究渐趋通俗化的背景中加以理解。北宋文人追求闲适之风；他们以深奥的诗歌讨论为消遣。到了南宋，出现了一个大众群体，他们希望从权威那里寻找创作指寻和欣赏趣味。杭州的印刷业通过把诗话转变成诗学教育的方式，满足了城市小资产者参与精英文化的愿望。于是，出现了精心编撰的诗话选集（《诗人玉屑》)[4]，附有著名诗话的诗歌选集（《诗林广记》和《竹庄诗话》），以及指导写作的选集（如《三体诗》和《瀛奎律髓》)。
+注号：[4] 《诗人玉屑》按照技法诗学的类型来编排诗话选段，然后按年代顺序，用诗话的形式对重要诗人加以描述（虽然在南宋末期之前，评注重要诗人的编年选集已经出现)。《诗人玉屑》有一个德文译本：Die Welt der Dichtung in der Sicht eines Klassikers der chinesischen Literaturkritik.
+原：诗话中那种精心安排的随意性经常与作者的深奥和杰出程度成正比，虽然也有一些明显的例外，如赵翼（1727—1814）的《瓯北诗话》。理解诗话的关键在于寻找隐藏在这种偏好背后的动机。当“诗话”在宋代刚刚兴起，当时与诗话庶几相似的文类是哲人的“语录”。虽然人们认为宋代新儒家的“语录”是从禅宗的“话头”中发展来的，但无论是禅宗的“话头”，还是新儒家的“语录”，或者诗话，它们的形式、魅力以及它们独特的权威性却大都可以追述到儒家经典《论语》。理解了《论语》的权威性与魅力是怎么来的，你就可以理解为什么诗话在中国文学理论中占据了这么重要的位置。
+原：按照西方的文类观，一个作者不需要首先成为“善人”才可以写出重要的伦理学专题论文。一篇伦理学专题论文只要是关于“善”的就研究。 一看到“专题论文”（treatise）这个名称，我们的假定大体如此：作者必须很严肃、很系统地思考这个题目，他必须设定一个前提并以这个前提为基础最终引出它的结论，他必须严谨、前后一致。简单地说，伦理学“专题论文”对作者的思想水平而不是他的道德水准提出要求。
+原：在中国传统中也不乏这种文类思想，但人们经常默默地持相反的观点[5]。关于伦理问题，唯一恰当的写作范例就是《论语》那样的文体。它展现的是“善人”根据随时随地之需而说出的话，那些话或者发自天性，或者出自教养和智慧。与其说《论语》这样的文体写了什么，不如说它显示了什么；它不讨论“什么是善”这个命题，它其实表现了对一个善人的记录。按照这个价值标准来衡量，西方意义上的伦理学专题论文在没有动笔之前就被玷污和被误导了，因为作者通过他对善（他自己不必同时是善的）这个题目的思考，就等于承认了思考的特性（quality）与思考的对象(object) 之间的根本性脱节。
+注号：[5] 20世纪以来，传统中国文学批评史不断被重写，其中一个最醒目的事件是根据其文类思想来重新评判文学批评作品的重要性。最明显的一例就是确立了《文心雕龙》的新权威地位（虽然为《文心雕龙》正名的工作在清代就开始了）。叶燮的《原诗》是另一个例子。这两部作品固然值得我们大力关注，可是，西汉作家王充《论衡》中的那些极其幼稚的评论也赢得了过高的声望；因为人们很容易注意到它为“观念史”(historyof ideas)做出了贡献，其实它的思想粗糙有余，细致不足。传统批评历来不重视《论衡》，这倒是明智的。
+原：相反，《论语》这样的著作恰当和真实地把善展现为一个真正善良的人的随时随地的样子。从表面看，它必然是破碎的、不连贯的，其整体性只能到那个做出具体言行的人的内心中去寻找。《论语》的经典性与这种价值标准构成了一种相辅相成的关系：《论语》的至尊地位（虽然它被奉为至尊完全是约定俗成的，也就是说，它成为一个重要文本完全出自一种文化上的假定）强化了这种价值标准；而得益于《论语》的这种价值标准又反过来加强了《论语》的地位[6]。
+注号：[6] 书面文本能否真实表现个人是一个重要的争论议题，我们经常发现一些否定说法：失真或未能揭示出一个真实的人。在我没有翻译的《六一诗话》第二十六条，欧阳修提到一位沉默寡言的学者赵师民。他引用了赵师民的两个描写春天的对句，然后说它“殆不类其为人矣”。我的意思并不是说中国文学家都天真地相信人的个性必然体现在作品之中；但这是他们最关心的问题，而且也是《六一诗话》许多条目的主要话题。元好问（1190—1257）在一首绝句里，以潘岳（247—300）为例，直截了当地批评了这种以诗知人的思想。该诗以否定扬雄“心画心声”的著名论断开始。既然潘岳一边追逐名利，一边在诗歌里表白他对隐居的向往，难怪元好问讽刺他：“心画心声总失真，文章宁复见为人。”(“Poetic ‘sounds and pictures of the mind'are generally untrue, / One can scarcely know a man from his writing.") 译文摘自 Wixed, Poems on Poetry，第 63页。
+原：这种体现在《论语》中并因《论语》而得到传播的价值标准可以向我们解释清楚，为何不是《文心雕龙》而是欧阳修的《六一诗话》成为中国文学话语的主导模式。刘勰不过是个小人物，他是一个写“专题论文”的无名思想家。他的观点不是从经验与理解力的储备中生发出来的，而是由于他的写作逻辑的需要而表现出来的。他声称自已要对文学发表权威意见，可是，他所要求的权威只能得到《文心雕龙》自身的支持。
+原：相反，欧阳修的《六一诗话》是伟大的欧阳修的言语，他是一个终生都在思考文学的人，也是一个学识广博、智慧超群的人。在英语传统中，约翰逊博士(Dr. Johnson)①庶几可以跟欧阳修相提并论。欧阳修的《六一诗话》只是大师碰巧写下的只言片语，它们是这个人的一些迹象，而这个人远比这些迹象伟大。最好的“诗话”的那种随意性（有时是一种风格化了的个人癖好）靠什么来支撑？靠的是这样一种价值观念：那些只言片语是一个有趣的人偶然留下来的，所以值得一读。
+注号：① Samuel Johnson(1709-1784)，英国作家、评论家、辞书编撰家，编有《英语辞典)、《莎士比亚集》，著有《诗人传》等。
+原：《论语》这一类文体在文化上的影响力使“诗话”（最好的那部分诗话)因其自身而成为一种独特的艺术形式。作者在诗话中而不是在较为正式的文类中表现得更有攻击性，更戏谑，也更机智，因为诗话的理性力量与它的审美力量不可分割，二者都依靠个性的投射。王安石（1021—1086）和苏东坡是欧阳修之后的文坛领袖，他们虽然没写过诗话，却留下了一些具有诗话风格的评论，这些评论有真有假，都被归在他们的名下；在那些评论中，他们成了自己笔下的主人公，一个具有传奇个性的主人公。南宋末期的严羽宣称“如果你不同意我的意见，你就根本不懂诗”，这种大喊大叫也是为了凸显诗话作者的强烈个性，只不过他的表演太低俗了。
+原：以下文本选自欧阳修的《六一诗话》，它们显示了该文类最初的风格趣味。那是一些对往事的随想，初读起来，你不觉得它们有多美，有多深奥，也不觉得它们是彼此连贯的；可是，经过悉心品味（它们值得你悉心品味），你会从一点一滴中地体会到中国文学理论的最独特之处。
+原：说《六一诗话》有自觉的结构意识，未免有点夸大其辞。然而，我们可以感觉到其中的微妙回响、逆转、错综复杂以及悬而未决的问题，它们也是欧阳修的“高级”文类的写作特色。在他的《六一诗话》中，我们发现的不是任何训练有素的艺术技巧，而是一种思想风格。而我们希望从“诗话”这个文类中看到的正是“思想风格(style of thought)”。
+
+# 欧阳修《六一诗话》选 (Selections From “Remarks on Poetry” of Ou-yang Xiu)
+
+
+# 七
+引：郑谷诗名盛于唐末，号云《台编》，而世俗但称其官，为“郑都官诗”。其诗极有意思，亦有佳句。但其格不甚高。以其易晓，人家多以教小儿，余为儿时犹诵之，今其集不行于世矣。梅圣俞晚年，官亦至都官，一日会饮余家，刘原父戏之曰：“圣俞宫必止于此。”坐客皆惊。原父曰：“昔有郑都官，今有梅都官也。”圣俞颇不乐。未几，圣俞卒。余为序其诗为《宛陵集》，而今人但谓之“梅都官诗”。一言之谑，后遂果然，斯可叹也！
+引：The fame of Zheng Gu's poetry was at its height at the end of the Tang. His collected works were called the “Cloud Terrace Collection," but it was commonly referred to by Zheng’s office title as “The Poems of Zheng of the Prison Board.” His poetry was very thought-prowoking and contained many excellent lines, but the style not really elevated. Because it was so easy to understand, people used his poetry for teaching children—even when I was a child, we still chanted his poems. Nowadays his works are not in circulation. Late in his life Mei Yao-chen also reached a position on the Prison Board. One day we were having a drinking party at my house, and Liu Chang teased him, telling him he would never get any higher than his present position, The guests were all shocked at this, but Liu Chang went on;“Well, just as there used to he a Zheng of the Prison Board, now we have a Mei of the Prison Board." This made Mei Yao-chen quite depressed. Soon afterwards Mei died. I wrote a preface to his poems as the “Wan-ling Collection," but now people refer to it only as “The Poems of Mei of the Prison Board." It is a sad thing that one word spoken in jest can determine the way things are ever thereafter.
+原：这则朴实无华的轶事处处洋溢着欧阳修对文学持之以恒的关注，在漫长而坎坷的生涯中，他对文学始终念念不忘。在欧阳修所感兴趣的问题中，最重要的是声名的脆弱，理解的失败，文学作品的散失以及作家被彻底遗忘。曹丕在《典论·论文》中许下了一个伟大诺言：通过自己的努力，作家可以把声名传给子孙后代，他甚至不需要做出什么经国大业（参见第三章结尾)。欧阳修经常阅读古代文献书目，他非常清醒这个诺言是多么具有欺骗性，文学作品集又是多么容易散失在历史长河中。在送别徐无党的一封散文体书信中，欧阳修写道：
+引：予读班固《艺文志》、唐四库书目，见其所列，自三代、秦、汉
+引：以来，著书之士，多者至百篇，少者犹三四十篇，其人不可胜数，
+引：而散亡磨灭，百不一二存焉。予窃悲其人，文章丽矣，言语工矣，无
+引：异草木荣华之飘风，鸟兽好音之过耳也。方其用心与力之劳，亦何异
+引：众人之汲汲营营，而忽焉以死者，虽有迟有速，而卒与三者同归于泯
+引：灭。夫言之不可恃也盖如此。今之学者，莫不慕古圣贤之不朽，而勤
+引：一世以尽心于文字间者，皆可悲也。①
+注号：①《送徐无党南归序》，见《居七集》卷四十四。
+原：意识到作品那么容易散失，作者又是那么容易被遗忘，欧阳修经常思考这是怎么发生的，是什么导致一些诗歌得以保存而另一些诗歌则被冷落乃至失传。为了抗拒无所不在的遗忘，他为自已设定了这样的任务：回忆、记录、纠正错误的评价、保存碎片。
+原：为了说明刘敞戏言中的伤人之处，欧阳修必须首先说明郑谷声誉之沉浮：曾经受到尊重，后来被认为太简单而只能用来教小孩，最后终于湮没无闻。郑谷一度声名显赫，现在却落人行将遗忘的行列——即将变成书目中的一条。欧阳修给我们提供了个背景，有了这样一个背景，我们就可以理解刘敞戏言中的类比：郑谷与梅尧臣的官衔都不过“都官”，而且他们的诗歌都以简单闻名于世，给孩子读可能还不错。除了这层意思，欧阳修还试图说明人们对郑谷的评价有失公允，他的诗其实“极有意思，亦有佳句”。
+原：这则戏言不仅当时刺伤了梅尧臣，而且仍在起作用。虽然欧阳修在序言中竭其所能地指出了梅尧臣诗歌的重要性，可人们已习惯把梅尧臣的诗集称为“梅都官诗”。按照这里的类比，我们不难猜想，梅尧臣的作品也将面临同样的命运：评价不当、被轻视、渐渐失传。恶意中伤和轻蔑之辞会达到怎样尖刻的程度是中国文学传统的一个古老主题：残酷的语言，即使是玩笑之辞，也足以摧毁它的受害者，更有甚者，人们往往对这类语言念念不忘，世代流传。
+原：这则小小的铁事谈到了遗忘，还谈到了朴实简单（simplicity）的诗往往得不到欣赏；它关注对诗人的嘲笑，这一类嘲笑在《六一诗话》中还有不少。这是对一个好友的痛苦感受的痛苦记忆，如今他已不在人世——他“未几”过世了，尖刻之辞造成的伤口再也无法愈合。更残酷的是，梅尧臣将面临再次死亡的危险——他的诗歌将被轻视，因为人们拿他跟另一个诗人、一个长期遭轻视的诗人相比。批评家责无旁贷，他必须纠正这一类说法，以挽回诗人的名誉。
+
+# 四
+引：梅圣俞尝于范希文席上赋《河豚鱼诗》云：“春洲生荻芽，春岸飞杨花。河豚当是时，贵不数鱼虾。”河豚常出于春暮，群游水上，食絮而肥。南人多与荻芽为羹，云最美。故知诗者，谓只破题两句，已道尽河豚好处。圣俞平生苦于吟咏，以闲远古淡为意，故其构思极艰。此诗作于樽俎之间，笔力雄瞻，顷刻而成，遂为绝唱。
+引：At a party given by Fan Zhong-yan, Mei Yao-chen wrote a poem on the blowfish that began,
+引：On springtime sandbars sprouts of reeds appear,
+引：Springtime shores fly with willow blossoms.
+引：It is at this time all blowfish.
+引：Is valued beyond all other fish and shrimp
+引：The blowfish always appear toward the end of spring and swim in groups at the top of the water, getting fat by eating drifting willow floss. Southemers often makes a soup of blowfish and reed sprouts, which is supposed to be the most delicious. Those who truly understand poetry will realize that the opening two lines have made all the right points in regard to blowfish. Mei Yao-chen worked hard at poetry for his entire life, his intention being a leisurely distance and primordial plainness. His conceptual structure is extremely strenuous. This poem was composed among the cups and platters of a party, but the force of his brush is potent and rich. It was completed in just a short time, yet afterwards became a famous piece.
+原：人们太容易忽视或错识诗歌中那种精细的朴实简单。当然，欧阳修告诉我们，“知诗者”就不会这样。我们自然不乐意承认自己迟钝麻木；如果此诗果真是宴会上的即席之作，我们应当可以体会出，对于这样一个场合此诗是多么恰当：一种悠闲自在衬托着在河豚上市的季节吃河豚的急切心情。回过头来重读，我们开始从诗句里寻找抒情诗常有的那种独特与微妙之处：一个南方诗人的目光触及水中的获芽和柳絮，他不可避免地想到河豚—一河豚就在这些柳絮与获芽下面。但最重要的是，诗句的美就蕴藏在一种愉快幽默的简单以及一个普通人的反应而不是“诗的”反应中。通常见于首联的“诗”境在这里变成了汤羹的配方和对汤羹的盼望。地域性与季节性的口腹之乐从诗歌惯例中浮现出来。它表达了人对物的渴望，它比对文学声誉的渴望更直接。读到第二组对句，我们禁不住微笑了。欧阳修担心我们没有眼力，看不见其微妙之处，他为此做了一个注解，让我们注意诗景的构成原料与河豚羹的配料之间的关系。
+原：一首简单、质朴的诗歌不见得写起来简单。欧阳修告诉我们，梅尧臣诗句中的悠闲自然来自于他终生追求完美的严肃努力。他的“率直”来自于长期对“闲远占淡”的有“意”追求。欧阳修以随意、温和的语气提醒我们，诗的随意性可能刚好标志着它的高雅。另一类随意之作如“诗话”，何尝不是如此呢？
+
+# 五
+引：苏子瞻学士，蜀人也。尝于淯井监得西南夷人所卖蛮布弓衣，其文织成梅圣俞《春雪》诗。此诗在圣俞集中，未为绝唱。盖其名重天下，一篇一咏，传落夷狄，而异域之人贵重之如此耳。子瞻以余尤知圣俞者，得之，因以见遗。余家旧蓄琴一张，乃宝历三年雷会所斫，距今二百五十年矣。其声清越，如击金石，遂以此布更为琴囊，二物真余家之宝玩也。
+引：The seholar Su Shi is a native of Si-chuan. Once he purchased a bow-wrapping of an aboriginal textiles sold by the southwestem barbarians. Into this cloth had been woven Mei Yao-chen's Poem “Spring Snow." This poem is not considered an important piece in Mei Yao-chen's collected poems. It seems to me that Mei's fame was so great throughout the world that every single piece was passed on until it fell among the barbarians, and it is remarkable how those foreigners valued it. Knowing how close I was to Mei Yao-chen, Su Shi made a present of it to me when he got hold of it. My family has long had in its possession a zither, carved in 827 by Lei Hui, two hundred and fifty years ago. Its tone is as sharp and clear as if one were striking a piece of metal or stone. I used this piece of textile as the zither bag. These two objects are truly the family treasures.
+原：我们说欧阳修的《六一诗话》是诗话传统的典范，这不仅因为它是第一部诗话，还因为它以从容的方式为评判事物尤其是诗歌提供了多种角度。描绘文学影响力的一对最常用的概念是“行远”与“流长”（参见陆机《文赋》第251—258句)。梅尧臣的一首起初不受重视的诗，在一种奇怪的接受史中获得了价值。是啊，它变成了一块布，这样一来，我们就可以充分欣赏它了。欧阳修告诉我们这并非个特例。它证明了梅诗被大家所喜爱，能够“行远”，甚至越过了中华文明的边界。《春雪》是在向外族传布的过程中被网罗的，它被织入蛮布弓衣——没有人猜得出是什么原因使它被织到那块布里。
+原：第二层欣赏来自苏轼，它增加了这个“诗歌一物件”（poet-object）的价值。他看见这块布，想起了梅尧臣与欧阳修的友谊，并想像欧阳修见到这件奇物会多么高兴，因为它证明了梅尧臣诗歌流传之“远”。这首诗就这样回到了中国，如今被欧阳修所珍藏，因为它与梅尧臣的联系，而且还因为它让人想起苏轼的慷慨与周到。这块织锦包裹着欧阳修家的一件“宝玩”（古琴)，它将永远被怀念与珍藏，它将与古琴一样传之久远。布与琴相得益彰：像古琴一样，人们经常说那些伟大的传之久远的诗歌有“金石”之声。
+原：评判一首诗或…个诗人的价值完全是一种内心行为，不容易表现出来。文本变成织锦（一种可以触摸的物体——很奇怪，它让人回想起从诗景的原料到汤羹的配料）以后，价值判断似乎因此而落到了实处，也更容易证明了。而且，使这个“诗歌一物件”变得珍贵的既不是它天然的文学价值，也不是它作为商品的商业价值：它被珍视是因为它凝聚了一段段特殊的情感（相反的例子，参看第二十条）。
+原：《六一诗话》的条目编排顺序虽然表面看起来很随意，但也经常起到强化主题的作用。在翻译的时候，我把原来的顺序做了一些调整。我们应该注意到，这一条与前一条确立了梅尧臣的声名。梅尧臣下一次出现是在第7条（前文已经翻译过了），在那里，梅尧臣的声名受到了损害。这样，第7条的主题即声名的毁与誉就照应了上面的条目。
+
+# 六
+原：此条中的一个对句的下句提到了统一中国的秦始皇干下的一桩臭名昭著的恶行：活埋了大批儒生。
+引：吴僧赞宁，国初为僧录，颇读儒书，博览强记，亦自能撰述，而辞辩纵横，人莫能屈。时有安鸿渐者，文辞雋敏，尤好嘲咏。尝街行遇赞宁与数僧相随，鸿渐指而嘲曰：“郑都官不爱之徒，时时作队。”赞宁应声答曰：“秦始皇未坑之辈，往往成群。”时皆善其捷对。鸿渐所道，乃郑谷诗云“爱僧不爱紫衣僧”也。
+引：The Wu monk Zan-ning was the Registrar of Monks early in the dynasty. He had studied Confucian writings extensively, was widely read and had a good memory; moreover, he was himself a skilled writer whose discourses and arguments were such that no one was able to humble him. At that time there was a certain An Hong-jian, a bright and witty stylist, who was particularly good at mocking verses. He once met Zan-ning on the street with several monks following him. An Hong-jian made a gesture towards Zan-ning and produced the following mocking verse[7]:
+注号：[7] “嘲”一般也采用诗体形式。然而，这里却变成了一种押韵散文：那句妙语以及那个妙对都是由一个七字句和一个四字句构成的。
+引：Fellows of the sort that Zheng Gu didn’t like, ones who often come in squads. Zan-ning answered him as quick as an echo:
+引：That class yet uninterred by Qin Shi-buang, ones that form flocks everywhere. At the time everyone admired the cleverness of Zan-ning’s response. An Hong-jían had been referring to a line in a poem by Zheng Gu that went: “I like monks, but not the sort that wear the purple robes [ purple robes being the prerogative of monks who served in court]".
+原：《六一诗话》中有大量条目只是有趣的笑话（读中文原文，赞宁的接句确实令人捧腹)；但琐碎正是这类轶事不可或缺的而不是多余的部分。有趣的笑话消除我们的戒备，让我们觉得阅读它们不过是为了消遣，诗话的作者也没有偷偷指教我们的意思。读到这样的条目，我们很容易相信《六一诗话》不过是一些随手记录的笔记。也就是说，这些琐碎的轶事出现在这里与记忆的随机性是吻合的：它暗含着这样一个信息：这些条目不过是“偶然想到的”。
+原：然而，无论听起来多么合情合理，人类的心理活动并不是全无规律可寻，正如宇宙的运行也不是毫无规律一样。在表面看来没有理由的心智活动中，我们一下子就可以从上一条里发现下一条的母题（motifs）和预兆。《六一诗话》的第二条就是另一则嘲戏。
+引：仁宗朝，有数达官以诗知名。常慕“白乐天体”，故其语多得于容易。尝有一联云：“有禄肥妻子，无恩及吏民。”有戏之者云：“昨日通衢遇一辎轶车，载极重，而羸牛甚苦，岂非足下肥妻子’乎？”闻者传以为笑
+引：During the reign of Ren-zong { 1023—1063 there were a number of successful officials famous for their poetry. They admired the style of Bai Ju-yi, and thus their diction achieved its effects by simplicity. One of them had a couplet that went,
+引：A salary that goes to fatten my wife and children,
+引：No generosity extending to clerks and commoners.
+引：Someone teased the writer: “Yesterday, as I was going along the avenue, I chanced upon a woman's curtained coach. It's load was extremely heavy, and the poor oxen pulling it were having a terribly hard time. 1 take it this was your fattened wife and children’?" The story was passed on as a good joke.
+引：一
+原：第四和第五两条涉及评价得当问题，第六条又回到戏谑，在这里，嘲笑者戏弄别人，反而被对方戏弄了，赞宁的诗句因此获得美名。这为我们理解第七条（我选译为第一条）关于嘲戏与评价的轶事做了铺垫。在第七条，刘敞的戏言损害了梅尧臣的声名。诗人郑谷出现在第六条，因为他有一句蔑视“紫衣僧”的诗句；可是，到了第七条，他自已也成了被轻视的对象。我们在第七条里知道郑谷的诗基本被遗忘了；但像刘敞的戏言一样，第六条所引用的嘲弄别人的诗句却被记住了。它果真被记住了吗？欧阳修感到有必要对其所指加以说明，并引用了这一句诗。
+原：《六一诗话》就这样在赞扬与责备、喜欢与不喜欢、友善与敌视之间摆动。评价的起伏变化与作品的留存或遗忘交织在一起：先是在第七条，郑谷的诗歌不见流传，然后又在接下来的第八条。
+
+# 八
+引：陈舍人从易，当时文方盛之际，独以醇儒古学见称，其诗多类白乐天。盖自杨刘唱和，《西昆集》行，后进学者争效之，风雅一变。谓“西昆体”。由是唐贤诸诗集几废而不行。陈公时偶得杜集旧本，文多脱误。至《送蔡都尉诗》云：“身轻一鸟”，其下脱一字。陈公因与数客各用一字补之。或云“疾”，或云“落”，或云“起”，或云“下”，莫能定。其后得一善本，乃是“身轻一鸟过”。陈公叹服，以为虽一字，诸君亦不能到也。
+引：In these days when literature is in full flower, Secretary Chen Cong-yi is uniquely praised for his old style learning. His poems are very nmch like those of Bai Ju-yi. After Yang Yi and Liu Yun wrote their series of group compositions and the “Xi-kun Collection" became current, aspiring writers did their best to imitate that style. Poetry underwent a complete change, and the new fashion was called the “Xi-kun style." Because of this, the poetry collections of the great Tang masters were virtually abandoned and in common circulation. At one point Chen chanced to obtain an old cdition of Du Fu's poetry, the text of which was full of errors and lacunae. In Du Fu's poem sending off Waterworks Commissioner Cai, there was the line,
+引：His body light; a single bird..
+引：One character had been lost. Thereupon Chen and several of his friends tried to fill in the missing space with a word. One tried,
+引：[His body light; a single bird] goes swiftly.
+引：Another tried,
+引：[His body light: a single bird] sinks.
+引：And another,
+引：[His body light: a single bird] rises.
+引：And another,
+引：[His body light: a single bird] descends.
+引：No one could get it just right. Later Chen got hold of a good edition, and found that the line was, in fact,
+引：His body light; a single bird in passage.
+引：Chen accepted his defeat with a sigh: as he saw it, even though it was a question of only one word, neither he nor any of his friends could equal Du Fu's choice.
+原：又是一则类似的轶事，关于时尚的反复无常以及事物面临被遗忘的危险。推崇一群当代诗人，结果忽视了伟大的唐代诗人；文本的脱误似乎就是由忽视造成的。无疑，欧阳修把这种忽视神化了：“唐贤”没有被遗忘，尤其没有被那些西昆派诗人们遗忘。但是，欧阳修告诉我们，如果我们不再学习和保存这些传统，将面临一个严重后果：会出现难以逾越的鸿沟，最优秀的东西将消失不见，任何一个当代诗人都无法弥补。
+原：今人已经接受了这个事实：缺失的文本是无法修补的，我们的种种猜测和努力总是表明这一点。但宋朝人不一样，他们还留有足够的勇气与自信，希望通过不断纠错与反复试验，把那个脱字找回来。脱字就是每个人都认为最适合这一句的那个字，而每个人都知道这个恰到好处的字就是杜甫用的字。然而，勇气并不是成功的保证；透过失败，陈从易和他的朋友们发现，由于时尚的变化以及不能正确欣赏，确实有那么一些东西丢失了。过去的文本往往令今人肃然起敬，在这则轶事中，文本让人产生的不是神圣之感而是天才已逝之感，没有这分才气，丢失的文本几乎是无法挽回了。在欢乐的酒席宴会上就某句诗（经常是同时代诗人的诗句）进行重写，一向是诗话的常见内容；当时的诗歌，就其最好的部分来说，仍然是社交活动的一种形式。但欧阳修这里谈论的不是普通的游戏之作，它的才气令凡大俗子自叹弗如。
+原：这个例子确实有说服力：陈从易等人心思用尽，就是不及杜甫的用字。“过”（字面意思是“经过”）这个动词造就了一个完美的隐喻，对于一首离别诗，这个隐喻真是再完美不过了。“过”暗示鸟飞行的定点（杜甫是送行者)，它为“经过”这个动作朝两个方向的运动都留下了空间，并把此时此刻的那种短暂之意传递了出来[8]
+注号：[8] 动词“过”也用于对某人简短而偶然的访问：像英语口语中的“stopsby”。
+原：诗话很可能是一些口头议论，后来被追记下来的，在这些诗话里，一种新的风格正在酝酿和发展，它开始关注特定词的使用。读者也学着停下来细细品味，为什么这种用法比那种用法更恰当。中国诗歌的一个最重要的特点是不以惊人的隐喻与出奇的意象取胜，它津津乐道于简单词的精确性以及它们的微妙意味如何塑造了一个诗景。杜甫的“过”字就是这样[9]。
+注号：[9] 在《石林诗话》（约作于12世纪20年代或30年代），叶梦得直接点出了这个原则：“诗人以一字为工，世固知之。”但叶梦得把杜甫视为特例，因为杜甫的诗婉转变化，见不到雕琢词句之迹。
+原：欧阳修又回到了那个老话题：学会欣赏既完美又朴实的诗歌。不爱思考的读者迷恋时尚，可能更喜欢西昆体诗人营造的明显效果，确实，西昆体诗人爱用惊人的隐喻、出奇的意象以及旁征博引的典故。受主流时尚的影响，杜甫式的“炼字”可能被忽视，被遗忘，甚至从此湮没无闻。教导读者正确关注并保存那些行将消失的东西是《六一诗话》作者默默承担的责任。
+
+# 九
+引：国朝浮图以诗名于世者九人，故时有集号《九僧诗》，今不复传矣。余少时，闻人多称之。其一曰惠崇，八人者，忘其名字也。余亦略记其诗，有云：“马放降来地，雕盘战后云。”又云：“春生桂岭外，人在海门西。”其佳句多类此。其集已亡，今人多不知有所谓九僧者矣，是可叹也！
+引：The Buddist monks who were famous for poetry in the present dynasty were nine; thus the collection of their works was called “The poems of the Nine Monks.” It is no longer in circulation. When I was young, I heard people praising them highly. One was named Hui-Chong, but I've forgotten the names of the other eight. I even remember a bit of their poetry. There was a couplet that went,
+引：Horses set to graze on the land since the surrender,
+引：A hawk wheels through clouds after the battle.
+引：And another,
+引：Spring appears beyond Cassia Ridge,
+引：But the person lies west of Seagate Mountain.
+引：Most of their best lines were of this sort. Their collected works have been lost, and people nowadays don't even know there were any "Nine Monks." This is very sad.
+原：遗忘有程度之别。你只能保存能保存的东西，例如，曾经有过九僧而且他们的诗句一度流行，这个事实已经不为欧阳修的许多同代人所知；欧阳修还能够记住他们的两组对句。似乎没有意识到这个偶然的信息如何与他的主题联系在一起，欧阳修还补充说：“其一曰惠崇，余八人者，忘其名字也。”
+原：为了从上下文中更好地领会这种友好的保护姿态，我们可以从欧阳修辑录的伟大的古代碑文集《集古录》中引用一段文字。且不论那些更著名的碑文，就让我们读一读《后汉无名氏碑》这一篇：
+引：右汉无名碑，文字磨灭。其姓氏名字，皆不可见。其仅可见者：
+引：“云州郡课最，临登大郡。”又云：“居丧致哀，曾参闵损。”又曰：
+引：“辟司隶从事，拜治书侍御史。”又曰：“奋乾刚之严威，扬哮虎之武
+引：节。”又曰：“年六十三，光和四年闰月庚申遭疾而卒。”其余字画尚
+引：完者多，但不能成文而。夫好古之士，所藏之物，未必皆（一所
+引：“能”）适世之用。惟其埋没零落之余，尤以为可惜。此好古之癖也。
+引：治平元年六月五日书。①
+注号：①见集古录》卷三。
+引：This is a stele of someone unknown, from the Han. Characters have been
+引：wom away, and I was able to make out neither his family name nor his given
+引：name. All that we can make out is "Ranked foremost in the district
+引：examination for merit and set off for the capital"; and again “the deepest
+引：sorow in his mourning, comparable to that of Min Sun. . . [fragments of office
+引：titles omitted ]"; and again “showed a strict, unswerving authority, like a
+引：roaring tiger displayed a soldier's courage"; and again “in his sixty-third year,
+引：during the intercalary month of 181, he grew sick and died." Some of the
+引：strokes of the remaining characters are still complete, but they are not enough
+引：to make any sense of them. Pieces like this, preserved by those of us who love
+引：old things, need not all be of use to this age. And these remnants that have
+引：been worn away and in part lost are especially to be regretted. This is merely
+引：an odd passion on the part of those of us who love old things. Dated the fifth
+引：day of the sixth month of 1064.
+原：在那个崇尚实用的时代，这则小小的碑文记录保存了一些完全无用的信息。收藏它只是出于一个好古者、一个古文物收藏家的激情。欧阳修的“癖”是发人深省的：他身上有某种东西，使他不允许丢掉对这个无名氏的怀念——他早期的成功，服丧期的诚挚以及他的性格。欧阳修明白这种友好表示是没有回报的：他解释说，他的保存工作“不需要对这个时代有什么用处”—他做此事，既不是为了政府，也不是为了家族，甚至也不是为了自娱自乐，究竟为什么，他自己好像也弄不清楚——这就是“癖”。同样的癖好也在《六一诗话》中起作用。
+
+# 十
+引：孟郊贾岛皆以诗穷至死，而平生尤自喜为穷苦之句。孟有《移居诗》云：“借车载家具，家具少于车。”乃是都无一物耳。又《谢人惠炭》云：“暖得曲身成直身。”人谓非其身备尝之不能道此句也。贾云：“鬓边虽有丝，不堪织寒衣。”就令织得，能得几何？又其《嘲饥诗》云：“坐闻西床琴，冻折两三弦。”人谓其不止忍饥而已，其寒亦何可忍也。
+引：Both Meng Jiao and Jia Dao were impoverished by poetry until their deaths, but all their lives they took special delight in lines on suffering and poverty. In Meng Jiao's poem “Moving House” we read,
+引：Let me borrow your wagon to move my household goods —
+引：My household goods are less than a wagonload.
+引：This is complete destitution. In another poem, "Thanking Someone For a Gift of Charcoal," he writes,
+引：It has warmed a twisted body into a straight body.
+引：People have said that a line like this could be written only by someone who had lived through such an experience. Jia Dao wrote,
+引：Though threads of white silk now hang in my locks,
+引：I cannot weave of them clothes against the cold.
+引：Even if he had tried that sort of weaving, he wouldn't have gotten much cloth. In another poem, “Hungry at Dawn," we read,
+引：Just now I hear the zither by the west bed,
+引：Two or three strings snap, made brittle by the cold.
+引：People have said that this is not only suffering from hunger — the cold is also unbearable.
+原：诗歌之工与诗人社会生活的困厄之间的联系（“穷而后工”）是欧阳修的批评文章最喜欢的一个主题[10]。他以这样的理论安慰梅尧臣没有得到高官——不过，刘敞提供了一个相反的例子即郑谷，郑谷不但仕途不遇，而且作为诗人也受到轻视。然而，从诗歌中也可以获得一种满足感，它完全不同于文学或政治声誉所带来的满足感。一个全神贯注于诗作的人能够在完美的个人痛苦的构思和表达中得到与痛苦截然相反的快乐。从这一则起，《六一诗话》的内容从诗歌评价转向了诗歌技法。
+注号：[10] 参见 Yu-shih Chen 《欧阳修的文学理论与实践》(“The Literary Theory and Practice of Ou-yang Xiu”)，见 Adele Rickeat 编《中国文学方法》(Chinese Approaches to Literature)，第 79-80页。
+注原：[11] 具有讽刺意味的是，欧阳修说第一个对句为周朴所作，但我们却有更有利的证据证明它出自杜荀鹤之手。杜荀鹤与周朴差不多是同代人。由于欧阳修记忆的疏漏，它成了周朴笔下的最佳诗句；有趣的是，由干欧阳修的权威地位，后来的批评者坚持认为这个对句确实是周朴而不是杜荀鹤所作。
+原：阅读孟郊与贾岛的这些诗句，人们（“人云”）为他们诗歌中所提到的生活艰辛而叹息；人们读到的不仅是艺术作品，还有产生这些诗作的生活境况。本条只出现了一个“喜”字，指两位诗人在创作这些令读者如此牵肠挂肚的诗句时享受到的艺术快感。然而，在欧阳修看来，贾岛的第一组对句过于雕琢，它使欧阳修背离了他以诗知人的一贯做法，他嘲笑贾岛以白发织衣的对句过分夸张：“就令织得，能得几何？”①雕琢过分以至露技的艺术作品容易失信于人；显然，与之相比，梅尧臣的河豚诗在艺术上更胜一筹，它是长期实践的结果，读起来像是即兴之作，十分自然。
+注号：①欧阳修这里所谓“就令织得，能得几何”一句，似乎更多地表达了他对诗人之“穷苦”的同情，而非对其诗句之“夸张”的嘲笑。按照本书作者的理解，欧阳修的意思是后者。
+
+# 十一
+引：唐之晚年，诗人无复李杜豪放之格，然亦务以精意相高。如周朴者，构思尤艰，每有所得，必极其雕琢，故时人称朴诗“月锻季炼，未及成篇，已播人口”。其名重当时如此，而今不复传矣。余少时犹见其集，其句有云：“风暖鸟声碎，日高花影重。”又云：“晓来山鸟闹，雨过杏花稀。”诚佳句也。
+引：In the last years of the Tang, poets no longer had the grand, expansive style (格*) of Li Bai and Du Fu; but they did devote themselves to achieving excellence in refined conçepts (精—意”). Poets like Zhou Pu worked very hard to develop thoughts in poetry; and in everything they did, we always find an intense craftsmanship. People of the time praised Zhou Pu's poetry saying: “He smelts it for a month, refines it for a season, and even before the poem is finished, it is already on everyone's lips" — such was his fame in his own age; and nowadays his work is no longer transmitted. When I was young, one could still find his collected poems. Among his couplet was one:
+引：The wind is warm, the voices of birds shatter,
+引：The sun high, the shadows of flowers heavy.
+引：And another;
+引：As daybreak comes, birds of the hills make commotion,
+引：A rain passes, and apricot blossoms grow fewer.
+引：These are truly fine lines.
+原：欧阳修是一位伟大的历史学家和碑文专家，也是一位以保存名誉受损的诗歌和被遗忘的诗人为己任的批评家[1]。然而，他自己也应该为11世纪出现的诗歌趣味的巨大变化负责任，正是趣味的变化使欧阳修的同代人忽视了那些在欧阳修年轻时还很有名气的诗人。欧阳修以其极高的威望，教育整整一代人重视梅尧臣那种“古朴”与率真的自然主义风格。诗歌趣味上的这种变化从根本上破坏了从9世纪前几十年以来一直主导诗坛的一种倾向即过分偏好律句技巧。在他年老之时，在这部诗话里，欧阳修重新想起了那些如今已不再时髦的诗人。
+原：在谈论梅尧臣那首咏河豚的轻松即兴之作时，欧阳修确实提到该诗中也包含着技巧：梅尧臣终生对诗歌兢兢业业，所以才能在宴会的现场即席创作出完美的诗句。周朴则代表另一种技巧：长期地不断地对诗句精雕细琢。周朴为-首诗花了那么多时间，以至于它的不同版本在尚未定稿之前就已经广为人知了。这些诗句在周朴的时代不胫而走、广泛流传，可如今却被遗忘了；再精雕细琢也不能保证作品的存活。这是一些值得注意也值得被记住的精美诗句。究竟是什么造就了一首好诗，除了随时尚而盛衰的声誉以外，还有什么其他因素呢？要思考这个问题，可谓恰逢其时，请看下一段。
+
+# 十二
+引：圣俞尝语余曰：“诗家虽率意，而造语亦难。若意新语工，得前人所未道者，斯为善也。必能状难写之景，如在目前，含不尽之意，见于言外，然后为至矣。贾岛云：竹笼拾山果，瓦瓶担石泉。姚合云：‘马随山鹿放，鸡逐野禽栖。等是山邑荒僻，官况萧条，不如县古槐根出，官清马骨高为工也。”余曰：“语之工者固如是。状难写之景，含不尽之意，何诗为然？”圣俞曰：“作者得于心，览者会以意，殆难指陈以言也。虽然，亦可略道其仿佛：若严维柳塘春水漫，花坞夕阳迟，则天容时态，融和验荡，岂不如在目前乎？又若温庭筠鸡声茅店月，人迹板桥霜，贾岛怪禽啼旷野，落日恐行人，则道路辛苦，羁愁旅思，岂不见于言外乎？”
+引：Mei Yao-chen once said to me, “Even if a poet follows thc bent of his thoughts (意*), the formation of wording [for those thoughts] is still difficult. The very best thing is to have new thoughts and well-crafted diction, to achieve what no one has ever said before. You have to be able to give the manner of a scene (景 *) that is hard to describe, to bring it as if before your eyes; it must hold inexhaustible thought in reserve (含), thought that appears beyond the words. Only then is it perfect. Jia Dao has a couplet:
+引：A bamboo basket gathers the mountain fruit,
+引：A pottery jug carries the rocky stream.
+引：Yao He writes,
+引：His horse goes off with the mountain deer to graze,
+引：And his chicken follow wild birds to their roosts.
+引：Both of these convey the dreariness of life in an official post in some wild and remote mountain town. But these are not so well-wrought as
+引：The country residence is old: an ash tree's roots come out of the ground,
+引：The official is pure: his horse's bones just high. "
+引：And I said to him, “These are indeed good examples of well-wrought diction. But what poems give the manner of a scene that is hard to describe and hold inexhaustible thought in reserve?"
+引：Mei Yao-chen answered, “When a writer has attained it in his own mind (心*), then the reader will comprehend it through the concept (意 * ). It may be almost impossible to indicate or present in words, but nevertheless he can roughly articulate its vague outline. For example, there is Yan Wei's
+引：In the willow pond, spring's waters spread,
+引：On the flowered slope, the evening sun goes slowly.
+引：Here the appearance of the sky [or weather and the quality of the season are relaxing, balmy, carefree. Isn't it just as if before your eyes? We find another example in Wen Ting-yun:
+引：A cock crows; moonlight on the thatched inn,
+引：A person’s footprints in the frost on the plank bridge.
+引：Or Jia Dao;
+引：Strange birds cry out in the broad wildeness,
+引：And the setting sun puts fear in the traveler.
+引：Here we have the hardship of the road, the sorrow of travel, the thoughts that come on journeys. And don't you see how they appear 'beyond the words'?"
+原：这是《六一诗话》最长的一个理论条目，这段文字显得十分自然，因为欧阳修把它转化为对一段往事的追忆，并让大部分内容借梅尧臣之口讲述出来（这样，欧阳修维持了他作为一个观察者、评论者与记录者的角色)。欧阳修在中间提出的问题既可以用来打断梅尧臣的叙述，又可以提醒读者这个问题确实是当时提出来的。同样，这种随意的风格让读者觉得，这不是一个理论文本，不过是梅尧臣在对他的朋友讲述他自己的关于是什么造就了伟大诗景的看法。
+原：梅尧臣首先谈到前几条确立的即兴创作与精雕细琢的对立关系。梅尧臣是给人留下“率意”印象的简单、自然诗风的重要代表人物。然而，在这里，他表达了自己的价值观，而我们可能没有意识到他本人其实坚持这样的价值观：把那些即兴思想用完美的语言表达出来是多么困难（用一个关于对句技巧的术语来说就是“造语”)。通过整部《六一诗话》，我们认识到诗歌中的事物与它们看起来的样子不一样（除非你是“知诗者”，能透过幻象看出真实)。梅尧臣，这位北宋闲适诗的代表人物，像9世纪任何一位律句大师一样，也十分注意“造语”。咏河豚看似漫不经心，其实是一生精研诗歌技艺的成果。
+原：在对抗晚唐五代律诗残余势力、塑造北宋诗风的过程中，无论梅尧臣是一个多么举足轻重的人物，而他这里的说法却大多属于维系律诗风格的老一套诗学传统[12]。这里无疑有司空图书信的影响。与此相反，欧阳修《六一诗话》的批评话语模式符合兴起于北宋的诗歌趣味：在更广阔的范围内，以不那么指教的口气，融合唐代技法诗学，并使其自然化。
+注号：[12] 根据可信的考证，梅尧臣也是《续金针诗格》的作者，该书尚有一部分存留下来。《续金针诗歌》是唐代传授律诗结构规则的技法诗学传统的代表。
+原：当梅尧臣把“率意”与“造语”结合在一起，他（或者是重新创作了这则对话的欧阳修）以一种意味深长的方式改变了措辞。“语工”无疑是“造语”的自然结果：但我们不应该忽视与“语工”配对的词，比如这里使用的“意新”，它应当是“率意”的必然结果。正如在西方前浪漫主义的文本中，人们认为是即兴创作造就了“原创性”（originality)，所谓“原创性”既指它是新的，也指它是来自于独一无二的自我的。这里的目标说得很明白：“得前人所未道者。”作为一种价值标准，“新”（novelty）在中国文学思想中有很长的历史（参见陆机《文赋》第27—30句）；但在早期阶段，它的意思很简单，它是通过熟知和反复思考那些先前被忽视的东西得来的“新”，而不是从自我那里自然生长出来的“新”。在宋代，“得前人所未道”已经成了一句老生常谈。
+原：所谓“原创性”主要体现在描述性对句上。对梅尧臣来说，关键在于怎样把此时此刻的具体心境（circumstantial mood） 与个人感受转换成由十个字组成的五个音节的对句，同时又要把其中之“意”体现在“言外”。按照梅尧臣的理解，说来说去，这个问题最终还是离不开那个古老的难题：有限的语言和通过语言传达最大限度的意义。为了把景带到眼前(“如在目前”)，你必须悉数道来；但用十个字根本做不到。所以，这十个字必须精心选择安排，以便把全景“含”在其中。
+原：这个方案不是完全行不通：具体心境是通过一些确定因素之间的关系表现在感知经验之中的（在当代视觉艺术中，这个理论一点也不陌生）。与此相反，通过事无巨细的描述（“言中”）来获得具体性(circumstantiality)，容易剥夺读者的自由：它徒然增添各要素之间的关系，阻碍读者关注特殊关系。只有通过限制景中的确定性因素，读者才得以思考其中的暗含联系，并把它内在化。我们永远也不知道读者在景中体会到的暗含联系是否与诗人想表达的是一回事；但是，既然被再现的景吸引了读者，他必然认为它就是那个同样吸引了作者的景。
+原：梅尧臣大概遵循了社交场合讨论诗歌的一贯做法，他接下来引用了三组试金石式的对句，它们描绘了“山邑荒僻，官况萧条”[13]。引用多个例句经常是为了确定价值等级，这里就是如此。三个对句都很精巧，但第三组对句更精巧，它让露出地面的古树根和瘦马的骨头并列，这样一来，坚韧、老年与廉洁（一个收受贿赂的官员会骑着一匹肥马）就被连在一起了。
+注号：[13] 这里可以参见Wai-leungWong《中国诗话怎样选择诗句——兼与马修·阿诺德的诗句选择 “标准”对比)(“Selections of Lines in Chinese Poetry Talk Criticism—With a Comparison between the Selected Couplets and Matthew Arnold's ‘Touchstone”)，这篇文章把《六一诗话》中的例子与马修·阿诺德的“标准”作了对比，见JohnJ. Deeny编《中西比较文学》(Chinese-Western Comparative Literature)，第33—34页。
+原：三组对句都很有“意”(这里的“意”来自于巧思)。欧阳修承认它们“语工”，但并不认为它们“状难写之景如在目前”并且“含不尽之意”；也就是说他通过这个问题暗示出，这些对句有一个共同点即缺少言外之意，一旦被读懂了，也就全明白了。为了答复欧阳修的异议，梅尧臣进一步作了尝试；他提出的第二组对句更加出色，它们的“意”不多，却更接近于通常意义上的“言外”的诗歌效果。这种效果是怎么来的？梅尧臣的回答十分精彩：作者“得于心”，读者“会以意”。我们注意到，这句话并没有明说作者是站在景物面前、对景物进行重新组合，还是创造了景物，但我们的确知道诗景是心理事物（它很像康德和浪漫主义理论家的美学或诗学“ideas”①这一概念)。梅尧臣使用“意”这个词可能是为了强调某种心理的整体性。“意”是一个很宽泛的概念，在这里，它既可以指巴罗克（Baroque）意义上的“概念”（concept）或“奇想”（conceit）（这可以概括第一组诗句的特征），也可以指“美学观念”（aesthetic idea）（这可以概括第二组诗句的特征)。至于读者的理解，这里使用了“会”字，它的字面意思是“相遇”（meet)，这句话假定，诗人之“意”与读者之“意”是-致的[14]
+注号：[14] “会”诗人心中之景的能力，使人联想起伯牙弹琴，钟子期能领会伯牙心中之意（见《文心雕龙·知音》)：这个理解概念可以一直追溯到孟子关于如何理解《诗经》内说法（参见本书第一章)
+注号：①“形式”或译“理念”。
+原：这个传递过程的难点在于起中介作用的语言，它并不能确定“意”：它只能“略道其仿佛”；也就是说，语言能够使“意”显现，但很模糊，好像隔着面纱远远看去。细心的读者能够超越中间出现的变形捕捉住“意”一它的模糊正是其真实性的保障。
+原：西方读者可能很想知道第二组对句究竟比第一组对句好在哪里。一部分困难在于翻译造成了进一步的模糊变形，另一部分在于对句艺术的审美标准。让我们以温庭筠“鸡声茅店月，人迹板桥霜”为例，略加说明。首先，一组对句必须有我们所谓的“场所”或“背景”（ground)，它是对偶句确定范围的基础[15]，在汉语里，抽象的类属概念经常用一组成对的复合词表示；例如，水平距离用“远近”来表示，垂直距离用“高低”来表示。两个成对的句子经常围绕这种对立的“场所”展开。在温庭筠的对句中，我们看到“上下”的对立，它给我们提供了一种没有深度的垂直延伸的诗景一—它适合旅人，前面的视线被阻隔了。而且，那个成对的活动“上下看”（暗含在关注点的移动中）也恰巧具有“立即”一词的双重意思，传递出该景的短暂性。“感觉”经常是由一个“视听”复合词表现出来，这里我们看到一个视觉句和一个听觉句。在旅程中，人们夜里休息然后再出发，这也暗含在两句的对立之中。这就是“背景”，一个伟大的对句绝不能只靠“背景”，但“背景”为一组伟大对句规定了固定顺序与范围—就在黎明前的一个“瞬间”，在夜晚的休息与再次起程之间，感觉因为景物的孤清面被加强，关注点的垂直运动因为水平延伸的桥而得到平衡，桥预示着出发。
+注号：[15] 有关汉语对句与类属概念之间的联系，见Stephen Owen《传统中国诗与诗学) (Truditional Chinese Poetry and Poetics)，第 78—103 页
+原：这组对句的才气首先表现在把茅店上的月光与板桥上的霜并列起来，月光和霜都是清冷的薄薄的一层白色，到了下一联，它们因旅人的出现而被注意、被穿透。在这个并列中还有一系列事件发生：看不见鸡，但听见了鸡的叫声，诗人抬起头，只看见茅店上的月光。当然，声音没有在月光上留下痕迹；另外一些东西（比如鸡）也是短暂而不可见的。然后他朝下看，看见了行人在桥的薄霜上留下的痕迹—它证明，除了旅人以外，居然还有别人存在，在他前面。鸡叫声还将唤醒其他旅人。第一句的孤独情境显示诗人处于一种怡人的私人空间；他独享此景并且将走一条让别人跟随的道路。到了下一句，有证据显示有人在他前面，“想作第一”与独享此景的心绪被破坏了。出现在对句中的语词全是事物的名称；对句的趣味在于诗景的各个要素之间暗含着的联系以及这些联系如何暗示出“言外”之意[16]。
+注号：[16] 请注意，对于此句的意思还可以作出完全不同的解释；例如，印记可能是诗人自己出发时留下的我的解释沿用了宋人的大量大同小异的说法。
+
+# 三
+引：圣俞子美，齐名于一时，而二家诗体特异。子美笔力豪隽，以超迈横绝为奇；圣俞覃思精微，以深远闲淡为意。各极其长，虽善论者不能优劣也。余尝于《水谷夜行诗》略道其一二云：“子美气尤雄，万窍号一噫。有时肆颠狂，醉墨洒滂霈。譬如千里马，已发不可杀。盈前尽珠玑，一一难拣汰。梅翁事清切，石齿漱寒濑。作诗三十年，视我犹后辈。文辞愈精新，心意虽老大。有如妖韶女，老自有余态。近诗尤古硬，咀嚼苦难嘬。又如食橄榄，真味久愈在。苏毫以气轹，举世徒惊骇。梅穷独我知，古货今难卖。”语虽非工，谓粗得其仿佛，然不能优劣之也。
+引：Mei Yao-chen and Su Shun-qin were both equally famous, but the styles (体*) of the two poets were quite different. There was a grandness and bravura in the force of Su Shun-qin's brush, and his work was remarkable for its overreaching and fierce energy. Mei Yao-chen thought deeply and went to the subtle essences of things; his [poetic thoughts (*) were deep and far-reaching, yet calm and plain. Each poet made the most of his own strong points, and even the best critics could not rate one above the other. I once compared several aspects of their work in my poem“Going Out at Night at Shui-Gu”:
+引：Su Shun-qin’s qi * is extremely strong:
+引：Thousands of caves call out in a single howl.
+引：Sometimes he lets himself go in a wild madness,
+引：And his drunken brush streams with ink.
+引：Compare him to a horse that runs a thousand leagues
+引：Once he gets moving, he can't be stopped.
+引：Pearls [of poetry] fill the spaces before him,
+引：Hard to prefer one of them.
+引：Old Mei Yao-chen labors at the pure and precise:
+引：Teeth of stone scoured by cold rapids.
+引：He has been writing poetry for thirty years
+引：And looks on me as the younger generation.
+引：Yet his writing grows inereasingly honed and fresh
+引：Though his mind and thoughts (心-意*) grow older.
+引：Compare him to a woman of entrancing beauty
+引：Whose chaims are still ample, even in age.
+引：His recent poems are extremely ancient and blunt;
+引：One chews on them, and they're hard to swallow down:
+引：It's like eating olive fruit
+引：The true flavor gets stronger with time.
+引：Su's bravura surges with qi * —
+引：All the world is startled by it.
+引：But Mei, in his poverty, is understood by me alone
+引：The ancient ways are hard to sell these days.
+引：Even though my words here are not well wrought, I still think I've gotten the vague outline. Still, it is impossible to rate one above the other.
+原：在第十二条，梅尧臣对大家都熟悉的9世纪的律诗风格的精致对句发表了一些看法，它们描述了一幅幅景，读者能够“粗得其仿佛”。在这里，欧阳修给我们提供了一首按照新鲜的北宋风格写成的冗长而散漫的诗歌，他告诉我们这首诗没有工巧的语言；另外，诗歌大致描述了两个诗人的不同个性而不是诗景（让我们回忆一下，在咏河豚的诗句中，梅尧臣怎样把一个传统的诗景转变成个性化的表达)。梅尧臣在第十二条确定的诗歌价值观与欧阳修在这里确定的梅尧臣的诗歌价值观之间存在惊人的差距[17]。
+注号：[17] 关于梅尧臣的诗歌，详见Jonathan Chaves的《梅尧臣和早期宋诗的发展》(Mei Yao-chen and the Development of Early Sung Poeiry).
+原：欣赏工巧的对句并不困难；无论诗景的氛围（mood）多么难以捕捉，它的美总是显而易见的。相反，按照欧阳修的描绘，梅尧臣的诗好比异域的橄榄，开始不觉得怎么样，但越嚼越有味。这把我们带回到《六一诗话》前文所提到的价值评判主题。苏舜钦的诗歌优点比较明显，因此赢得了大家的好评；与此相反，梅尧臣的诗歌有一种不易觉察的平淡之美，很容易被误解或低估。批评家是“知音”，他的任务是唤起人们关注那些被忽视了的优点——当然，他不必为此牺性苏舜钦那些明显的优点，他只是对它们再加以补充[18]。
+注号：[18] 欧阳修的说法可能不符合历史事实：没有证据表明苏舜钦的诗歌比梅尧臣的诗歌更受欢迎（相反的证据倒有一些)。但欧阳修陷入到他自造的神话中，平易注定要被人误解，而他这位唯一的知音要扮演保护者的角色。
+
+# 十五
+引：圣俞尝云：“诗句义理虽通，语涉浅俗而可笑者，亦其病也。如有《赠渔父》一联云：眼前不见市朝事，耳畔惟闻风水声。说者云：患肝肾风。又有《咏诗者》云：尽日觅不得，有时还自来。本谓诗之好句难得耳，而说者云：此是人家失却猫儿诗。人皆以为笑也。”
+引：Mei Yao-chen once said, Even though the idea (义*—理*) may be communicated, a couplet is flawed if the language is too common and laughable. For example, there was a couplet in a poem entitled “To a Fisherman" that went
+引：Before his eyes he does not see what happens in market and court,
+引：His ears hear only the sound of water and the wind.
+引：Someone commented that this showed the symptoms of a liver ailment and an infection of the kidneys. Another person wrote a couplet on [composing poetry:
+引：All day I seek but do not find,
+引：Then at times it comes to me on its own.
+引：He was referring to the difficulty of achieving good couplets in writing poetry, but someone commented, “This is a poem on a family losing its cat." Everyone thought this was funny.
+原：这一类对诗句的刻意误读和戏谑在《六一诗话》中还有不少。在第二条（见第六条的解说），一个成功官员的笨拙对句成了人家的笑柄；欧阳修本人也拿贾岛的对句开过玩笑；在这里，梅尧臣戏谑了两组对句。这些诗句显然不够好，读者明知道它们要说什么，却有意误解它们，拿它们开玩笑。
+原：这里表现出北宋人特有的敏感：拿“诗的”情景开玩笑，或者就事论事，或者把它贬低为某种“低级的”日常生活情景。我们不会忘记，正是这位提供这些诗歌笑话的诗人曾经做过一首这样的诗：起句描述飘荡着获芽与柳絮的可爱春水，只是为了把它们落到实处，变成河豚汤的配料。我们不能说梅尧臣的咏河豚诗是为了制造喜剧效果，但“诗的”与“日常生活的”在这里交织在一起，他也正是用这种方式拿别人的对句开玩笑。
+原：在此之前的第十二条，梅尧臣描绘了完美的诗景，即言与意的融合。任何一点最小的失误都可能使诗句变成笑料。我们还注意到，那个失败的对句“尽日觅不得，有时还自来”恰恰涉及雕琢与即兴的关系问题，这在第十二条中已经讨论过了。
+
+# 八
+引：诗人贪好句而理有不通，亦语病也。如“袖中谏草朝天去，头上宫花侍宴归”，诚为佳句矣，但进谏必以章疏，无直用稿草之理。唐人有云：“姑苏台下寒山寺，半夜钟声到客船。”说者亦云，句则佳矣，其如三更不是打钟时。如贾岛《哭僧》云：“写留行道影，焚却坐禅身。”时谓烧杀活和尚，此尤可笑也。若“步随青山影，坐学白塔骨”，又“独行潭底影，数息树边身”，皆岛诗，何精粗顿异也？
+引：It is also a flaw in language when a poet, trying hard to get a good line, fails to communicate (通*) the principle (理*). For example,
+引：The draft of a remonstrance in my sleeve, I go off to the dawn court,
+引：With palace blossoms over my head, I returm having served at a feast. This is really an excellence couplet; but when one submits a remonstrance, it must be written out formallyto present only a draft is simply not the way things work {literally, “no such principle"]. A Tang poet wrote,
+引：Beneath Gu-su Terrace, the Cold Mountain Temple
+引：The sound of whose bell at midnight reaches the traveler's boat.
+引：Someone commented on this that the lines were excellent but ignored the fact that midnight was not a time when the temple bell was rung. Or take, as a further example, Jia Dao's “Lament For a Monk" with the lines
+引：They sketched and preserved his outline as he practiced the Way,
+引：But bumed away the body that sat in meditation.
+引：What is ludicrous here is that sometimes a reader thinks they burned a live monk. Couplets like
+引：I walked on, pursuing the green mountains shadow,
+引：Sat and studied the bones in the white pagoda.
+引：and
+引：Alone I walked, a reflection at pool's bottom,
+引：And often rested a body beside the trees.
+引：are both from Jia Dao's poetry. What a sharp differentiation between the coarse and fine in these!
+原：梅尧臣以刻意的误读取笑笨拙的措辞，欧阳修则嘲笑诗歌中出现的错误信息（这是典型的欧阳修式的反转法：在没有翻译的第十六条中，他刚刚赞美诗歌提供了可靠的难得的历史信息)[19]。如果一首诗的每一句都涉及现实生活，那么，这首诗读起来会很滑稽；欧阳修以十分严肃的态度，用日常生活的事实一句一句地衡量诗歌，发现这些对句有毛病：奏章的草稿（“谏草”）根本不会带到朝廷上去；寺庙的钟声也不会在午夜敲响（虽然后来的诗话作者告诉我们，是欧阳修自己搞错了)。然而，很快地，创作禁忌又转到另一个方向去了：如果读者不能理解贾岛的对句，那得怪他自已太愚蠢（这个对句指一个已逝的和尚，肉身被焚，画像却留在世上）。
+注号：[19] 欧阳修显然在补充第十五条中梅尧臣的评论（注意“亦”的用法)。插在中间的两个条目处理的是完全不相干的主题：一个关系到从8世纪晚期诗人王建的《官词》里拾摄历史信息，另一个关系到诗歌中使用的一些有趣的口语。我不翻译它们是不想破坏英语读者的耐心。如果我们相信《六一诗话》就是目前的排列顺序，那么，这个例子刚好可以说明诗话所看重的随意性。全书联系最紧密的就是第十五条和第十八条（虽然很容易把第十二条看作梅尧臣一系列讨论技法诗学的第一条）。欧阳修把它们分开，保持偶然闲谈、随意被忆起的样子。同时，他把两（或三）个条目按顺序排列，使它们以恰当的方式发挥作用。然而，应该补充说明的是，一些学者可能认为，第十二条、第十五条与第十八条之间的明显联系证明，这部作品目前的排列顺序不是原来的顺序。
+原：在这些条目的节奏和变奏之下，潜藏着理解的问题。这里有疏忽，它毁坏诗人的声誉并导致作品失传；这里有有意或无意的戏谑和误读；这里有错误的信息；这里有辛苦的寻找，为传递一个意想之景，寻找一个恰到好处的语词。
+
+# 十九
+引：松江新作长桥，制度宏丽，前世所未有。苏子美《新桥对月诗》所谓“云头滟滟开金饼，水面沉沉卧彩虹”者是也。时谓此桥非此句雄伟不能称也。子美兄舜元，字才翁，诗亦道劲，多佳句，而世独罕传。其与子美《紫阁寺》联句，无愧韩孟也，恨不得尽见之耳。
+引：A long bridge had recently been built over the Song River, the grandeur and beauty of whose construetion had never been seen before. Su Shun-qin wrote of it in“Facing the Moon on the New Bridge":
+引：In the undulating current of clouds a golden cake appears,
+引：Sunken below the water's surface, a brightly colored rainbow rests.
+引：At the time people said that the bold magnificence of this couplet made it the only thing that could do justice to the bridge. Su Shun-qin had an elder brother Su Shun-yuan, whose poetry was also forceful and filled with excellent couplets. But unlike [those of] his brother, his poems are rarely seen. The linked verse he wrote with his brother, “On Purple Tower Temple," can stand without embarrassment beside the linked verses of Meng Jiao and Han Yu. Unfortunately I haven’t been able to see the entire piece.
+原：苏舜钦这组对句具有典型的北宋风格，即从日常生活里汲取大胆的隐喻：一个“饼”字让可吃的月亮落到一句无比“诗意”的描写之中，正如梅尧臣一边赏春水，一边就淌口水了。
+原：苏舜钦这个对句流传很广，颇受赞赏，它让欧阳修特别想起了苏舜钦的兄弟苏舜元，他的诗不逊于苏舜钦的诗，但如今已被遗忘，不容易见到了。如同破碎的汉碑和九僧（欧阳修只记住其中一人的名字），欧阳修希望人们注意那些破碎的、没有完成的作品——消逝的杰作（至少在他心里)，那些“无愧韩孟”的联句，虽然，欧阳修并未见其全貌。
+
+# 二十
+引：晏元献公文章擅天下，尤善为诗，而多称引后进，一时名士往往出其门。圣俞平生所作诗多矣，然公独爱其两联，云；“寒鱼犹著底，白鹭已飞前。”又：“絮暖紫鱼繁，豉添莼菜紫。”余尝于圣俞家见公自书手简，再三称赏此二联。余疑而问之，圣俞曰：“此非我之极致，岂公偶自得意于其间乎？”乃知自古文士，不独知已难得，而知人亦难也。
+引：Yan Shu's literary works dominated his age, and he was especially good at poetry. Yet he often promoted younger writers, and famous seholars of the time often found a place under his wing. Mei Yao-chen wrote a great many poems in his life, but Yan Shu had a special fondness for two of Mei's couplets:
+引：The cold fish still cleave to the bottom,
+引：The white egret already flies on ahead.
+引：And:
+引：Willow floss grows wam, the pickerel are dense,
+引：Water-spiders increase, the chun plants tum purple.
+引：In Mei Yao-chen’s house I saw a calligraphy piece in Yan Shu's own hand praising these couplets over and over again. Dubious [of Yan Shu’s judgment], I asked Mei about it; and he said, “This is not my work at its best; I'm sure it's just that Yan Shu happened to find some personal satisfaction in them." This teaches us that not only is it hard for a literary man to find someone who truly understands him, knowing others is also hard.
+原：这一条把理解与评价这两个密切相关的问题摆在一起，与其说它提供了答案，不如说它提出了问题。我们应该想起第五条，梅尧臣的《春雪》诗之所以受到欧阳修的高度重视，恰恰因为它与个人联系在一起了。我们不应该忘记在梅尧臣所阐述的诗歌价值标准（见第十二条）与欧阳修所描述的梅尧臣诗歌的优点（见第十三条中）之间的巨大差异。一首诗被欣赏的特质一定与诗人自己的理解相合吗？换句话说，诗人能否评判自己的诗歌？（关于否定性回答，可以参见《孟子》对“知言”的论述，见第一章。）按照梅尧臣此前的说法，理解只能出现在读者之心与作者之心相会之际。那么，梅尧臣自己不太在意的两组对句，晏殊何以如此欣赏呢？梅尧臣认为晏殊从这些诗句中欣赏的只是他“自得意”的东西。在没有理解的情况下，欣赏也是可能的，至少梅尧臣是这么看的。[20]
+注号：[20] 在《六一诗话》深处潜藏着欧阳修与梅尧臣二人在文学史上的极其复杂的关系。欧阳修是梅尧臣最热心的支持者，但是，他自己十分清楚，他希望梅尧臣成为什么样的诗人。虽然梅尧臣经常扮演欧阳修分派给他的角色，但梅尧臣也有其他诗学价值观（例如他在第十二条的说法），只不过它们在欧阳修编排的文学历史剧中找不到位置。当代文学史与文学选本中的梅尧臣是欧阳修的梅尧臣。在欧阳修和他周围的小圈子之外，梅尧臣也经常创作一些晏殊所赞赏的那种对句。《六一诗话》是这么说的，我们只好这么接受，但我怀疑，在欧阳修“疑而问之”之前，梅尧臣对自己的对句以及晏殊的夸奖本来是沾沾自喜的。欧阳修说出了他的怀疑，梅尧臣有礼貌地认可了他的说法，这使欧阳修确切无疑地相信，他是梅尧臣的唯一知音。
+
+# 二十一
+引：杨大年与钱刘数公唱和，自《西昆集》出。时人争效之，诗体一变。而先生老辈患其多用故事，至于语僻难晓，殊不知自是学者之弊。如子仪《新蝉》云：“风来玉宇乌先转，露下金茎鹤未知。”虽用故事，何害为佳句也。又如“峭帆横渡官桥柳，叠鼓惊飞海岸鸥。”其不用故事，又岂不佳乎？盖其雄文博学，笔力有，故无施而不可。非如前世号诗人者，区区于风云草木之类，为许洞所困者也。
+引：Yang Yi wrote group compositions on shared themes with Qian Wei-yan, Liu Yun, and others. Since the publication of “Xi-kun Collection," which everyone at the time imitated, with the result that the poetic style of the age was entirely , transformed. Gentlemen of the older generation objected to their excessive use of allusion, to the point that the words were obscure and incomprehensible. I wonder if this isn't simply a scholar's failing. Take, for example, these lines by Liu Yun on the "New Cicadas":
+引：The wind will come to the marble dome: beforehand the raven [weather vane] tums;
+引：The dew descends on the columns of gold, and the crane does not know. The fact that this uses allusions does not prevent it from being a fine couplet. On the other hand:
+引：The high sail crosses past the willows of the post-road bridge.
+引：A roll of drums startles to fight the gulls beside the lake.
+引：Here no allusions are used, but it also is a fine couplet. In my opinion their forceful writing and broad leaming provided them ample power of style [笔—力, “force of brush"; thus they could do anything. This is not what the preceding generation had given the name “poet” to, the sort of writer who trifled around with winds, clouds, grasses, and trees—the things we find wrong with Xu Dong's work.
+原：在个充满误解而且常常是破坏性误解的世界里，批评者有责任保持谨慎、宽容、不偏不倚。在第十条中，欧阳修禁不住大加嘲笑贾岛过于夸张；到了第十八条，还是同一个贾岛，还是那种夸张的对句，他又取笑读者理解不了，而且他还对贾岛诗歌的奇异之处给予应有的承认。欧阳修年轻时拒绝西昆派的影响；在第八条，他批评西昆体风靡一时，以至于人们把唐代大师都抛到脑后了（这是夸张的，可能出自陈从易这个“先生老辈”的观点)。在这里，他以宽容的态度缓和了先前对西昆体的指责，并给予西昆派大师以应有的地位。如果说他们有时确实典故用得过多，他也能够理解：那是学者自然的癖好嘛。然后，他举了两个例子，一个典故用得很好，另一个没用典故。
+原：不知怎么回事，赞扬总是与批评结伴同行。杨亿的诗歌追求也不错，按照这个标准，其他诗也不怎么样，只要这么一想，就等于承认了这个价值标准。许洞是欧阳修的批评对象，许洞确实是个无足轻重的小诗人，就这一点而言，没有人对欧阳修的判断有任何疑义。但是，许洞的作品与欧阳修在《六一说话》前文所辩护的郑谷的作品其实也差不多。任何一种正面判断都可能在其他方面造成反面判断，这是价值评判的本质。它在所难免，请看下一条。
+
+# 二二
+引：西洛故都，荒台废沼，遗迹依然，见于诗者多矣。惟钱文僖公一联最为警绝。云：“日上故陵烟漠漠，春归空苑水潺潺。”裴晋公绿野堂在午桥南，往时尝属张仆射齐贤家，仆射罢相归洛，日与宾客吟宴于其间，惟郑工部文宝一联最为警绝，云：“水暖凫鹭行哺子，溪深桃李卧开花。”人谓不减王维、杜甫也。钱诗好句尤多，而郑句不惟当时人莫及，虽其集中自及此者亦少。
+引：The relics and ruins of the old capital at Luo-yang, terraces overgrown with vegetation and abandoned pools, offer melancholy reflection; they appear in poetry often. One of the most striking examples is a couplet by Qian Wei-yan;
+引：The sun rises over the ancient highlands, through mist billowing;
+引：Spring returns to the empty parks, where waters still burble on.
+引：Greenwilds Hall of Pei Du, Lord of Jin, lay south of Wu Bridge, and later came into the possession of the household of Zhang qi-xian. When Zhang qi-xian gave up his ministerial post and returned to Luo-yang, every day he would hold poetry banquets for his guests there. One couplet from such poetry banquets, a couplet by Zheng Wen-bao is striking:
+引：In the warmth of these waters the ducks and gulls move to feed their young;
+引：Where the creek valley's deepest, peaches and plums blossom, lying horizontal.
+引：People said this was in no way inferior to Wang Wei or Du Fu. There are a great many good lines in Qian Wei-yan's poems; but as for Zheng Wen-bao's couplet, not only could none of his contemporaries equal it, very little in his own collected poems could equal it.
+
+# 二十四
+引：石曼卿自少以诗酒豪放自得，其气貌伟然，诗格奇峭，又工于书，笔画道劲。体兼颜柳，为世所珍。余家尝得南唐后主澄心堂纸，曼卿为余以此纸书其《筹笔驿诗》。诗，曼卿平生所自爱者，至今藏之，号为三绝，真余家宝也。曼卿卒后，其故人有见之者，云恍惚如梦中，言我今为鬼仙也，所主芙蓉城，欲呼故人往游，不得，忿然骑一素骤去如飞。其后又云，降于毫州一举子家，又呼举子去，不得，因留诗一篇与之。余亦略记其一联云：“莺声不逐春光老，花影长随日脚流。”神仙事怪不可知，其诗颇类曼卿平生，举子不能道也。
+引：Ever since he was a youth, Shi Man-qing found satisfaction in a brash expansiveness, both in poetry and drinking. His spirit (气 * ) and appearance were exceptional, and the manner (格*) of his poetry was daring and unusual. He was also good at calligraphy; and the force of his brushwork was strong, much prized in the age, its style (体*) uniting the styles of Yan Zhen-qing and Liu Gong-quan. Once I got hold of some of the famous “Pure Heart Hall" paper, produced for the Last Emperor of the Southem Tang [Li Yu]. Using this paper, Shi Man-qing wrote out for me his poem on Chou-bi Post Station [ from which Zhu-ge Liang had dispatched the Shu-Han armies]. This poem had always been Shi's favorite. I still have this copy and call it my greatest prize, the real family treasure. After Shi died, one of his old friends saw him, all in a blur as if in a dream; and Shi said “I've now become an immortal and have been placed in charge of Lotus City." He wanted to invite his old friend to go off wandering with him; and when the friend was unwilling, Man-qing rode off in a fury on a white mule, as if flying. After that I also heard it said that he descended to the house of a provincial candidate for the examination and asked him to go away with him. When the man was unwilling, Man-qing left a poem for him. I even roughly remember one of the couplets:
+引：The voices of orioles do not grow old with the light of spring;
+引：The shadows of flowers always follow the sunbeams drifting on.
+引：The question of gods and immortals is not something we can know anything about; but the poem is indeed very much like what Man-qing wrote when he was alive, and it is beyond the capacities of that provincial candidate.
+原：与梅尧臣和苏舜钦一样，石曼卿也是深受欧阳修赞美的同时代诗人。石曼卿的作品几乎没有流传，在11世纪前半期在欧阳修的推动下掀起的诗歌趣味的变化中，也有石曼卿一份。在本条里，我们又见到了《六一诗话》那些熟悉的母题：评价、保存，除此之外，我们还见到一个特别奇怪的例子：在诗里认出诗人。在这则轶事的前半部，我们发现欧阳修仍扮演着他一贯扮演的角色：认出有价值的东西，并且保存它，不让它流失。出于一种个人的满足，欧阳修一直保存着梅尧臣的《春雪》诗，那首织锦上的诗；他也承认这首诗不属于梅尧臣最重要的作品。然而，石曼卿对自己诗歌价值的理解比什么都重要：他最喜爱的诗用他最好的书法写在珍贵的纸上；它是一件将被珍藏的宝物，不像其他诗人的作品集将在时间中磨损。
+原：死去的诗人又回来了，至少他们是这么说的，并且仍在作诗（当然，欧阳修忘记了石曼卿“死后”的大部分诗作，只能“略记”其中一联）。欧阳修是一位老练的宋代知识分子；他不愿相信这些；但他又情不自禁地在这些诗句中辨认石曼卿。如果你果真理解诗人并有欣赏其作品的眼力，那你自然有资格鉴定某作品是否出自他的于笔。欧阳修微微一笑：此诗听起来确实像石曼卿所作，不可能是那个梦见此诗的年轻人自作的！
+原：这里使用的底本是郑文校点的《六一诗话》（人民文学出版社，1983年）。

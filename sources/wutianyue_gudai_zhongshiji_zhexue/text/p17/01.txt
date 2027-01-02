@@ -1,0 +1,223 @@
+# 重要概念对译表
+原：以下列举本书中出现的核心概念，按照汉语表述的音序排列。其中，古希腊语和拉丁语文献中出现的概念，将给出相应的古希腊文转写或/和拉丁文，以及本书作者接受的英译文（有时不止一个）；阿拉伯语中出现的概念，因作者不识阿拉伯语，仅列出通行的英译文；当代哲学概念或哲学史概念，则给出英文表述。
+表头：概念｜原文及英译
+表行：爱欲｜eros, amor, love
+表行：本体｜hypostasis, hypostasis, hypostasis
+表行：本体论论证｜ontological argument
+表行：本原｜archē, principium, principle 或 beginning
+表行：本质｜to ti ēn einai, essentia, essence
+表行：必然性｜chreōn 或 anankē, necessitas, necessity
+表行：辩论｜disputatio, disputation
+表行：辩证法｜dialektikē, dialectica, dialectic
+表行：表象｜phantasia, imago, representation，参见想象（力）
+表行：表真｜veridical
+表行：表征主义｜representationism
+表行：宾词｜Predicabile, predicable
+表行：补偿原则｜tisis, recompense
+表行：不定｜apeiron, boundless 或 undefined
+表行：不自制｜akrasia, incontinentia, akrasia
+表行：城邦—灵魂类比｜city-soul analogy
+表行：冲动｜hormē, appetitus, impulse
+表行：词项｜terminus, term
+表行：· 绝对词项｜terminus absolutus, absolute term
+表行：· 内涵词项｜terminus connotativus, connotative term
+表行：· 助范畴词项｜terminus syncategorimaticus, syncategorical term
+表行：此性｜haecceitas, thisness，参见奇特性
+表行：存在物｜ens, entity
+表行：· 理性存在物｜ens raitonis, being of reason
+表行：道义论｜deontology
+表行：定义｜definitio, definition
+表行：· 定义的优先性｜priority of definition
+表行：· 实在定义｜definitio realis, real definition
+表行：· 唯名定义｜definitio nominalis, nominal definition
+表行：第二因｜causa secundaria, secondary cause
+表行：动力因｜kinoun, causa efficiens, efficient cause
+表行：对立方阵｜square of opposition
+表行：多外之一｜one-over-many
+表行：二象性｜duality
+表行：范畴｜katēgoria, categoria, category
+表行：非是者｜to m (e)on, non-being
+表行：分离性｜chōriston, separatio, separatedness
+表行：概念论｜conceptualism
+表行：感觉｜aisthesis, sensus, sensation
+表行：个别化｜individuatio, individuation
+表行：功能｜ergon, operatio, function 或 characteristic activity
+表行：共通感｜koinē aesthesis, sensus communis, common sense
+表行：共相｜katholou, universalium, universal
+表行：核心含义｜pros hen, focal meaning
+表行：怀疑论｜skepticism
+表行：基体｜hypokeimenon, subiectum, substrate
+表行：记号｜signum, sign
+表行：技艺｜technē, ars, craft
+表行：讲授｜lectio, lecture
+表行：节制｜sōphrosunē, temperantia, temperance
+表行：诘难法｜elenchos, elenchus 或 Socratic method
+表行：精灵｜daimonion, daemon
+表行：决定｜proairesis, arbitrium, decision
+表行：快乐｜hēdonē, voluptas, pleasure
+表行：· 动态的快乐｜kinetic pleasure
+表行：· 静态的快乐｜katastematic pleasure
+表行：快乐主义｜hedonism
+表行：困局｜aporia
+表行：理性｜logos, ratio, reason
+表行：理智｜nous, intellectus, intellect
+表行：· 获得理智｜acquired intellect
+表行：· 品质理智｜nous en hexei, intellectus in habitus, dispositional intellect
+表行：· 潜能理智｜nous pathētikos, intellectus possibilis, potential intellect
+表行：· 现实理智｜actual intellect or intellect in actuality
+表行：· 质料理智｜hylikos nous, intellectus materialis, hylic intellect
+表行：· 主动理智｜nous poiētikos, intellectus agens, agent intellect
+表行：良心｜synderesis, synderesis
+表行：良知｜conscientia, conscience
+表行：量词转换谬误｜quantifier shift fallacy
+表行：灵魂｜psychē, anima, soul
+表行：· 灵魂不朽｜immortality of the soul
+表行：· 灵魂三分｜tripartition of the soul
+表行：· 宇宙灵魂｜psychē kosmou, anima mundi, World Soul
+表行：流变说｜doctrine of flux
+表行：流溢｜emanatio, emanation
+表行：逻格斯｜logos,ratio, account 或 reason
+表行：· 逻格斯悖论｜paradox of logos
+表行：美德｜aretē, virtus, virtue 或 excellence
+表行：· 美德交互性｜reciprocity of virtues
+表行：· 美德统一性｜unity of virtues
+表行：美诺悖论｜Meno paradox
+表行：明智｜phronēsis, prudentia, practical wisdom 或prudence
+表行：目的论｜teleology
+表行：· 目的论论证｜teleological argument
+表行：· 行动目的论｜teleology of action
+表行：· 自然目的论｜natural teleology
+表行：目的因｜telos, causa finalis, final cause
+表行：内涵｜connotatio, connotation
+表行：内省｜introspection
+表行：偶然性｜contingency
+表行：· 共时性的偶然性｜synchronic contingency
+表行：· 历时性的偶然性｜diachronic contingency
+表行：判断力｜vis aestimativa, estimative power
+表行：偏斜运动｜clinamen, swerve
+表行：品质｜hexis, status 或 habitus, disposition
+表行：普纽玛｜pneuma, spiritus, pneuma
+表行：其他可能性原则｜Principle of Alternative Possibilities
+表行：奇特性｜singularitas, singularity
+表行：前苏格拉底哲学｜Presocratic philosophy
+表行：潜能｜dynamis, potentia, potentiality
+表行：· 对象性的潜能｜potentia obiectiva, objective potentiality
+表行：· 基体性的潜能｜potentia subiectiva, subjective potentiality
+表行：情感｜pathos, passio, emotion
+表行：· 欲望性情感｜concupiscilis passio, concupiscible emotion
+表行：· 意气性情感｜irabilis passio, irascible emotion
+表行：区分｜distinctio, distinction
+表行：· 概念的区分｜distinctio conceptualis, conceptual distinction
+表行：· 实在的区分｜distinctio realis, real distinction
+表行：· 形式的区分｜distinctio formalis, fonnal distinction同一 identity
+表行：缺乏｜sterēsis, privatio, privation
+表行：认可｜synkatathesis, consensus, consent
+表行：善好｜agathon, bonum, good
+表行：善意解释原则｜charitable interpretation
+表行：圣四｜tetraktys, tetrad
+表行：施特劳斯学派｜Straussians
+表行：失效因｜causa deficiens, deficient cause
+表行：实体｜ousia, substantia, substance
+表行：实在论｜realism
+表行：· 质料本质实在论｜material essence realism
+表行：实在性｜realitas, reality
+表行：实质｜quidditas, quiddity，见事物性
+表行：是者｜to (e)on, ens, being
+表行：事态｜status, state of affair
+表行：事物性｜thingness，见实质
+表行：双重真理｜duplex veritas, double truth
+表行：思辨力｜vis cogitativa, cogitative power，参见特殊理性
+表行：思维｜noein, intelligere, think
+表行：四枢德｜four cardinal virtues
+表行：苏格拉底对话录｜Socratic dialogues
+表行：苏格拉底谬误｜Socratic fallacy
+表行：苏格拉底式无知｜Socratic ignorance
+表行：所言｜lekton, dictum, sayable
+表行：他心问题｜problem of other minds
+表行：特殊理性｜ratio particularis, particular reason.
+表行：参见思辨力｜
+表行：通种｜megista genē, summa genera, greatest kinds
+表行：同名同义｜synōnymos, univocalis, univocal
+表行：同名异义｜hōmonymos, aequivocalis, homonymous
+表行：· 历时性同一｜diachronic identity
+表行：· 共时性同一｜synchronic identity
+表行：图宾根学派｜the Tübingen School
+表行：唯理智论｜intellectualism
+表行：唯名论｜nominalism
+表行：· 唯名论派｜nominalistes, nominalists
+表行：谓词｜praedicamentum, predicate
+表行：谓述｜katēgorein, predicare, predicate
+表行：谓述方式｜praedicatio, predication
+表行：我错故我在｜Si enim fallor, sum; If I am mistaken, 意向 intentio, intention
+表行：1 exist.｜
+表行：无矛盾律｜law of noncontradiction
+表行：无情｜apatheia, impassivity
+表行：无忧｜ataraxia, freedom from worry
+表行：物质性｜sōmatotēs, corporeitas, corporeity
+表行：习俗｜nomos, convention
+表行：现代路线｜via moderna
+表行：现实性｜energeia or entelecheia, actus, actuality
+表行：· 现实活动的双重性法则｜principle of double activity
+表行：相对主义｜relativism
+表行：相容论者｜compatibilist
+表行：想象（力）｜phantasia, imaginatio, imagination，参语义三角形 semantic triangle
+表行：见表象｜
+表行：小小人难题｜homunculus problem
+表行：心灵语言｜oratio mentalis, mental language
+表行：信念｜doxa, opinio, belief
+表行：形式｜eidos, forma, form
+表行：· 实体性形式｜forma substantialis, substantial form
+表行：· 形式理论｜theory of Forms
+表行：形式性｜formalitas, formality
+表行：形式因｜eidos, causa formalis, formal cause
+表行：幸福或美好生活｜eudaimonia, beatitudo 或 beata vita, happiness 或 well being
+表行：悬浮者｜The Floating Person
+表行：样式｜specics, specics
+表行：· 可感样式｜sensibilis species, sensible species
+表行：· 理智样式｜intelligibilis species, intelligible species
+表行：意气｜thymos, ira, spirit
+表行：· 第二意向｜intentio secunda, secondary intention
+表行：· 第一意向｜intentio prima, primary intention
+表行：意愿｜boulēsis, voluntas, will
+表行：· 意愿的两种倾向｜two affecitons of the will
+表行：意指动词：sēmainein, significare,signify；名｜
+表行：词：sēmasia, significatio, signification｜
+表行：勇敢｜andreia, audacia, bravery
+表行：游叙弗伦问题｜Euthyphro problem
+表行：宇宙｜kosmos, cosmos
+表行：· 宇宙论｜cosmology
+表行：· 宇宙论论证｜cosmological argument
+表行：· 宇宙生成论｜cosmogony
+表行：宇宙大火｜ekpyrōsis, conflagation
+表行：欲求｜orexis, appetitus, desire
+表行：欲望｜epithymia, concupiscentia, appetite
+表行：元哲学｜metaphilosophy
+表行：展示法｜expositio, exposition
+表行：拯救现象｜sozein ta phainomena, saving the phenomena
+表行：正义｜dikaiosunē, iustitia, justice
+表行：· 自然正义｜natural justice
+表行：知识｜epistēmē, scientia, knowledge
+表行：· 证明性知识｜epistēmē apodeiktikē, scientia demonstrativa, demonstrative knowledge
+表行：值得选择的中立物｜adiaphora proēgmena, preferred indifferents
+表行：指代｜supponere, supposit
+表行：· 简单指代｜suppositio simplex, simple supposition 种 eidos, species, species
+表行：· 人称指代｜suppositio personalis, personal supposition
+表行：· 实质指代｜suppositio materialis, material supposition
+表行：质料｜hylē, materia, matter
+表行：· 特指质料｜materia designata, signate matter
+表行：· 原始质料｜prōtē hylē, materia prima, prime matter
+表行：质料因｜hylē, causa materialis, material cause
+表行：质形论｜hylomorphism
+表行：智慧｜sōphia, sapientia, wisdom
+表行：智者运动｜Sophistic movement
+表行：中道｜doctrine oft he mean
+表行：种差｜diaphora, differentia, differentia
+表行：主词｜hypokeimenon, subiectum, subject，参见基体
+表行：主导部分｜hēgemonikon, the governing part
+表行：自然｜physis, natura, nature
+表行：自然法｜ius natulale 或 lex naturalis， natural law
+表行：自然神学｜theologia naturalis, natural theology
+表行：自然主义谬误｜naturalistic fallacy
+表行：自谓述｜self-predication
+表行：自我调适｜oikeiosis, self-appropriation
+表行：自愿｜hekousion, voluntarium, voluntary

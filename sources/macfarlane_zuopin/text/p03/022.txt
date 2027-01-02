@@ -1,0 +1,352 @@
+# 地名翻译对照表
+
+原：（按正文出现顺序）
+原：圣地亚哥·德孔波斯特拉 Santiago de Compostela
+原：赞斯卡山谷 valley of Zanskar
+原：坎布里亚郡 Cumbria
+原：外赫布里底群岛 Outer Hebrides
+原：刘易斯岛 the Isle of Lewis
+原：苏格兰高地 the Scottish Highlands
+原：约克郡 Yorkshire
+原：汉普郡 Hampshire
+原：达特穆尔高地 Dartmoor
+原：凯恩戈姆山脉 the Cairngorms
+原：阿尔特莫尔溪 the Allt Mor burn
+原：萨福克郡 Suffolk
+原：东安格利亚 East Anglia
+原：诺里奇 Norwich
+原：大雅茅斯 Great Yarmouth
+原：印第安纳波利斯 Indianapolis
+原：佛罗里达群岛 Florida Keys
+原：德文郡 Devon
+原：格洛斯特郡 Gloucestershire
+原：多塞特郡 Dorset
+原：奇德奥克镇 Chideock
+原：海伦古道 Sarn Helen
+原：伊克尼尔德古道 the Icknield Way
+原：里奇韦古道 the Ridgeway
+原：老利顿巷 Old Litton Lane
+原：兔径巷 Harepath Lane
+原：锡贝丘地区 Cibecue
+原：康沃尔 Cornwall
+原：利泽德半岛 Lizard
+原：邓尼特角 Dunnet Head
+原：肖伦 Skjolden
+原：纽芬兰 Newfoundland
+原：威尔特郡 Wiltshire
+原：萨塞克斯郡 Sussex
+原：莱奇沃思花园城 Letchworth Garden City
+原：贝德福德郡 Bedfordshire
+原：不列颠群岛 the British Isles
+原：奥尔德姆 Oldham
+原：格里姆斯比 Grimsby
+原：诺福克郡 Norfolk
+原：肯特郡 Kent
+原：博克斯格罗夫 Boxgrove
+原：贝尔法斯特 Belfast
+原：莫尔伯勒 Marlborough
+原：白金汉郡 Buckinghamshire
+原：艾温霍峰 Ivinghoe Beacon
+原：牛津郡 Oxfordshire
+原：伯克郡 Berkshire
+原：英吉利海峡 English Channel
+原：沃什湾 the Wash
+原：剑桥 Cambridge
+原：罗马古道 Roman Road
+原：林顿村 the village of Linton
+原：塞伦盖蒂大草原 Serengeti
+原：大切斯特福德镇 Great Chesterford town
+原：罗伊斯顿 Royston
+原：鲍尔多克 Baldock
+原：瑟菲尔德荒野 Therfield Heath
+原：奇尔特恩 Chilterns
+原：克洛索尔村 the village of Clothall
+原：珀顿 Pirton
+原：卢顿 Luton
+原：蒂耶普瓦勒 Thiepval
+原：苏瓦松 Soissons
+原：醋栗山 Gooseberry Hill
+原：邓斯特布尔丘陵 Dunstable Downs
+原：埃塞克斯 Essex
+原：克劳奇河 the River Crouch
+原：泰晤士河 the River Thames
+原：韦克灵阶梯 Wakering Stairs
+原：渔人头 Fisherman's Head
+原：恶臭岛 Foulness Island
+原：布鲁姆小道 the Broomway
+原：马普林沙滩 Maplin Sands
+原：海斯特海岸 Hest Bank
+原：肯茨海岸 Kents Bank
+原：普利斯特·斯基尔沙洲 Priest Skear
+原：莫克姆湾 Morecambe Bay
+原：萨默塞特郡 Somerset
+原：门迪普丘陵 Mendips
+原：格拉斯顿伯里 Glastonbury
+原：韦斯特海高沼 Westhay
+原：沙皮克 Shapwick
+原：设得兰群岛 Shetland
+原：奥斯坦德 Ostend
+原：莱茵河 Rhine
+原：肖顿河 the Shotton River
+原：伯明翰 Birmingham
+原：诺曼底 Normandy
+原：埃克尔斯教堂 Eccles Church
+原：邓尼奇 Dunwich
+原：黑文戈湾 Havengore Creek
+原：阿斯普林岬角 Asplin Head
+原：斯托诺韦港 Stornoway harbour
+原：明奇海峡 the Minch
+原：斯凯岛 the Isle of Skye
+原：希恩特群岛 Shiant Islands
+原：哈里斯 Harris
+原：尤伊斯特 Uist
+原：拉斯角 Cape Wrath
+原：奥克尼群岛 the Orkneys
+原：锡利群岛 the Scillies
+原：圣玛丽岛 St Mary's
+原：特雷斯科岛 Tresco
+原：法尔茅斯 Falmouth
+原：默西河口 the Mersey estuary
+原：法罗群岛 the Faeroes
+原：卑尔根 Bergen
+原：康沃尔半岛 Cornwall
+原：威尔士半岛 the Welsh peninsula
+原：圣大卫角 St David's Head
+原：彭特兰湾 the Pentland Firth
+原：爱尔兰海 the Irish Sea
+原：布列塔尼 Brittany
+原：比斯开湾 the Bay of Biscay
+原：加利西亚 Galicia
+原：艾奥纳岛 Iona
+原：北罗纳岛 North Rona
+原：赫斯珀里得斯 Hesperides
+原：赐福岛 the Island of the Blessed
+原：布拉希尔岛 Hy-Brazil
+原：北尤伊斯特岛 North Uist
+原：苏拉岛 Sula Sgeir
+原：艾莱岛 Islay
+原：都柏林 Dublin
+原：托里登丘陵 the Torridon Hills
+原：本埃山 Beinn Eighe
+原：阿利金山 Beinn Alligin
+原：利亚特哈克山 Liathach
+原：圣母玛利亚岛 Eilean Mhuire
+原：崎岖岛 Garbh Eilean
+原：房屋岛 Eilean an Taighe
+原：阿伦群岛 Aran Islands
+原：科孚岛 Corfu
+原：塞尔伯恩 Selborne
+原：梅奥郡 County Mayo
+原：凯博克角 Kebock Head
+原：迪尔内斯 Deerness
+原：柯克沃尔 Kirkwall
+原：肯辛顿 Kensington
+原：尼斯 Ness
+原：圣基尔达岛 St. Kilda
+原：福斯湾 Firth of Forth
+原：巴斯岩 Bass Rock
+原：安斯特岛 Unst
+原：赫马岬 Hermaness
+原：马林海 Malin
+原：波罗的海 the Baltic
+原：阿勒浦 Ullapool
+原：布拉斯基特群岛 the Blaskets
+原：赫塔岛 Hirta Island
+原：托里岛 Tory Island
+原：多尼戈尔海岸 the Donegal coast
+原：休尔文山 Suilven
+原：福伊纳文山 Foinaven
+原：阿克尔山 Arkle
+原：萨瑟兰郡 Sutherland
+原：格里奥马巴 Griomabhal
+原：小艾尔德半岛 the Aird Bheag peninsula
+原：米拉斯塔村 the village of Mealasta
+原：乌伊格 Uig
+原：西部群岛 the Western Isles
+原：沃特盖特 Watergate
+原：五条巷 Five Lanes
+原：博德明高沼 Bodmin Moor
+原：唐恩村 Downe
+原：巴利纳齐尔 Bail na Cille
+原：肖伯斯特 Shawbost
+原：哈纳威湖 Loch Hamnaway
+原：凯恩楚希尔岬角 Ceann Chùisil
+原：布里尼希村 the village of Breanish
+原：布拉加尔镇 Bragar
+原：布林德尔德荒原 the Brindled Moor
+原：安塔拉姆布里斯特 An Talamh Briste
+原：纳费德南高玛 Na Feadanan Gorma
+原：什瓦纳葛代尔峡谷 Gleann Shuainagadail
+原：奥伊斯湖 Loch an Ois
+原：德比郡 Derbyshire
+原：白峰 the White Peak
+原：黑山 the Black Mountains
+原：埃平森林 Epping Forest
+原：克罗帕特里克山 Croagh Patrick
+原：韦斯特罗斯 Wester Ross
+原：里佐特湖 Loch Reasort
+原：瑞尼治戴尔村 the peninsula village of Rhenigidale
+原：塔伯特 Tarbert
+原：特罗拉马雷格峡谷 glean Trollamaraig
+原：斯克里伯山 the Scrìob
+原：特罗拉马尔山 Trolamal
+原：本哈尔苏因山 Beinn Tharsuinn
+原：乔克拉伯 Geocrab
+原：赛伦塞斯特 Cirencester
+原：刘易斯荒原 the Lewisian moor
+原：拉瑞克赫鲁山口 pass of the Lairig Ghru
+原：里拉山 the Rila mountains
+原：阿拉达格山脉 the Turkish Ala Dag
+原：代米尔卡济峰 Demirkazik
+原：玛利亚希尔夫大街 Mariahilferstrasse
+原：利奥波德城 Leopoldstadt
+原：布拉迪斯拉发 Bratislava
+原：乞力马扎罗山 Kilimanjaro
+原：基纳巴卢山 Kinabalu
+原：托明陶尔村 the village of Tomintoul
+原：埃文河 the River Avon
+原：布莱尔·阿瑟尔村 Blair Atholl
+原：蒂尔特峡谷 Glen Tilt
+原：塔夫潭 Pools of Tarf
+原：珀斯郡 Perthshire
+原：金泰尔半岛 Kintyre
+原：阿伯丁 Aberdeen
+原：卢伊峡谷 Glen Lui
+原：布雷马 Braemar
+原：迪河 the River Dee
+原：恶魔谷 Devil's Point
+原：卡恩马海姆山 Carn a’ Mhaim
+原：布雷里厄赫山 Braeriarch
+原：凯思内斯地区 Caithness
+原：邓比斯河 the Dunbeath river
+原：香农河 the River Shannon
+原：若斯墨丘斯 Rothiemurchus
+原：洛斯沃特 Loweswater
+原：达令丘陵 Darling Fell
+原：勒奇斯溪谷 Lurchers Gully
+原：库林丘陵 Coolins
+原：塔姆尔湖 Tummel
+原：兰诺克湖 Loch Rannoch
+原：洛哈伯湖 Lochaber
+原：斯凯里斯 the Skerries
+原：拉姆安拉 Ramallah
+原：富利姆堤 Fleam Dyke
+原：奥福德角 Orford Ness
+原：戈兰高地 the Golan Heights
+原：雅法 Jaffa
+原：丘迪埃干河谷 Wadi’ qda
+原：多列夫 Dolev
+原：卡尔布干河谷 Wadi Kalb
+原：阿因肯雅 the village of A’ yn Qenya
+原：希伯伦 Hebron
+原：海法 Haifa
+原：杰里科 Jericho
+原：侯赛因国王大桥 King Hussein Bridge
+原：拉斯·卡尔卡尔村 the village of Ras Karkar
+原：扎尔卡干河谷 Wadi Zarqa
+原：彭布罗克郡 Pembrokeshire
+原：圣大卫镇 St David's
+原：北安普敦郡 Northamptonshire
+原：圣加仑 St. Gallen
+原：科舍姆 Corsham
+原：蒙克顿·法利采石场 Monkton Farleigh Quarry
+原：瓜达拉马山区 the Guadarrama mountains
+原：塞哥维亚 Segovia
+原：卡斯蒂利亚 Castille
+原：丰弗里亚山谷 Fuenfría
+原：莱昂 León
+原：埃斯特雷马杜拉 Extremadura
+原：巴斯克地区 the Basque country
+原：阿斯图里亚斯 Asturias
+原：坎塔布里亚山脉 the Cantabrian mountains
+原：比利牛斯山脉 the Pyrenees
+原：布里翁村 the village of Brion
+原：塞尔塞迪利亚村 the village of Cercedilla
+原：伊利城 Ely
+原：冈仁波齐山 Mount Kailash
+原：恒河 the Ganges
+原：布拉马普特拉河 the Brahmaputra
+原：印度河 the Indus
+原：萨特累季河 the Sutlej
+原：卓玛拉山口 Droma pass
+原：岷雅贡嘎雪山 Minya Konka
+原：羌塘地区 the Chang Tang
+原：安大略湖 Lake Ontario
+原：巴芬湾 Baffin Bay
+原：比奇岛 Beechey Island
+原：折多山口 the pass of Zheduo
+原：阿玛达布拉姆峰 Ama Dablam
+原：阿西尼博因峰 Mount Assiniboine
+原：马特洪峰 the Matterhorn
+原：汗腾格里峰 Khan Tengri
+原：本内维斯山 Ben Nevis
+原：灰冰斗 the Grey Corries
+原：斯托布·科里·伊赛峰 Stob Coire Easain
+原：斯温登 Swindon
+原：伊斯特本 Eastbourne
+原：锡尔伯里山 Silbury Hill
+原：纳尔维克 Narvik
+原：新地岛 Novaya Zemlya
+原：雷克雅未克 Reykjavik
+原：卡尔达达内斯 Kaldadarnes
+原：沃克山 Walker's Hill
+原：纳普山 Knapp Hill
+原：南唐斯丘陵 the South Downs
+原：温切斯特 Winchester
+原：斯蒂普村 the village of Steep
+原：坎特伯雷 Canterbury
+原：贝里顿 Buriton
+原：安伯利 Amberley
+原：科茨沃尔德 Cotswolds
+原：比肯山 Beacon Hill
+原：斯托灵顿 Storrington
+原：威斯顿村 the village of Wiston
+原：布莱顿 Brighton
+原：威尔德 Weald
+原：斯泰宁 Steyning
+原：博托尔夫斯 Botolphs
+原：阿杜尔河 the River Adur
+原：埃德伯顿山 Edburton Hill
+原：“魔鬼堤”干河谷 Devil's Dyke
+原：普兰顿平原 the Plumpton Plain
+原：金斯顿村 Kingston
+原：贾格路 Jugg's Road
+原：刘易斯 Lewes
+原：金斯顿山岭 the Kingston Ridge
+原：卡本山 Mount Caburn
+原：格林德村 Glynde
+原：乌斯河 the River Ouse
+原：福尔丘 Firle Down
+原：摇篮山 Cradle Hill
+原：库克米尔河 the River Cuckmere
+原：埃克希特村 Exceat
+原：库克米尔港 Cuckmere Haven
+原：七姊妹崖 the Seven Sisters
+原：加来海峡 the Pas-de-Calais
+原：阿拉斯 Arras
+原：兰贝斯区 Lambeth
+原：旺兹沃思 Wandsworth
+原：温布尔登 Wimbledon
+原：默顿 Merton
+原：里士满公园 Richmond Park
+原：迪莫克 Dymock
+原：南安普敦 Southampton
+原：勒阿弗尔港 Le Havre dock
+原：阿兰库尔 Alaincourt
+原：亚眠 Amiens
+原：杜朗 Doullens
+原：蒙迪库尔 Mendicourt
+原：默兹河 Meuse
+原：丹维尔 Dainville
+原：昂克尔河 Ancre
+原：巴斯 Bath
+原：电报山 Telegraph Hill
+原：马顿 Mutton
+原：卢德科姆 Ludcombe
+原：隆维叶 Ronville
+原：博兰 Beaurains
+原：维米岭 Vimy Ridge
+原：利物浦 Liverpool
+原：福姆比角 Formby Point
+原：斯诺登尼亚 Snowdonia
+原：安格尔西岛 Anglesey

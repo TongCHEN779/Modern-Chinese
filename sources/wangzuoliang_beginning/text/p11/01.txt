@@ -1,0 +1,167 @@
+# Reflections on a Dictionary
+原：When in 1971 a group of Chinese teachers of English, with perhaps more enthusiasm than wisdom, started to compile a new Chinese-English dictionary, they had no idea what they were getting into. None of them was a trained lexicographer, nor were they particularly interested in Chinese-to-English translation. However, they took the plunge. After several false starts and various set-backs, and having survived a major earthquake and other momentous events in the meantime, they brought the work to completion in early 1978.
+注原：Chinese-English dictionary,：A Chinese-English Dictionary (Peking and Hong Kong: the Commercial Press, 1978; 1979).
+原：I joined the group rather late, in 1975, when the hard pioneering days were over and the main editorial principles thrashed out. I knew even less about lexicography than my colleagues and though I had occasionally dabbled in literary translation, I was in no way equipped for the sort of tough compilation job demanded by a bilingual dictionary. But I suppose I too have learned something in the course of the work—from inadequacies revealed if from nothing else. Besides, problems of lexicography and translation grow on one; indeed, over the years I've found them fascinating as well as maddening. Hence some reflections.
+小题：I
+原：To be called new at all, a Chinese-English dictionary must reflect the present state of the Chinese language. Much has happened since the days when H. A. Giles and R. H. Mathews published their dictionaries; and Lin Yutang, though coming much later in time, chose to cut himself off from the mainstream of modern Chinese usage by ignoring the Chinese that is being spoken and written by the over 900 million people on the mainland. So we had to start from scratch. Lacking the resources to do any large-scale investigation of the state of the language on our own, we cast about for a good Chinese-Chinese dictionary. We found one in the《现代汉语词典》, or Dictionary of Contemporary Chinese (DCC), compiled by the Institute of Linguistics of the Academy of Social Sciences. First published in 1965, it is a comprehensive work of 53,000 entries. It is particularly strong on colloquial idioms. Its numerous illustrative examples are apt and well chosen. There are detailed explanations, particularly of function words, and numerous notes about usage, such as this one under 两:
+引：注意‘两和二用法不全同，读数目字只用二不用两’，如一、二、三、四、五；二、四、六、八'。小数和分数只用‘二’不用‘两’，如零点二(0.2)，三分之二，二分之一'。序数也只用‘二’，如第二，二哥。在一般量词前，用‘两’不用‘二'。在传统的度量衡单位前，‘两’和‘二一般都可用，用二’为多（二两不能说‘两两')。新的度量衡单位前，一般用‘两’，如‘两吨、两公里。……
+原：Over-elaborate? But what a boon to southerners and foreigners! If only some of the English dictionaries were as elaborate, as thoughtful of the needs of a learner, as that! Inevitably there are also shortcomings. One could do with more precise definitions of some archaic words, less “inbreeding” in the explanations of certain common phrases—both悲哀and悲痛are explained as伤心，悲惨as令人伤心, and伤心惨目as非常悲惨. Perhaps one's biggest query is about the foundations upon which this lexicographical edifice is built—where and how did the editors collect their citations, their illustrative examples? Did they base their work on a systematic survey of contemporary usage or did they rely on printed material only? These questions apart, however, one must conclude that the DCC is far and away the best thing in the field. It is edited on modern linguistic linesat places it even smacks of Bloomfieldian structuralism. But its abiding virtues come from its adherence to the great Chinese tradition of lexicography, which stretches back to《尔雅》in the third century B. C. and boasts such milestones as《说文解字》(许慎) of the first century and the great《康熙字典》of 1716. Thus, in adopting DCC's ground plan and editorial principles, in appropriating many of its explanations and examples, we, too, have brought our work in line with the development of that long and glorious Chinese tradition. In the meantime, of course, we looked into other, English dictionaries—from the great OED and its progeny to the 1961 Webster’s Third International, from the many American desk dictionaries to the inevitable Advanced Learner’s. While we admired many of their features, it is the DCC alone that has provided us with a firm basis. Without this basis our work would have been ten times more arduous; with it, drawing on its strength and richness, we were able to move ahead.
+原：However, ours is not an English version of the DCC, but a new and proper dictionary in its own right. For one thing, it has a different purpose, being primarily geared to the needs of young Chinese translators and only secondarily concerned with those of Chinese students of English and foreign students of Chinese. This has called for much spade work on our own part. We've had to modify DCC's treatment of many words and rephrase many of its linguistic explanations. Nearly all those admirable notes on usage, of which we’ve just seen an example, have had to be, alas, cut, for they are thought to be unnecessary to a Chinese translator, though foreign students of Chinese will probably bemoan their omission. On the other hand, we've taken in many newer illustrative examples, from sources that have emerged since the completion of DCC in 1965, which have helped to make our dictionary more contemporary in outlook as well as in language.
+引诗：二
+原：A sound Chinese basis is only half the story; there is the other half, the English part, to consider yet.
+原：A bilingual dictionary stands or falls by the quality of the English equivalents it provides for its Chinese items. But real equivalents are hard to come byharder still between two such fundamentally different languages as Chinese and English, each with its distinct culture and history.
+原：A translator's first job is to grasp the meaning of the original. If he doesn't understand the original, he won't get an equivalent. When Lin Yutang translates吃软不吃硬as “bully the weak but yield to one who fights back”, he not only writes clumsy English but shows a characteristic ignorance of the real meaning of that colloquial Chinese phrase, while our version “open to persuasion, but not to coercion” gets somewhat closer to the original in spirit, if not in style. Where the understanding of the Chinese is adequate, the question becomes whether the translator's grasp of English, the target language, is really firm or his knowledge of English conditions up-to-date. To translate 布衣蔬食literally as “wear cotton clothes and eat vegetable food”, for instance, may be misleading nowadays. Cotton clothes and vegetable food may be symbols of plain living in China, but are they also in Britain and America? Certainly a vegetarian diet, so far from being the poor men's monopoly, is nowadays every Western doctor's prescription for their overfed millionaire patients. Here again, our final version, “coarse clothes and simple fare”, catches the real sense and, what with the slightly archaic, old-world flavour of the word “fare”, matches the original in style as well.
+原：Real equivalence, then, means equivalence not only in sense, but also in tone, sentiment, atmosphere, impact, style—and that's what makes a translator's work so difficult. The best one can do is often not good enough and what at first sight seems felicitous turns out on sober rereading to be flat or stiff. And sometimes one is completely baffled. To this day we don't know how best to render the simple form of address师傅. Or such new phrases as不见不散;顺水人情;话到嘴边留半句;扁担没扎，两头打塌;etc.Sometimes we lack the professional touch, as when we translated这种子弹杀伤力强as “this type of shell has a powerful capacity to kill and wound”, where the proper thing to say is probably something like “this is a powerful anti-personnel shell”—a version we later adopted. We have had many more problems and, what's more, each new day brings a fresh crop of them. Indeed, a dictionary maker's path is strewn with brambles and thorns, and the dominant feeling is his own inadequacy.
+原：Yet for all that we persisted. We have translated almost everything anew—the exceptions being the quotations from the revolutionary leaders and some scientific and technological terms, which are supplied by the various research institutes. We have resisted, with varying degrees of success, pressure from two directions—from those who wanted us to keep all approved translations, all ready-made versions, even though the English in some of them is demonstrably bad, and from those who, out of their love for “idiomatic English”, wanted us to take most of our illustrative examples from Webster’s Third International and the Advanced Learner’s Dictionary.- We have gone through three major revisions, each one a long and painful process, but we haye come out of these ordeals not only with our sanity still intact, but with better Chinese examples and somewhat more adequate English translations. A comparison of the successive versions of some entries will show the distance we've travelled:
+引：没词儿can find no words in reply / be stuck for an answer
+引：他是外乡人。He's not a native. / He's not from these parts.
+引：弄得不好就会前功尽弃If things are not properly handled, labour will be lost. / If we bungle now, all the work we've done will be wasted.
+原：Often the change is small but significant:
+引诗：害人虫an evil person / an evil creature
+引：照面儿make one's appearance / put in an appearance
+引：自投罗网throw oneself into the trap / walk right into the trap
+引：接过革命先辈手中的枪take over the guns of the revolutionary pioneers/take up the guns of the revolutionary pioneers
+引：她装老大娘真像。She dressed up as an old woman and really looked like one. / She dressed up as an old woman and really looked the part.
+原：Sometimes the change is made from stylistic considerations:
+引：金戈铁马mounted warriors carrying shining weapons / mounted warriors bearing shining weapons
+引：奇花异木rare flowers and trees / exotic flowers and rare trees
+引：见仁见智different people have different views on
+原：: the same question / different people, different views;
+原：opinions differ
+原：At other times the change is made for sociolinguistic reasons:
+引诗：挑灯夜战 battle by lamplight / fight by torchlight
+引诗：历史罪人 criminals indicted by history / guilty men
+引诗：of history
+引诗：油漆未干Mind the fresh paint. / Wet paint.
+原：Slowly, a new critical sense has emerged. We've grown more discriminating. We know better what to reject:
+引：他也说不上问题在哪里。He can't say where the shoe pinches. / He can't put finger on what's wrong.
+引：我父亲在旧社会受尽了折磨。In the old society my father's cup of misery was full. / In the old society my father suffered a lot.
+引：在我们这个地区种这种稻米是一个难题。How to grow this kind of rice in our area is a hard nut to crack. / How to grow this kind of rice in our area is quite a problem.
+原：In each case the trouble lies in the translator's trying to press some of his favourite idioms into service. And the last example is also an example of mixed metaphor. Idioms have their proper uses—but only in proper places. And when one is intent on getting ideas across, one generally forgets about idioms but only wants to say things in the clearest, most efficient way possible. Overused idioms degenerate into cliches. As my old tutor used to say, nothing marks out a foreigner's English more than his use of unnecessary idiomsand one may addor the vogue words of yesterday.
+引诗：Meanwhile, we also know better what to treasure:
+引诗：⁣
+引诗：空欢喜rejoice too soon
+引诗：一言为定!Done!
+引诗：这里边有鬼。There's some dirty work going on
+引诗：here. / I smell a rat.
+引诗：她这人很有主见。She knows her own mind.
+引诗：她很会哄孩子。She has a way with children.
+引诗：牙疼真折腾人。A toothache can get you down.
+引诗：这幅画画得不怎么样。This isn't much of a
+引诗：painting.
+引诗：他想拉拢我?没门儿! He wants to rope me in?
+引诗：Not a chance!–
+引诗：你先把火压一压，别着急。Don't fly off the handle.
+引诗：Calm down.
+引诗：你说吧，这里没有外人。Speak up. You're among
+引诗：friends.
+引诗：我拗不过他，只好让他走了。I did my best but
+引诗：couldn't prevent him from going.
+引诗：下点雨就不让我们去，真是！Just because of a
+引诗：bit of rain we’re not allowed to go. The idea!
+原：Now we may be weak in legal English, business English, scientific English, the English of sociology, economics, philosophy, military affairs and what have you; but I am inclined to think that most of us are weakest in the English of common life. What seems the easiest is often the most difficulta truth which has been proved again and again in the course of these revisions.
+原：But our concern is never with English alone; searching for equivalents, we have had to think all the time of fitting the English to the Chinese. Here again we have had our lucky times as well as our off days: We have experimented with a new, slightly more down-to-earth way of translating some of our new phrases:
+引诗：突破难关break the back of a tough job
+引诗：任务观点get-it-over-and-done-with attitude;
+引诗：perfunctory attitude
+引诗：打响了春耕第一炮。The spring ploughing got
+引诗：off to a good start.
+引诗：要搞群言堂，不搞一言堂。Let all have a say, not
+引诗：just one.
+引诗：漫骂决不是战斗。To hurl abuse is no way to fight.
+引诗：没有一点革命者的气味 not at all like a revolutionary
+引诗：革命工作不分分内分外。Revolutionary work is
+引诗：nobody's extra work.
+原：We have tackled folksy idioms:
+引诗：帮倒忙be more of a hindrance than a help
+引诗：口是心非say yes and mean no
+引诗：打马虎眼act dumb
+引诗：给他个台阶下吧。Give him an out.
+引诗：白给我也不要。I wouldn't take it as a gift.
+引诗：他肚子里还有点墨水。He's a bit of a scholar.
+引诗：他老挨剋，都皮了。He gets scolded so often that
+引诗：he no longer cares.
+原：And we have explored the byways of rendering proverbs and sayings:
+引：一个唱红脸，一个唱白脸。One coaxes, the other coerces.
+引：敬酒不吃吃罚酒refuse a toast only to drink a forfeit
+引：黄鼠狼给鸡拜年，不安好心。The weasel goes to pay his respects to the hen—not with the best of intentions.
+引：一瓶子不响，半瓶子晃荡。The half-filled bottle sloshes, the full bottle remains stillthe dabbler in knowledge chatters away, the wise man stays silent.
+引：有眼不识泰山 have eyes but fail to see Mount Tai (often said when apologizing for not recognizing an eminent personage)
+引：黄粱美梦Golden Millet Dream (from the story of a poor scholar who dreamt that he had become a high official but awoke to find only the pot of millet still cooking on the fire); pipe dream
+原：You will have noticed that in the last few examples there is something—a phrase or a note—tagged to the end. In one case—the weasel example—the tag is part of the saying itself. In fact, all its point, all its wit and humour, is in that little tag. It is the punch line. Where there is no tag in the original, we've tried to supply one. We've found this desirable because often, owing to the absence of context and background information in a dictionary entry, many of these proverbs and sayings don't make much sense in a literal English translation. Hence some kind of explanation, of pointing-out, becomes necessary. We've taken care, however, to make the tag follow on more or less naturally, to make it merge with the translation proper, thus:
+引：如虎添翼like a tiger that has grown wings— with might redoubled
+引：门可罗雀you can catch sparrows on the doorstep—where visitors are few and far between
+引：盲人瞎马a blind man on a blind horse—rushing head-long to disaster
+原：Sometimes we add an English phrase or sentence of more or less similar meaning as a second version, thus:
+引：绵里藏针a needle hidden in silk flossa ruthless character behind a gentle appearance; an iron hand in velvet glove
+引：识途老马an old horse which knows the way—a person of rich experience; a wise old bird
+引：推波助澜make a stormy sea stormier; add fuel to the flames
+引：弱肉强食the weak are the prey of the strong—the law of the jungle
+原：In all these cases we are no longer just translating, we are explaining, annotating, commentingin short, we are performing our other duties, the duties of a lexicographer.
+小题：IV
+原：For the compiler of a bilingual dictionary is that strange animal, the translator-lexicographer. As a translator, too, he is confronted with certain special problems. While other translators work at passages, articles, books, he works at words, phrases, single sentences. This puts him at a disadvantage. He has almost no context to draw on, and he has to make his point immediately clear, for a dictionary is for ready reference, not something to read and ponder at leisure. And unlike other translators who can often get round difficulties by relying on technique or context, he has to meet his problems head-
+原：on. Thus he has to translate, among other things, interjections, onomatopoeic effects and the varied and subtle usages of function words, because a dictionary has to have separate entries of these. He is expected first of all to bring out in English the literal meaning of a Chinese word or phrase; indeed, the impatient user of a bilingual dictionary won't feel too reassured unless he can find a one-for-one correspondence between the Chinese original and the English translation. But in many cases it is difficult to achieve this kind of correspondence; words of a more or less similar meaning may yet differ in their range of coverage or sphere of application. It may take two, three, indeed a whole string of English words to define or explain a single Chinese word, none of them wholly equivalent, but each covering one or other aspect of its meaning, good for one particular situation only. Thus under the entry 吃 one finds the equivalents eat and take. Now take is one of those all-purpose words whose range of application is immeasurably wider than eat, and yet when it is placed beside eat and illustrated with an example such as take medicine, the reader will have no doubt as to the sense in which the word is listed as an equivalent here. Thus the several equivalents or definitions at once limit and strengthen each other; indeed, they combine to create a context of their own. It is this kind of interior context that makes it possible for a translator-lexicographer to try to bring out not only the senses and usages, but the flavour and atmosphere of such an elusive word like妙:
+引诗：1) wonderful; excellent; fine: 这主意真~。
+引诗：That's an excellent idea. / ~不可言too won-
+引诗：derful for words; most intriguing /绝～的讽
+引诗：刺a supreme irony
+引诗：2) ingenious; clever; subtle: 深得其中之～have
+引诗：got the trick of it; fully appreciate its subtlety /
+引诗：他回答得很~。He made a clever answer.
+原：Note the two versions of深得其中之妙, each covering one aspect of its meaning, one sphere of its use.
+原：These are problems that a translator of articles, documents and books doesn't have to worry abouthis business is to choose the best version for his particular context. A translator working for a bilingual dictionary, on the other hand, has to think about a lot of other thingsother possibilities, other contexts, other situations as well as the traps and pitfalls that may lie before his prospective readers.
+原：And just as he is a translator of a special kind, so too he is a lexicographer with a difference. Lacking the time and resources to do any systematic, large-scale collection of citations on his own, he has to rely on Chinese-Chinese dictionaries for nearly all definitions of words and most illustrative examples. What additional examples he can find are limited in number and he is never too sure whether they are really useful, or significant. Yet within this narrow sphere of action hé has a lot to do. For one thing, he has to use all his wits to organise and present his material in such a way as not only to meet the readers' immediate needs but also to anticipate some of their problems.
+原：How much have we done in this respect? Not much, I'm afraid. In the terrible race against time which has been the chief mark of our work so far, we have never had a chance to do any sustained thinking on lexicographical matters. Through trial and error, however, we've found that some of the things we've been doing seem to be along the right lines.
+原：For instance, we have been liberal in our use of labels and pointers. Under a relatively simple, concrete term like票房, we specify:
+引诗：1)〈口〉(车站等) booking office; (戏院等) box
+引诗：office
+引诗：2)〈旧〉 a club for amateur performers of Beijing
+引诗：opera
+引诗：~价值 box-office value
+原：We’ve also tried to show how a phrase of foreign origin has acquired an additional sense in Chinese:
+引诗：捞稻草
+引诗：1) try to take advantage of sth.: 休想在这件事
+引诗：上~。Don’t imagine you can get anything out
+引诗：of it.
+引诗：2) clutch at a straw
+原：Incidentally, the DCC has no entry for this phrase, probably because it didn't gain much currency, certainly not in its modified Chinese sense, until after that dictionary was compiled.
+原：Where an entry does exist in the DCC, we sometimes add a new current sense, as in
+引诗：通天
+引诗：1) exceedingly high or great: ～的本事exceptional
+引诗：ability; superhuman skill
+引诗：2) direct access to the highest authorities
+原：The second sense is not registered in the DCC. Or we add a new example, as in
+引：回敬return a compliment; do or give sth. in return: ~一杯drink a toast in return / ~一拳 return a blow
+原：The second example represents our effort to supplement the usual polite usage with a current ironical usage, thereby making the entry fuller, more balanced and so also, we hope, more useful to our readers.
+原：For the benefit of our readers, too, we've introduced completely new entries not found in the DCC or any other Chinese dictionary:
+引：眼里within one's vision; in one's eyes: ~没有群众not take the masses into account/看在~，记在心头note with one's eyes and heed with one's heart; see and heed/ ~有活see where there's work to be done; know where one can be of use/在他~,我还是个孩子。In his eyes, I'm only a child./这点困难她根本不放在~。She didn’t care at all about a difficulty like that.
+原：There is something very pleasing about this colloquial, homely Chinese expression and its various uses—it brings a breath of fresh air into what might otherwise be a solemn, dull tone.
+原：Another difference between a Chinese-English dictionary and a Chinese-Chinese may be seen in the choice and presentation of illustrative examples. In addition to a dictionary's usual requirements for examples—that they should be typical, apt, linguistically significant and so onwe have another consideration, namely, the range and variety of the English versions that the examples will yield.
+原：Thus a simple term like 目的, for which the DCC provides an entry but no example, comes out in our dictionary with a full panoply of illustrative phrases and sentences:
+引：目的purpose; aim; goal; objective; end; ~明确have a definite purpose/～与手段ends and means/怀着不可告人的~ harbour evil intentions; have ulterior motives/我们党的最终~是实现共产主义。The ultimate aim of our Party is the realization of communism. /我们的~一定能达到。Our aim can certainly be attained.
+原：Here we've tried to work in some of its most common usages and collocations and show how translation varies with situation and style.
+原：In the presentation of equivalents and examples, too, we have worked out a rough order; generally they proceed from phrases to sentences, from the items that illustrate the basic concrete senses to those that show the extended and figurative uses, and—in translation—from the more literal versions to the freer, more idiomatic ones, thus: 2
+引：一不做，二不休once it's begun, go through with it; not do things by halves
+引：世故worldly-wise:这人相当~。This chap is rather a smooth character.
+引：东拼西凑scrape together; knock together:那篇文章是～的。That article is scissors-and-paste work.
+引：眉目prospect of a solution; sign of a positive outcome:你托我办的事已经有点~了。About that job you asked me to do, I’m beginning to get somewhere with it./计划有了~。The plan is beginning to take shape.
+原：In all these entries one finds the equivalents and examples support as well as modify each other to build up the sort of interior context I mentioned above. Indeed, the more we work at an entry, the more we tend to treat it as a unified whole. Once in a great while, we manage to produce a well-rounded entry like this:
+引诗：灭 [mie]
+引诗：1) (of a light, fire, etc.) go out: 火~了。The fire
+引诗：has gone out./灯突然~了。All of a sudden
+引诗：the lights went out.
+引诗：2) extinguish; put out; turn off: ~火put out a fire;
+引诗：extinguish a fire/节约用电，人走灯~。Save
+引诗：electricity. Turn off the lights when you leave.
+引诗：3) submerge; drown: ~顶be drowned
+引诗：4) destroy; exterminate; wipe out: ~蝇 kill flies/
+引诗：长无产阶级志气，~资产阶级威风enhance
+引诗：the morale of the proletariat and puncture the
+引诗：arrogance of the bourgeoisie
+原：Here not only is the Chinese right, the equivalents useful and varied, the order of presentation neat, but there is a gradation and development in the content of the examples and the entry ends on a strong positive note. Admittedly this is a rare caseI wish we had more like it—but even so the much harassed dictionary maker can take some comfort. For this shows that he isn't fated to be Dr. Johnson's "harmless drudge”; indeed, when things really work out, he can go beyond the confines of lexicography and turn a science into an art.
+原：Thus the tale of our long wrestle with words. Words Chinese and English. Plain words, common words, beautiful words, but also militant and hard-hitting words. Each has its proper use for a proper situationappropriateness is the soul of good style. And a word is not just a sound or a form—it has got things behind and around it. Behind it is an idea or a feeling and around it a tone, a colour, a mental climate. Without these, language is but an empty shell; with these, it is a living creative thing. What finally makes the difference between good and bad language—and, for that matter, good and bad dictionary—is not a man's mastery of certain forms, but his sensibility, his imagination, his intellectual curiosity and daring, his concern for humanity, his world outlook.
+原：Hence the compiler of a bilingual dictionary must concern himself with ideas as much as with language. He must look to the quality of his Chinese examples, the quality of their content as much as that of their language. He must take part in the great revolutionary movements and keep abreast of the latest developments in the world.
+原：At the same time he must also perfect his skill as a lexicographer and improve his knowledge of English and things English. He must try to use English—living, present-day Englishto better effect. He must read philosophy, poetry, history, art and literary criticism, scientific literature of all kinds—in a word, more widely and more deeply.
+原：He must . . . the list seems endless. And yet I cannot refrain from mentioning one last “must” and that is, he must not let himself be snowed under with the mass of minutiae that are accumulating silently but inexorably in his dictionary maker's cubicle. Every now and then he must lift his eyes from the day-to-day routine of dictionary making to look at the far horizons.
+原：In other words, he must keep his mind—and so also his language—fresh. And that will make him a better fellowman as well as a better lexicographer.
+原：1978

@@ -1,0 +1,604 @@
+# 人名与学派中外文对照
+原：Abaelard，Petrus阿伯拉尔
+原：Abraham亚伯拉罕(先祖)
+原：Abraham ibn David 亚伯拉罕·伊本·大卫
+原：Abubacer 阿布巴克尔，参见 Ibn Tufail 伊本·图菲尔
+原：Achenwall，Gottfried 阿亨瓦尔
+原：Achill(Achilleus) 阿基里斯(阿基琉斯)
+原：Adam 亚当(先祖)
+原：Adeimantos阿德曼托斯
+原：Adorno, Theodor W. 阿多诺
+原：Aegidius von Rom 罗马的埃吉狄厄斯
+原：Agathon von Athen 雅典的阿伽松
+原：al-Amini，al-Farabi usw. 阿尔阿米尼，阿尔法拉比等，参见 Amini阿米尼，Farabi 法拉比等
+原：Albert der Große 大阿尔伯特
+原：Albert，Hans 汉斯·阿尔伯特
+原：Alembert， Jean Le Rond d’达朗贝尔
+原：Alexander der Groβe 亚历山大大帝(国王)
+原：Algazel 阿尔加惹尔，参见 Gazali，al-安萨里
+原：Ambrosius 安布洛斯
+原：Amini, al- 阿米尼
+原：Anaxagoras 阿那克萨戈拉
+原：Anaximander 阿那克西曼德
+原：Anaximenes 阿那克西美尼
+原：Andereae，Johann Valentin 安德里亚
+原：Anscombe，Gertrude E.M. 安斯康姆
+原：Anselm von Canterbury 坎特伯雷的安瑟伦
+原：Antiphon 安提丰
+原：Apel，Karl-Otto 阿佩尔
+原：Aphrodites 阿芙洛狄忒(女神)
+原：Apollon 阿波罗(神)
+原：Archimedes 阿基米德
+原：Arendt 阿伦特
+原：Aristarch 阿里斯塔古
+原：Aristophanes 阿里斯托芬
+原：Aristoteles 亚里士多德
+原：Aristotelismus 亚里士多德主义
+原：Arkesilaos 阿尔凯西劳斯
+原：Arnauld， Antoine 阿尔诺
+原：Athene 雅典娜(女神)
+原：Atomisten， antike 古代原子论者
+原：Attar，Farid ad-Din Mohammed 阿塔尔
+原：Augustinismus 奥古斯丁主义
+原：Augustinus 奧古斯丁
+原：Austin， John L. 奥斯汀
+原：Avempace 阿维巴斯，参见 Ibn Badjdja伊本·巴哲
+原：Averroës(Ibn Ruschd) 阿维洛伊(伊本·鲁西德)
+原：Avicebron 阿维斯布朗，参见 Salomon ibn Gabirol 所罗门·伊本·加比罗尔
+原：Avicenna(Ibn Sina) 阿维森纳(伊本·西那)
+原：Ayer， Alfred 艾耶尔
+原：Bacon，Francis 弗朗西斯·培根
+原：Barthes，Roland 巴特
+原：Basra，Lautere Brüder von 巴士拉精诚兄弟社
+原：Bauer，Bruno 鲍威尔
+原：Baumgarten，Alexander Gottlieb 鲍姆加登
+原：Beckett， Samuel 贝克特
+原：Belatthiputta，Sanjaya散闍耶毗罗胝子
+原：Benjamin，Walter本雅明
+原：Bentham，Jeremy 边沁
+原：Bergmann，Gerhard 伯格曼
+原：Bergson，Herri 柏格森
+原：Berkeley, George 贝克莱
+原：Berliner Kreis 柏林学派
+原：Bernhard von Clairvaux 克莱沃的伯纳德
+原：Bhartrhari 帕提诃利
+原：Bloch，Ernst 布洛赫
+原：Blumenberg，Hans 布鲁门贝格
+原：Boccaccio，Giovanni 薄伽丘
+原：Boëthius 波爱修
+原：Bohr， Niels 玻尔
+原：Bolzano，Bernard波尔查诺
+原：Bonaventura（Giovanni di Fidanze) 波纳文图拉(乔万尼·费但扎)
+原：Bonifaz VⅢ. 博尼法斯八世(教皇)
+原：Bonjour，Laurence 邦久
+原：Boole， George 布尔
+原：Borges，Jorge Luis博尔赫斯
+原：Bradley， Francis H. 布拉德雷
+原：Brahma 梵天(神)
+原：Brandon，Robert 布兰顿
+原：Brentano，Franz von 布伦塔诺
+原：Breuer， Josef 布洛伊尔
+原：Brucker， Joham Jakob 布鲁克尔
+原：Bruni， Leonardo 布鲁尼
+原：Bruno，Giordano 布鲁诺
+原：Buber，Martin 布伯
+原：Buchanan，James 布坎南
+原：Buddha(Gautama Siddharta)佛陀(乔达摩·悉达多)
+原：Buddhismus 佛教
+原：Bultmann，Rudolf 布尔特曼
+原：Burge，Tyler 伯奇
+原：Burke，Edmund 柏克
+原：Butler，Joseph 巴特勒(巴特勒主教)
+原：Calderón de la Barca, Pedro 卡德龙
+原：Cambridge，Schule von 剑桥学派
+原：Campanella，Thomas 康帕内拉
+原：Camus， Albert 加缪
+原：Carnap，Rudolf 卡尔纳普
+原：Cartesius 参见 Descartes 笛卡尔
+原：Cassirer，Ernst 卡西尔
+原：Chambers，Ephraim 钱伯斯
+原：Chisholm，Roderick M. 齐硕姆
+原：Chrysipp 克吕希普
+原：Chuang Tzu 参见 Zhuang Zi 庄子
+原：Churchland， Paul M. 丘奇兰德
+原：Cicero 西塞罗
+原：Clarke，Samuel 克拉克
+原：Cohen， Hermann 柯亨
+原：Comte， Auguste 孔德
+原：Conrad， Joseph 康拉德
+原：Cosimo de'Medici 科西莫·德·美第奇，参见 Medici 美第奇
+原：Cousin，Victor 库辛
+原：Croce，Benedetto 克罗齐
+原：Cumberland 坎伯兰
+原：Cusanus 库萨参见 Nikolaus von Kues 库萨的尼古拉
+原：Dante, Alighieri 但丁
+原：Daoismus,Taoismus(daojia) 道家
+原：Darwin，Charles 达尔文
+原：Davidson，Donald戴维森
+原：De Morgan, Augustus德·摩根
+原：Defoe，Daniel 笛福
+原：Demokritt 德谟克利特
+原：Derrida，Jacques 德里达
+原：Descartes，René笛卡尔
+原：Dewey，John 杜威
+原：Diderot， Denis 狄德罗
+原：Dietrich von Freiberg 弗莱堡的狄德里斯
+原：Dignaga陈那狄尔泰
+原：Dilthey, Wilhelm第欧根尼
+原：Diogenes von Seleukia
+原：Dionysios Areopagita狄奥尼修斯狄奥提玛
+原：Diotima
+原：Don Juan 唐·璜
+原：Donatisten 多纳图派
+原：Dretske，Fred 德雷特斯基
+原：Duhem，Pierre 迪昂
+原：Duns Scotus，Johannes 邓斯·司各脱
+原：Dworkin，Ronald 德沃金埃克哈特大师
+原：Eckhart, Meister爱因斯坦
+原：Einstein, Albert
+原：Empdokles 恩培多克勒
+原：Empiricus 参见 Empiricus,Sextus恩披里克·塞克斯都
+原：Engels，Friedrich恩格斯
+原：Enzyklopädisten 百科全书派
+原：Epiktet 爱比克泰德
+原：Epikur，Epikureer伊壁鸠鲁，伊壁鸠鲁派
+原：Erasmus von Rotterdam 鹿特丹的伊拉斯谟
+原：Eriugena 爱留根纳，参见 Johannes Scotus 约翰·司各脱
+原：Erlanger Schule 爱尔兰根学派
+原：Eros 爱神(神)
+原：Eryximachos 厄律克西马库
+原：Euklid（Eukleides）von Alexandria 亚历山大里亚的欧几里德
+原：Euklid（Eukleides）von Megara 麦加立的欧几里德
+原：Euthyphron 欧绪弗洛
+原：Fajia 参见 Legismus 法家
+原：Farabi，al-法拉比
+原：Feigl， Herbert 费格尔
+原：Feuerbach，Ludwig 费尔巴哈费耶阿本德
+原：Feyerabend, Paul
+原：Fichte, Johann Gottlieb 费希特
+原：Fischer，Kuno 费舍
+原：Florenz，Akademie von 佛罗伦萨学院
+原：Förster-Nietzsche，Elisabeth 伊丽莎白·福斯特-尼采
+原：Foucault，Michel 福柯
+原：Frank，Philipp 弗兰克
+原：Frankfurter Schule(Kritische Theorie) 法兰克福学派(批判理论)
+原：Franziskaner 法兰西斯会
+原：Frege，Gottlob 弗雷格
+原：Freud， Sigmund 弗洛伊德
+原：Friedrich der Groβe 弗里德里希大帝(国王)
+原：Fries，Jakob Friedrich 弗里斯
+原：Fröbel， Friedrich 福禄培尔
+原：Fromm，Erich 弗洛姆耶拿早期浪漫派
+原：Frühromantik, Jenaer伽达默尔
+原：Gadamer, Hans-Georg
+原：Gahya Ibn Adi加海亚·伊本·阿迪
+原：Galen 盖伦
+原：Galilei，Galileo 伽利略
+原：Gassendi，Pierre(Petrus) 皮埃尔(彼得)·伽桑狄
+原：Gaunilo 高尼罗
+原：Gautama 乔达摩，参见 Buddha 佛陀
+原：Gazali,al-阿尔加惹尔
+原：Gehlen,Arnold 阿诺德·盖伦
+原：Gentile, Alberico 金蒂雷
+原：Gersonides 吉尔松尼德，参见 Levi ben Gerson 吉尔松
+原：Giovanni di Fidanza乔万尼·费但扎，参见Bonaventura波纳文图拉
+原：Glaukon 格老孔
+原：Gnosis 灵知主义，诺斯替主义
+原：Gödel， Kurt 哥德尔
+原：Goethe, Johann Wolfgang(von) 歌德
+原：Goodman，Nelson 古德曼
+原：Gorgias von Leontinoi 雷昂底恩的高尔吉亚
+原：Goschala，Makkhali 末伽黎瞿舍罗
+原：Gratianus 格兰西
+原：Green，Thomas H. 托马斯·H.格林
+原：Grimm，Jacob 雅可布·格林格劳秀斯
+原：Grotius, Hugo
+原：Gutenberg，Johannes 古滕贝格
+原：Habermas，Jürgen 哈贝马斯
+原：Hagazade 哈伽札德
+原：Hahn，Hans 哈恩
+原：Halewi (Hallewi)， Jehuda 哈列维
+原：Hamann, Johann Georg 哈曼
+原：Han Fei(Han Feizi) 韩非(韩非子)
+原：Hardenberg，Friedrich von 哈登伯格，参见 Novalis 诺瓦利斯
+原：Hare， Richard M. 黑尔哈林顿
+原：Harrington, James
+原：Hart， Herbert L.A. 哈特
+原：Hartmann，Nicolai 哈特曼哈伦·拉希德，参见Raschid拉希德
+原：Harun al-Raschid
+原：Harvey，William 哈维哈伊·伊本·耶格赞
+原：Hayy ibn Yaqzan
+原：Hebbel， Friedrich 赫贝尔
+原：Hebel， Johamm Peter 黑贝尔
+原：Hegel Georg Wilhelm Friedrich 黑格尔
+原：Hegelianer(Alt-,Jung-;Rechts-,Links-) 黑格尔主义者(老年黑格尔派、青年黑格尔派；黑格尔左派、黑格尔右派）
+原：Heidegger，Martin 海德格尔
+原：Heinrich VI. 亨利七世(皇帝)
+原：Heinrich Ⅷ. 亨利八世(国王)
+原：Heisenberg，Werner 海森堡
+原：Helmholtz，Hermann von赫尔姆霍兹
+原：Héloïse 爱洛依丝
+原：Hempel, Carl Gustav 亨普尔
+原：Henrich，Dieter 亨利希
+原：Heraklit(Herakleitos）赫拉克利特
+原：Herder，Johann Gottfried 赫尔德
+原：Hesiod 赫西俄德
+原：Hinduismus 印度教
+原：Hintikka，Jaakko欣提卡
+原：Hiob 约伯
+原：Hippias 希庇阿斯
+原：Hippocrates 希波克拉底霍布斯
+原：Hobbes, Thomas
+原：Hölderlin，Friedrich 荷尔德林
+原：Holmes，Oliver W. 霍姆斯
+原：Homer 荷马
+原：Horkheimer，Max 霍克海姆
+原：Horus 何露斯(神)
+原：Humboldt, Alexander von亚历山大·冯·洪堡
+原：Humboldt, Wilhelm von威廉·冯·洪堡
+原：Hume，David 休谟
+原：Hunayn(Johannitius） 侯奈因
+原：Husserl, Edmund 胡塞尔
+原：Hutcheson，Francis 哈奇森
+原：Ibn Adi，Gahya 加海亚·伊本·阿迪，参见 Gahya 加海亚
+原：Ibn Baggah（Avempace) 伊本·巴哲(阿维巴斯)
+原：Ibn Sina 伊本·西那，参见 Avicenna 阿维森纳
+原：Ibn Tufail(Abubacer) 伊本·图菲尔(阿布巴克尔)
+原：Idealismus，Deutscher 德国唯心主义
+原：Ingarden，Roman 英伽登
+原：Iris 伊丽丝(女神)
+原：Isaak 以撒(先祖)
+原：Isaak Israeli 以撒·以色利
+原：Jackson，Frank 杰克逊
+原：Jacobi, Friedrich Heinrich雅可比
+原：Jainismus 耆那教
+原：Jakob 雅各(先祖)
+原：Jakobson，Roman 雅各布森
+原：James，William 詹姆斯
+原：Jaspers，Karl 雅斯贝尔斯
+原：Jean Paul 让·保罗
+原：Jesus Christus 耶稣基督
+原：Jina 胜利者，耆那，参见 Mahavira 大雄
+原：Johannes 约翰(福音书作者)
+原：Johannes Duns Scotus 约翰·邓斯·司各脱，参见 Duns Scotus 邓斯·司各脱
+原：Johannes Scotus Eriugena 约翰·司各脱·爱留根纳
+原：Johannes von Salisbury 萨利兹伯里的约翰
+原：Jonas，Hans 约纳斯
+原：Josef Ben Jehuda 约瑟·本·犹大
+原：Joyce，James 乔伊斯
+原：Justinian 查士丁尼(皇帝)
+原：Kabbala 喀巴拉
+原：Kafka，Franz卡夫卡
+原：Kallikles卡里克利斯
+原：Kamlah，Wilhelm卡姆拉
+原：Kanger， Stig 康格尔
+原：Kant，Immanuel 康德
+原：Karäer 卡拉派
+原：Karl der Große 查理大帝(皇帝)
+原：Karl XII. Wasa 查理十二世(国王)
+原：Karmeades卡尔尼亚德
+原：Kasyapa，Vardhamana 筏陀摩那，参见Mahavira 大雄
+原：Kelson，Hans 凯尔森
+原：Kephalos 凯发卢斯
+原：Kepler, Johannes 开普勒
+原：Kerschensteiner，Georg 凯兴施泰纳
+原：Kevalin无所不知者，参见 Mahavira 大雄
+原：Kierkegaard，Søren 克尔凯郭尔
+原：Kindi，al-金迪
+原：Kirchheimer，Otto 基希海默
+原：Klemens 克莱门
+原：Kojève， Alexandre 科耶夫
+原：Kommunitarismus 社群主义
+原：Konfuzianismus 儒家
+原：Konfuzius (Kong Zi, Meister Kong) 孔子
+原：Konstanzer Schule康斯坦茨
+原：Kopernikus，Nikolaus 哥白尼柯塔宾斯基
+原：Kotarbiñski, Tadeusz
+原：Kratylos 克拉底鲁
+原：Kripke， Saul 克里普克
+原：Kritische Theorie 批判理论，参见 Frankfurter Schule 法兰克福学派批判理性主义
+原：Kritischer Rationalismus
+原：Kronos 克罗诺斯(神)
+原：Kuhn，Thomas 库恩
+原：Kyoto-Schule 京都学派
+原：La Rochefoucauld，François VI., Duc de 拉罗什福科
+原：Lacan，Jacques 拉康朗格
+原：Lange, Friedrich Albert
+原：Laotse(Lao Zi) 老子拉普拉斯
+原：Laplace, Pierre Simon Marquis de
+原：Leg(al)ismus (fajia) 法家
+原：Leibniz, Gottfried Wilhelm 莱布尼茨莱姆堡-华沙学派
+原：Lemberg-Warschauer Schule
+原：Leonardo da Vinci 达·芬奇
+原：Lessing，Gotthold Ephraim 莱辛
+原：Leukipp 留基波
+原：Levi ben Gerson (Gersonides) 吉尔松
+原：Lévi-Strauss, Claude 列维-斯特劳斯
+原：Levinas，Emmanuel 列维纳斯
+原：Levine， Joseph 列文
+原：Lewis， Clarence I. C. I. 刘易斯
+原：Lewis，David 大卫·刘易斯
+原：Litt， Theodor 李特
+原：Livius，Titus 李维
+原：Locke, John 洛克
+原：Lorentz， Hendrik Antoon 洛仑兹
+原：Lorenzen， Paul 洛伦岑
+原：Lotze， Hermann 洛采
+原：Löwenthal， Leo 洛文塔尔
+原：Lübbe，Hermann 吕伯
+原：Ludwig V. der Bayer 巴伐利亚的路易四世(皇帝)
+原：Luhmann,Niklas 卢曼
+原：Lukács， Georg 卢卡奇
+原：Lukasiewicz，Jan卢卡西维茨
+原：Lukrez 卢克莱修
+原：Lullus，Katalane Raimundus（Ramón Llull） 勒鲁
+原：Luther, Martin 路德
+原：Lyotard，Jean-Fransçois 利奥塔
+原：Lysipp 吕斯普
+原：Ma'mun，al- 马蒙(哈里发)
+原：McDowell， John 麦克道尔
+原：Machiavelli，Niccolo 马基雅维里
+原：Maclintyre，Alasdair 麦金太尔
+原：McTaggart，John 麦克塔加特
+原：Mahavira(Vardhamana Kasyapa) 大雄(筏陀摩那)
+原：Maimonides(Moses ben Maimon) 迈蒙尼德(摩西·本·迈蒙)
+原：Mandeville Bernard de 曼德维尔
+原：Mani，Manichäismus摩尼，摩尼教托马斯·曼
+原：Mann, Thomas曼海姆
+原：Mannheim, Karl马塞尔
+原：Marcel, Gabriel马尔库塞
+原：Marcuse, Herbert
+原：Mark Aurel 马可·奥勒留(皇帝)
+原：Marquard， Odo 马夸尔德
+原：Marsilius von Padua帕多瓦的马西利乌斯
+原：Marx，Karl 马克思
+原：Marxismus 马克思主义
+原：Maupertuis, Pierre Louis Moreau de 莫泊丢
+原：Mead, George Herbert 米德
+原：Medici, Cosimo de’美第奇
+原：Meier, Georg Friedrich 迈尔
+原：Meister Eckhart参见 Eckhart，Meister 埃克哈特大师
+原：Meister Kong参见 Konfuzius 孔子
+原：Mendelssohn，Dorothea多萝西娅·门德尔松
+原：Mendelssohn，Moses 摩西门德尔松
+原：Meng Zi (Meister Meng, Menzius) 孟子
+原：Menger，Karl 门格尔梅洛-庞蒂
+原：Merleau-Ponty, Maurice
+原：Mersenne，Marin 梅森
+原：Metaphysical Club 形而上学俱乐部
+原：Methodischer Konstruktivismus 方法论的建构主义
+原：Mill，John Stuart 密尔
+原：Millikan， Ruth G. 米利肯
+原：Mittelstraβ，Jürgen密特尔斯特拉斯
+原：Mohammed 穆罕默德(先知)
+原：Mommsen，Theodor 蒙森
+原：Montague，Richard 蒙塔古蒙田
+原：Montaigne, Michel Eyquem de
+原：Montesquieu，Charles-Louis de孟德斯鸠
+原：Moore, George Edward 摩尔
+原：Morris，Charles William 莫里斯
+原：Morus，Thomas(Thomas More） 莫尔
+原：Moses 摩西
+原：Moses ben Leon (Moses de Leon) 莱昂的摩西
+原：Moses ben Maimon 摩西·本·迈蒙，参见Maimonides迈蒙尼德
+原：Mulla Sadra 穆拉·萨德拉
+原：Münchhausen，Karl Friedrich HieronymusFreiherr von 明希豪森
+原：Mutaziliten 穆尔太齐赖学派
+原：Nagel，Thomas 内格尔
+原：Napoleon I. Bonaparte 拿破仑(皇帝)
+原：Natorp， Paul 那托尔普
+原：Neill，Alexander Sutherland 尼尔
+原：Nelson，Leonard内尔松
+原：Nero 尼禄(皇帝)
+原：Neukantianismus 新康德主义
+原：Neukonfuzianismus 新儒家
+原：Neumann，Franz 诺依曼
+原：Neuplatonismus，Neuplatoniker新柏拉图主义，新柏拉图主义者
+原：Neurath，Otto 纽拉特
+原：Newton，Isaac 牛顿
+原：Niebuhr，Barthold Georg 尼布尔
+原：Nietzsche, Frierich尼采
+原：Nikolaus von Kues（Cusanus） 库萨的尼古拉
+原：Nishida，Kitarō西田几多郎
+原：Nohl， Hermann 诺尔
+原：Novalis(Friedrich von Hardenberg) 诺瓦利斯(哈登伯格)
+原：Nozick，Robert 诺齐克
+原：Ockham，Wilhelm von奥卡姆
+原：Ödipus 俄狄浦斯
+原：Odysseus 奥德赛
+原：Oppenhaim，Paul 奥本海默
+原：Origene 奥利金(教父)
+原：Orpheus,Orphiker奥尔弗斯，奥尔弗斯教派
+原：Osiris 欧西里斯(神)
+原：Padua， Schule von 帕多瓦学院
+原：Panaitios 巴内修斯
+原：Parmenides巴门尼德
+原：Pascal，Blaise帕斯卡
+原：Paulus 保罗(使徒)
+原：Payasi 弊宿
+原：Peirce， Charles Sanders 皮尔士
+原：Pelagius 佩拉纠
+原：Penia 佩尼亚(女神)
+原：Pestalozzi，Johann Heinrich 佩斯塔洛齐
+原：Petrarca，Francesco彼特拉克
+原：Petrus Abaelardus 彼得·阿伯拉尔，参见 Abaelard 阿伯拉尔
+原：Petrus Lombardus彼得·伦巴德
+原：Phaidros 斐德罗
+原：Philolaos von Kroton 斐洛劳斯
+原：Philon von Alexandria亚历山大里亚的斐洛
+原：Pico della Mirandola，Giovanni 皮科·德拉·米兰多拉
+原：Planck Max 普朗克
+原：Platon 柏拉图
+原：Platonismus，Platoniker柏拉图主义，柏拉图主义者普莱斯纳
+原：Plessner, Helmuth
+原：Plotin 普罗提诺
+原：Poincaré，Henri 彭加勒
+原：Polemarchos 波勒玛库斯
+原：Pollock，Friedrich 波洛克
+原：Popper， Karl 波普尔
+原：Poros 波洛斯(神)
+原：Porphyrios 波菲利
+原：Poseidon 海神(神)
+原：Poseidonios 波塞多纽
+原：Prager Schule 布拉格学派美国实用主义
+原：Pragmatismus, amerikanischer
+原：Priestley，Joseph普里斯特利
+原：Proklos 普罗克洛
+原：Prometheus 普罗米修斯
+原：Protagoras 普罗泰戈拉
+原：Proteus 普罗透斯(神)
+原：Proudhon， Pierre-Joseph 蒲鲁东
+原：Proust，Marcel 普鲁斯特
+原：Ptolemäus，Klaudios托勒密
+原：Pufendorf， Samuel von 普芬多夫
+原：Putnam， Hilary 普特南
+原：Pyrrhon von Elis 皮罗
+原：Pythagoras，Pythagoreer毕达哥拉斯，毕达哥拉斯主义者
+原：Quesnay，Francois 魁奈
+原：Quine，Willard Von Orman 蒯因
+原：Ramsey Frank P. 莱姆塞
+原：Ranke Leopold von 兰克
+原：Raschid Harun al- 哈伦·拉希德(哈里发)
+原：Rawls，John 罗尔斯
+原：Reichenbach，Hans赖欣巴哈
+原：Reinhold， Karl Leonhard 莱茵霍尔德
+原：Renouvier，Charles 雷诺维叶
+原：Ricardo, David 李嘉图
+原：Rickert Heinrich李凯尔特
+原：Ricoeur， Paul 利科
+原：Rilke，Rainer Maria里尔克
+原：Ritter，Joachim 里德
+原：Rorty， Richard 罗蒂
+原：Roscelin von Compiègne 罗色林
+原：Rousseau, Jean-Jacques 卢梭
+原：Royce，Josiah 罗伊斯
+原：Russell，Bertrand 罗素
+原：Ryle， Gilbert 赖尔
+原：Saadja ben Josef萨迪亚·本·约瑟
+原：Sadreddin-e-Shirazi 萨德尔丁·设拉子，参见 Mulla Sadra 穆拉·萨德拉
+原：Saint-Pierre，Charles-Irénée Castel de 圣·皮埃尔
+原：Saint-Simon, Claude Henri de Rouvroy Comte de 圣西门
+原：Salomo 所罗门(国王)
+原：Salomon ibn Gabirol（Avicebron) 所罗门·伊本·加比罗尔(阿维斯布朗)
+原：Salutati，Coluccio 萨留塔蒂
+原：Samkhya-Schule 数论派
+原：Sandel，Michael 桑德尔
+原：Sartre，Jean-Paul 萨特
+原：Saussure， Ferdinand de 索绪尔
+原：Scheler，Max 舍勒
+原：Schelling, Friedrich Wilhelm Joseph 谢林
+原：Schiller，Ferdinand Canning Scott 斐迪南·坎宁·斯科特·席勒
+原：Schiller Friedrich(von) 席勒
+原：Schiwa 湿婆(神)
+原：Schlegel，August Wilhelm奥古斯特·威廉·施莱格尔卡洛林·施莱格尔
+原：Schlegel, Caroline弗里德里希·施莱格尔
+原：Schlegel, Friedrich
+原：Schleiermacher，Friedrich Daniel Ernst 施莱尔马赫
+原：Schlick，Moritz 石里克
+原：Schopenhauer，Arthur叔本华
+原：Schrödinger，Erwin 薛定谔
+原：Schulz，Walter 舒尔茨
+原：Schütz，Alfred 舒茨
+原：Schweitzer，Albert史怀泽
+原：Schwemmer，Oswald施威默尔
+原：Seneca， Lucius Annaeus 塞涅卡
+原：Seth 塞特(神)苏索
+原：Seuse, Heinrich
+原：Sextus Empiricus塞克斯都·恩披里克
+原：Shaftesbury, Anthony莎夫茨伯利
+原：Shakespeare，William莎士比亚
+原：Shan Yang 商鞅
+原：Shelley, Percy B. 雪莱
+原：Siddharta悉达多，参见 Buddha佛陀
+原：Siger von Brahant 西格尔
+原：Sijstani，al-西吉斯塔尼
+原：Simmel， Georg 齐美尔
+原：Simonides 西摩尼德
+原：Singer，Peter 辛格
+原：Sirenen 塞壬(妖)
+原：Sisyphon 西西弗斯
+原：Skepsis，Skeptiker，antike 怀疑论，怀疑主义；怀疑论者，怀疑主义者；古典怀疑论，古典怀疑主义
+原：Skinner， Burrhus Frederic 斯金纳
+原：Smith，Adam 亚当·斯密
+原：Sokrates 苏格拉底
+原：Sombart，Werner 桑巴特
+原：Sophisten 智者
+原：Spaemann，Robert 施佩曼
+原：Spencer， Herbert 斯宾塞
+原：Spinoza，Baruch（Benedictus）de 斯宾诺莎
+原：Spranger，Eduard 斯普朗格
+原：Stalin，Josef W. 斯大林
+原：Stevenson, Charles L 史蒂文森
+原：Stirling，James H. 斯特林
+原：Stirner，Max 施蒂纳
+原：Stoa，Stoiker 斯多噶主义，斯多噶主义者，斯多噶派
+原：Strawson，Peter F. 斯特劳森
+原：Strukturalismus 结构主义
+原：Suárez，Francisco de 苏阿瑞兹
+原：Sufik 苏菲派
+原：Suhrawardi 苏哈拉瓦迪
+原：Taoismus 参见 Daoismus 道家
+原：Tarski， Alfred 塔尔斯基
+原：Tauler，Johannes 陶勒
+原：Tawhidi， al- 塔瓦希迪
+原：Taylor, Charles 泰勒
+原：Tertullian 德尔图良
+原：Thales 泰勒斯
+原：Theoderich 狄奥多里克(国王)
+原：Theodosius 狄奥多西(皇帝)泰奥弗拉斯特
+原：Theophrast
+原：Thomas von Aquin托马斯·阿奎那
+原：Thomismus 托马斯主义
+原：Thrasymachos 塞拉西马柯
+原：Thukydides 修昔底德
+原：Tieck，Ludwig 提克
+原：Tolstoi， Leo N. 托尔斯泰
+原：Tönnies，Ferdinand滕尼斯
+原：Toulmin， Stephen E. 图尔敏
+原：Tugendhat，Ernset图根特哈特
+原：Turgenjew， Iwan 屠格涅夫
+原：Turgot, Anne Robert Jacques 杜尔哥
+原：Tusi, al-图西
+原：Typhon 提丰(神)
+原：Uranos 乌兰诺斯(神)
+原：Vaihinger，Hans法伊欣格尔
+原：Valla, Lorenzo 瓦拉
+原：Vattimo，Gianni 瓦蒂莫
+原：Veit，Dorothea，geb.Mendelssohn多萝西娅·法伊特，父姓门德尔松，参见Mendelssohn,
+原：Dorothea 多萝西娅·门德尔松
+原：Vico，Giambattista 维柯
+原：Vischnu参见Wischnu 毗湿奴
+原：Vitoria，Francisco de维多利亚
+原：Voltaire(François Marie Arouet) 伏尔泰(弗兰苏阿·马利·阿鲁埃)
+原：Vorsokratiker 前苏格拉底思想家
+原：Wagner，Richard 瓦格纳
+原：Waismann，Friedrich魏斯曼
+原：Walzer，Michael 瓦尔泽
+原：Weber,Max 韦伯
+原：Whitehead，Alfred North 怀特海
+原：Wiener Kreis 维也纳学派
+原：Wilhelm von Moerbeke 穆尔贝克的威廉
+原：Wilhelm von Ockham 奥卡姆的威廉，参见 Ockham 奥卡姆
+原：Williams，Bernard威廉姆斯
+原：Windelband，Wilhelm文德尔班
+原：Wischnu 毗湿奴(神)
+原：Wittgenstein，Ludwig维特根斯坦
+原：Wolff，Christian 沃尔夫
+原：Woolf，Virginia 伍尔芙
+原：Wright，Georg Henrik von 冯·赖特
+原：Wundt，Wilhelm 冯特
+原：Xenophanes 克塞诺芬尼
+原：Xenophon 色诺芬
+原：Xun Zi(Meister Xun) 荀子
+原：Yin-Yang-Schule 阴阳家
+原：Yorck von Wartenburg，Paul Graf 约克·冯·瓦滕堡
+原：Zarathustra 查拉图斯特拉
+原：Zen-Buddhismus 禅宗爱利亚的芝诺
+原：Zenon von Elea
+原：Zenon von Kition 季蒂昂的芝诺策梅洛
+原：Zermelo, Ernst Friedrich Ferdinand
+原：Zeus 宙斯(神)
+原：Zhu Xi 朱熹
+原：Zhuang Zi(Chuang Tzu) 庄子
+原：Zola， Émile 左拉
+原：Zou Yan 邹衍

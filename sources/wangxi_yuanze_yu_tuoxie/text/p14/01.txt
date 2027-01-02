@@ -1,0 +1,122 @@
+# 附录四 美国联邦最高法院法官
+原：美国联邦最高法院法官，1789—1998
+原：（黑体标示者为首席大法官）
+表头：法官/州｜任职时期｜任职年数｜任命总统
+表行：John Jay, N. Y.（首席）｜1789—1795｜6｜Washington
+表行：John Rutledge, S.C.｜1789—1790｜2｜Washington
+表行：William Cushing, Mass.｜1789—1810｜21｜Washington
+表行：James Wilson, Pa.｜1789—1798｜9｜Washington
+表行：John Blair, Jr., Va.｜1789—1796｜7｜Washington
+表行：Robert H. Harrison, Md.｜1789—1790｜1｜Washington
+表行：James Iredell, N.C.｜1790—1799｜9｜Washington
+表行：Thomas Johnson, Md.｜1791—1793｜2｜Washington
+表行：William Paterson, N.J.｜1793—1806｜13｜Washington
+表行：John Rutledge, ＊ S. C.（首席）｜1795—1795｜｜Washington
+表行：Samuel Chase, Md.｜1796—1811｜15｜Washington
+表行：Oliver Ellsworth, Conn.（首席）｜1796—1800｜4｜Washington
+表行：Bushrod Washington, Va.｜1798—1829｜31｜J. Adams
+表行：Alfred Moore, N.C.｜1799—1804｜5｜J. Adams
+表行：John Marshall, Va.（首席）｜1801—1835｜34｜J. Adams
+表行：William Johnson, S.C.｜1804—1834｜30｜Jefferson
+表行：Henry B. Livingston, N. Y.｜1806—1823｜17｜Jefferson
+表行：Thomas Todd, Ky.｜1807—1826｜19｜Jefferson
+表行：Joseph Story, Mass.｜1811—1845｜34｜Madison
+表行：Gabriel Duvall, Md.｜1811—1835｜25｜Madison
+表行：Smith Thompson, N.Y.｜1823—1843｜20｜Monroe
+表行：Robert Trimble, Ky.｜1826—1828｜2｜J.Q. Adams
+表行：John Mclean, Ohio｜1829—1861｜32｜Jackson
+表行：Henry Baldwin, Pa.｜1830—1844｜14｜Jackson
+表行：James M Wayne, Ga.｜1835—1867｜32｜Jackson
+表行：Roger B. Taney, Md.（首席）｜1835—1864｜28｜Jackson
+表行：Philip P. Barbour, Va.｜1835—1841｜5｜Jackson
+表行：John Catron, Tenn.｜1837—1865｜28｜Van Buren
+表行：John McKinley, Ala.｜1837—1852｜15｜Van Buren
+表行：Peter V. Daniel, Va.｜1841—1860｜19｜Van Buren
+表行：Samuel Nelson, N. Y.｜1845—1872｜27｜Tyler
+表行：Levi Woodbury, N.H.｜1845—1851｜6｜Polk
+表行：Robert C. Grier, Pa.｜1846—1870｜24｜Polk
+表行：Benjamin R. Curtis, Mass.｜1851—1857｜6｜Fillmore
+表行：John A. Campbell, Ala.｜1853—1861｜8｜Pierce
+表行：Nathan Clifford, Me.｜1857—1881｜23｜Buchanan
+表行：Noah H. Swayne, Ohio｜1862—1881｜20｜Lincoln
+表行：Samuel F. Miller, Iowa｜1862—1890｜28｜Lincoln
+表行：David Davis, Ill.｜1862—1877｜15｜Lincoln
+表行：Stephen J. Field, Cal.｜1863—1897｜34｜Lincoln
+表行：Salmon P. Chase, Ohio（首席）｜1864—1873｜9｜Lincoln
+表行：William Strong, Pa.｜1870—1880｜10｜Grant
+表行：Joseph P. Bradley, N.J.｜1870—1892｜22｜Grant
+表行：Ward Hunt, N.Y.｜1872—1882｜10｜Grant
+表行：Morrison R. Waite, Ohio（首席）｜1874—1888｜14｜Grant
+表行：John Marshall Harlan, Ky.｜1877—1911｜34｜Hayes
+表行：William B. Woods, Ga.｜1880—1887｜7｜Hayes
+表行：Stanley Matthews, Ohio｜1881—1889｜8｜Garfield
+表行：Horace Gray, Mass.｜1881—1902｜21｜Arthur
+表行：Samuel Blactchford, N. Y.｜1882—1893｜11｜Arthur
+表行：Lucius Q. C. Lamar, Miss.｜1887—1893｜5｜Cleveland
+表行：Melville W. Fuller, Ill.（首席）｜1888—1910｜22｜Cleveland
+表行：David J. Brewer, Kan.｜1889—1810｜21｜B. Harrison
+表行：Henry B. Brown, Mass.｜1890—1906｜16｜B. Harrison
+表行：George Shiras, Jr., Pa.｜1892—1903｜11｜B. Harrison
+表行：Howell E. Jackson, Tenn.｜1893—1895｜2｜B. Harrison
+表行：Edward D. White, La.｜1894—1910｜16｜Cleveland
+表行：Rufus W. Peckham, N. Y.｜1895—1909｜14｜Cleveland
+表行：Joseph McKenna, Cal.｜1898—1925｜27｜McKinley
+表行：Oliver Wendell Holmes, Jr. Mass.｜1902—1932｜29｜T. Roosevelt
+表行：William R. Day, Ohio｜1903—1922｜19｜T. Roosevelt
+表行：William H. Moody, Mass.｜1906—1910｜4｜T. Roosevelt
+表行：Horace h. Lurton, Tenn.｜1909—1914｜5｜Taft
+表行：Charles E. Hughes, N. Y.｜1910—1916｜6｜Taft
+表行：Edward D. White, La.（首席）｜1910—1921｜11｜Taft
+表行：Willis Van Devanter, Wyo.｜1910—1937｜26｜Taft
+表行：Joseph R. Lamar, Ga.｜1910—1916｜6｜Taft
+表行：Mahlon Pitney, N.J.｜1912—1922｜12｜Taft
+表行：James C. McReynolds, Tenn.｜1914—1941｜26｜Wilson
+表行：Louis D. Brandeis, Mass.｜1916—1939｜22｜Wilson
+表行：John H. Clarke, Ohio｜1916—1922｜6｜Wilson
+表行：William H. Taft, Conn.（首席）｜1921—1930｜9｜Harding
+表行：George Sutherland, Utah｜1922—1938｜16｜Harding
+表行：Pierce Butler, Minn.｜1922—1939｜17｜Harding
+表行：Edward T. Sanford, Tenn.｜1923—1930｜7｜Harding
+表行：Harlan F. Stone, N.Y.｜1925—1941｜16｜Coolidge
+表行：Charles E. Hughes, N. Y.（首席）｜1930—1941｜11｜Hoover
+表行：Owen J. Roberts, Pa.｜1930—1945｜15｜Hoover
+表行：Benjamin N. Cardozo, N. Y.｜1932—1938｜6｜Hoover
+表行：Hugo L. Black, Ala.｜1937—1971｜34｜F.D. Roosevelt
+表行：Stanley F. Reed, Ky.｜1938—1957｜19｜F.D. Roosevelt
+表行：Felix Frankfurter, Mass.｜1939—1962｜23｜F.D. Roosevelt
+表行：William O. Douglas, Conn.｜1939—1975｜36｜F.D. Roosevelt
+表行：Frank Murphy, Mich.｜1940—1949｜9｜F.D. Roosevelt
+表行：Harlan F. Stone, N.Y.（首席）｜1941—1946｜5｜F.D. Roosevelt
+表行：James F. Byrnes, S.C.｜1941—1942｜2｜F.D. Roosevelt
+表行：Robert H, . Jackson, N.Y.｜1941—1954｜13｜F.D. Roosevelt
+表行：Wiley B. Rutledge, Iowa｜1943—1949｜6｜F.D. Roosevelt
+表行：Harold H. Burton, Ohio｜1945—1958｜13｜Truman
+表行：Fred M. Vinson, Ky.（首席）｜1946—1953｜7｜Truman
+表行：Tom C. Clark, Tex.｜1949—1967｜18｜Truman
+表行：Sherman Minton, Ind.｜1949—1956｜7｜Truman
+表行：Earl Warren, Cal.｜1953—1969｜16｜Eisenhower
+表行：John M. Harlan, N.Y.｜1955—1971｜16｜Eisenhower
+表行：William J. Brennan, Jr., N.J.｜1956—1990｜33｜Eisenhower
+表行：Charles E. Whittaker, Mo.｜1957—1962｜5｜Eisenhower
+表行：Potter Stewart, Ohio｜1958—1981｜23｜Eisenhower
+表行：Byron R. White, Colo.｜1962—1993｜31｜Kennedy
+表行：Arthur J. Goldberg, Ill.｜1962—1965｜3｜Kennedy
+表行：Abe Fortas, Tenn.｜1965—1969｜4｜L. Johnson
+表行：Thurgood Marshall, ＊＊ N. Y.｜1967—1991｜24｜L. Johnson
+表行：Warren E. Burger, D.C.｜1969—1986｜17｜Nixon
+表行：Harry A. Blackmun, Minn.｜1970—1994｜24｜Nixon
+表行：Lewis F. Powell, Jr., Va..｜1971—1987｜17｜Nixon
+表行：William H. Rehnquist, Ariz.｜1971—1986｜15｜Nixon
+表行：John P. Stevens, Ill.｜1975—｜｜Ford
+表行：Sandra Day O'Connor, Ariz.｜1981—｜｜Reagan
+表行：William H. Rehnquist, Ariz.（首席）｜1986—｜｜Reagan
+表行：Antonin Scalia, Va.｜1986—｜｜Reagan
+表行：Anthony M. Kennedy, Cal.｜1987—｜｜Reagan
+表行：David H. Souter, N.H.｜1990—｜｜Bush
+表行：Clarence Thomas , ＊＊ Va.｜1991—｜｜Bush
+表行：Ruth Bader Ginsburg, ＊＊＊ D. C.｜1993｜｜Clinton
+表行：Stephen G. Breyer, Mass.｜1994｜｜Clinton
+原：＊代理首席大法官（acting chiefjustice），任命最终未被参议院批准。
+原：＊＊ 非裔美国人 (African Americans)。
+原：＊＊＊女性。
+原：资料来源：Encycolopedia of American History、7th Edition， Ed. Jeffrey B. Morris and Richard B. Morris (New York: HarperCollins Publishers, 1996)。

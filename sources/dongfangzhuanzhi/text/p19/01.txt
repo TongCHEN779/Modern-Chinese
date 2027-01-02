@@ -1,0 +1,997 @@
+# 三画
+原：土腊河 Tura
+原：大化 Taikwa
+原：大贵族杜马 boyarskaya duma
+原：大流士 Darius 1
+原：万国鼎 Wan Kuo-ting
+原：凡·诺斯特兰德 Van Nostrand
+原：门杰斯 Menges,Karl
+原：门德尔桑 Mendelsohn， Isaac
+原：小杜泰利斯 Petit-Dutaillis
+原：卫德明 Wilhelm， Hellmut
+原：马太 Matthai
+原：马扎亚尔 Madyar
+原：马可孛罗 Marco Polo
+原：马尔梯诺夫Martynov
+原：马弗尔Mavor
+原：马夸特 Marquart
+原：马伦 Mallon
+原：马克里齐 Makrizi
+原：马克杰 Mukerjee
+原：马克思 Marx, Karl
+原：马克哈姆 Markham
+原：马库寨 Marcuse
+原：马拉加 Malaga
+原：马依克 Mayeques
+原：马洛 Malo
+原：马乘风 Ma Shen-feng
+原：马基雅维利 Machiavelli
+原：马斯卡第 Masçudi
+原：马雅 Maya
+原：马歇尔 Marshall
+
+# 四画
+原：王成义(音) Wang Chen-i
+原：韦伯 Waber, Max
+原：韦茨 Waitz
+原：比尔Beal
+原：比尔德 Beard
+原：比尔德 Bird, J.
+原：比约克曼 Bjorkman
+原：比克曼Bikermann
+原：比杰凯姆 Bejkem
+原：比奇 Beech
+原：比勒 Bühler
+原：比勒霍尔 Beagleholo
+原：比奥特 Biot
+原：比歇尔 Bucher
+原：戈尔德弗兰克 Goldfrank
+原：戈尔德齐赫尔 Goldziher
+原：戈兹 Goetz
+原：戈特斯 Gotes
+原：戈登 Gordon
+原：戈德弗洛伊一特蒙拜尼斯 Gaudefroy-
+原：Demombynes
+原：尤加坦Yucatan
+原：尤拉乌斯 Uraeus
+原：尤斯塔修斯·西米尼努斯 Eustathius
+原：Cymineanus
+原：尤塞比乌斯 Eusebius
+原：瓦尔加Varga
+原：瓦尔纳 Varna
+原：瓦尔特 Walther
+原：瓦西亚 Wasiya
+原：瓦西里 Vasili
+原：瓦利亚基人Varangian
+原：瓦拉多里德Valladolid
+原：瓦哈卡 Oaxaca
+原：厄鲁特 Oirat
+原：冈普罗维兹 Gumplowicz
+原：内尔德克 Nöldeke
+原：内萨华尔科育金Nezahualcoyotzin
+原：贝可夫 Baykov
+原：贝尔 Bell
+原：贝克 Becker
+原：贝克和戈丁 Beck and Godin
+原：日本记 Nihongi
+原：什叶派 Shi'ite
+原：丹吉 Dange, S.A.
+原：丹纳 Thana
+原：乌尔 Ur
+原：乌克斯马尔 Uxmal
+原：乌阿克萨格坦Uuaxactun
+原：乌洛亚 Ulloa
+原：乌鲁卡吉纳Urukagina
+原：文诺格拉多夫Vinogradoff
+原：邓达斯 Dundas
+原：邓嗣禹 Teng Ssu-yu
+原：孔雀王朝 Mayrya
+原：孔德 Comte
+原：巴布尔 Bābur
+原：巴伦西亚 Valencia
+原：巴伦克 Palenque
+原：巴克利 Buckloy
+原：巴甫洛一西尔文斯基 Pavio-Silvans-
+原：ky
+原：巴里 Bali
+原：巴拉茲 Balazs
+原：巴枯宁 Bakunin
+原：巴頓 Barton
+原：巴顿—鲍威尔 Baden-Powell
+原：巴息琉斯 basileus
+原：巴勒摩 Palermo
+
+# 五画
+原：艾贝哈德 Eberhard
+原：艾金逊 Athinson
+原：艾萨克斯 Isaacs， Harlod
+原：古林 Gurian
+原：古贝尔 Guber
+原：古特曼 Gutmans
+原：本尼 pani
+原：本庄 Honjo
+原：本纳吉 Banerjeo
+原：本纳特 Bennet, W. C.
+原：本特逊 Bengtson
+原：本德利尔 Bandelier
+原：布兰特 Brandt
+原：布尔 Buh1
+原：布尔劳夫 Burnouf
+原：布列特施纳德 Bretschneidor
+原：布伦纳Brunner
+原：布克 Buck， J. L.
+原：布克纳 Buchner
+原：布克特 Birkett
+原：布劳顿 Broughton
+原：布利斯 Bulis
+原：布拉斯·瓦内拉斯 Blas Valeras
+原：布罗 Brew, J. O.
+原：布哈林 Bukharin
+原：布洛克 Bloch
+原：布洛姆 Blom
+原：布索尔特 Busolt
+原：布朗 Brown
+原：布留克纳尔 Brukner
+原：布雷斯特德 Breasted
+原：卢森堡 Luxemburg， Rosa
+原：卢肯贝尔 Luckenbill
+原：卢卑克 Lübeck
+原：卢波克 Lubbock
+原：卡甘 Khagan
+原：卡尔平 Carpini
+原：卡尔斯德特Kahrstedt
+原：卡尔普利 calpulli
+原：卡亨 Cahen
+原：卡亨 Kahin
+原：卡克萨 Cara
+原：卡里 Cary
+原：卡拉姆辛Karamsin
+原：卡拉维洛克Carlaverock
+原：卡拉斯科 Carrasco,Pedro
+原：卡帕多西亚 Cappadocia
+原：卡迪 Kadis
+原：卡洛姆 karum
+原：卡萨 Khasses
+原：卡萨里斯 Casares
+原：卡塔洛尼亚 Catalonia
+原：卡斯特王朝 Kassite
+原：卡斯塔尼达 Castaneda
+原：卡斯提尔 Castillo
+原：史蒂文斯 Stephens
+原：史蒂文森 Stevenson
+原：史密斯 Smith,A.
+原：史密斯 Smith, V.
+原：史密斯 Smith,W.
+原：白拉克曼 Blackman
+原：白雷希尔 Brehier
+原：瓜达尔几微Guadalquivir
+原：印加 Inca
+原：兰Lang
+原：兰布顿 Lambton
+原：兰加斯瓦米 Rangaswami,K.V.
+原：兰达 Landa
+原：兰克 Ranke
+原：兰茨贝格 Landsberger
+原：兰恩 Lane
+原：兰普雷希特 Lamprecht
+原：汉迪 Handy
+原：汉萨同盟Hansa loaguo
+原：汉穆拉比 Hammurabi
+原：尼古拉一翁 Nicolai-on
+原：尼古拉耶夫斯基Nicolaevsky,B.I.
+原：尼尔森 Nilsson
+原：尼尼微 Nineveh
+原：尼西塔斯 Nicetas
+原：尼西福罗斯·乌拉努斯Nicephorus
+原：Uranus
+原：尼科洛 Nicolo, S.
+原：尼禄 Nero
+原：尼赫鲁 Nehru， Jawaharlal
+原：弗兰克 Frank
+原：弗里德利克Frederick
+原：弗拉基米尔佐夫Vladimirtsov
+原：弗罗伊登塔尔Freudenthal
+原：弗罗姆 Fromm
+原：弗洛伦兹 Florenz
+原：弗莱彻尔 Flotcher
+原：弗赖斯 Fries
+原：皮戈特 Piggot
+原：皮特什曼 Pietschmann
+原：皮萨罗Pizarro,H.
+原：加丁内 Gardiner
+原：加布里埃利 Gabrioli
+原：加西克 cacique
+原：加西拉索Garcilaso
+原：加罗林 Carolin
+原：加勒谷斯 Gallegos
+原：奴隶王朝 Mamluks
+
+# 六画
+原：邦内 Bonné
+原：芒松 Monzon
+原：吉罗德 Guiraud
+原：吉尔加梅希Gilgamesh
+原：吉白 Gibb
+原：吉希特瓦 Kishtwar
+原：地方自治局 Zemctv
+原：考茨基 Kautsky
+原：考派斯 Copais
+原：考莱尔 Collior, D.
+原：西尔斯 Sears
+原：西克 Seeck
+原：西里西亚 Cilicia
+原：西沙 Cieza
+原：西塔 Sita
+原：西博尔德 Seybald
+原：西雅米 Ziamets
+原：亚历山大Alexander
+原：亚当斯 Adams, R.
+原：亚里士多德 Aristotle
+原：亚利桑纳Arizona
+原：亚得利亚那堡 Adrianopole
+原：亚隆 Ayalon
+原：列宁 Lenin
+原：达夫 Duff
+原：达麦尔 Deimel
+原：达姆卡 damkar
+原：达格斯坦尼 Daghestani
+原：达斯 Das
+原：迈尔Mayr
+原：迈克尔 Mihael, Franz
+原：迈利 Mieli
+原：迈施纳 Meissner
+原：迈锡尼 Mycenaean
+原：托尔特克人 Toltecs
+原：托克马达 Torquemada
+原：托克维尔 Tocqueville, Alexis
+原：托凯 Tökei Ferenc
+原：托泽尔 Tozzer
+原：托洛茨基 Trotsky
+原：毕乃德Biggerstaff, Knight
+原：毕恩来(比森) Bisson，T.A.
+原：吐特谟斯三世 Thutmose Ⅲ
+原：吕底亚 Lydia
+原：吕斯托 Rustow
+原：朱安 Juan
+原：朱姆纳运河 Jumna Canal
+原：乔答摩 Gautama
+原：乔格特 Jouguet
+原：竹越 Takekoshi
+原：休顿尼乌斯·奥古斯都 Suetonius
+原：. Augustus
+原：休谟 Hume
+原：伏伊格特 Voigt
+原：伐勒拉斯 Valeras, Blas
+原：伦巴底人 Lombard
+原：伦西曼 Runciman
+原：伊儿汗国 Ilkhan
+原：伊凡三世 Ivan Ⅲ
+原：伊比利安 Iberian
+原：伊本·巴图塔赫 Ibn Batoutah
+原：伊本·阿尔一乌克胡瓦 Ibn al-Ukhu-
+原：wwa
+原：伊本·阿西尔 Ibn al-Athir
+原：伊本·胡奎尔 Ibn Hauqal
+原：伊本·科达德贝赫 Ibn Khordaahbeh
+原：伊克塔 iktaa
+原：伊克斯特里霍奇尔 Ixtlixochitl
+原：伊丽莎白 Elisabeth
+原：伊利奥特 Elliot
+原：伊庇波勒 epibole
+原：伊纳马—斯特涅格Inama-Sternegg
+原：伊特鲁斯坎人 Etruscan
+原：伊斯兰教研究 IS
+原：伊斯梅尔 Jsmail
+原：华克夫 waqf
+原：华莱士 Wallac
+原：全汉昇 Ch'uan Han-Sheng
+原：多伊彻 Deutscher
+原：色诺芬 Xenophen
+原：齐马波波卡 Chinalpopoca
+原：汤因比 Toynbee
+原：汤姆辛 Tomsin
+原：汤普森和哈钦逊 Thompson and Hu-
+原：tchinson
+原：安利尔 Enlil
+原：安希杰 Anhegger
+原：安纳托里亚Anatolia
+原：安度罗 Adhra
+原：安第斯山 Andes
+原：安提奥克 Antioch
+原：米太 Media
+原：米太斯Mitteis
+原：米尔 mir
+原：米尔巴 milpa
+原：米亚可丁 Miakotine
+原：米克 Meek
+原：米卓冈 Michoacan
+原：米迪 Midi
+原：米哈伊洛夫斯基 Michailovsky
+原：米莱斯 Miles
+原：米诺亚克里特 Minoan Crete
+原：米留可夫Miljukov
+原：米勒 Miller
+原：约尔克 Yolk
+原：约佐亚 Yojoa
+原：约莱 Jolly
+原：约瑟夫 Josephus
+原：约翰逊 Johnson
+
+# 七画
+原：麦卡锡 McCarthy, Joseph
+原：麦尔夫 Merv
+原：麦加斯芬 Megasthenes
+原：麦克尤恩 McEwan
+原：麦克利奥德 Macleod
+原：麦克金农 Mckinnon, R.N.
+原：麦克唐纳 Macdonald
+原：麦凯 Mackay
+原：麦基尔韦恩McIlwan
+原：麦塞人 Masai
+原：麦塞尔 Mercer
+原：杜文达克 Duyvendak
+原：杜利特尔 Doolittle
+原：杜伯斯坦因Dubberstein
+原：杜波伊斯 Du Bois
+原：杜联喆 Fang, Tu Lien-che
+原：杜德 Dutt, R.P.
+原：克尔希霍夫Kirchhoff,P.
+原：克吕克曼Krückmann
+原：克劳第乌斯 Claudius
+原：克劳斯和威斯 Kraus and With
+原：克劳福德 Crawford, R.
+原：克里文纳 Crevenna
+原：克里安苏巴克 Klian subak
+原：克里特 Crete
+原：克里斯坦森Christensen
+原：克拉克 Clark
+原：克拉克 Krate
+原：克拉麦 Kramer
+原：克罗伯 Kroeber
+原：克罗姆 Crum
+原：克罗默 Cromer
+原：克莱布斯 Klebs
+原：克莱因 Klein
+原：克诺苏斯 Cnossus
+原：克留切夫斯基 Kliuchevsky, V.O.
+原：克留雪夫斯基 Kljutschewskii,W.O.
+原：克鲁切夫斯基 Kluchevsky, V.O.
+原：克雷麦 Kremer
+原：克雷勒 Kreller
+原：字鲁合 Pieh-erh-ke(Berke?)
+原：苏马连 Sumerian
+原：苏巴克 subak
+原：苏里曼 Suleiman
+原：苏查 Suza
+原：苏萨 Susa
+原：劳 Law
+原：劳茲 Lante
+原：劳斯特 Laoust
+原：杨庆堃 Yang， C. K.
+原：杨懋春 Yang, Martin C.
+原：李维—普罗文沙尔 Levi-Provençal
+原：李曼斯 Leemans
+原：李嘉图 Ricardo
+原：里亚赞诺夫 Ryazanov (Rjasanoff)
+原：里亚赞诺夫斯基Riasanovsky
+原：里克逊 Ricketson
+原：里克鲁斯 Reclus
+原：里阿 Lea
+原：里努 Renou
+原：里姆辛 Rim-Sin
+原：里特尔 Ritter
+原：里普尔 Riep1
+原：里普斯 Lips
+原：里德 Reed
+原：里德 Reid
+原：吠舍释陀Vasishtha
+原：利马 Lima
+原：利比埃 Lybyer
+原：利奥六世 Leo VI
+原：利德盖特 Lydgate
+原：伯尔尼 Bernier
+原：伯里 Bury
+原：伯里克利斯 Pericles
+原：伯利 Berle
+原：伯杰 Berger
+原：伯恩哈姆 Burnhum， J.
+原：佛兰德斯 Flandors
+原：佛拉基米尔 Vladimer
+原：佛洛林斯基 Florinsky
+原：希尔 Scheel
+原：希尔马赫 Schirrmacher
+原：希拉里翁 Hilarion
+原：希罗多德 Herodotus
+原：希法亭 Hilferding
+原：希隆 Hioronica
+原：伽诃婆提 gahapat
+原：狄奥多尔 Diodorus
+原：亨利四世 Henry
+原：库尔 Kool, Fr.
+原：库克 Cook
+原：库克 Cooke
+原：库克 Cuq
+原：库利舍尔Kulischer
+原：库科兹 Cuzco
+原：库诺夫 Cunow
+原：库腊卡 curaca
+原：库奥提特兰 Cuauhtitlan
+原：庇平 Pipin
+原：辛 Sin
+原：怀特 White
+原：沙华 sawah
+原：沙伊尔 Scheil
+原：沙威 Schawe
+原：沙赫特 Schacht
+原：沃尔夫 Wolf, B.D.
+原：沃尔夫 Wolf, E.
+原：沃里纳 Warriner
+原：沃兹 Wirz
+原：诃伦Harun al-Rashid
+原：词伦·b.雅雅 Harun b. Yahya
+原：君士坦丁乌斯 Constatius
+原：张之毅 Chang Chih—i
+原：张仲礼 Chang Chung-li
+原：努比亚 Nubia
+原：纳乏尔 Navarre
+原：纳尔逊 Nelson
+原：纳西斯 Narses
+原：纳罗陀 Narada
+原：纳瑙尔 Narnaw1
+原：纽伯里 Newborry
+原：陀斯妥也夫斯基 Dostoievsky
+原：阿马里 Amari
+原：阿马摊南戈 Amatenango
+原：阿卡德Akkad
+原：阿尔一马卡利 al-Makkari
+原：阿尔一加第尔 al-Qadir
+原：阿尔一费克里 al-Fakhri
+原：阿尔格利斯 Argolis
+原：阿尔塔米拉 Altamira
+原：阿尔蒙德 Almond, G.A.
+原：阿尔一穆罕拉比 al-Muhallabi
+原：阿因a'yans
+原：阿米亚努斯·马塞利努斯 Ammianus Marcellinus
+原：阿米拉斯 Armillas
+原：阿克巴王 Akbar
+原：阿克尔 Arkell
+原：阿克罗波里斯 Acropolis
+原：阿里安 Arrian
+原：阿克顿 Acton
+原：阿拔斯达姆巴Apastamba
+原：阿拔斯朝哈里发 Abbasssid caliphate
+原：阿拉贡 Aragon
+原：阿帕多雷Appadorai
+原：阿契美尼德王朝波斯 Achaemenian Persia
+原：阿奎奈 Aquinas, Th.
+原：阿科斯塔 Acosta
+原：阿兹特克联盟 Aztec Federation
+原：阿闼婆吠陀 Atharva-Veda
+原：阿格拉 Agra
+原：阿特利斯科 Atlixco
+原：阿诺德 Arnold
+原：阿基尔·塔姆加里 akil tamgari
+原：阿基达 akida
+原：阿梨耶 Arya
+原：阿斯·萨希布 as-Sahib
+原：阿提卡 Attica
+原：阿提雅 Atiya
+原：阿塔萨西斯二世 Artaxerxes
+原：阿鲁斯 ayllus
+原：阿普尔比 Appleby
+原：阿蒙 Amon
+原：阿德一尼拉利 Adad-Nirari
+
+# 八画
+原：武田信玄 Takeda Shingen
+原：林德 Lind
+原：枚克尔 Merker
+原：松巴特 Sombart
+原：杰里茨 Jerez
+原：杰斐逊 Jefferson
+原：英诺森三世 lanocent Ⅲ
+原：范库弗 Vancouver
+原：范登波什 Vandenbosch
+原：耶格 Jaeger
+原：奈斯特 Nestor
+原：奇马巴兴·夸特列黄尼清 Chimalpa-
+原：hin Quauhtlehuanitzin
+原：拉门斯 Lammons
+原：拉巴特 Labart
+原：拉加什 Lagash
+原：拉弗恩特 Lafuente A.
+原：拉沙朝 Larsa
+原：拉法格 Lafarge
+原：拉姆齐 Ramsay
+原：拉思金 Rathgen
+原：拉施德·丁 Rashid ad-Din
+原：拉铁摩尔 Lattimoro, O.
+原：拉博德 Laborde
+原：拉斯特 Last
+原：拉普森 Rapson
+原：林肯旺 Lincoln Wong
+原：欧尔曼 Erman
+原：虎图白 Khutba
+原：帖萨利 Thessaly
+原：帕宁 Panin
+原：帕加穆姆Pergamum
+原：帕坦人 Pathan
+原：帕迪拉 Padilla, M.
+原：帕罗希塔 Purohita
+原：帕特纳 Patna
+原：帕勒姆 Palerm
+原：帕勒摩 Palermo
+原：帕提亚人 Parthians
+原：明诺尔斯基Minorsky
+原：易库塔 igtā
+原：罗伊 rai
+原：罗伊斯 Roys
+原：罗克希尔 Rockhill
+原：罗杰二世 RogerⅡ
+原：罗杰斯 Rogers
+原：罗宾斯 Robins
+原：罗阁rajah
+原：罗斯托夫采夫 Rostovtzeff
+原：迪亚兹 Diaz
+原：图干一巴兰诺夫斯基 Tugan-Baranowsky
+原：图格拉克王朝 Tughlug
+原：凯布纳 Koebner
+原：凯·考斯·伊本伊斯堪达尔Kai Ka'us ibn Iskandar
+原：凯麦尔·阿塔图克 Kemal Ataturk
+原：凯南 Kennan, G.
+原：凯恩 Kern
+原：凯普利诺 Kepelino
+原：凯登 Kayden
+原：迭拉托依 dynatoi
+原：佩里 Perry
+原：佩德森 Pederson
+原：所罗门(国王) Solomon
+原：欣泽 Hintze
+原：彼拉哥 Pelago
+原：金King, F.H.
+原：金毓黻 Chin Yu-fu
+原：舍尔沙王 Sher Shah
+原：忽齐洛波奇特里(庙) Huitzilopochtli
+原：浅川 Asakawa
+原：法斯根斯坦因 Falkenstein
+原：法兰克人 Frank
+原：法伊斯托斯 Phaestus
+原：法拉 Fara
+原：法提马王朝 Fadimads
+原：河间区Transoxania
+原：波马 Poma
+原：波西第斯 Posides
+原：波伊俄提亚 Boeotia
+原：波利比乌斯 Polybius
+原：波利尼西亚 Polynesia
+原：波利阿克 Poliak
+原：波菲罗吉尼特Porphyrogenete
+原：房兆楹 Fang Chaoying
+原：居维叶 Cuvier
+原：居鲁士 Cyrus
+原：孟多萨 Mendoza
+原：孟齐克特Manzikert
+原：《孟买直辖区地名辞典》 Bombay Gazetteer
+原：孟罗 Muno
+原：孟德斯鸠Montesquieu
+原：迦太基 Punic
+原：迦勒底 Chaldean
+
+# 九画
+原：珀尔曼 Pöhlman
+原：契巴斯 Chiapas
+原：查士丁尼法典 Justinian Codo
+原：查戈尔斯基 Zagorsky
+原：查尔斯沃思 Charlesworth
+原：查加人Chagga
+原：查苏里奇 Zasulich， Vera
+原：查英波尔 Zuynboll
+原：查里 Charles
+原：查理曼 Charlemagne
+原：胡格 Hug
+原：奎卜斯 quip
+原：奎尔魁香地 Qalqashandi
+原：威尔考克斯Willcocks
+原：威尔逊 Wilson
+原：威佩 Wipper
+原：威特 Wiet
+原：威斯贝格Weissberg
+原：威斯特West
+原：威斯特曼Westerman
+原：威廉逊 Williamson
+原：威廉斯 Williams
+原：哈扎尔人 Khazars
+原：哈尔萨 Khalsa
+原：哈克特 Hackett
+原：哈克曼 Hackman
+原：哈克斯特豪森 Haxthausen
+原：哈里发 Caliphate
+原：哈迪 Hardy
+原：哈罗图斯 Halotus
+原：哈珀 Harper
+原：哈桑汗 Hasan Khan
+原：哈斯金斯 Haskins
+原：哈普克 Hapke
+原：毗瑟翠 Vishnu
+原：科瓦列夫斯基Kovalevsky
+原：科內曼 Kornemann
+原：科尔 Cole
+原：科尔多巴 Cordoba
+原：科利马—贾利斯科 Colima-Jalisco
+原：科林伍德 Collingwood
+原：科罗纳多 Coronado
+原：科特瓦尔 kotwal
+原：科特斯 Cortes
+原：科诺希基 Konohiki
+原：科博 Cobo
+原：笈多王朝 Cupta
+原：修普的底斯 Thncydides
+原：叙拉古斯 Syracuse
+原：施瓦兹Schwartz, B.
+原：施内贝尔 Schnebel
+原：施皮格尔贝格 Spiegelberg
+原：施拉姆 Schramm
+原：施科特 Scott
+原：洪堡德 Humboldt
+原：洛克 Locke,J.
+原：洛克加德Lokkegaard
+原：洛威 Rowe
+原：洛威 Rowie
+原：洛特 Lot
+原：洛佩茨 Lopez
+原：派逊斯 Parsons
+原：恒慕义 Hummel
+原：费正清 Fairbank, John King
+原：费列 fellahs
+原：费孝通 Fei Hsiao-tung
+原：费克 Fick
+原：费希尔 Fischel
+原：费舍 Fischer
+原：费格 Fa'ig
+原：费鲁斯王 Firus Shah
+原：逊尼派 Sunnite
+
+# 十画
+原：泰吉·玛哈尔 Taj Mahal
+原：泰希内 Taeschner
+原：泰勒 Taylor
+原：班特 Pant
+原：埃克和利夫林克 Eck and Liefrinck
+原：埃利斯 Ellis 4
+原：埃利奥特 Eliot， Ch.
+原：埃杰顿 Edgerton
+原：埃拉加巴路斯Elagabalu
+原：埃姆格 Emgo
+原：埃特肯 Atiken
+原：埃斯皮诺沙 Espinosa
+原：埃斯皮豪 Espejo
+原：埃斯德特 Esteto
+原：格尔泽 Gelzer
+原：格兰特 Grant
+原：格兰德河 Grande (Rio)
+原：格列科夫 Grekow
+原：格里戈里七世 Gregory VII
+原：格里聂维奇Grinevitch
+原：格拉多夫斯基Gradovski
+原：格拉纳达Granada
+原：格拉波 Grapow
+原：格拉斯曼Grassman
+原：格罗曼 Grohman
+原：格罗斯曼 Grossmann
+原：格泽 Gótze
+原：格洛茲 Glotz
+原：格莱泽 Clazer, N.
+原：格隆鮑姆 Grunobaum
+原：格雷 Gray
+原：格雷尼尔 Gronier
+原：莱斯—戴维兹 Rhys-Davids,C.A.F.
+原：莫托里尼亚Motolinia
+原：莫伊一托马斯 Moy-Thomas
+原：莫米格里亚诺 Momigliano
+原：莫利斯 Morris
+原：莫卧几 Mogal
+原：莫卧儿 Mughal
+原：莫莱 Morley
+原：荷埃尔 Hoylo, R. L.
+原：索尔 Soule
+原：索伐盖特 Sauvaget
+原：索里奥一丹京 Thureau-Dangin
+原：索姆納 Sumner
+原：索恩伯格Thoraburg
+原：索福克勒斯 Sophooles
+原：哥第安 Gordian
+原：夏图克 Shattuck
+原：夏斯特里 Sastri Shama
+原：顾立雅 Creel
+原：贾汉吉尔 Jahangir
+原：贾吉达尔 jagidar
+原：柴尔德 Child, G.
+原：柴明达尔 zamindar
+原：恩多人 Endo
+原：恩杰莫西人 En-Jemusi
+原：恩格內 Engnoll
+原：恩斯林 Ensslin
+原：恩德加多 Ondegardo, Polo de
+原：恩德塞诺 Ndeserno
+原：特克斯科科 Toxcoco
+原：特里顿 Tritton
+原：特里德戈尔德 Treadgold， D. W.
+原：特旺特佩克 Tehuantepec
+原：特兹库科 Tezcuco
+原：倭马亚王朝 Umayyad
+原：钱伯林 Chamberlin
+原：爱伦堡 Ehrenberg
+原：留里克 Rurik
+原：席勒 Schiller
+原：唐盛镐 Tang, Petor
+原：旃陀罗笈多 Chandragupta
+原：浦纳 Poona
+原：海尔滨 Helbing
+原：海克尔海姆 Hoichelheim
+原：海德伦斯 Hydarnes
+原：流特瓦尔制 riotwar
+原：梁士琴柯 Lyaschenko
+原：祖尼族 Zuni
+原：诺夫哥罗德 Novgorod
+原：诺曼人 norman
+原：朗戴尔 Lundell
+原：陶本施拉格 Taubenschlag
+原：陶特 Tout
+原：桑切斯—阿尔波诺斯 Sanchez-Albo-
+原：rnoz
+原：桑科·德·拉·霍斯Sancho d•la
+原：Hos
+原：桑提拉纳 Santilana
+原：桑塞姆 Sansom
+
+# 十一画
+原：理查德 Ricard, R.
+原：梅西伦 Massignon
+原：梅因 Maine, Henry
+原：梅耶 Meyer, E.
+原：梅耶 Meyer, P.
+原：梅林 Mehring
+原：梅兹 Mez
+原：梅恩斯 Means
+原：梅特兰 Maitland
+原：梅斯塔 Mesta
+原：菲马州 Themes
+原：菲利浦二世 Philip Ⅱ
+原：萧公权 Hsiao, K. C.
+原：萨马尼朝 Samanid
+原：萨巴 Sapa
+原：萨巴胡丁 Sabahuddin
+原：萨尔恭 Sargon
+原：萨米安多 Sarmiento
+原：萨利克 Salic
+原：萨拉芒卡 Salamanca
+原：萨拉森人 Saracen
+原：萨法维王朝 Safawid
+原：萨哈 Saha
+原：萨哈冈 Sahagun
+原：萨萨尼德波斯 Sassanid Porsia
+原：基尔堡格 Kilburger
+原：基思 Keith
+原：基斯 Kees
+原：基塞尔戈夫Kisselgoff，L.
+原：基德尔 Kidder
+原：推罗 Tyre
+原：曼古尔 Mancour, Ei
+原：曼查 Mancha
+原：曼德尔 Mandel, E.
+原：累尔马河 Lerma
+原：累翁 Leon
+原：第阿尔 Diehl
+原：康托洛维奇Kantorowic
+原：康提劳 Contenau
+原：阁提 jati
+原：盖尔 Gale
+原：薄伽梵歌 Bhagavadgita
+原：婆答衍罗 Baudhayana
+原：密勒特 millet
+原：密雷白 mirab
+原：朗利格 Longrigg
+原：屠格涅夫 Turgeniev
+原：维尔纳茨基Vernadsky
+原：维尔肯Wilcken
+原：维尔豪森 Wellhausen
+原：维兰特 Vaillant
+原：维伯伦 Veblen
+原：维彻 Veche
+原：维莱 Willey, G. R.
+原：维特 Witte
+原：维特利乌斯 Vitellius
+原：维斯滕费尔德Wustenfeld
+
+# 十二画
+原：琼斯 Jones, Richard
+原：琼斯 Jones, Sir Henry Stuart
+原：塔巴里 Tabari
+原：塔米尔 Thamil
+原：塔恩 Tarn
+原：彭斯 Burns
+原：彭特 Punt
+原：博丁 Bodin
+原：博阿斯 Boas
+原：博拉斯 Boulais
+原：博罗斯丁 Borosdin
+原：博德 Bodde
+原：蒂迪耶夫 Titiev
+原：喜齐希 Hitzig
+原：斯大林 Stalin
+原：斯古尔斯 Scholes
+原：斯丢克勒 Stöckle
+原：斯坦因 Stein
+原：斯坦格 Stengel
+原：斯坦普 Stamp
+原：斯坦温特 Steinwenter
+原：斯图瓦特 Steward, J. H.
+原：斯派泽 Speiser
+原：斯特拉博 Strabo
+原：斯特朗 Strong
+原：斯特鲁威 Struve
+原：斯特普尼亚克 Stepniak
+原：斯宾格勒 Spengler
+原：斯宾塞 Spencer
+原：斯诺 Snow， Edgar
+原：斯密 Smith， Adam
+原：斯塔布斯 Stubbs
+原：斯塔迪亚 Stadia
+原：斯塔頓 Staden
+原：斯普利斯 Spores
+原：斯普勒 Spuler
+原：斯普提亚斯 Sperthias
+原：斯普赖 Spry
+原：惠特尼 Whitney
+原：提马雪夫 Timasheff
+原：提加族 Tigua
+原：提玛 timar
+原：提图斯 Titus
+原：提索索摩克 Tezozomoc
+原：提提卡卡湖 Titicaca
+原：雅可布森 Jacohsen，Th.
+原：雅克 Jäkh
+原：雅利安 Aryan
+原：雅纳瓦吉雅 Yajnavalkya
+原：雅罗斯拉夫 Yaroslav
+原：喀琅施塔得 Kronstadt
+原：黑格 Haig
+原：奥布勒冈 Obregon
+原：奧本海姆 Oppenheimer
+原：奥兰泽布 Ourangzeb
+原：奥尔姆斯特德 Olmstead
+原：奥耳登堡 Oldenburg
+原：奥托曼土耳其人 Ottoman Turks
+原：奥多瓦克Odovacar
+原：奥特尔 Oertel
+原：奥曼 0man
+原：奥维多 Oviedo
+原：奧斯特罗戈尔斯基 Ostrogorsky
+原：奥斯特鲁普 Ostrup
+原：舒巴特 Schubart
+原：舒尔兹 Scholtz
+原：舒奈德 Schneider
+原：舒科夫斯基 Shukowsky
+原：舒斯特 Schuster
+原：鲁珀特和丹尼森 Ruppert and Deni-
+原：son
+原：鲁宾逊 Robinson
+原：普加乔夫 Pugachev
+原：普里戈仁 Prigozhin
+原：普拉托诺夫 Platonov
+原：普罗尼亚 pronia
+原：普罗尼亚持有人 pronoetes
+原：普罗努 poe lawelawe
+原：普罗科皮乌斯 Procopius
+原：普罗科波维奇 Prokopowitsch
+原：普埃布洛 pueblo
+原：普莱斯 Price
+原：普勒思拉 plethra
+原：普雷斯科特 Prescott
+原：道西 Dozy
+原：道森 Dowson
+原：温特 Wint
+原：富列佛尔 Furnivall
+原：谢诺 Chesneaux， Jean
+
+# 十三画
+原：楚利达 Zurita
+原：蒲齐台卡 pochteca
+原：赖肖尔 Reischauer
+原：赖特Wright
+原：赖斯克 Reiske
+原：雷米内兹Ramirez
+原：雷德菲尔德 Redfield
+原：蒙森 Mommsen
+原：鲍尔 Bauer
+原：鲍尔弗斯 Parvus
+原：鲍温 Bowen
+原：詹森 Jansen， M.
+原：福克斯 Fox
+原：福南德 Fornander
+原：窦都阿 Dutoit
+原：塞大汗·阿贡 sedahan agong
+原：塞尔 Gsell
+原：塞尔柱土耳其人 Seljug Turks
+原：塞克人 Suk
+原：塞克麦特 Sekhmet
+原：塞利格曼 Seligman
+原：塞林杰 Salinger, G.
+原：塞格雷 Segre
+原：塞流息咨 Seleucid
+原：塞勒 Seler
+原：塞勒托 Saletore
+原：塞脱 Sethe
+原：塞维利亚 Seville
+原：塞维罗斯 Serverus, S.
+原：塞提 setthi
+原：塞德尔 Seidl
+
+# 十四画
+原：赫尔克 Helck
+原：赫西俄德 Hesiod
+原：赫里 Huuri
+原：赫里霍尔 Herihor
+原：赫伯斯坦因 Herberstein
+原：赫拉克利乌斯 Heraclius I
+原：赫定 Hedin, Sven
+原：赫威特 Hewitt
+原：赫洛特奴隶制 helotage
+原：赫胥黎 Huxley,J.S.
+原：赫勒斯旁 Hellespount
+原：赫斯劳 Khusraw
+原：赫塞 Hussey
+原：赫德曼 Hudemann
+原：慕尼斯 Munis
+原：豪沃思 Howorth
+
+# 十五画
+原：墨尔克 mulk
+原：穆夫蒂 mufti
+原：穆尼埃 Munier
+原：穆达 Mehte
+原：穆罕默德·阿里 Mehmed Ali
+原：穆勒 Mill, J. St.
+原：穆勒 Mill,J.
+原：德川 Tokugawa
+原：德马拉都斯 Demaratus
+原：德尔白吕克 Delbrück
+原：德尔格 Dölger
+原：德拉维达人 Dravidian
+原：德·格魯特 De Groot
+原：德赫姆 dirhem
+原：摩门教徒 Mormon
+原：摩尔人 Moors
+原：摩尔兰 Moreland
+原：摩尔西班牙 Moorish Spain
+原：奴 Mana
+原：摩诃波德摩·难陀 Mahapadma Nanda
+原：潘尼迦 Panikar
+原：薛查雅特Panchayat
+
+# 十六画
+原：薛西斯 Xerxes
+原：霍比印第安人 Hopi Indians
+原：霍尼格曼Honigmann
+原：霍罗姆波Horombo
+原：霍茨希 Hotzsch
+原：霍洛普 Kholopi
+原：霍斯特 Horst
+原：霍斯特 Hoster
+原：霍普金斯Hopkins
+原：霍摩 Homo
+原：默多克 Murdock
+
+# 十七画
+原：戴克里先 Dioclotian
+原：戴塞西 de Sacy
+原：戴德华 Taylor, G.E.
+原：魏尔伯 Wilbur
+原：魏尔纳 Werner
+原：魏特夫 Wittfogel, Karl A.
+原：魏特索 Widtsoe
+原：魏登曼 Widenmann, A.
+原：魏登曼 Widemann, A.
+
+# 十八画
+原：同祖 Ch'ūu T'ung-tsu

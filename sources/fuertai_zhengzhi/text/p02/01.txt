@@ -1,0 +1,22 @@
+# 伏尔泰作品
+原：（附首次出版时间）
+表头：缩写｜作品
+表行：CLDP｜《〈犯罪与刑罚〉之评论》Commentaire sur le livre des délits et des peines par un avocat de province. Commentary on the book On crimes and punishments, by a provincial lawyer 1766
+表行：ABC｜《ABC》或《ABC之对话》L’A B C, ou Dialogues entre A B C; traduits de l’anglais de m. Huet. The A B C, or Dialogues between A B C, translated from the English by Mr Huet 1768
+表行：DH｜《人权和其他人的篡权》Les droits des hommes et les usurpations des autres. Traduit de l’italien. The rights of men and the usurpations of others. Translated from the Italian 1768
+表行：DP｜《袖珍哲学辞典》Dictionnaire philosophique portatif. Pocket philosophical dictionary 1764
+表行：E (DP)｜《国家和政府》Etats, gouvernements. States, governments
+表行：G (DP)｜《战争》Guerre. War
+表行：L (DP)｜《法律》Lois (Des). Laws
+表行：P (DP)｜《祖国》Patrie. Homeland
+表行：DPC｜《哲学家和财务总管之间的对话》Dialogue entre un philosophe et un contrôleur général des finances. Dialogue between a philosopher and a comptrollergeneral of finance 1750
+表行：IR｜《共和思想》Idées républicaines par un membre d’un corps. Republican ideas by a member of a public body 1765
+表行：LHQE｜《路上的人》L’Homme aux quarante écus. The man in the street 1768
+表行：PA｜《公共行政之思考》Pensées sur l’administration publique. Thoughts on public administration 1752
+表行：QE｜《百科全书的有关问题》Questions sur l’Encyclopédie. Questions on the Encyclopaedia 1770–2
+表行：D (QE)｜《民主》Démocratie. Democracy 1771
+表行：E (QE)｜《经济》Economie. Economy 1771
+表行：G (QE)｜《政府》Gouvernement. Government 1771–4
+表行：H (QE)｜《人类》Homme. Man 1771
+表行：I (QE)｜《税收》Impôt. Tax 1771–4
+表行：P (QE)｜《政治》Politique. Politics 1774

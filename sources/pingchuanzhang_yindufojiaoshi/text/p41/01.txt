@@ -1,0 +1,21 @@
+# 略号表
+表头：略号｜原名
+表行：AN.｜Aṅguttara-Nikāya（增支部）
+表行：DN.｜Dīgha-Nikāya（长部）
+表行：KN.｜Khuddaka-Nikāya（小部）
+表行：MN.｜Majjhima-Nikāya（中部）
+表行：SN.｜Saṃyutta-Nikāya（相应部）
+表行：Sn.｜Suttanipāta（经集）
+表行：VP.｜Vinaya-Piṭaka（律藏）
+原：VP.以外的巴利语典籍根据巴利圣典协会的版本。
+表头：略号｜全名
+表行：GOS｜Gaekwad's Oriental Series, Baroda.
+表行：HOS｜Harvard Oriental Series, Cambridge (Mass.)
+表行：IHQ｜The Indian Historical Quarterly.
+表行：JA｜Journal Asiatique.
+表行：JRAS｜Journal of the Royal Asiatic Society, London.
+表行：WZKM｜Wiener Zeitschrift für die Kunde des Morgenlandes.
+表行：Wiener｜Wiener Zeitschrift für die Kunde Süd- und Ostasiens.
+表行：T｜大正新修大藏经（册数、页数、上中下栏）
+表行：印仏研｜印度学仏教学研究（卷数、号数）
+表行：南伝｜南伝大藏经

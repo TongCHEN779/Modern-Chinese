@@ -1,0 +1,20 @@
+# 1.6 参考文献
+原：Aumann, R. 1974. “Subjectivity and Correlation in Randomized Strategies”. Journal of Mathematical Economics 1:67—96.
+原：-. 1976. “Agreeing to Disagree." Annals of Statistics 4: 1236—39.
+原：1987. “Correlated Equilibrium as an Expression of Bayesian Rationality." Econometrica 55:1—18.
+原：Bertrand, J. 1883. “Theorie Mathematique de la Richesse Sociale."Journal des Savants 499—508.
+原：Brandenburger, A. 1992. “Knowledge and Equilibrium in Games.”Forthcoming in Journal of Economic Perspectives .
+原：Cournot, A. 1838. Recherches sur les Principes Mathematiques de la theorie des Richesses . English edition: Researches into the Methematical Principles of the Thoery of Wealth. Edited by N. Bacon. New York: Macmillan,1897.
+原：Dasgupta, P., and E. Maskin. 1986. “The Existence of Equilibrium in Discontinuous Economic Games, I: Theory." Review of Economic Studies53:1-26.
+原：Farber, H. 1980. “An Analysis of Final-Offer Arbitration." Journal of Conflict Resolution 35:683—705.
+原：Friedman , J. 1971. “A Noncooperative Equilirium for Supergames."Review of Economic Studies 28:1—12.
+原：Gibbons, R. 1988. “Learning in Equilibrium Models of Arbitration."American Economic Review 78:896—912.
+原：Hardin, G. 1968 “The tragedy of the Commons." Science 162: 1243—48.
+原：Harsanyi, J. 1973. “Games with Randomly Disturbed Payoffs: A New Rationale for Mixed Strategy Equilibrium Points." International Journal of Game Theory 2:1—23.
+原：Hotelling, H. 1929. “Stability in Competition." Economic Journal 39:4157.
+原：Hume, D. 1739. A Treatise of Human Nature. Reprint. London: J. M. Dent. 1952.
+原：Kakutani, S. 1941. “A Generalization of Brouwer's Fixed Point Theorem." Duke Mathematical Journal 8:457—59.
+原：Kreps, D., and J. Scheinkman. 1983. “Quantity Precommitment and Bertrand Competition Yield Cournot Outcomes." Bell Journal of Economics14:32637.
+原：Montgomery, J. 1991. “Equilirium Wage Dispersion and Interindustry Wage Differentials." Quarterly Journal of Economics 106: 163—79. Nash, J. 1950. “Equilibrium Points in n-Person Games." Proceedings of the National Academy of Sciences 36:48—49.
+原：Pearce, D. 1984. “Rationalizable Strategic Behavior and the Problem of Perfection." Econometrica 52:102950.
+原：Stackelberg, H. von. 1934. Marktform und Gleichgewicht. Vienna:Julius Springer.

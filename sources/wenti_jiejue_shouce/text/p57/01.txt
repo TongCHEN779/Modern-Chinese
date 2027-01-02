@@ -1,0 +1,5 @@
+# 致谢
+原：若无以下人士和机构的慷慨相助，本书也无缘顺利完成：
+原：Pat Ammon, Multiple Global Design ; Chris Anderson,Wired; Mark Buchanan ; Andreas 'Becks' Dietrich ; Uffe Elbæk ;
+原：Matt Fischer, Apple Music Store; Karin Frick, GDI ; Dag Groedal, Nordea ; Peter Haag ; Cedric Hiltbrand ; the Kaospilot University ; Marc Kaufmann ; Benno Maggi ; Christian Nill ;Courtney Page-Ferell, Play ; Sven Opitz, University of Basel ;Jenny Piening , Mark Raskino, Gartner ;Sara Schindler and Laura Clemens ;
+原：Pierre-André Schmid ; Michael Schuler, Head of Music,DRS3 ; Ute Tellmann, University of Basel ; and Daniel Weber,NZZ Folio.

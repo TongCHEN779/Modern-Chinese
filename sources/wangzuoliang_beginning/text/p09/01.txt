@@ -1,0 +1,346 @@
+# Some Observations on Verse Translation
+原：These observations have been occasioned by a few books I have recently consulted. They are:
+引：《戴望舒译诗集》，湖南人民出版社，1983年。(Verse Translations by Dai Wangshu, Changsha: Hunan People's Publishing House, 1983)
+引：查良铮译，《济慈诗选》，人民文学出版社，1958年。(John Keats, Selected Poems. Trans. Zha Liangzheng, Beijing: People's Literature Publishing House,
+小题：1958)
+引：查良铮译，《唐璜》，人民文学出版社，1980年。(George Gordon Byron, Don Juan. Trans. Zha Liangzheng, Beijing: People's Literature Publishing House, 1980)
+引：Charles Tomlinson, ed. The Oxford Book of Verse in English Translation, Oxford: OUP, 1980.
+引：Robert Bly, The Eight Stages of Translation, St. Paul: Ally Press and Boston: Rowan Tree Press, 1986.
+原：It will be noticed that the names on the list, authors and translators alike, are all poets and the books themselves are all verse translations.
+原：Bly's book contains an essay which is perhaps the most detailed discussion of the actual process of verse translation that has appeared anywhere so far. It will serve conveniently as a starting point of our discussion.
+小题：I
+原：Working on a translation of a sonnet of Rainer Maria Rilke's, Bly found that he had to go through eight stages before a final version emerged. Rilke's original reads:
+引诗：Frühling ist wiedergekommen. Die Erde
+引诗：ist wie ein Kind, das Gedichte weiss;
+引诗：viele, o viele. . . Für die Beschwerde
+原：三
+引诗：langen Lernens bekommt sie den Preis.
+引诗：⁣
+引诗：Streng war ihr Lehrer. Wir mochten das Weisse
+引诗：an dem Barte des alten Manns.
+原：I
+引诗：Nun, wie das Grune, das Blaue heisse,
+引诗：dürfen wir fragen: sie kanns, sie kanns!
+引诗：Erde, die frei hat, du glückliche, spiele
+引诗：nun mit den Kindern. Wir wollen dich fangen,
+引诗：fröhliche Erde. Dem Frohsten gelingts.
+引诗：⁣
+引诗：O, was der Lehrer sie lehrte das Viele,
+引诗：und was gedruckt steht in Wurzeln und langen
+引诗：schwierigen Stämmen: sie singts, sie singts!
+原：Bly's first and final versions are as follows:
+小题：First Version
+引诗：Spring has returned again. The earth
+引诗：is like a child that knows poems;
+引诗：many, oh many. For the burdens
+引诗：of her long study, she receives the prize.
+引诗：⁣
+引诗：Her teacher was hard. We liked the white
+引诗：in the old man's beard.
+引诗：Now, how the green [things] and the blue are called,
+引诗：we dare to ask: she knows it, she knows it!
+引诗：⁣
+引诗：Earth, on vacation, you lucky one, play
+引诗：with the children now. We’d like to catch you,
+引诗：happy earth. Success goes to the happiest.
+引诗：Oh what the teacher taught her, so many things,
+引诗：and what is imprinted [or pressed] into roots and the
+引诗：long
+引诗：difficult stems: She sings it, she sings it!
+小题：Final Version
+引诗：Spring is here, has come! The earth
+引诗：is like a child who has learned her poems
+引诗：so many poems! . . . Her study, long,
+引诗：strenuous, earns it . . . the prize comes to her.
+引诗：⁣
+引诗：Her teacher was stern. We loved the white
+引诗：showing in the beard of the old man.
+引诗：What is blue and what is green have distinct names
+引诗：What are they? Earth knows all that by heart!
+引诗：⁣
+引诗：Earth, free now of school, lucky one, come,
+引诗：play with the children. We want to tag you,
+引诗：wholly glad earth. The most whole catches you.
+引诗：⁣
+引诗：Earth's teacher, how much he taught her!
+引诗：So much! And what lies printed inside roots,
+引诗：inside long, involved stalks: earth carries that and
+引诗：sings it!
+原：Thus the journey from the literal to the literary. What were some of the problems he grappled with at each stage? They may be summarized as follows:
+原：1. Socio-cultural differences, e.g. in a poet's attitude towards growth. Rilke uses the adjective “schwierigen” to describe tree trunks and plant stems, to stress the difficulty of growth. This is contrary to the Whitmanesque or American notion that growth is spontaneous.
+原：2. Questions of word order—e.g. what to do with the German delayed verb, in the lines
+引诗：Für die Beschwerde
+引诗：langen Lernens bekommt sie den Preis.
+原：The genius of the English language would require the verb to come immediately after the main noun.
+原：3. Is it American English? Where the original is in the spoken style, is it spoken American English? Bly points out that 19th-century translators in general rarely asked this question; “it was Whitman, Pound, and William Carlos Williams who sharpened everyone's sense for spoken English and spoken American. The marvelous translation that is now being done in the United States, work that has been going on for thirty years or more, is partly a gift of these three men and their faith that poetry can be composed in spoken rhythms” (p. 29).
+原：4. Tone, or mood—the translator, in finding spoken phrases to replace written, must at the same time keep the tone of the original. Rilke's German has two levels at least: an upper and a lower. Even his lower, however, is a bit higher than lower-level American. Thus “viele, o viele” should not be translated as “many, oh many”, which sounds bookish in American English, or as “a lot! a lot!”, because “the stopped sounds create a pugnacious mood” (p. 33) not found in the original. Eventually Bly settles for “So much!”
+原：5. Soundwhich is not the same thing as metre. In fact, Bly distinguishes between metre and “certain rhythms felt in the muscle systems”, a kind of “body motion” (p. 38). Rilke often starts with a powerful beat on the opening syllable of a line: “Frühling ist wiedergekommen”.
+原：This Bly takes to be a characteristic rhythm of pre-Christian or pagan poetry, unlike the later English iambic rhythm, “in which the first syllable is somewhat ingratiating, softer, more modest, and prepares the way for the heavier second stroke” (p. 37). So in his version Bly also keeps the heavy beat on the first syllable, thus: "Spring is here, has come!"
+原：6. Native-speakers' help sought“a very painful stage”, says Bly, for not only are the translator's errors spotted, but his fondest solutions often turn out to be wrong.
+原：7. Other people's versions consulted—in the present case, there are available three other versions of the same Rilke sonnet: English ones by J. B. Leishman and Al Poulin and a French one by J. F. Angelloz. Bly likes Angelloz’s best, Leishman’s least, the latter for reproducing end rhymes and "adding images that destroy the poem's integrity" (p. 44).
+原：8. Last touches.
+原：All this may sound a bit technical. Actually at least three important things are involved: a poem's meaning, the state of poetic art and the state of the language used by the translator.
+原：Certainly Bly's discussion makes one more aware than ever of the difficulty of understanding à poem in a foreign language. Sociocultural differences are formidable enough, but the matter is made much more complex when one realises that meaning does not consist in the meaning of words only, but also in syntactical structures, speech rhythms, levels of style, and such mysterious things variously called by various people as “sentence sound” (Robert Frost), “the mind's speech” (Charles Olson), a phrase’s “desperate living tone or fragrance” (Bly himself), etc. A translator simply can’t begin without a grasp of these and many other things related to meaning.
+原：Poetic art is involved because no verse translator worth his salt will stop unless his version reads like poetry. “With Poesie to open Poesie”—thus George Chapman on his aim as a translator of Homer. But ideas on what is poetry vary with men and time. Bly's point about the “marvelous translation” being made possible in the United States only after Whitman, Pound and William Carlos Williams composed poetry in speech rhythms shows what may be gained when there is a genuine revolution in poetic art. On the negative side, we may quote another poet-translator, Donald Davie, on “the amateur, wretched sceptic that he is, [who] cannot be sure of having poetry at all unless he has these external features of it”—i.e. rhyme and metre (quoted Tomlinson, 1986, p. xii). To this day some translators in China equate poetry with these external features.
+原：Language is of course ever-present, in translation as in other matters. The question is how a translator meets its demands and exploits its resources. This would require, first of all, an intimate understanding, on the part of the translator, of its genius, its idiosyncracies and potentialities, its past and present, what it can do and what it chooses not to do. One can acquire this kind of intimate understanding only of one's mother tongue, hence in verse translation at least, translating into a foreign language is out of the question.
+原：Finally, Bly's eight stages are intermixed. As he himself says at the very outset, “The difficulties are all one difficulty, something immense, knotted, exasperating, fond of disguises, resistant, confusing, all of a piece” (p. 13). Likewise, the three factors we have been discussing are really one factor, namely the poetic use of language.
+原：How have Chinese translators faced up to the challengeand the immense possibilitiesof verse translation?
+原：To begin with, one marvels at the progress made. Three men in particular made notable contributions—Dai Wangshu in the thirties and forties with his translations of Baudelaire and García Lorca, Bian Zhilin in the fifties and sixties with his translation of Shakespeare's tragedies, and Zha Liangzheng in two periods, the fifties with his translations of Pushkin, Keats and T. S. Eliot, and the seventies with his crowning work, a complete translation of Byron's Don Juan.
+原：This is of course a greatly simplified account, but I think it suffices to show a kind of gradation in the use of baihua or spoken Chinese in verse translation.
+原：All three men were poets—and modernist poets at that. They were all fascinated by what's new in art and literature, not afraid to administer the shock of the difficult, and keen on using language in a daring, creative way.
+原：In the mean time, the Chinese language itself was changing fast, faster perhaps than the English language in America in the same period, for there had just occurred in China around 1919 a gigantic language reform. Almost overnight the polished classical literary language was abandoned and the street language of Peking used in its stead in all “new writing”. The whole linguistic situation was fluid, bringing exciting opportunities but also a train of problems, particularly in verse writing. The earliest specimens of the new vernacular verse looked so flat, so insipid beside the splendid achievements of classical poetry.
+原：Dai Wangshu's first verse translations revealed some of these problems. He translated Verlaine's “Ariette” thus:
+引诗：霏霏窗外雨；
+引诗：滴滴淋街宇；
+引诗：似为我忧心，
+引诗：低吟凄楚声。
+引诗：(《——泪珠飘落萦心曲》)
+原：This shows how strong was still the pull of the classical poetic tradition despite the valiant efforts made by the men of 1919. For in both sentiment and language this is conventional Chinese verse, hardly doing justice to the French symbolist. But the remarkable thing is that Dai soon graduated from this to something rather different:
+引诗：你将有林檎的香味
+引诗：在你的衫子上和你的手上，
+引诗：而你的头发将充满了
+引诗：秋天的温柔和芬芳。
+引诗：林檎树上都已结满了林檎，
+引诗：到果树园去吧，西茉纳，
+引诗：到果树园去吧。
+引诗：(《果尔蒙：果树园》)
+原：That is his translation of Remy de Gourmont's “Le Verger”. Still elegant, the language is colloquial, loose in structure, chatty in tone, a bit repetitive (as required by the original), but—a new feature tense-conscious, as evidenced by the use of “将” and “了”. There was a parallel development in Dai's own poetry—“vide”《我的记忆》:
+引诗：我的记忆是忠实于我的，
+引诗：忠实甚于我最好的友人。
+原：The point is, a poet translating poetry both gives and takes, and this applies to his relationship with the language he uses as well, exploiting and enriching it at the same time. Anyway, by the time Dai came to translate Baudelaire, he had at his disposal a linguistic medium more or less adequate for the task, so that he could turn out versions like:
+引诗：亚伯的种，你的插秧
+引诗：和牲畜，瞧，都有丰收；
+引诗：⁣
+引诗：该隐的种，你的五脏
+引诗：在号饥，象一只老狗
+引诗：(《亚伯与该隐》)
+原：which is close to the original:
+引诗：Race d’Abel, vois tes semailles
+引诗：Et ton bétail venir à bien;
+引诗：Race de Caïn, tes entrailles
+引诗：Hurlent la faim comme un vieux chien.
+引诗：(“Abel et Caïn”)
+原：Also, passages like:
+引诗：秋天暖和的晚间，当我闭了眼
+引诗：呼吸着你炙热的胸膛的香味，
+引诗：我就看见展开了幸福的海湄，
+引诗：炫照着一片单调太阳的火焰；
+引诗：(《异国的芬芳》)
+原：which gives not only the sense, but also the aura, of the original:
+引诗：Quand, les deux yeux fermés, en un soir chaud
+引诗：d’automne,
+引诗：Je respire l’odeur de ton sein chaleureux,
+引诗：Je vois se dérouler des rivages heureux
+引诗：Qu’éblouissent les feux d’un soleil monotone;
+引诗：(“Parfum Exotique”)
+原：This passage is warm and erotic, as the earlier one about Abel and Caïn is terse and sharp. The Chinese language, along with Chinese verse, has here taken on new resonances and new fragrances, along with new terrors. It has become more dexterous, more versatile.
+原：Yet there is something which even Dai is not quite equal to, namely, the tussle with European personifications. Now personifications have been part of European rhetoric for so long that probably Baudelaire didn't think he was doing anything extraordinary when he wrote the lines
+引诗：—Et de longs corbillards, sans tambours ni musique,
+引诗：Défilent lentement dans mon âme; l’Espoir,
+引诗：Vaincu, pleure, et l’Angoisse atroce, despotique,
+引诗：Sur mon crâne incliné plante son drapeau noir.
+引诗：(“Spleen” LXXVIII)
+原：which Dai renders, thus:
+引诗：而长列的棺材，无鼓也无音乐，
+引诗：慢慢地在我灵魂中游行；“希望”
+引诗：屈服了，哭着，残酷专制的“苦恼”
+引诗：把它的黑旗插在我垂头之上。
+引诗：(《烦闷(二)》)
+原：Visually, this can get by, since the quotation marks serve more or less the same function as capitalization in French. But a poem in the vernacular style is supposed to be good also for reading aloud, and read aloud, the equivalents for “Espoir” and “Angoisse” sound jarring and incoherent in an otherwise excellent passage.
+原：Nevertheless the quotation marks—themselves a new feature then, for modern punctuation came in only with the language reform of 1919—represented a solution of a sort. They have since been used by later translators in similar situations. Thus we find Bian Zhilin, another major poet, resorting to them in his elegant version of Gray’s “Elegy Written in a Country Church Yard”:
+引诗：“雄心”别嘲讽他们实用的操劳，
+引诗：家常的欢乐、默默无闻的运命；
+引诗：“豪华”也不用带着轻蔑的冷笑
+引诗：来听讲穷人的又短又简的生平。
+引诗：⁣
+引诗：可是“知识”从不曾对他们展开
+引诗：它世代积累而琳琅满目的书卷；
+引诗：“贫寒”压制了他们高贵的襟怀，
+引诗：冻结了他们从灵府涌出的流泉。
+原：The personified “Ambition”, “Grandeur”, “Knowledge” and “Penury” seem to have, in their Chinese guises, a remarkably smooth passage, even when the lines are read aloud. Is it because by Bian's time the Chinese language had grown used to them? Yet the effect is less happy at other places in the same translation, e.g.:
+引诗：骄傲人，你也不要怪这些人不行，
+引诗：“怀念”没有给这些坟建立纪念堂，
+引诗：⁣
+引诗：要知道谁甘愿舍身喂哑口的“遗忘”，
+引诗：坦然撇下了忧喜交集的此生，
+原：Why is it that “雄心”, “知识”,“豪华” and“贫寒” can pass muster but not “怀念” and “遗忘”? Perhaps because even in a language like Chinese where parts of speech can be freely interchanged, some expressions are less ready to be converted to nouns. Thus“怀念” and“遗忘”- are both two-verb formations with a strong driving force that will not be circumscribed by the quotation marks.
+原：Still later, another poet-translator, Zha Liangzheng (alias Mu Dan), used the same device when he set to work on Keats's “Ode on Melancholy”, the last stanza of which is studded with personifications:
+引诗：She dwells with BeautyBeauty that must die;
+引诗：And Joy, whose hand is ever at her lips
+引诗：Bidding adieu; and aching Pleasure nigh,
+引诗：Turning to poison while the bee mouth sips:
+引诗：Ay, in the very temple of Delight
+引诗：Veil'd Melancholy has her sovran shrine,
+引诗：Though seen of none save him whose strenuous
+引诗：tongue
+引诗：Can burst Joy's grape against his palate fine;
+引诗：His soul shall taste the sadness of her might,
+引诗：And be among her cloudy trophies hung.
+原：Zha came up with a version which reads:
+引诗：和她同住的有“美”生而必死；
+引诗：还有“喜悦”，永远在吻“美”的嘴唇
+引诗：和他告别；还有“欢笑”是邻居，
+引诗：呵，痛人的“欢笑”，只要蜜蜂来饮，
+引诗：它就变成毒汁。隐蔽的“忧郁”
+引诗：原在“快乐”底殿堂中设有神坛，
+引诗：虽然，只有以健全而知味的口
+引诗：咀嚼“喜悦”之酸果的人才能看见，
+引诗：他的心灵一旦碰到她的威力，
+引诗：会立即被俘获，悬挂在云头。
+引诗：(《忧郁颂》)
+原：Other things apart, the personifications do not cause any trouble, partly because “美”, “喜悦”, etc. are bona-fide nouns, partly because they come one right after another, in a cluster, so that once your ear becomes attuned to one of them, it has little difficulty in getting reconciled to the rest. Keats's context and Zha's own facility combine to make the passage intelligible and readable.
+原：Still, one feels that is not the sort of device Zha—or the Chinese languagewould choose to use too often. Both certainly look much happier when, freed from the heavy-handed quotation marks, they take to lyrical flights like this:
+引诗：当忧郁的情绪突然袭来，
+引诗：象是啜泣的阴云，降自天空，
+引诗：象是阵雨使小花昂起头来，
+引诗：把青山遮在四月的白雾中，
+引诗：你呵，该让你的悲哀滋养于
+引诗：早晨的玫瑰，锦簇团团的牡丹，
+引诗：或者是海波上的一道彩虹；
+引诗：或者，如若你的恋女生了气，
+引诗：拉住她的柔手吧，让她去胡言，
+引诗：深深地啜饮她那美妙的眼睛。
+原：which is a beautiful rendering of another stanza from the same ode by Keats:
+引诗：But when the melancholy fit shall fall
+引诗：Sudden from heaven like a weeping cloud,
+引诗：That fosters the droop-headed flowers all,
+引诗：And hides the green hill in an April shroud;
+引诗：Then glut thy sorrow on a morning rose,
+引诗：Or on the rainbow of the salt sand-wave,
+引诗：Or on the wealth of globed peonies;
+引诗：Or if thy mistress some rich anger shows,
+引诗：Emprison her soft hand, and let her rave,
+引诗：And feed deep, deep upon her peerless eyes.
+原：Not contented with this, however, Zha looked around for new territories to advance into. The vernacular tradition, having had more than thirty years of experimentation behind it, was now firmly established. The baihua medium was getting more venturesome, ready to take on new tasks. Zha had already tackled some of them. Younger than Dai and Bian by a generation, he had written a newer, more complex verse, sometimes protesting bitterly but also metaphysically:
+引诗：在犬牙的甬道中让我们反复
+引诗：行进，让我们相信你句句的紊乱
+引诗：是一个真理。而我们是皈依的，
+引诗：你给我们丰富，和丰富底痛苦。
+原：At other times lighting up physical love with luminous abstractions:
+引诗：静静地，我们拥抱在
+引诗：用言语所能照明的世界里，
+引诗：而那未成形的黑暗是可怕的，
+引诗：那可能和不可能的使我们沉迷。　à
+原：In his hands, the Chinese language was changed, even the conceits were Westernized. He had a way with words, using them with precision, but also exposing them to new rigours. Born and bred in the north, his command of the dialect of Peking was perfect, an advantage not enjoyed by translators from the south. Besides English and French, he knew Russian too, well enough to translate Pushkin from the original. In fact, his version of Eugene Onegin has been acclaimed by Chinese Slavists.
+原：Some time in the 1960s, having translated modernists like Eliot and Auden and romantics like Shelley, Keats and Pushkin, Zha turned his attention- to Byron. It took him ten years to finish translating Don Juan; when the book eventually came out in Beijing in 1980, he had been dead three years. His friends were sad, but also jubilant, for in that complete translation of Byron's masterpiece they found enshrined all Zha's best qualities.
+原：A few specimens will show how he copes with Byron in his various moods. This is Byron singing of idyllic love, the kind he had not been able to attain in his own life:
+引诗：Haidée and Juan thought not of the dead.
+引诗：The heaven and earth and air seem’d made for
+引诗：them:
+引诗：They found no fault with time, save that he fled;
+引诗：They saw not in themselves aught to condemn:
+引诗：Each was the other's mirror, and but read
+引诗：Joy sparkling in their dark eyes like a gem,
+引诗：And knew such brightness was but the reflection
+引诗：Of their exchanging glances of affection.
+引诗：(IV, 13)
+原：Zha responds with a passage matching in felicity:
+引诗：海黛和唐璜没有想到死的事，
+引诗：这天地，这大气对他们太适合，
+引诗：时光也无可挑剔，只嫌它会飞，
+引诗：他们看自己呢，更是无可指责；
+引诗：每人就是对方的镜子，谁看谁
+引诗：都是眼里亮晶晶地闪着欢乐；
+引诗：他们知道，这宝石一般的闪光
+引诗：无非是他们眼底深情的反映。
+原：When Byron waxes flippant in his milord table-talk manner like this:
+引：“Where is the world," cries Young at eighty. "Where
+引：The world in which a man was born?" Alas! Where is the world of eight years past? Twas there
+引：I look for it—'tis gone, a Globe of Glass!
+引：Cracked, shivered, vanished, scarcely gazed on, ere
+引：A silent change dissolves the glittering mass. Statesmen, chiefs, orators, queens, patriots, kings, And dandies, all are gone on the wind's wings.
+原：(XI, 76)
+原：Zha is equally sardonic and conversational:
+引诗：“哪儿是世界?”杨格活到八十岁
+引诗：慨叹说:“哪儿是那诞生我的世界？
+引诗：唉，哪儿是八年前的世界？一转瞬
+引诗：就不见了，象玻璃球似地破裂!
+引诗：闪一闪就消失，没等你多看一眼，
+引诗：那绚烂的大世界便悄悄地溶解；
+引诗：国王、王后、要人、演说家、爱国志士
+引诗：和花花公子，都一起随风而飘逝。
+原：It will be noticed that the translator, avoiding what the Chinese language would find it irksome to do, does not try to reproduce the succession of -ed sounds in line 5 and has subtly rearranged the order of the nouns in line 7, for better effect.
+原：With the same discrimination, but with gusto too, he re-enacts Byron's action scenes. This is one:
+引诗：Up Juan sprang to Haidée's bitter shriek,
+引诗：And caught her falling, and from off the wall
+引诗：Snatch’d down his sabre, in hot haste to wreak
+引诗：Vengeance on him who was the cause of all:
+引诗：Then Lambro, who till now forebore to speak,
+引诗：Smiled scornfully, and said, "Within my call,
+引诗：A thousand scimitars await the word.
+引诗：Put up, young man, put up your silly sword."
+引诗：(IV, 37)
+原：Of which the translation is fully as dramatic:
+引诗：听到惊叫声，唐璜立刻跳起来，
+引诗：一把托住海黛使她不致栽倒；
+引诗：接着从墙上摘下剑，怒冲冲地
+引诗：就要惩罚这不速之客的侵扰；
+引诗：兰勃洛直到现在都没有开口，
+引诗：只冷冷一笑说：“只要我一声叫，
+引诗：立刻就有千把刀子亮在这里，
+引诗：小伙子，不如把你那玩艺收起。
+原：Neither is he baffled by Byron's romantic landscapes and literary allusions, in passages like this:
+引诗：Sweet hour of twilight!— in the solitude
+引诗：Of the pine forest, and the silent shore
+引诗：Which bounds Ravenna's immemorial wood,
+引诗：Rooted where once the Adrian wave flow'd o'er,
+引诗：To where the last Caesarean fortress stood,
+引诗：Evergreen forest! which Boccaccio's lore
+引诗：And Dryden's lay made haunted ground to me,
+引诗：How have I loved the twilight hour and thee!
+引诗：(III, 105)
+原：Zha evokes the same twilight mood, thus:
+引诗：黄昏的美妙时光呵！在拉瓦那
+引诗：那为松林荫蔽的寂静的岸沿，
+引诗：参天的古木常青，它扎根之处
+引诗：曾被亚德里亚海的波涛浸淹
+引诗：直抵凯撒的古堡；苍翠的森林！
+引诗：屈莱顿的歌和薄加丘的十日谈
+引诗：把你变为我梦魂萦绕的地方，
+引诗：那里的黄昏多叫我依恋难忘!
+原：In bringing off the names of places and writers without the aid of explanatory notes, the translator registers a triumph for baihua verse, for while Chinese classical verse is not averse to adorning itself with allusions literary and mythological, the new verse thrives best in a naked state. Here again, context helps Zha out, but more crucial is perhaps his own skill in constructing a smooth-running paragraph.
+原：Yet this version of Don Juan is more than a collection of smooth passages. The really astounding thing is how the entire book hangs together. For once we have a translation of a long work that is not only good in parts but superb as a whole—and the whole means all 16 cantos and 14 stanzas of it! A feat like this lifts the version out of the general run of translations; it becomes a master-work with a life of its own.
+小题：IIII
+原：Having seen Bly, Dai, Bian and Zha at work, we may now recapitulate a little. These are all poet-translators. They are concerned with translating verse as verse, and in the idiom of their own time and place. Two central questions have emerged: how you understand the work you are translating and how best to put it across with the poetic language at your disposal.
+原：Larger questions loom behind them, and they concern the state of a language and the state of a culture. Translation, verse translation in particular, helps to rejuvenate a culture by shaking up its language.
+原：At this point we may bring in Tomlinson's anthology. It is full of good things. Hebrew scriptures, Greek and Roman classics, Dante, Villon, Ronsard, La Fontaine, Goethe, Hölderlin, Heine, Leopardi, latter-day sinners and saints like Baudelaire, Mallarmé, Valéry, Rilke, Machado, Blok, García Lorca, Mandelstam, Marina Tsvetaeva—all are here, translated and retranslated into English by poet after poet, yielding a harvest of incredible richness. It is comforting to find nearly all the major poets in English throughout the agesfrom Spenser to Ted Hughes occupied at some time or other with verse translation.
+原：Chinese poets come in with the 20th century, mainly through the translations of Ezra Pound and Arthur Waley. They supply the other side of the picture we have been depicting—how classical Chinese poetry affected the Anglo-American sensibility, complementing what we said about how Western poetry affected the Chinese sensibility.
+原：Tomlinson, a poet and a verse translator himself, whose renderings of Machado, Lucio Piccolo and Octavio Paz are included here, has in his perceptive Introduction some harsh words to say about “the academic milieu” who are forever distrustful of the poet-translators. He disposes of their two “threats”, namely, the one that "hints that the only true translation would be a kind of mirror image of the original, and therefore it is best not to try, or best to leave it to the experts in the field of French, Russian or whatever" and “the preference for a rather staid but accurate’ rendering into tame iambics of, say, Pushkin, so that nothing extraneous, as it were, should come between the reader and the original". Countering these, he proposes his own theory:
+引：One thing is certain—translation of poetry is essentially a compromise between the original texts and the present interests and capacities of a given writer. Dryden says that the writer must be a poet.
+原：The word “compromise” sounds timid. Actually Tomlinson means by it a bold thrust into recreation. And the great poet-translators agree with him, as shown by his quotations. Thus Dryden, speaking of his own translations: "I have both added and omitted, and even sometimes very boldly made such expositions of my authors, as no Dutch commentator will forgive me”. Thus Sir John Denham, congratulating a fellow Royalist poet on his translation of an Italian work:
+引诗：That servile path thou nobly dost decline,
+引诗：Of tracing word by word, and line by line . . .
+引诗：A new and nobler way thou dost pursue,
+引诗：To make Translations and Translators too:
+引诗：They but preserve the Ashes, thou the Flame,
+引诗：True to his sense, but truer to his fame.
+原：Thus also, for a 20th-century voice, Donald Davie: “Translation is something which takes more liberties (i.e., takes on more responsibilities) than the trot’, but denies itself the liberties of the imitation and of other relations more tenuous still”. Davie is quoted again on what distinguishes the poet-translator from the amateur: the professional poet as translator realises that "in translating rhymed verse the rhyme is the first thing to go, and metre the second: whereas the amateur, wretched sceptic that he is, cannot be sure of having poetry at all unless he has these external features of it”.
+原：As an illustration of the inadequacy of “accurate” but tame translation, Tomlinson cites the example of H. A. Giles (known to sinologists as the author of A History of Chinese Literature, 1901), who translated a poem by the Tang poet Wang Wei thus:
+引诗：Dismounted, o'er wine
+引诗：we had our last say:
+引诗：Then I whisper, Dear friend,
+引诗：tell me whither away.'
+引诗：Alas, he replied,
+引诗：I am sick of life's ills
+引诗：And I long for repose
+引诗：on the slumbering hills
+引诗：But oh seek not to pierce
+引诗：where my footsteps may stray:
+引诗：The white cloud will soothe me
+引诗：for ever and ay.
+原：with the comment:
+引：Half the trouble in this Wang Wei piece is the absurd tripping metre. In the last analysis the whole thing is a failure of ear, the ear’, as Charles Olson says in his essay, Projective verse, which is so close to the mind that it is the mind's, that it has the mind's speech.' For the mind's speech, surely, is what the translator is always seeking to catch in his own language, however much he may sacrifice the original metre and stanza form. And only according to the degree of his success in this attempt will his words carry the conviction of a man speaking to men'.
+原：For an example of the creative kind of translation, Tomlinson quotes, predictably, from Ezra Pound, not the famous “River Merchant's Wife: a Letter”, but his Canto LII, which incorporates from the Chinese Book of Rites passages like the following:
+引诗：Know then:
+引诗：Toward summer when the sun is in Hyades
+引诗：Sovran is Lord of the Fire
+引诗：to this month are birds
+引诗：with bitter smell and with the odour of burning
+引诗：To the hearth god, lungs of the victim
+引诗：The green frog lifts up his voice
+引诗：and the white latex is in flower
+引诗：In red car with jewels incarnadine
+引诗：to welcome the summer
+原：Reading a passage like this, Tomlinson says he hears in the "magnificent processional rhythms something English and something irreducibly foreign and distant”—indeed, he hears “English being drawn into a dialogue with other cultures”.
+原：Admittedly, great moments like this are few and far between in the history of verse translation. But they have occurred, in China as well as in the West. In his full glory, the poet-translator brings over some exciting work from another culture and in doing so is also writing his own best work, thereby adding something to his culture. In this transmission and exchange, a richer, more colourful world emerges. Thus the final retort to Robert Frost is: poetry may get lost in translation, but a new poetry is gained—and, with it, a more splendid world.
+原：1987

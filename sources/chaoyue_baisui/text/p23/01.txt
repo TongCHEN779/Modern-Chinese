@@ -1,0 +1,433 @@
+# 介绍
+原：现实是：山本等人（2015 年）。
+
+# 第一章长期游戏
+原：1900 年，预期寿命：金塞拉（1992 年）
+原：在工业化世界中，我们已经将死亡率降低了三分之二：Mensah 等人（2017）。
+原：癌症死亡率：Siegel 等人（2021）。
+
+# 第 2 章。医学 3.0
+原：“首先，不要造成伤害”：Sokol（2013）。
+原：正如 Steven Johnson 指出：S. Johnson（2021）。
+原：西北大学经济学家：戈登（2016 年）。
+原：报告显示相对增长了 24％：曼森等人（2013 年）。
+原：泰坦尼克号的无线电操作员：《纽约时报》（1985 年）。
+
+# 第三章。目标、策略、战术
+原：“衰老的特征”：López-Otín 等人（2013 年）
+原：低密度脂蛋白胆固醇不会导致癌症：Benn 等人（2011）。
+原：高 LDL 胆固醇与 Ference (2015)有因果关系。
+
+# 第 4 章。百岁老人
+原：“香烟、威士忌和狂野的女人们”：泰勒（2009）。
+原：“我只有一个皱纹”：斯宾塞（2005）。
+原：米尔德里德·鲍尔斯：皮卡德（2018 年）
+原：百岁老人不再关注健康：Rajpathak 等人（2011）。
+原：根据人口普查局：美国人口普查局（2022）。
+原：斯堪的纳维亚双胞胎研究：Hjelmborg 等人（2006 年）。
+原：成为一个百岁老人的姐妹：Sebastiani，Nussbaum 等人（2016）。
+原：美国人的总体死亡率：Xu（2016）。
+原：根据 Thomas Perls 的研究：Evert 等人（2003 年）。
+原："一把双刃剑"：Perls（2017）。
+原：正如 Perls 及其同事所说：Hitt 等人（1999）。
+原：有一到两份副本：Michaelson（2014）。
+原：2019 年的一项大型元分析：Sebastiani, Gurinovich 等人（2019）。
+原：FOXO3 中的三个 SNP（或变异体）Willcox 等人（2008）。
+原：自那时以来，还进行了其他几项研究：Revelas 等人（2018）。
+原：西班牙百岁老人的遗传分析：Serna 等人（2012）。
+原：例如，2007 年的一项研究：Melov 等人（2007）。
+
+# 第五章。少吃点，活得更久？
+原：最终，他和其他人发现：E.J. Brown 等人（1994 年）；Sabatini 等人（1994 年）。
+原：它是高度“保守”的：Tatebe 和 Shiozaki（2017）。
+原：mTOR 的工作：G.Y. Liu 和 Sabatini（2020）。
+原：“mTOR 就像总承包商” Attia（2018a）。
+原：“每个重要过程中的一只手指”: Attia (2018a).
+原：“通过推迟癌症死亡”：D.E. Harrison, Strong, Sharp 等人（2009）。
+原：更好的是，其他实验室：Selvarani，Mohammed 和 Richardson（2021）。
+原：广为人知的发现：Baur 等人（2006 年）。
+原：当白藜芦醇经历了以下研究：米勒等人（2011 年）；斯特朗等人（2013 年）。
+原：烟酰胺核苷酸：D.E.哈里森，斯特朗，雷夫斯奈德等人（2021 年）。
+原：雷帕霉素可以延长小鼠的寿命：Selvarani、Mohammed 和 Richardson（2021）。
+原：更多现代实验已经证明：Fontana 和 Partridge（2015）。
+原：追溯到上世纪 30 年代的研究：McDonald 和 Ramsey（2010）。
+原：当它感知到营养物质水平较低时：Hardie（2011）。
+原：自噬对生命至关重要：Kourtis 和 Tavernarakis（2009）。
+原：缺乏一个特定自噬基因的小鼠：Karsli-Uzunbas 等人（2014）。
+原：雷帕霉素类似物依维莫司：Mannick 等人（2014 年）。
+原：Kaeberlein 正在进行一项大型临床试验：Creevy 等人（2022 年）。
+原：实际上似乎改善了心脏功能：Urfer 等人（2017 年）。
+原：“有一件让我感到惊讶的事情”：阿蒂亚（2018b）。
+原：2014 年的一项大型分析：Bannister 等人（2014）。
+
+# 第 6 章。一种疾病统治所有疾病。
+原：他的好奇心被激发了，Zelman 招募了：Zelman（1952）。
+原：非酒精性脂肪性肝炎，或 NASH：Ludwig 等人（1980）。
+原：四分之一以上的人口：S.A. Harrison 等人（2021 年）。
+原：美国成年男性的平均体重：Fryar 等人（2018）；Ogden 等人（2004）。
+原：关于 ALT 肝功能值：Kwo，Cohen 和 Lim（2017）。
+原：即使可能还不够低：Prati 等人（2002 年）。
+原：到 2025 年，NASH 和肝硬化：Fayek 等人（2016）。
+原：根据疾病控制与预防中心（CDC）：CDC（2022b）。
+原：如果你遇到三个人：Hirode 和 Wong（2020 年）。
+原：美国人口约 90％：Araújo，Cai 和 Stevens（2019）。
+原：大型元分析研究：Stefan，Schick 和 Häring（2017）。
+原：当他手术植入脂肪组织时：Gavrilova 等人（2000 年）。
+原：NAFLD 只是许多不良后果之一：Tchernof 和 Després（2013）。
+原：亚洲血统的人：Anand 等人（2011）；Sniderman，Bhopal 等人（2007）。
+原：Mitch Lazar 的研究：Ahima 和 Lazar (2013)。
+原：这可能是胰岛素抵抗开始的地方：M.C. Petersen 和 Shulman（2018）。
+原：但胰岛素似乎是最强效的：Frayn（2019）。
+原：希腊医生卡帕多西亚的阿雷塔乌斯：图赫曼（2009 年）。
+原：作曲家约翰·塞巴斯蒂安·巴赫：钻石（2003）。
+原：著名的糖尿病学家埃利奥特·乔斯林：乔斯林（1940）。
+原：1970 年左右，大约是我出生的时候：NIDDK（2018 年）。
+原：根据 2022 年 CDC 报告：CDC（2022e）。
+原：在 2020 年：CDC（2020）。
+原：死亡归因于 2 型糖尿病：CDC（2020 年）。
+原：我们人类有着独特的能力：R.J. Johnson, Stenvinkel 等人（2020）。
+原：“我们意识到果糖产生了影响”：Attia（2020c）。
+原：约翰逊和他的团队开始调查：R.J. 约翰逊和安德鲁斯（2015 年）。
+原：不会阻止这种 ATP “支出”：R.J. Johnson，Sánchez-Lozada 等人（2017）。
+原：胰岛素抵抗本身与巨大的增加有关：Igwe 等人（2015）；Matsuzaki 等人（2010）；Zethelius 和 Cederholm（2015）。
+
+# 第 7 章。滚动新闻
+原：全球范围内的心脏病和中风：Heron（2021）；世界卫生组织（2019）。
+原：估计有 2,300 人：CDC（2022c）。
+原：不仅仅是男性面临风险：ACS（2022a）；Heron（2021）。
+原：较少的撒丁岛男性：Caselli 和 Lipsi（2006）。
+原：我们的血管网络同样神奇：Bautch 和 Caron（2015）。
+原：谦逊的鸡蛋：McNamara（2015）。
+原：大量摄入饱和脂肪：Mensink 和 Katan（1992）。
+原：我们消耗的大部分实际胆固醇：Lammert 和 Wang（2005）。
+原："根本没有任何联系": Jaret (1997)。
+原："胆固醇不是一个令人担忧的营养物质": Dietary Guidelines Advisory Committee (2015)。
+原：所有主要不良心血管事件的一半 Sniderman, Thanassoulis 等人（2016）。
+原：动脉粥样硬化进展与逆转的图谱：Stary（2003）。
+原：年轻人的尸检数据：Lawson（2016）。
+原：大约 15％的人：Nasir 等人（2022）; Uretsky 等人（2011）。
+原：2021 年《JAMA 心脏病学》中的 Marston 等人（2022 年）。
+原：美国人口的 20%至 30%：Tsimikas 等人（2018 年）。
+原：一类名为 PCSK9 的药物：O'Donoghue 等人（2019 年）。
+原："动脉粥样硬化可能不会发生" Libby (2021)。
+原："只报告了十三例：Orphanet (2022)"。
+原：相反，我们有超过一千八百万个案例：Ritchie 和 Roser（2018）。
+原：大量研究显示没有不良影响：Dietschy，Turley 和 Spady（1993）；Ference 等（2019）；Forrester（2010）；Jakubowski 等（2021）；Karagiannis 等（2021）；R. Le，Zhao 和 Hegele（2022）；Libby 和 Tokgözoğlu（2022）；Masana 等（2018）；O’Keefe 等（2004）；Soran，Ho 和 Durrington（2018）；N. Wang 等（2020）。
+原：低 HDL-C 是否会增加风险：Haase 等（2012）。
+原：提高 HDL-C 是否因果降低风险：Voight 等人（2012 年）。
+原：严重的副作用：du Souich，Roederer 和 Dufour（2017）; Stroes 等（2015）。
+原：他汀类药物与轻微增加相关：Mach 等（2018）; C.B. Newman 等（2019）。
+原：肝酶的无症状升高：Jose（2016）。
+原：2018 年《JAMA 心脏病学》论文：Thanassoulis，Sniderman 和 Pencina（2018）。
+
+# 第 8 章。逃逸的细胞
+原："这个人患有一种恶性且无法治愈的癌症"：Rosenberg 和 Barr（1992）。
+原：十年生存率几乎翻了一番：NCI（2022b）。
+原：2017 年癌症死亡人数增加：NCI（2021 年）。
+原：今年，如果最近的趋势持续下去：NCI（2021）。
+原：一个名为 PTEN 的基因 Jamaspishvili 等人（2018）。
+原：“这些是起跑线”：波拉克（2005 年）。
+原：美国癌症研究资金仅占总资金的 5%至 8%：Sleeman 和 Steeg（2010）。
+原：已故作家 Christopher Hitchens：Hitchens（2014）。
+原：癌症的两个关键特征：Hanahan 和 Weinberg（2011 年）。
+原：一位名叫奥托·瓦尔堡的德国生理学家：瓦尔堡（1924 年，1956 年）。
+原：瓦尔堡效应：Liberti 和 Locasale（2016 年）。
+原：到他在 1970 年去世时：克里斯托弗森（2017）。
+原：沃森回忆道：J.D.沃森（2009 年）。
+原：康特利、马修·范德海登和克雷格·汤普森争论道：范德海登、康特利和汤普森（2009 年）。
+原：全球范围内约占 12 至 13％：Avgerinos 等人（2019 年）。
+原：2 型糖尿病也称为：Lega 等人（2019）。
+原：一类名为 PI3-kinases 的酶家族：Bradley（2004）；Fruman 等人（2017）。
+原：人类热量限制的一项研究：Mercken 等人（2013 年）。
+原：所有疾病之王穆克吉 (2011)。
+原：2018 年发表在《自然》杂志上霍普金斯等人 (2018)。
+原：131 名癌症患者的随机试验：de Groot 等人（2020 年）。
+原：使用冰淇淋“作为蛋糕的配料”：ACS (2022c)。
+原：在 2010 年，Rosenberg 和他的团队：Kochenderfer 等人(2010)。
+原：《新英格兰医学杂志》最近报道了 D.T. Le 等人（2015 年）。
+原：肿瘤学家的分析：Gay 和 Prasad（2017）。
+原：最近的一篇论文：Cavazzoni 等人（2020）。
+原：免疫系统可以识别：Attia（2021b）; Rosenberg（2021）。
+原：在 80%到 90%之间：Atkins 等人（2000 年）。
+原：和 67%：Taieb 等人（2020 年）。
+原：93% 的概率：Waks 等人（2019）。
+原：大约 70％的人口：Hofseth 等人（2020）。
+原：2020 年，约有 3,640 名美国人死亡：ACS（2022b）。
+原：Galleri 已经验证：X. Chen 等人（2021 年）。
+
+# 第 9 章追逐记忆
+原：APOE Reiman, Arboleda-Velasquez 等人的 e2 版本（2020 年）。
+原：基因 Klotho 的某种变体 Belloy 等人(2020)。
+原：幸运的是，这些突变非常罕见：Cacace，Sleegers 和 Van Broeckhoven(2016)；Cruchaga 等人(2012)；Cuyvers 和 Sleegers(2016)。
+原：它们中的每一个都失败了：Cummings 等人（2022 年）。
+原：“淀粉样蛋白和 tau 定义了这种疾病”：Kolata（2020）。
+原：“斑块形成和其他变化”：Blessed，Tomlinson 和 Roth（1968）。
+原：记忆与衰老中心的研究人员：Rabinovici 等人（2019 年）。
+原：2013 年对保存的组织进行的分析：穆勒、温特和格雷伯（2013 年）。
+原：刘易体痴呆以及：Kaivola 等人（2022 年）。
+原：“她期待着奥利弗·萨克斯”: Attia (2018c)。
+原："目前还不能得出明确的结论"：Daviglus 等人（2010）。
+原："一项为期两年的随机对照试验"：Ngandu 等人（2015）。
+原：另外两个大型欧洲研究：Rosenberg 等人（2020 年）；Andrieu 等人（2017 年）；van Charante 等人（2016 年）。
+原：女性雌二醇迅速下降：Mosconi 等人（2018）；Rahman 等人（2020）；Ratnakumar 等人（2019）；Zhou 等人（2020）。
+原：新研究表明女性：Yan 等人（2022）。
+原：然而，帕金森病也出现了：Cerri 等人（2019 年）。
+原：痴呆症有一个非常长的序幕：Langa 和 Levine（2014）。
+原：超过四千六百万人：Brookmeyer 等人（2018）。
+原：根据 Francisco Gonzalez-Lima：Attia（2019）。
+原：也被称为“健康用户偏差”：Yasuno 等人（2020）。
+原：在他们的开创性论文中：Blessed，Tomlinson 和 Roth（1968）。
+原：大脑是一个贪婪的器官：Raichle 和 Gusnard（2002）。
+原：他的“呕吐袋理论”：德拉托雷（2016）。
+原：“我们相信，现在仍然相信”：德拉托雷（2018）。
+原：目前认为血管性痴呆是独立的：Wolters 和 Ikram（2019）。
+原：患有 2 型糖尿病会使您的风险增加两到三倍：Cholerton 等人（2016）。
+原：仅有胰岛素抵抗就足够了：Neth 和 Craft（2017）。
+原：将胰岛素喷入受试者的鼻子中：Freiherr 等人（2013 年）。
+原：一项研究发现，鼻腔内注射胰岛素：Chapman 等人（2018）。
+原：这里的信号事件：Kerrouche 等人（2006）。
+原：脑成像研究揭示：Reiman，Caselli 等人（1996）；Small 等人（2000）；Sperling 等人（2011）。
+原：有趣的是，这种减少现象出现在：Kerrouche 等人（2006）。
+原：一个拥有一份拷贝的女性：Neu 等人（2017）。
+原：还有一些证据：Montagne 等人（2020 年）。
+原：这是原始的人类等位基因：Trumble 和 Finch（2019）。
+原：携带 APOE e4 的儿童：Mitter 等人（2012）；Oriá等人（2007）。
+原：e4 携带者的神经炎症水平较高：Kloske 和 Wilcock（2020）。
+原：鱼油中的 DHA：Yassine 等人（2017）。
+原：生酮疗法改善了一般认知能力：Grammatikopoulou 等人（2020）。
+原：更多的饮酒本身就是一个风险因素：Slayday 等人（2021 年）。
+原：压力和焦虑相关的风险：Maeng 和 Milad（2015）。
+原：握力，一个很好的代理：Esteban-Cornejo 等人（2022）。
+原：睡眠中断和睡眠质量差可能是驱动因素：C. Wang 和 Holtzman（2020）。
+原：研究发现听力损失：郑等人（2017）。
+原：P. gingivalis 也出现在 Dominy 等人（2019）的研究中。
+原：通过 Laukkanen 等人 (2017) 减少大约 65% 的阿尔茨海默病风险。
+原：并且 ASCVD 的风险降低了 50%：Laukkanen 等人（2015）。
+原：用 B 维生素降低同型半胱氨酸：A. Smith 等人（2010）。
+原：在优化ω-3 脂肪酸时：Oulhaj 等人（2016 年）。
+原：较高的维生素 D 水平：Maddock 等人（2015）。
+
+# 第 10 章。战术思维
+原：“癌症，就像疯狂一样”：普罗克特（1995）。
+原：每十二分钟一个人：NHTSA（2022a）。
+原：大部分死亡事故发生在交叉口：NHTSA（2022b）；Attia（2020b）。
+
+# 第 11 章练习
+原：美国人口中有 77%与你相似：Blackwell 和 Clarke（2018）。
+原：从零开始每周锻炼：Wen 等人（2011）。
+原：经常锻炼者的寿命长达十年：Reimers，Knapp 和 Reimers（2012）。
+原：习惯性的跑步者和骑行者：Booth 和 Zwetsloot（2010）。
+原：运动的好处开始：I.-M. Lee 和 Buchner（2008）。
+原：美国政府的体育活动指南：HHS（2018）。
+原：最强大的标记：Mandsager 等人（2018）。
+原：2018 年的一项研究发表在 JAMA 上，由 Mandsager 等人进行。(2018 年)
+原：死亡的相对风险比吸烟更高：Mandsager 等人。(2018 年)
+原：在 VO 2 的最低四分位数中的某人：Mandsager 等人（2018）。
+原：一项更大且更近期的研究：Kokkinos 等人（2022 年）。
+原：“心肺健康与逆相关”：Mandsager 等人（2018 年）。
+原：十年观察研究：李等人（2018 年）。
+原：至少有一项研究表明：Artero 等人（2011 年）。
+原：运动研究与药物研究的并列比较：Naci 和 Ioannidis（2015 年）。
+原：耐力运动，如跑步或骑自行车：Seifert 等人（2010 年）。
+原：运动有助于保持大脑血管健康：Barnes 和 Corkery（2018）。
+原：纵向和横向研究：Westerterp 等人（2021）。
+原：一项智利研究：Bunout 等人（2011 年）。
+原：在你的外骨骼上有更多的肌肉质量：Jones 等人（2017）。
+原：与跌倒风险较低相关：Van Ancum 等人（2018）。
+原：八十万名老年人住院：CDC（2021 年）。
+原：肌肉萎缩和肌肉消瘦：H.-S. Lin 等人（2016）。
+原：最近对英国老年人的研究：Veronese 等人（2022）。
+原：肥胖的受试者：Nicklas 等人（2015 年）。
+原：或者从癌症治疗中康复：K.L. Campbell 等人（2019）。
+原：即使是已经年迈和虚弱的人：Zhang 等人（2020）。
+原：您的肌肉力量会下降：Danneskiold-Samsøe 等人（2009）；Hughes 等人（2001）；Lindle 等人（1997）。
+
+# 第 12 章。训练 101
+原：第 2 区是五个强度级别之一：Allen 和 Coggan（2010）。
+原：一个迷人的研究：San-Millán 和 Brooks（2018）。
+原：一种称为线粒体生物发生的过程：Lemasters（2005）。
+原：为什么第二区域是如此强大的中介者：川田和石井（2005 年）。
+原：葡萄糖摄取增加了一百倍：Richter（2021）。
+原：运动还激活其他途径：McMillin 等人（2017）。
+原：区域 2 的一个附带好处：Seifert 等人（2010）。
+原：这个峰值有氧能力的测量方法：Mandsager 等人（2018）。
+原：研究表明，您的最大呼气量（VO₂ max）会下降：C.-H. Kim 等人（2016）。
+原：它开始威胁你的能力：Shephard（2009）。
+原：训练有素的八旬耐力运动员：Trappe 等人（2013）。
+原：提高您的最大呼吸氧量（VO₂ max）：Shephard（2009）。
+原：一项研究发现：Shephard 等人（2009 年）。
+原：比你年轻几十岁的人的健康状况：Booth 和 Zwetsloot（2010）；Mandsager 等人（2018）。
+原：Robert Marchand：Billat 等人（2017）。
+原：一个八十岁的男人：Lexell（1995）。
+原：十二名健康志愿者的研究：Kortebein 等人（2007）。
+原：这种肌肉流失被称为肌肉萎缩：T.N. Kim 和 Choi（2013）。
+原：一个更广泛的临床状况称为脆弱性：Xue（2011）。
+原：一项研究观察了 62 名虚弱的老年人：Tieland, Dirks 等人（2012）。
+原：“携带塑造了我们的物种”：Easter（2021）。
+原：许多研究表明握力强度：Bohannon（2019）; Hamer 和 O'Donovan（2017）; Y. Kim 等人（2018）; A.B. Newman 等人（2006）。
+原：肌肉萎缩的共识定义：Cruz-Jentoft 等人（2019）。
+原：1985 年，年龄在二十至二十四岁的男性：Fain 和 Weatherford（2016）。
+
+# 第 13 章稳定的福音
+原：流行病学研究告诉我们：Lieberman 等人（2021 年）。
+原：根据 CDC：Dahlhamer（2018）。
+原：背痛，特别是：Shmagel 等人（2018）。
+原：它是残疾的主要原因：Gaskin 和 Richard（2012）。
+原：大学生运动员的研究：Boneti Moreira 等人（2014 年）。
+原：DNS 背后的理论：Frank，Kobesova 和 Kolar（2013）。
+原："DNS 美妙地融合了"：Attia（2021a）。
+原：十秒钟是一个可敬的时间：Araujo 等人（2022 年）。
+原：“tech neck”: Tanweer (2021).
+
+# 第 14 章。营养 3.0
+原：理查德·费曼被问到：Dye（1988）。
+原：吃一盎司坚果：Naghshi 等人（2020）。
+原：每天吃十二颗榛子：Bao 等人（2013 年）。
+原：饮用健怡可乐和腹部脂肪：Azad 等人（2017）。
+原：奥斯汀·布拉德福德·希尔：希尔（1965）。
+原：一项非常广为人知的 2017 年研究：Schwingshackl，Schwedhelm 等人（2018 年）。
+原：吸烟者：Pesch 等人（2012）；Proctor（2001）；Sasco，Secretan 和 Straif（2004）；Youlden，Cramb 和 Baade（2008）。
+原：食物非常复杂：Ioannidis（2018）；Moco 等人（2006）；Ninonuevo 等人（2006）；Wishart 等人（2007）。
+原："营养流行病学是一个丑闻"：Crowe（2018）。
+原：大卫·艾利森进行了一项优雅的实验：Ejima 等人（2016）。
+原：受健康用户偏见影响：Naimi 等人（2017）。
+原：最近在 JAMA Biddinger 等人的研究中。
+原：现在想象一下，试图确保：WHI（无日期）。
+原：最终，尽管所有这些努力：Howard 等人（2006 年）。
+原：按数字计算，坚果或橄榄油的“地中海”饮食：Estruch 等人（2013 年）。
+原：PREDIMED 数据的事后分析：Martínez-Lapiscina 等人（2013 年）。
+
+# 第 15 章。将营养生物化学应用于实践中。
+原：《Science Colman et al. (2009)》中发表的一项研究。
+原：“节食的猴子为延长寿命带来希望”：Wade (2009)。
+原：2012 年 8 月，另一项猴子研究：Mattison 等人（2012 年）。
+原："严格节食不能延长寿命"：Kolata（2012）。
+原："大量植物，大量淀粉"：Cordain，Miller 等（2000）。
+原：代谢非常健康：Cordain，Eaton 等人（2002）；Pontzer 等人（2018）。
+原：碳水化合物限制如此有效的一个原因：Gibson 等人（2015）；Nymo 等人（2017）；Phinney 和 Volek（2018）；Sumithran 等人（2013）。
+原：成为拉丁裔的意味着：Oliveira，Cotrim 和 Arrese（2019）。
+原：慢性饮酒与强烈相关性：彭等人（2020）。
+原：主要通过对睡眠的负面影响而传播：C. Wang 和 Holtzman（2020）。
+原：多个广为人知的研究：Hines 和 Rimm（2001）；Suzuki 等人（2009）。
+原：JAMA Biddinger 等人（2022 年）中的孟德尔随机化研究。
+原：但也有证据表明：Hanefeld 等人（1999 年）；Kawano 等人（1999 年）；H.-J. Lin 等人（2009 年）；Standl，Schnell 和 Ceriello（2011 年）；Watanabe 等人（2011 年）。
+原：一项 2011 年的研究涉及两万人：Pfister 等人（2011 年）。
+原：2019 年的另一项研究：Echouffo-Tcheugui 等人（2019 年）。
+原：富含蛋白质和脂肪的食物 Franz (1997)。
+原：多项研究发现：W. Campbell 等人 (2001)。
+原：老年人消耗推荐蛋白质摄入量 (0.8 g/kg/day): Wu (2016)。
+原：每天每磅体重一克：Baum、Kim 和 Wolfe（2016）。
+原：实现这一目标的理想方式：Schoenfeld 和 Aragon（2018）。
+原：老年人可能需要更多的蛋白质：Baum，Kim 和 Wolfe（2016）。
+原：健康老龄化和身体组成研究：休斯顿等人（2008 年）。
+原：适度增加蛋白质摄入量：罗泽特等人（2010 年）。
+原：添加 30 克牛奶蛋白质：Tieland，van de Rest 等人（2012 年）。
+原：给老年人补充剂：Børsheim 等人（2009）。
+原：另一项关于 2 型糖尿病男性的研究：Nuttall 和 Gannon（2006）。
+原：膳食脂肪还倾向于让人感到更饱腹：Boden 等人（2005）；Holt 等人（1995）；Samra（2010）。
+原：大豆油的人均消费量：Blasbalg 等人（2011）。
+原：这个主题的最全面的评论：Abdelhamid 等人（2018）。
+原：更近期的出版物：Hooper 等人（2020 年）。
+原：最近的另一篇评论：Schwingshackl，Zähringer 等人（2021）。
+原：长时间禁食：Vendelbo 等人（2014）。
+原：营养不足加速自噬：Bagherniya 等人（2018）。
+原：并且它激活了 FOXO Gross，van den Heuvel 和 Birnbaum（2008）。
+原：限制时间的小鼠体重增加较少：Hatori 等人（2012）。
+原：一只小鼠的十六小时禁食：Jensen 等人（2013）。
+原：2020 年由 Ethan Weiss 进行的临床试验：Lowe 等人（2020）。
+原：两项类似的研究也发现了最小的益处：Jamshed 等人（2019）；D. Liu 等人（2022）。
+原：主题确实可以在隔日禁食饮食中减肥：Varady 和 Gabel（2019）。
+原：一项小而有启示性的研究：Templeman 等人（2021）。
+
+# 第 16 章。觉醒。
+原：我们现在知道，即使是一个不眠之夜：Dawson 和 Reid（1997）; Lamond 和 Dawson（1999）。
+原：缺乏睡眠的医务人员：Mansukhani 等（2012）; Tang 等（2019）。
+原：睡眠不好会显著增加一个人的倾向性：Iftikhar 等人（2015）。
+原：直到包括 2 型糖尿病：Shan 等人（2015）。
+原：扰乱身体的激素平衡：Leproult 和 Van Cauter（2010）；Reutrakul 和 Van Cauter（2018）；de Zambotti，Colrain 和 Baker（2015）。
+原：良好的睡眠，不仅仅是数量方面：Goldstein 和 Walker（2014）；Killgore（2013）；Krause 等人（2017）；Kuna 等人（2012）；Motomura 等人（2013）；Prather，Bogdan 和 Hariri（2013）；Rupp，Wesensten 和 Balkin（2012）；Van Dongen，Maislin 等人（2003）；Van Dongen，Baynard 等人（2004）；Yoo 等人（2007）。
+原：它甚至可以自我清洁：Reddy 和 van der Werf（2020）。
+原：睡眠良好对保护我们的认知至关重要：C. Wang 和 Holtzman（2020）。
+原："[睡眠的] 毁灭": 沃克（2017 年）。
+原：每种动物都会进行某种形式的睡眠：Cirelli 和 Tononi（2008）。
+原：在黑暗的洞穴中进行的研究：Zuccarelli 等人（2019）。
+原：即使是一晚上的糟糕睡眠：Cullen 等人（2019）；Fullagar 等人（2015）。
+原：甚至我们的出汗能力也受到了影响：Dewasmes 等人（1993）；Kolka 和 Stephenson（1988）；Sawka，Gonzalez 和 Pandolf（1984）。
+原：2014 年的观察性研究：Milewski 等人（2014）。
+原：在一项研究中，斯坦福大学篮球运动员：Mah 等人（2011 年）。
+原：勒布朗·詹姆斯将睡眠视为关键因素：费里斯（2018）。
+原：专业司机的反应时间明显较差：杰克逊等人（2013）。
+原：但是 AAA 进行的一项调查：AAA 基金会（2016 年）。
+原：睡眠不足的人群：Hafner 等人（2017）；Killgore（2013）；Krause 等人（2017）；J. Lim 和 Dinges（2008）；Van Dongen，Maislin 等人（2003）。
+原：睡眠不足的人群：Oyetakin-White 等人（2015）。
+原：睡眠研究员伊芙·范考特：布鲁萨德、埃尔曼等人（2012 年）。
+原：不少于九个不同的研究：Broussard，Ehrmann 等人（2012）; Broussard，Chapotot 等人（2015）; Buxton 等人（2010）; Leproult，Holmbäck 和 Van Cauter（2014）; Nedeltcheva 等人（2009）; Rao 等人（2015）; Spiegel，Leproult 和 Van Cauter（1999）; Stamatakis 和 Punjabi（2010）; Tasali 等人（2008）。
+原：多个大型荟萃分析：Iftikhar 等人（2015）; Itani 等人（2017）; Shan 等人（2015）。
+原：发现了类似的风险关联：Itani 等人（2017）。
+原：它还会导致葡萄糖释放：Kuo 等人（2015）。
+原：Eve van Cauter 小组的研究：Spiegel，Tasali 等人（2004）；Spiegel，Leproult，L'hermite-Balériaux 等人（2004）。
+原：van Cauter 小组的后续研究：Bosy-Westphal 等人（2008）；Brondel 等人（2010）；Broussard，Kilkus 等人（2016）；Calvin 等人（2013）；Spaeth，Dinges 和 Goel（2015）。
+原：两个大型的元分析研究：Itani 等人（2017）；Yin 等人（2017）。
+原：但有一项特别有趣的研究：Dashti 等人（2019）。
+原：MR 数据证实了观察结果：Daghlas 等人 (2019)。
+原：慢性睡眠不良作为一种强大的潜在原因，C. Wang 和 Holtzman (2020)。
+原：我们的睡眠分为一系列明确定义的阶段：Lendner 等人 (2020)。
+原：大脑清除其缓存：Diekelmann 和 Born（2010）；Wilson 和 McNaughton（1994）。
+原：研究人员观察到：Walker（2009）。
+原：当我们年轻时：A.K. Patel，Reddy 和 Araujo（2022）。
+原：REM 睡眠特别有帮助：C. Smith 和 Lapp（1991）；Stickgold 等人（2000）。
+原：另一个非常重要的功能：van der Helm 和 Walker（2009）; Hutchison 和 Rathore（2015）。
+原：战斗退伍军人的研究：Repantis 等人（2020）。
+原：或许最有趣的是：Goldstein-Piekarski 等人（2015 年）。
+原：足够进入 REM：Rasking 等人（2007）。
+原：作为社交动物：山崎等人（2020）。
+原：几年前，罗切斯特的研究人员：Iliff 等人（2013 年）。
+原：淀粉样蛋白β和 tau，这两种蛋白质：Lucey，McCullough 等人（2019）。
+原：更广泛的研究发现：Branger 等人（2016）；B. Brown 等人（2016）；Ju 等人（2013）；Spira 等人（2013）；Sprecher 等人（2015）。
+原：这可能会变成一个恶性循环：C. Wang 和 Holtzman (2020)。
+原：同时，高达一半的人群受到影响：Emamian 等人（2016）。
+原：失眠影响 30%至 50%的人群：Benito-León 等人（2009）；Jack 等人（2013）；A.S.P. Lim，Kowgier 等人（2013）；A.S.P. Lim，Yu 等人（2013）；Lobo 等人（2008）；Osorio 等人（2011）。
+原：一项研究发现睡眠质量差：Potvin 等人（2012 年）。
+原：同时，更好的睡眠质量：A.S.P. Lim，Kowgier 等人（2013）；A.S.P. Lim，Yu 等人（2013）。
+原：成功治疗睡眠障碍：Ancoli-Israel 等人（2008）；Moraes 等人（2006）。
+原：更多研究要点：Winer 等人（2019 年）。
+原：第一款真正的畅销安眠药：索尔（2006 年）。
+原：目前，美国的睡眠药市场：Business Wire（2021 年）。
+原：一项研究发现，安定：Arbon、Knurowska 和 Dijk（2015）。
+原：一种新型的睡眠药物：Herring 等人（2016）。
+原：Quviviq（daridorexant）：Ziemichód 等人（2022）。
+原：然后还有一些较旧的苯二氮䓬类药物：Picton、Marino 和 Nealy（2018 年）。
+原：尤其是如果它还改善了睡眠结构：郑等人（2022 年）。
+原：但要记住：Shahid 等人（2011 年）。
+原：研究发现，一些个体：Kalmbach 等人（2017 年）。
+原：不仅非自然照明：Hardeland（2013）。
+原：一项大规模调查：Gradisar 等人（2013）。
+原：根据 Michael Gradisar 的研究：Gradisar 等人（2013 年）。
+原：硬汉、弗兰克斯和威斯登（2020 年）的一个重要事件之一。
+原：这是违反直觉的：埃布拉欣等人（2013 年）。
+原：更令人担忧的是发现：C. Smith 和 Smith (2003)。
+原：大多数人认为咖啡因是一种兴奋剂：Urry 和 Landolt（2015）。
+原：但咖啡因的半衰期：IOM（2001）。
+原：这就是为什么主要技术之一：Maurer 等人（2021 年）。
+原：帮助培养的另一种方式：Dworak 等人（2007）；Youngstedt 等人（2000）。
+原：减少的另一种方式：D. Kim 等人（2022）。
+
+# 第 17 章。正在进行中的工作
+原：另一种非常直接的方式：CDC（2022f）。
+原：一个名叫肯·鲍德温的男人：朋友（2003 年）。
+原：这并不令人惊讶：Spillane 等人（2020）。
+原：CDC 估计：Strobe（2021）。
+原：这些“意外”的过量剂量：CDC（2022a）。
+原：他们是慢动作的自杀：Case 等人（2015）。
+原：死亡的这个类别：CDC（2022d）。
+原：中年白人男性和女性，特别是：Case 和 Deaton（2015 年）。
+原：调查显示，美国老年人：利文斯顿（2019）。
+原：Terrence Real 的书：Real（1998）。
+原：正如大卫·福斯特·华莱士解释的那样：华莱士（2009 年）。
+原："履历美德": 布鲁克斯（2016）。
+原："当似乎没有什么能帮助时": 里斯（1901）。
+原：临床试验发现其有效：Asarnow 等人（2021）；Linehan 等人（2006）。
+原：暴露于分形几何图案：Hagerhall（2008）。
+
+# 披露
+原：对于我所有披露的最新列表，请参阅 https://peterattiamd.com/about/ 中的“披露”标题下的内容。

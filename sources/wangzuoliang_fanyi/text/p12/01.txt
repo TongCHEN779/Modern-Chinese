@@ -1,0 +1,927 @@
+# 一、外译中篇章
+小题：1. Sir Francis Bacon
+引诗：1) Of Studies
+原：Studies serve for delight, for ornament, and for ability. Their chief use for delight, is in privateness and retiring; for ornament, is in discourse; and for ability, is in the judgement and disposition of business. For expert men can execute, and perhaps judge of particulars, one by one; but the general counsels, and the plots and marshalling of affairs, come best from those that are learned. To spend too much time in studies is sloth; to use them too much for ornament, is affectation; to make judgement wholly by their rules, is the humour of a scholar. They perfect nature, and are perfected by experience: for natural abilities are like natural plants, that need proyning by study; and studies themselves do give forth directions too much at large, except they be bounded in by experience. Crafty
+小题：1. 培根
+小题：1）谈读书
+原：读书足以怡情，足以傅彩，足以长才。其怡情也，最见于独处幽居之时；其傅彩也，最见于高谈阔论之中；其长才也，最见于处世判事之际。练达之士虽能分别处理细事或一一判别枝节，然纵观统筹、全局策划，则舍好学深思者莫属。读书费时过多易惰，文采藻饰太盛则矫，全凭条文断事乃学究故态。读书补天然之不足，经验又补读书之不足，盖天生才干犹如自然花草，读书然后知如何修剪移接；而书中所示，如不以经验范之，则又大而无当。有一技之长者鄙读书，无men contemn studies, simple men admire them, and wise men use them; for they teach not their own use; but that is a wisdom without them, and above them, won by observation. Read not to contradict and confute; nor to believe and take for granted; nor to find talk and discourse; but to weigh and consider. Some books are to be tasted, others to be swallowed, and some few to be chewed and digested; that is, some books are to be read only in parts; others to be read, but not curiously; and some few to be read wholly, and with diligence and attention. Some books also may be read by deputy, and extracts made of them by others; but that would be only in the less important arguments, and the meaner sort of books; else distilled books are, like common distilled waters, flashy things.
+原：Reading maketh a full man; conference a ready man; and writing an exact man. And therefore, if a man write little, he had need have a great memory; if he confer little, he had need have a present wit; and if he read little, he had need have much cunning, to seem to know that he doth not. Histories make men wise; poets witty; the mathematics subtile; natural philosophy deep; moral grave; logic and rhetoric able to contend. Abeunt studia in mores. Nay there is no stond or impediment in the wit, but may be wrought out by fit studies: like as diseases of the body may have appropriate exercises. Bowling is good for the stone and reins; shooting for the lungs and breast; gentle walking for the stomach; riding for the head; and the like. So if a man's wit be wandering, let him study the知者羡读书，唯明智之士用读书，然书并不以用处告人，用书之智不在书中，而在书外，全凭观察得之。读书时不可存心诘难作者，不可尽信书上所言，亦不可只为寻章摘句，而应推敲细思。书有可浅尝者，有可吞食者，少数则须咀嚼消化。换言之，有只需读其部分者，有只需大体涉猎者，少数则须全读，读时须全神贯注，孜孜不倦。书亦可请人代读，取其所作摘要，但只限题材较次或价值不高者，否则书经提炼犹如水经蒸馏，淡而无味矣。
+注原：in mores.：Studies pass into the character.
+原：读书使人充实，讨论使人机智，笔记使人准确。因此不常作笔记者须记忆特强，不常讨论者须天生聪颖，不常读书者须欺世有术，始能无知而显有知。读史使人明智，读诗使人灵秀，数学使人周密，科学使人深刻，伦理学使人庄重，逻辑修辞之学使人善辩：凡有所学，皆成性格。人之才智但有滞碍，无不可读适当之书使之顺畅，一如身体百病，皆可借相宜之运动除之。滚球利睾肾，射箭利胸肺，慢步利肠胃，骑术利头脑，诸如此类。如智力不集中，可令读数学，盖演mathematics; for in demonstrations, if his wit be called away never so little, he must begin again. If his wit be not apt to distinguish or find differences, let him study the schoolmen; for they are cymini sectores. If he be not apt to beat over matters, and to call up one thing to prove and illustrate another, let him study the lawyers' cases. So every defect of the mind may have a special receipt.
+注原：cymini sectores.：– dividers of cumin seeds, or hair-splitters
+引诗：2) Of Beauty
+原：Virtue is like a rich stone, best plain set; and surely virtue is best in a body, that is comely, though not of delicate features; and that hath rather dignity of presence, than beauty of aspect. Neither is it almost seen, that very beautiful persons are otherwise of great virtue; as if nature were rather busy not to err, than in labour, to produce excellency. And therefore, they prove accomplished, but not of great spirit; and study rather behaviour than virtue; but this holds not always: for Augustus Caesar, Titus Vespasianus, Philip le Belle of France, Edward the Fourth of England, Alcibiades of Athens, Ismael the Sophy of Persia, were all high and great spirits; and yet the most beautiful men of their times. In beauty, that of favour, is more than that of colour, and that of decent and gracious motion, more than that of favour. That is the best part of beauty, which a picture cannot express; no, nor the first sight of the life. There is no excellent beauty, that hath not some strangeness in the proportion. A man cannot tell, whether Apelles, or Albert Durer, were the more trifler; whereof the题须全神贯注，稍有分散即须重演；如不能辨异，可令读经院哲学，盖是辈皆吹毛求疵之人；如不善求同，不善以一物阐证另一物，可令读律师之案卷。如此头脑中凡有缺陷，皆有特药可医。
+小题：2）谈美
+原：德行犹如宝石，朴素最美；其于人也，则有德者但须形体悦目，不必面貌俊秀，与其貌美，不若气度恢宏。人不尽知：绝色无大德也；一如自然劳碌终日，但求无过，而无力制成上品。因此美男子有才而无壮志，重行而不重德。但亦不尽然。罗马大帝奥古斯提与泰特思，法王菲律浦，英王爱德华四世，古雅典之亚西拜提斯，波斯之伊斯迈帝，皆有宏图壮志而又为当时最美之人也。美不在颜色艳丽而在面目端正，又不尽在面目端正而在举止文雅合度。美之极致，非图画所能表，乍见所能识。举凡最美之人，其部位比例，必有异于常人之处。阿贝尔与杜勒皆画家也，其画人像也，一则one would make a personage by geometrical proportions; the other, by taking the best parts out of divers faces, to make one excellent. Such personages, I think, would please no body, but the painter, that made them. Not but I think a painter, may make a better face, than ever was; but he must do it, by a kind of felicity (as a musician that maketh an excellent air in music), and not by rule. A man shall see faces, that if you examine them, part by part, you shall find never a good; and yet all together do well. If it be true, that the principal part of beauty, is in decent motion, certainly it is no marvel, though persons in years, seem many times more amiable; pulchrorum Autumnus pulcher: for no youth can be comely, but by pardon, and considering the youth, as to make up the comeliness. Beauty is as summer-fruits, which are easy to corrupt, and cannot last; and, for the most part, it makes a dissolute youth, and an age a little out of countenance; but yet certainly again, if it light well, it maketh virtues shine, and vices blush.
+注原：Autumnus pulcher:：The autumn of the beautiful is beautiful.
+引诗：2. John Milton
+引诗：Paradise Lost (excerpts)
+引诗：⁣
+引诗：1) Fallen Angels
+引诗：(I, lines 44-74)
+引诗：Him the Almighty Power
+引诗：Hurl’d headlong flaming from th’ Ethereal Sky
+引诗：With hideous ruin and combustion down
+原：按照几何学之比例，一则集众脸形之长于一身，二者谁更不智，实难断言，窃以为此等画像除画家本人外，恐无人喜爱也。余不否认画像之美可以超绝尘寰，但此美必为神笔，而非可依规矩得之者，乐师之谱成名曲亦莫不皆然。人面如遂部细察，往往一无是处，观其整体则光彩夺目。美之要素既在于举止，则年长美过年少亦无足怪。古人云：“美者秋日亦美。”年少而著美名，率由宽假，盖鉴其年事之少，而补其形体之不足也。美者犹如夏日蔬果，易腐难存；要之，年少而美者常无行，年长而美者不免面有惭色。虽然，但须托体得人，则德行因美而益彰，恶行见美而愈愧。
+引诗：2. 密尔顿
+小题：《失乐园》（选段）
+引诗：1）打入地狱的天使们
+引诗：(第1章，第44—74行)
+引诗：⁣
+引诗：胆敢同万能上帝较量的他，
+引诗：经不住千钧一击，从天空直落万丈，
+引诗：遍体鳞伤，火焰包身，
+引诗：To bottomless perdition, there to dwell
+引诗：In Adamantine Chains and penal Fire,
+引诗：Who durst defy th' Omnipotent to Arms.
+引诗：Nine times the Space that measures Day and Night
+引诗：To mortal men, hee with his horrid crew
+引诗：Lay vanquisht, rolling in the fiery Gulf
+引诗：Confounded though immortal: But his doom
+引诗：Reserv'd him to more wrath; for now the thought
+引诗：Both of lost happiness and lasting pain
+引诗：Torments him; round he throws his baleful eyes
+引诗：That witness’d huge affliction and dismay
+引诗：Mixt with obdúrate pride and steadfast hate:
+引诗：At once as far as Angels’ ken he views
+引诗：The dismal Situation waste and wild,
+引诗：A Dungeon horrible, on all sides round
+引诗：As one great Furnace flam’d, yet from those flames
+引诗：No light, but rather darkness visible
+引诗：Serv'd only to discover sights of woe,
+引诗：Regions of sorrow, doleful shades, where peace
+引诗：And rest can never dwell, hope never comes
+引诗：That comes to all; but torture without end
+引诗：Still urges, and a fiery Deluge, fed
+引诗：With ever-burning Sulphur unconsum'd:
+引诗：Such place Eternal Justice had prepar'd
+引诗：For those rebellious, here thir Prison ordained
+引诗：跌入无底的深渊，
+引诗：身披铁硬的枷锁，天火烧着全身，
+引诗：就这样困住在地狱。
+引诗：日月星辰运转九次，
+引诗：凡人已九度年轮，他和他的
+引诗：可憎的部下倒在地上，在火沟里
+引诗：辗转呻吟，虽不死也惶惑
+引诗：不可所措。这却激起他更大仇恨：
+引诗：失去的欢乐，当前的痛苦，
+引诗：都叫他内心如焚。于是他
+引诗：举目四望，刚看过一场浩劫，无尽伤心，
+引诗：现在却充满不屈的自豪和持久的敌忾。
+引诗：他竭目力所及，看到了全景：
+引诗：一片废墟，荒滩，凄惨的境界，
+引诗：一座可怕的黑牢，四围都是火焰，
+引诗：像来自一个大熔炉，然而有焰
+引诗：而无光，只不过暗中还能见物，
+引诗：恰好让他看清种种惨状，
+引诗：悲哀的角落，伤心的鬼魂，没有平静，
+引诗：没有安息，一切人皆有的希望
+引诗：此处独无，只有无尽的折磨
+引诗：永在威胁，烧不尽的硫磺
+引诗：燃起一片大火，汹涌如怒涛。
+引诗：永恒的法律替叛逆们准备的
+引诗：就是这等地方，以此作为牢狱，
+引诗：In utter darkness, and thir portion set
+引诗：As far remov’d from God and light of Heav’n
+引诗：As from the Center thrice to th' utmost Pole.
+引诗：⁣
+引诗：2) Satan's Vow
+引诗：(I, lines 105-124)
+引诗：What though the field be lost?
+引诗：All is not lost; the unconquerable Will,
+引诗：And study of revenge, immortal hate,
+引诗：And courage never to submit or yield:
+引诗：And what is else not to be overcome?
+引诗：That Glory never shall his wrath or might
+引诗：Extort from me. To bow and sue for grace
+引诗：With suppliant knee, and deify his power
+引诗：Who from the terror of this Arm so late
+引诗：Doubted his Empire, that were low indeed,
+引诗：That were an ignominy and shame beneath
+引诗：This downfall; since by Fate the strength of Gods
+引诗：And this Empyreal substance cannot fail,
+引诗：Since through experience of this great event
+引诗：In Arms not worse, in foresight much advanc’t,
+引诗：We may with more successful hope resolve
+引诗：To wage by force or guile eternal War
+引诗：Irreconcilable to our grand Foe,
+引诗：Who now triúmphs, and in th' excess of joy
+引诗：放在极度黑暗中，规定他们的身份，
+引诗：使他们远离上帝和天廷的光，
+引诗：比地球中心到南极还远三倍。
+引诗：⁣
+引诗：2）撒旦的誓言
+引诗：(第1章，第105—124行)
+引诗：打败了又有什么?
+引诗：并不是一切都完了！不屈的意志，
+引诗：复仇的决心，永恒的仇恨，
+引诗：决不低头认输的骨气，
+引诗：都没被压倒，此外还有什么？
+引诗：他发火也好，用武也好，却永难从我身上
+引诗：夺得胜利的光荣。前不久我这里
+引诗：壮臂高举，震撼了他的帝座，
+引诗：难道现在我却要低声下气，
+引诗：屈膝求饶，把他的权力奉为神圣，
+引诗：那才是卑鄙，才是比打败仗更丢人的
+引诗：耻辱；既然天神的力量
+引诗：和神仙的体质命定不灭，
+引诗：又经过这场大变的教训，
+引诗：武器依旧，见识却大为增加，
+引诗：胜利的希望更大了，
+引诗：只要我们下定决心，用武力或计谋
+引诗：同大敌进行永不调和的战争，
+引诗：尽管他现在得意洋洋，
+引诗：Sole reigning holds the Tyranny of Heav'n.
+引诗：⁣
+引诗：3) A Cry in the Dark
+引诗：(III, lines 40-50)
+引诗：Thus with the Year
+引诗：Seasons return, but not to me returns
+引诗：Day, or the sweet approach of Ev'n or Morn
+引诗：Or sight of vernal bloom, or Summer's Rose,
+引诗：Or flocks, or herds, or human face divine;
+引诗：But cloud instead, and ever-during dark
+引诗：Surrounds me, from the cheerful ways of men
+引诗：Cut off, and for the Book of knowledge fair
+引诗：Presented with a Universal blanc
+引诗：Of Nature’s works to me expung'd and ras’d,
+引诗：And wisdom at one entrance quite shut out.
+引诗：⁣
+引诗：4) Eve to Adam
+引诗：(IV, lines 639-656)
+引诗：With thee conversing I forget all time,
+引诗：All seasons and thir change, all please alike.
+引诗：Sweet is the breath of morn, her rising sweet,
+引诗：With charm of earliest Birds; pleasant the Sun
+引诗：When first on this delightful Land he spreads
+引诗：His orient Beams, on herb, tree, fruit, and flow'r,
+引诗：Glist'ring with dew; fragrant the fertile earth
+引诗：一人称霸，把持了天堂的权柄。
+引诗：⁣
+引诗：3）黑暗中的呼声
+引诗：(第3章，第40—50行)
+引诗：一年又过，
+引诗：季节转回了，却再也转不回
+引诗：我的白天，甜蜜的黄昏和清晨也不再来；
+引诗：再不见绿叶和夏天的玫瑰，
+引诗：不见牛羊，不见圣洁的人脸，
+引诗：只有云雾，只有永在的黑暗
+引诗：笼罩着我，将我从人世的欢乐
+引诗：隔绝；代替了美好的知识大书的
+引诗：是遮天盖地的一片白茫茫，
+引诗：抹掉了大自然的一切景物，
+引诗：把接收智慧的一个大门完全关闭。
+引诗：⁣
+引诗：4）夏娃诉衷情
+引诗：(第4章，第639—656行)
+引诗：同你谈着话，我全忘了时间。
+引诗：时辰和时辰的改变，一样叫我喜欢。
+引诗：早晨的空气好甜，刚升的晨光好甜，
+引诗：最初的鸟歌多好听！太阳带来愉快，
+引诗：当它刚在这可爱的大地上洒下金光，
+引诗：照亮了草、树、果子、花朵，
+引诗：只见一片露水晶莹！潇潇细雨过后，
+引诗：After soft showers; and sweet the coming on
+引诗：Of grateful Ev’ning mild, then silent Night
+引诗：With this her solemn Bird and this fair Moon,
+引诗：And these the Gems of Heav'n, her starry train:
+引诗：But neither breath of Morn when she ascends
+引诗：With charm of earliest Birds, nor rising Sun
+引诗：On this delightful land, nor herb, fruit, flow'r,
+引诗：Glist’ring with dew, nor fragrance after showers,
+引诗：Nor grateful Ev'ning mild, nor silent Night
+引诗：With this her solemn Bird, nor walk by Moon,
+引诗：Or glittering Star-light without thee is sweet.
+小题：3. Jonathan Swift
+引诗：1) A Meditation Upon a Broom-Stick
+原：This single Stick, which you now behold Ingloriously lying in that neglected Corner, I once knew in a Flourishing State in A Forest, it was full of Sap, full of Leaves, and full of Boughs; but now, in vain does the busie Art of Man pretend to Vye with Nature, by tying that wither'd Bundle of Twigs to its sapless Trunk; 'tis now at best but the Reverse of what it was, a Tree turn’d upside down, the Branches on the Earth, and the Root in the Air; 'tis now handled by every Dirty Wench, condemn'd to do her Drudgery, and by a Capricious kind of Fate, destin’d to make other Things Clean, and be Nasty it self: At Length, worn to the Stumps in the Service of the Maids, 'tis either
+小题：1
+引诗：丰饶的大地喷着香气；甜蜜的黄昏
+引诗：带着喜悦来临，接着安静的夜晚
+引诗：降下，这里鸟在低唱，那里月光似水，
+引诗：天上闪着宝石，全是伴月的星星。
+引诗：但是早晨的空气也好，鸟的欢歌
+引诗：也好，可爱的大地上刚升的太阳
+引诗：也好，带露的草、果、花朵也好，
+引诗：雨后大地的芳香也好，温柔的黄昏
+引诗：也好，安静的夜晚和低唱的鸟，
+引诗：游行的月亮和闪亮的星光也好，
+引诗：没有你，什么也不甜蜜。
+小题：3.乔纳善·斯威夫特
+引诗：1）扫帚把上的沉思
+原：你看这根扫帚把，现在灰溜溜地躺在无人注意的角落，我曾在树林里碰见过，当时它风华正茂，树液充沛，枝叶繁茂。如今变了样，却还有人自作聪明，想靠手艺同大自然竞争，拿来一束枯枝捆在它那已无树液的身上，结果是枉费心机，不过颠倒了它原来的位置，使它枝干朝地，根梢向天，成为一株头冲下的树，归在干苦活的脏婆子们的手里使用，从此受命运摆布，把别人打扫干净，而自己落得个又脏又臭，在女仆们手里折腾多次之后，最后只剩下一枝根株了，于是thrown out of Doors, or condemn'd to its last use of kindling Fires. When I beheld this, I sigh’d, and said within my self, Surely Man is a Broom-Stick; Nature sent him into the World Strong and Lusty, in a Thriving Condition, wearing his own Hair on his Head, the proper Branches of this Reasoning Vegetable, till the Axe of Intemperance has lopt off his Green Boughs, and left him a wither’d Trunk: He then flies unto Art, and puts on a Peruque, valuing himself upon an Unnatural Bundle of Hairs, all cover'd with Powder that never grew on his Head; but now should this our Broom-Stick pretend to enter the Scene, proud of those Birchen Spoils it never bore, and all cover’d with Dust, tho’ the Sweepings of the Finest Lady's Chamber, we should be apt to Ridicule and Despise its Vanity, Partial Judges that we are! of our own Excellencies, and other Men's Faults.
+原：But a Broom-Stick, perhaps you’ll say, is an Emblem of a Tree standing on its Head; and pray what is Man, but a Topsyturvy Creature, his Animal Faculties perpetually a-Cock-Horse and Rational; His Head where his Heels should be; groveling on the Earth, and yet with all his Faults, he sets up to be an universal Reformer and Corrector of Abuses, a Remover of Grievances, rakes into every Slut's Corner of Nature, bringing hidden Corruptions to the Light, and raises a mighty Dust where there was none before, sharing deeply all the while, in the very same Pollutions he pretends to sweep away: His last Days are spent in Slavery to Women, and generally the least deserving; 'till worn to the Stumps, like his Brother Bezom, he's either kickt out of Doors, or made use of to被扔出门外，或者作为引火的柴禾烧掉了。
+原：我看到了这一切，不禁兴叹，自言自语一番：人不也是一根扫帚把么？当大自然送他入世之初，他是强壮有力的，处于兴旺时期，满头的天生好发；如果比作一株有理性的植物，那就是枝叶齐全。但不久酗酒贪色就像一把斧子砍掉了他的青枝绿叶，只留给他一根枯株。他赶紧求助于人工，戴上了头套，以一束扑满香粉但非他头上所长的假发为荣。要是我们这把扫帚也这样登场，由于把一些别的树条收集到身上而得意洋洋，其实这些树条上尽是尘土，即使是最高贵的夫人的房里的尘土，我们一定会笑它是如何虚荣吧！我们就是这种偏心的审判官，偏于自己的优点，别人的毛病！
+原：你也许会说，一根扫帚把不过标志着一棵头冲下的树而已，那么请问：人又是什么？不也是一个颠倒的动物，他的兽性老骑在理性背上，他的头去了该放他的脚的地方，老在土里趴着，可是尽管有这么多毛病，还自命为天下的改革家，除弊者，伸冤者，把手伸进人世间每个藏污纳垢的角落，扫出来一大堆从未暴露过的肮赃，把原来干净的地方弄得尘土满天，肮赃没扫走而扫的人自己倒浑身受到了污染；到晚年又变成女人的奴隶，而且是一些最不堪的女人，直到磨得只剩下一枝根株，于是像他的扫帚老弟一样，不是给扔出门外，kindle Flames, for others to warm Themselves by.
+引诗：2) Thoughts on Various Subjects
+小题：(1)
+原：We have just enough Religion to make us hate, but not enough to make us love one another.
+小题：(3)
+原：How is it possible to expect that Mankind will take Advice, when they will not so much as take Warning.
+小题：(9)
+原：When a true Genius appears in the World, you may know him by this Sign, that the Dunces are all in Confederacy against him.
+引诗：(12)
+原：There are but Three ways for a Man to revenge himself of the Censure of the World, to despise it, to return the like, or to endeavour to Live so as to avoid it. The First of these is usually pretended, the Last is almost impossible, the universal Practice is for the Second.
+引诗：(14)
+原：If a Man would register all his Opinions upon Love, Politicks, Religion, Learning &c. beginning from his Youth, and so go on to Old Age, what a Bundle of Inconsistencies and Contradictions would appear at last.
+引诗：(21)
+原：Although Men are accus’d for not knowing their own Weakness, yet perhaps as few know their own Strength. It is in Men as in Soils,就是拿来生火，供别人取暖了。
+引诗：2）零碎题目随想
+小题：(1)
+原：我们身上的宗教，足够使彼此相恨，而不够使彼此相爱。
+小题：(3)
+原：如何能期望人类接受劝告，当他们连警告都不肯接受。
+小题：(9)
+原：一个真正的天才出现于世界，可以根据下列现象来判断，即所有的笨蛋勾结起来反对他。
+小题：(12)
+原：人受社会指责时，有三种对付办法：不屑一辩，对骂，改正。不屑是假的，改正不可能，所以通常采用第二法。
+小题：(14)
+原：如果一个人将他对恋爱、政治、宗教、学术之类的意见全部记录下来，从青年直到老年，那么最后将出现一大堆前后不一、互相矛盾的东西。
+小题：(21)
+原：人常被说成是不认识自己的弱点，但恐怕也没有几个人where sometimes there is a Vein of Gold, which the Owner knows not of.
+引诗：(23)
+原：Invention is the Talent of Youth, and Judgment of Age; so that our Judgment grows harder to please, when we have fewer Things to offer it: This goes through the whole Commerce of Life. When we are old, our Friends find it difficult to please us, and are less concern'd whether we be pleas'd or no.
+引诗：(24)
+引诗：No wise Man ever wished to be younger.
+引诗：(25)
+原：The Motives of the best Actions will not bear too strict an Enquiry. It is allow’d, that the Cause of most Actions, good or bad, may be resolved into the Love of ourselves: But the Self-Love of some Men inclines them to please others; and the Self-Love of others is wholly employ'd in pleasing themselves. This makes the great Distinction between Virtue and Vice. Religion is the best Motive of all Actions, yet Religion is allow'd to be the highest Instance of Self-Love.
+引诗：(26)
+原：When the World has once begun to use us ill, it afterwards continues the same Treatment with less Scruple or Ceremony, as Men do to a Whore.
+小题：(27)
+原：Complaint is the largest Tribute Heaven receives, and the认识自己的长处。这情况有如土地，有的地含有金矿而主人不知。
+小题：(23)
+原：少年之才，在于发明；老年之才，在于判断。值得判断的东西越来越少，判断者也就越来越难讨好。如此变化，贯穿一生。等我们老了，朋友们发现更难于使我们高兴，同时也不在乎我们是否高兴了。
+小题：(24)
+原：没有一个聪明人希望自己变年轻些。
+小题：(25)
+原：即使最好的行为，其动机也不堪细察。人们承认：大多数行为，不论好坏，其原因都可归结为对己之爱。不过有的人因爱己而去使别人高兴，有的人则一心只管自己高兴。这就是德行与恶行之间的大区别。宗教是一切行为的最好动机，但宗教也是爱己的最高范例。
+小题：(26)
+原：世人一旦对我们狠起来了，就会一直狠下去，而且越来越无顾忌，连表面客气也不讲了，就同嫖客对待妓女一样。
+小题：(27)
+原：怨言是上天得自我们的最大贡物，也是我们祷告中最真sincerest Part of our Devotion.
+引诗：(28)
+原：The common Fluency of Speech in many men, and most Women, is owing to a Scarcity of Matter, and Scarcity of Words; for whoever is a Master of Language, and hath a Mind full of Ideas, will be apt in speaking to hesitate upon the Choice of both; whereas common Speakers have only one Set of Ideas, and one Set of Words to cloath them in: and these are always ready at the Mouth: So People come faster out of a Church when it is almost empty, than when a Crowd is at the Door.
+引诗：(29)
+引：Every Man desires to live long; but no Man would be old.
+引诗：(30)
+原：Love of Flattery in most Men proceeds from the mean Opinion they have of themselves; in Women from the contrary.
+引诗：(31)
+原：Venus, a beautiful good-natur'd Lady, was the Goddess of Love; Juno, a terrible Shrew, the Goddess of Marriage; and they were always mortal Enemies.
+引诗：(35)
+原：Most Sorts of Diversion in Men, Children, and other Animals, are an Imitation of Fighting.
+小题：(37)
+原：That was excellently observ’ d, say I, when I read a Passage in an Author, where his Opinion agrees with mine. When we differ, there诚的部分。
+小题：(28)
+原：许多男人和大多数女人之所以说话流利，是因为他们能说的内容少，能用的词儿也不多。任何人如善于运用语言或有丰富的思想，讲起话来总不免犹豫，因不知选用什么想法或哪个词儿才好；而普通人只有一套想法和一套表达这类想法的词儿，所以总能开口就讲，犹如人们能很快走出一座空的教堂，碰上教堂门口站着一群人就无法快了。
+小题：(29)
+原：人人都想长生，但无人愿意年老。
+小题：(30)
+原：男人喜欢听别人说自己好话，因为他们对自己估价不高；女人则相反。
+小题：(31)
+原：维纳斯，美丽而和善，是主爱的女神；朱诺，可怕的长舌妇，是主婚姻的女神。这两位始终是不共戴天的仇敌。
+引诗：(35)
+原：大人、小孩以及别的动物的消遣办法，大多数都是模仿打仗。
+引诗：(37)
+原：读到一段文章合我之意，我说：作者写得真好；而不合I pronounce him to be mistaken.
+引诗：(40)
+原：Query, Whether Churches are not Dormitories of the Living as well as the Dead?
+小题：(41)
+原：Sometimes I read a Book with Pleasure, and detest the Author.
+引诗：(42)
+原：I never wonder to see Men wicked, but I often wonder to see them not ashamed.
+引诗：(46)
+引诗：Vision is the Art of seeing Things invisible.
+引诗：(48)
+原：Since the union of divinity and humanity is the great article of our religion, it is odd to see some clergymen in their writings of divinity wholly devoid of humanity.
+引诗：3) Resolutions When I Come to be Old
+引诗：1699
+引诗：Not to marry a young Woman.
+引诗：Not to keep young Company unless they reely desire it.
+引诗：Not to be peevish or morose, or suspicious.
+原：Not to scorn present Ways, or Wits, or Fashions, or Men, or War, &c.
+原：Not to be fond of Children, or let them come near me hardly.
+原：Not to tell the same Story over and over to the same People.
+原：Not to be covetous.
+原：我意时，我就说：作者大谬。
+小题：(40)
+原：问题：教堂是否除了是死者的寝室，也是生者的宿舍？
+小题：(41)
+引诗：有时我读书，喜其文章而憎其作者。
+引诗：(42)
+引诗：人做坏事，不令我奇；我奇的是，做了而不害羞。
+小题：(46)
+原：远见是能见不可见的事物的艺术。
+小题：(48)
+原：既然神道与人道的结合是我教的重要信条，奇怪的是：有些牧师写文章只有神道，而没有一点人道。
+引诗：3）预拟老年决心
+引诗：不娶年轻老婆。
+引诗：不同年轻人作伴，除非人家真心要求。
+引诗：不暴躁，发愣，或多疑。
+原：不嘲笑当今的风气、俏皮话、时装、人物、战争等等。
+原：不亲儿童，或让他们随便接近。
+原：不对同样的人老说同样的故事。
+原：不贪婪。
+原：Not to neglect decency, or cleenlyness, for fear of falling into Nastyness.
+原：Not to be over severe with young People, but give Allowances
+引诗：for their youthfull follyes, and Weeknesses.
+原：Not to be influenced by, or give ear to knavish tatling servants,
+引诗：or others.
+原：Not to be too free of advise nor trouble any but those that desire it.
+原：To desire some good Friends to inform me wch of these
+原：Resolutions I break, or neglect, & wherein; and reform
+引诗：accordingly.
+引诗：Not to talk much, nor of my self.
+原：Not to boast of my former beauty, or strength, or favour with
+引诗：Ladyes, &c.
+原：Not to hearken to Flatteryes, nor conceive I can be beloved by a
+原：young woman. Et eos qui hereditatem captant odisse ac vitare.
+原：Not to be positive or opiniative.
+原：Not to sett up for observing all these Rules, for fear I should
+引诗：observe none.
+小题：4. Alexander Pope
+引诗：One Truth
+引诗：All Nature is but Art, unknown to thee;
+引诗：All Chance, Direction, which thou canst not see;
+引诗：All Discord, Harmony, not understood;
+引诗：All partial Evil, universal Good:
+引诗：不可忽略体面、清洁，否则会脏得不堪。
+引：不可对年轻人太严厉，而要谅解他们的蠢事、弱点。
+原：不听不老实的仆人之流搬弄是非的话，更不受他们
+原：影响。
+原：不轻易替人出主意，也不麻烦人，除非人家自己愿意。
+原：要请几个好友告诉我这些决心有哪一条我没遵守或忽
+引诗：略了，在哪一点上，并且立即改正。
+引诗：不可多言，不要老谈自己。
+原：不夸自己以前如何英俊，如何强壮，如何得到小姐太太
+原：们的青睐，种种。
+原：不听谄言，不幻想还会有年轻女人爱自己。要憎恨那
+引诗：些伸手来抓遗产的人。
+注原：抓遗产的人。：此句原文为拉丁文。
+引诗：不可武断，或固执已见。
+原：不可摆起一定会遵守所有这些条条的架子，很可能一条
+原：也遵守不了。
+小题：4.蒲柏
+小题：道理
+引诗：整个自然都是艺术，不过你不领悟；
+引诗：一切偶然都是规定，只是你没看清；
+引诗：一切不协，是你不理解的和谐；
+引诗：一切局部的祸，乃是全体的福。
+引诗：⁣
+引诗：And, spite of Pride, in erring Reason's spite,
+引诗：One truth is clear, Whatever is, is right.'
+引诗：(Essay on Man, I, lines 289-294)
+小题：5. Robert Burns
+引诗：1) Comin Thro' the Rye
+引诗：Chorus
+引诗：O, Jenny's a' weet, poor body,
+引诗：Jenny's seldom dry:
+引诗：She draigl’t a' her petticoatie,
+引诗：Comin thro' the rye!
+引诗：⁣
+引诗：Comin thro the rye, poor body,
+引诗：Comin thro' the rye,
+引诗：She draigl’t a’ her petticoatie,
+引诗：Comin thro' the rye!
+引诗：⁣
+引诗：Gin a body meet a body
+引诗：Comin thro’ the rye,
+引诗：Gin a body kiss a body,
+引诗：Need a body cry?
+引诗：⁣
+引诗：Gin a body meet a body
+引诗：Comin thro' the glen,
+引诗：Gin a body kiss a body,
+引诗：高傲可鄙，只因它不近情理。
+引诗：凡存在都合理，这就是清楚的道理。
+引诗：(《人论》)
+小题：5. 彭斯
+引诗：1）走过麦田来
+原：(合唱)呵，珍尼是可怜的人儿
+引诗：珍尼哭得悲哀。
+引诗：她拖着长裙，
+引诗：走过麦田来。
+引诗：⁣
+引诗：可怜的人儿，走过麦田来，
+引诗：走过麦田来，
+引诗：她拖着长裙，
+引诗：走过麦田来。
+引诗：⁣
+引诗：如果一个他碰见一个她，
+引诗：走过麦田来，
+引诗：如果一个他吻了一个她，
+引诗：她何必哭起来？
+引诗：⁣
+引诗：如果一个他碰见一个她
+引诗：走过山间小道
+引诗：如果一个他吻了一个她，
+引诗：Need the warld ken?
+引诗：⁣
+引诗：O, Jenny's a' weet, poor body,
+引诗：Jenny's seldom dry:
+引诗：She draigl’t a’ her petticoatie,
+引诗：Comin thro' the rye!
+引诗：⁣
+引诗：2) Mary Morison
+引诗：O Mary, at thy window be!
+引诗：It is the wish'd, the trysted hour.
+引诗：Those smiles and glances let me see,
+引诗：That make the miser's treasure poor.
+引诗：How blythely wad I bide the stoure,
+引诗：A weary slave frae sun to sun,
+引诗：Could I the rich reward secure
+引诗：The lovely Mary Morison!
+引诗：⁣
+引诗：Yestreen, when to the trembling string,
+引诗：The dance gaed thro' the lighted ha',
+引诗：To thee my fancy took its wing,
+引诗：I sat, but neither heard or saw:
+引诗：Tho' this was fair, and that was braw,
+引诗：And yon the toast of a’ the town,
+引诗：I sigh'd, and said amang them a’:
+引诗：“Ye are na’ Mary Morison!"
+引诗：别人哪用知道！
+原：(合唱)呵，珍尼是可怜的人儿，
+引诗：珍尼哭得悲哀。
+引诗：她拖着长裙，
+引诗：走过麦田来。
+引诗：⁣
+引诗：2）玛丽·莫里逊
+引诗：呵，玛丽，守候在窗口吧，
+引诗：这正是我们相会的良辰！
+引诗：只消看一眼你的明眸和巧笑，
+引诗：守财奴的珍宝就不如灰尘!
+引诗：我将快乐地忍受一切苦难，
+引诗：牛马般踏上征途，一程又一程，
+引诗：只要能得着无价的奖赏—
+引诗：你可爱的玛丽·莫里逊!
+引诗：⁣
+引诗：昨夜灯火通明，伴着颤动的提琴声，
+引诗：大厅里旋转着迷人的长裙。
+引诗：我的心儿却飞向了你，
+引诗：坐在人堆里，不见也不闻；
+引诗：虽然这个白得俏，那个黑得俊，
+引诗：那边还有全城倾倒的美人，
+引诗：我叹了一口气，对她们大家说：
+引诗：“你们不是玛丽·莫里逊！”
+引诗：O, Mary, canst thou wreck his peace
+引诗：Wha for thy sake wad gladly die?
+引诗：Or canst thou break that heart of his
+引诗：Whase only faut is loving thee?
+引诗：If love for love thou wilt na gie,
+引诗：At least be pity to me shown:
+引诗：A thought ungentle canna be
+引诗：The thought o’ Mary Morison.
+引诗：⁣
+引诗：3) Highland Mary—
+引诗：Tune, Katherine Ogie
+引诗：Ye banks, and braes, and streams around
+引诗：The castle o’ Montgomery,
+引诗：Green be your woods, and fair your flowers,
+引诗：Your waters never drumlie!
+引诗：There Simmer first unfald her robes,
+注原：There Simmer：simmer, summer
+注原：first unfald：unfald, unfold
+引诗：And there the langest tarry:
+注原：the langest：langest, longest
+引诗：For there I took the last Fareweel
+引诗：O' my sweet Highland Mary.
+引诗：⁣
+引诗：How sweetly bloom'd the gay, green birk,
+引诗：How rich the hawthorn's blossom;
+引诗：⁣
+引诗：呵，玛丽，有人甘愿为你死，
+引诗：你怎能叫他永远失去安宁？
+引诗：你怎能粉碎他的心？
+引诗：他错只错在爱你过分!
+引诗：纵使你不愿以爱来还爱，
+引诗：至少该对我有几分怜悯，
+引诗：我知道任何冷酷的心意，决不会
+引诗：来自温柔的玛丽·莫里逊。
+引诗：⁣
+引诗：3）高原的玛丽
+引诗：岸呵，山呵，水呵，
+引诗：你们把蒙高利古堡围住，
+引诗：林子何等绿，花儿何等艳，
+引诗：流水又从不混浊！
+引诗：那里夏天到得最早，
+引诗：那里它久留不离，
+引诗：因为我在那里最后告别
+引诗：我那甜蜜的高原玛丽。
+引诗：⁣
+引诗：欢乐的绿桦树长得何等秀美，
+引诗：山楂花开得何等茂盛!
+引诗：⁣
+引诗：As underneath their fragrant shade,
+引诗：I clasp’d her to my bosom!
+引诗：The golden Hours, on angel wings,
+引诗：Flew o’er me and my Dearie;
+引诗：For dear to me as light and life
+引诗：Was my sweet Highland Mary.
+引诗：⁣
+引诗：Wi’ mony a vow, and lock’d embrace,
+引诗：Our parting was fu’ tender;
+引诗：And pledging aft to meet again,
+注原：pledging aft：aft, oft
+引诗：We tore oursels asunder:
+注原：tore oursels：oursels, ourselves
+引诗：But Oh, fell Death's untimely frost,
+引诗：That nipt my Flower sae early!
+注原：Flower sae：sae, so
+引诗：Now green's the sod, and cauld's the clay,
+注原：and cauld's：cauld's, cold is
+引诗：That wraps my Highland Mary!
+引诗：⁣
+引诗：O pale, pale now, those rosy lips
+引诗：I aft hae kiss’d sae fondly!
+引诗：And clos’d for ay, the sparkling glance,
+注原：for ay,：ay, ever
+引诗：That dwalt on me sae kindly!
+引诗：And mouldering now in silent dust,
+引诗：That heart that lo'ed me dearly!
+引诗：⁣
+引诗：就在它们喷香的绿荫下，
+引诗：我把她紧抱贴身。
+引诗：黄金的时光长了翅膀，
+引诗：飞越我们的躯体，
+引诗：她对我比生命还要珍贵，
+引诗：我那甜蜜的高原玛丽。
+引诗：⁣
+引诗：多少遍誓言，多少次拥抱，
+引诗：我俩难舍难分!
+引诗：千百度相约重见，
+引诗：两人才生生劈分!
+引诗：谁知，呵，死神忽然降下寒霜，
+引诗：把我的花朵摧残成泥，
+引诗：只剩下地黑、土凉，
+引诗：盖住了我的高原玛丽！
+引诗：⁣
+引诗：我曾热吻过的红唇，
+引诗：已经变得冰凉，
+引诗：那双温情地看我的亮眼，
+引诗：也已永远闭上，
+引诗：一颗爱过我的心，
+引诗：如今无声地烂在地里!
+引诗：⁣
+引诗：But still within my bosom's core
+引诗：Shall live my Highland Mary.
+小题：6. Sir Walter Scott
+引诗：Lochinvar
+引诗：O Young Lochinvar is come out of the west,
+引诗：Through all the wide Border his steed was the best;
+引诗：And save his good broadsword he weapons had none.
+引诗：He rode all unarm'd, and he rode all alone,
+引诗：So faithful in love, and so dauntless in war,
+引诗：There never was knight like the young Lochinvar.
+引诗：⁣
+引诗：He staid not for brake, and he stopp'd not for stone,
+引诗：He swam the Eske river where ford there was none;
+引诗：But ere he alighted at Netherby gate,
+引诗：The bride had consented, the gallant came late:
+引诗：For a laggard in love, and a dastard in war,
+引诗：Was to wed the fair Ellen of brave Lochinvar.
+引诗：⁣
+引诗：So boldly he enter'd the Netherby Hall,
+引诗：Among bride's-men, and kinsmen, and brothers and all:
+引诗：Then spoke the bride's father, his hand on his sword,
+引诗：(For the poor craven bridegroom said never a word),
+引诗：但在我心的深处，
+引诗：永生着我的高原玛丽。
+小题：6. 司各特
+引诗：洛钦瓦
+引诗：呵，年轻的洛钦瓦来自西方，
+引诗：整个边境数他的马壮，
+引诗：除了宝刀他不带武器，
+引诗：只身上路闯禁地，
+引诗：他忠于爱情，不怕战争，
+引诗：从未见过洛钦瓦这样的英俊。
+引诗：⁣
+引诗：他不为水停，不为山阻，
+引诗：没有桥他就游渡，
+引诗：但没等他到达芮堡的大门，
+引诗：他的姑娘已经答应了别人，
+引诗：那人轻爱情，怕战争，
+引诗：却要娶走洛钦瓦的艾琳。
+引诗：⁣
+引诗：洛钦瓦径直进了芮堡的大厅，
+引诗：只见聚集了新娘的一家和客人，
+引诗：新娘的父亲开腔了，一手按着剑，
+引诗：(而胆小的新郎不发一言),
+引诗：O come ye in peace here, or come ye in war,
+引诗：Or to dance at our bridal, young Lord Lochinvar?
+引诗：⁣
+引诗：I long woo'd your daughter, my suit you denied;
+引诗：Love swells like the Solway, but ebbs like its tide
+引诗：And now I am come, with this lost love of mine,
+引诗：To lead but one measure, drink one cup of wine.
+引诗：There are maidens in Scotland, more lovely by far,
+引诗：That would gladly be bride to the young Lochinvar.
+引诗：⁣
+引诗：The bride kiss’d the goblet: the knight took it up,
+引诗：He quaff d off the wine, and he threw down the cup.
+引诗：She look’d down to blush, and she look'd up to sigh,
+引诗：With a smile on her lips and a tear in her eye.
+引诗：He took her soft hand, ere her mother could bar,
+引诗：Now tread we a measure!' said young Lochinvar.
+引诗：⁣
+引诗：So stately his form, and so lovely her face,
+引诗：That never a hall such a galliard did grace;
+引诗：While her mother did fret, and her father did fume,
+引诗：And the bridegroom stood dangling his bonnet and plume;
+引诗：And the bride-maidens whisper'd, ’twere better by far
+引诗：To have match'd our fair cousin with young Lochinvar.
+引诗：⁣
+引诗：One touch to her hand, and one word in her ear,
+引诗：“洛钦瓦爵爷此来是和还是战，
+引诗：还是为了舞会和婚宴?”
+引诗：⁣
+引诗：“我久爱令媛遭你拒，
+引诗：高涨的情潮今已枯，
+引诗：此来非为叙旧欢，
+引诗：只想饮一杯，舞一场，
+引诗：苏格兰多的是神仙女，
+引诗：谁不想做洛钦瓦的当家妇?”
+引诗：⁣
+引诗：新娘拿杯吻，勇士接过来，
+引诗：一饮而尽把杯摔。
+引诗：她羞脸先看地，长叹不胜悲，
+引诗：口上露着笑，眼里含着泪，
+引诗：老夫人正要阻拦，他已接过玉手，
+引诗：说道：“来同洛钦瓦把舞步走走！”
+引诗：⁣
+引诗：呵，英武的他！呵，娇艳的她！
+引诗：哪个大厅里见过这样的一对花!
+引诗：老爵爷顿脚，老夫人叨唠，
+引诗：呆立的新郎弄着缎带和呢帽，
+引诗：底下伴娘们议论开来，
+引诗：“只有洛钦瓦才把表姐配！”
+引诗：⁣
+引诗：偷捏一下手，暗传一句话，
+原：When they reach'd the hall-door, and the charger stood near;
+引诗：So light to the croupe the fair lady he swung,
+引诗：So light to the saddle before her he sprung!
+引诗：'She is won! we are gone, over bank, bush, and scaur;
+原：They’ll have fleet steeds that follow,' quoth young Lochinvar-war.
+引诗：There was mounting 'mong Graemes of the Netherby clan;
+引诗：Forsters, Fenwicks, and Musgraves, they rode and they ran:
+引诗：There was racing and chasing on Cannobie Lee,
+引诗：But the lost bride of Netherby ne’er did they see.
+引诗：So daring in love, and so dauntless in war,
+引诗：Have ye e’er heard of gallant like young Lochinvar?
+小题：7. Percy Bysshe Shelley
+引诗：1) Ozymandias
+引诗：I met a traveller from an antique land
+引诗：Who said: Two vast and trunkless legs of stone
+引诗：Stand in the desert. Near them, on the sand,
+引诗：Half sunk, a shattered visage lies, whose frown,
+引诗：And wrinkled lip, and sneer of cold command,
+引诗：Tell that its sculptor well those passions read
+引诗：Which yet survive, stamped on these lifeless things,
+引诗：等到跳近门口见有马，
+引诗：他轻轻一下把姑娘向上送，
+引诗：自己跟着对鞍子飞腾，
+引诗：“到手了！从此越过关山，
+引诗：千骑也难把洛钦瓦追赶！”
+引诗：⁣
+引诗：芮堡里一片上马声，
+引诗：亲戚朋友全出动，
+引诗：山上谷里都寻遍，
+引诗：丢失的姑娘再不见！
+引诗：这样忠于爱情，不怕战争，
+引诗：可有第二人能比洛钦瓦的英俊？
+引诗：(《玛密安》)
+小题：7. 雪莱
+引诗：1）奥西曼提斯
+注原：）奥西曼提斯：奥西曼提斯即公元前13世纪的埃及王雷米西斯二世。他的坟墓在底比斯地方，形如一庞大的狮身人首像。
+引诗：客自海外归，曾见沙漠古国
+引诗：有石像半毁，唯余巨腿
+引诗：蹲立沙砾间。像头旁落，
+引诗：半遭沙埋，但人面依然可畏，
+引诗：那冷笑，那发号施令的高傲，
+引诗：足见雕匠看透了主人的心，
+引诗：才把那石头刻得神情唯肖，
+引诗：The hand that mocked them, and the heart that fed:
+引诗：And on the pedestal these words appear:
+引诗：My name is Ozymandias, king of kings:
+引诗：Look on my works, ye Mighty, and despair!'
+引诗：Nothing beside remains. Round the decay
+引诗：Of that colossal wreck, boundless and bare
+引诗：The lone and level sands stretch far away.
+引诗：(1817)
+引诗：⁣
+引诗：2) A Dirge
+引诗：Rough wind, that moanest loud
+引诗：Grief too sad for song;
+引诗：Wild wind, when sullen cloud
+引诗：Knells all the night long;
+引诗：Sad storm, whose tears are vain,
+引诗：Bare woods, whose branches strain,
+引诗：Deep caves and dreary main,
+引诗：Wail, for the world's wrong!
+小题：8. William Cobbett
+引诗：A Shooter
+引诗：Thurslay,
+引诗：Wednesday, 26 Oct. 1825.
+原：I was once acquainted with a famous shooter whose name was
+引诗：而刻像的手和像主的心
+引诗：早成灰烬。像座上大字在目：
+引诗：“吾乃万王之王是也，
+引诗：盖世功业，敢叫天公折服！”
+引诗：此外无一物，但见废墟周围，
+引诗：寂寞平沙空莽莽，
+引诗：伸向荒凉的四方。
+引诗：(1817)
+引诗：⁣
+引诗：2）哀歌
+引诗：嚎啕大哭的粗鲁的风，
+引诗：悲痛得失去了声音；
+引诗：横扫阴云的狂野的风，
+引诗：彻夜将丧钟打个不停；
+引诗：暴风雨空把泪水流，
+引诗：树林里枯枝摇个不休，
+引诗：洞深，海冷，处处愁—
+引诗：号哭吧，来为天下鸣不平！
+小题：8. 科贝特
+小题：射手
+引：叟斯莱1825年10月26日，星期三
+原：我曾认识一个有名的射手，名叫威廉·伊文。他是费拉William Ewing. He was a barrister of Philadelphia, but became far more renowned by his gun than by his law cases. We spent scores of days together a-shooting, and were extremely well matched, I having excellent dogs and caring little about my reputation as a shot, his dogs being good for nothing, and he caring more about his reputation as a shot than as a lawyer. The fact which I am going to relate respecting this gentleman, ought to be a warning to young men, how they become enamoured of this species of vanity. We had gone about ten miles from our home, to shoot where partridges were said to be very plentiful. We found them so. In the course of a November day, he had, just before dark, shot, and sent to the farmhouse, or kept in his bag, ninety-nine partridges. He made some few double shots, and he might have a miss or two, for he sometimes shot when out of my sight, on account of the woods. However, he said that he killed at every shot; and, as he had counted the birds, when we went to dinner at the farm-house and when he cleaned his gun, he, just before sun-set, knew that he had killed ninety-nine partridges, every one upon the wing, and a great part of them in woods very thickly set with largish trees. It was a grand achievement; but, unfortunately, he wanted to make it a hundred. The sun was setting, and, in that country, darkness come almost at once; it is more like the going out of a candle than that of a fire; and I wanted to be off, as we had a very bad road to go, and as he, being under strict petticoat government, to which he most loyally and dutifully submitted, was compelled to get home that night, taking me with特尔非亚的律师，但他打官司远不及打枪出名。我们曾一同打猎多日，倒是一对好搭档：我有好猎犬，对于人家说我枪法好坏毫不介意；他的猎犬一无用处，但他珍惜射手的令名则远过律师的声誉。我要在下面叙述一件关于他的事情；它应当成为对年轻人的忠告，叫他们注意不要染上这类的虚荣恶习。
+原：我们结伴到离家约十哩处去打猎，听说那里鹧鸪很多，到了一看，果然如此，时间是十一月，打了一天，到天黑之前，他打的鹧鸪，连送回家的和装在袋里的，总共九十九只。有几枪他是一箭双雕，但也可能有几枪没有打中，因为隔着树林，有一阵我没有亲眼看到他。不过他说他是百发百中。等我们在农舍吃了晚饭，他擦过了枪，点了点鹧鸪的数目，知道这一天在日落之前，他打下了九十九只，每只都打在翅膀上，多数是在有很多大树的密林里打的。这是一个非凡的成就。可是，不幸得很，他要凑成一百只的数目。太阳已在落山，那地方说黑就黑，像蜡烛突然熄灭，而不是像炉火慢慢消失。我想赶紧回家，因为路不好走，而他这位素来怕老婆的人又早已得到闺中的严令，叫他当夜必须赶回，由于马车是我的，还必须与我同行。因此我劝他快走，并向农舍走去(房子在布克斯郡，是约翰·勃朗老人的，老人是him, the vehicle (horse and gig) being mine. I, therefore, pressed him to come away, and moved on myself towards the house (that of old John Brown, in Bucks county, grandfather of that General Brown, who gave some of our whiskered heroes such a rough handling last war, which was waged for the purpose of “Deposing James Madison”), at which house I would have stayed all night, but from which I was compelled to go by that watchful government, under which he had the good fortune to live. Therefore I was in haste to be off. No: he would kill the hundredth bird! In vain did I talk of the bad road and its many dangers for want of moon. The poor partridges, which we had scattered about, were calling all around us; and just at this moment, up got one under his feet, in a field in which the wheat was three or four inches high. He shot and missed. “That's it,” said he, running as if to pick up the bird. “What!” said I, "you don't think you killed, do you? Why there is the bird now, not only alive, but calling, in that wood”; which was at about a hundred yards distance. He, in that form of words usually employed in such cases, asserted that he shot the bird and saw it fall; and I, in much about the same form of words, asserted, that he had missed, and that I, with my own eyes, saw the bird fly into the wood. This was too much! To miss once out of a hundred times! To lose such a chance of immortality! He was a good-humoured man; I liked him very much; and I could not help feeling for him, when he said, “Well, Sir, I killed the bird: and if you choose to go away and take your dog away, so as to prevent me from nding it, you must do it; the dog is yours, to be勃朗将军的祖父，将军曾在上次那场“为了逼詹姆士·麦迪孙退位”的战争里给了我们的胡子兵一个迎头痛击)；本来我可以就在那里过夜，可是由于他三生有幸，能在太太的严厉管束下过活，连我也不得不离开了。因此，我就急于上路。可是不!他一定要打下第一百只鹧鸪!我说路不好走，又没有月亮，有种种危险，但他根本不听。被我们惊散了的可怜的鹧鸪正在四周叫唤着；突然之间，有一只从他脚下飞起，当时他正站在有三四吋高的麦苗的田里，立即开枪，可是没有打中。“好了”，他边说边跑，像是要去拾起那只鹧鸪似的。“什么!”我说，“你该不是说你打中了吧？那鹧鸪不但没死，还在叫呢，就在那树林里!”树林离我们约一百码。他用在这种情况下常用的一类话，一口咬定说他打中了，而且还是亲眼看见鹧鸪落地的；我呢，也用在这种情况下常用的一类话，一口咬定说他没有打中，而且还是我亲眼看见那鹧鸪飞进树林的。一百次里失手一次！这可太严重了!难道就丢掉这样一个名垂不朽的大好机会!他平常是一个和善的人，我也很喜欢他。这时他说：“老兄，我确是打中了。如果你定要走开，而且连狗也要带走，叫我没法找到这只鹧鸪，那么请便吧，狗当然是你的。”这话叫我替他难sure." “The dog,” said I, in a very mild tone, “why, Ewing, there is the spot; and could we not see it, upon this smooth green surface, if it were there?" However, he began to look about; and I called the dog, and affected to join him in the search. Pity for his weakness got the better of my dread of the bad road. After walking backward and forward many times upon about twenty yards square with our eyes to the ground, looking for what both of us knew was not there, I had passed him (he going one way and I the other), and I happened to be turning round just after I had passed him, when I saw him, putting his hand behind him, take a partridge out of his bag and let it fall upon the ground! I felt no temptation to detect him, but turned away my head and kept looking about. Presently he, having returned to the spot where the bird was, called out to me, in a most triumphant tone: "Here! here! Come here!” I went up to him, and he, pointing with his finger down to the bird, and looking hard in my face at the same time, said, “There, Cobbett; I hope that will be a warning to you never to be obstinate again!” “Well,” said I, "come along”: and away we went as merry as larks. When we got to Brown's, he told them the story, triumphed over me most clamorously; and, though he often repeated the story to my face, I never had the heart to let him know, that I knew of the imposition which puerile vanity had induced so sensible and honourable a man to be mean enough to practise.
+注原：一个迎头痛击：指1812年的美英战争，当时美国总统是詹姆士·麦迪孙。
+原：受，我就用十分温和的口气对他说：“别提狗了——伊文兄，刚才那只鹧鸪是从那边地上起飞的。要是它真的落了地，这样一片平整光滑的绿草地上还能看不见吗？”我说我的，他可已在寻找了，我只得叫了狗来，也装着帮他寻找。这时我已不在乎走夜路的危险，倒是可怜起这个人的毛病来了。在不到20方码的地上，我们两人眼睛看着地，走了许多来回，寻找着我们彼此都完全明白是根本没有的东西。我们各从一边起始，到中间交叉而过，有一次我走过他之后，恰好回头一看，这一看不打紧，只见他伸手从背后的袋里拿出一只鹧鸪，扔在路上!我不愿戳穿他，赶紧回头，仍旧装着到处寻找的样子。果然他一回到刚才扔鹧鸪的地方，就用异常得意的声调向我大叫：“这儿!这儿!快来!”等我走上去，他就用手指点着鹧鸪，同时眼睛紧盯着我，口里说：“你瞧，科贝特!我希望这是对你的忠告，以后万万不要再任性了!”我说：“好，走吧，”这样我们两人就兴高采烈地走了。到了勃朗家里，他把这件公案告诉了他们，得意洋洋地大声拿我取笑。以后他也常常当我的面说起此事。我一直不忍心让他知道：我完全明白一个通情达理的高尚的人怎样在可笑的虚荣的勾引下，干出了骗人的下流事情。
+小题：9. W. B. Yeats
+引诗：September 1913
+引诗：What need you, being come to sense,
+引诗：But fumble in a greasy till
+引诗：And add the halfpence to the pence
+引诗：And prayer to shivering prayer, until
+引诗：You have dried the marrow from the bone?
+引诗：For men were born to pray and save:
+引诗：Romantic Ireland's dead and gone,
+引诗：It's with O’Leary in the grave.
+引诗：⁣
+引诗：Yet they were of a different kind,
+引诗：The names that stilled your childish play,
+引诗：They have gone about the world like wind,
+引诗：But little time had they to pray
+引诗：For whom the hangman's rope was spun,
+引诗：And what, God help us, could they save?
+引诗：Romantic Ireland's dead and gone,
+引诗：It's with O'Leary in the grave.
+小题：9. 叶芝
+引诗：一九一三年九月
+注原：九一三年九月：此诗的起因是：休·联爵士愿将其所藏法国印象派名画捐献给都柏林市，条件是该市能建造一座画廊，不意遭到许多阻碍，于是撤回捐献（虽然后来在他死后实现了此事)。叶芝对此深有所感，写了此诗，慨叹爱尔兰中产阶级的庸俗保守。诗中的“你们”指都柏林市的有钱市民。
+引诗：你们需要什么？为什么神智清醒了，
+引诗：却还在油腻的钱柜里摸索寻找，
+引诗：在一个便士上再加半个便士，
+引诗：战战兢兢地祈祷之后再作祈祷，
+引诗：直到骨子里骨髓全部干掉？
+引诗：人们生下来只是为了祈祷和储蓄，
+引诗：浪漫的爱尔兰已经死了完了，
+引诗：随着奥利莱进了坟墓。
+注原：利莱进了坟墓：约翰·奥利莱（1830—1907），爱国志士，终身为爱尔兰独立而奋斗，曾因此坐牢、流亡。
+引诗：⁣
+引诗：他们可是另外的一群，
+引诗：提起名字就会止住你们的嬉笑。
+引诗：他们在世上犹如狂飙掠过，
+引诗：但没有时间用来祈祷，
+引诗：绞刑吏早为他们结好绳套，
+引诗：天知道他们有什么可以储蓄！
+引诗：浪漫的爱尔兰已经死了完了，
+引诗：随着奥利莱进了坟墓。
+引诗：⁣
+引诗：Was it for this the wild geese spread
+引诗：The gray wing upon every tide;
+引诗：For this that all that blood was shed,
+引诗：For this Edward Fitzgerald died,
+引诗：And Robert Emmet and Wolfe Tone,
+引诗：All that delirium of the brave?
+引诗：Romantic Ireland's dead and gone,
+引诗：It's with O’Leary in the grave.
+引诗：⁣
+引诗：Yet could we turn the years again,
+引诗：And call those exiles as they were
+引诗：In all their loneliness and pain,
+引诗：You'd cry, "Some woman's yellow hair
+引诗：Has maddened every mother's son":
+引诗：They weighed so lightly what they gave.
+引诗：But let them be, they're dead and gone,
+引诗：They’re with O’Leary in the grave.
+小题：10. Hugh MacDiarmid
+引诗：1) Moonlight Among the Pines
+引诗：Thraw oot your shaddaws
+引诗：⁣
+引诗：难道孤雁长飞，在每个海洋上
+注原：道孤雁长飞，：指流亡在外的爱尔兰天主教徒。
+引诗：展翅，就是为了这样的局面？
+引诗：为了它流了多少的血，
+引诗：费兹求洛把生命贡献，
+注原：费兹求洛：爱特华·费兹求洛勋爵（1763—1798)，发动抗英起义，受伤而死。
+引诗：艾密特和吴夫·董上了刑台，
+注原：艾密特：罗伯特·艾密特(1778—1803),1802年发动抗英起义，失败后被处死。
+注原：特和吴夫·董：吴夫·董(1763—1798)，爱尔兰志士，曾引进法军助战，但为英军俘获，死于狱中。
+引诗：勇士们慷慨地抛出了头颅?
+引诗：浪漫的爱尔兰已经死了完了，
+引诗：随着奥利莱进了坟墓。
+引诗：⁣
+引诗：如果我们能倒转岁月，
+引诗：唤回那些被放逐的人们，
+引诗：连同他们的孤独和痛苦，
+引诗：你会喊：“哪一个金发女人
+引诗：使得每个母亲之子这般疯狂！”
+引诗：他们对自已付出的视如尘土。
+引诗：让他们去吧，他们已经死了完了，
+引诗：随着奥利莱进了坟墓。
+小题：10. 麦克迪尔米德
+引诗：1）松林之月
+引诗：把你们的影子
+引诗：⁣
+引诗：Owre the heich hillsides,
+引诗：A' ye lang trees
+引诗：Quhair the white mune rides.
+引诗：⁣
+引诗：My spirit 'ud darken
+引诗：The sun in the East
+引诗：For aye, gin my luve
+引诗：Laid bare her white breist.
+引诗：⁣
+引诗：O shaddaw that derns
+引诗：In my hert till a sicht
+引诗：O’ Luve sends it plungin'
+引诗：A’ else into nicht! . . .
+引诗：(Sangchaw, 1925)
+引诗：⁣
+引诗：2) O Wha's the Bride?
+引诗：O wha's the bride that cairries the bunch
+引诗：O' thistles blinterin' white?
+引诗：Her cuckold bridegroom little dreids
+引诗：What he sall ken this nicht.
+引诗：⁣
+引诗：For closer than gudeman can come
+引诗：And closer to'r than hersel',
+引诗：Wha didna need her maidenheid
+引诗：Has wrocht his purpose fell.
+引诗：投在高高的山冈，
+引诗：一切耸立的松树，
+引诗：在一切有月光的地方。
+引诗：⁣
+引诗：我敢于遮住东方的太阳，
+引诗：让它永远不能发光，
+引诗：如果我的爱人
+引诗：要露出她洁白的胸膛。
+引诗：⁣
+引诗：呵，我心里还藏着阴影，
+引诗：但只要爱情一露面，
+引诗：我就把影子和其他一切，
+引诗：都赶进那黑夜无边！……
+引诗：(1925)
+引诗：⁣
+引诗：2)呵，哪个新娘
+引诗：呵，是哪个新娘手拿一束
+引诗：白得耀眼的蓟花?
+引诗：她那怕事的新郎哪能料到
+引诗：他今夜会发现个啥。
+引诗：⁣
+引诗：比任何丈夫亲密，
+引诗：比她自己还亲密，
+引诗：人家不要她的贞操，
+引诗：只不过施了一个诡计。
+引诗：O wha's been here afore me, lass,
+引诗：And hoo did he get in?
+引诗：—A man that deed or I was born
+引诗：This evil thing has din.
+引诗：⁣
+引诗：And left, as it were on a corpse,
+引诗：Your maidenheid to me?
+引诗：—Nae lass, gudeman, sin’ Time began
+引诗：’S had ony mair to gi’e.
+引诗：⁣
+引诗：But I can gi’e ye kindness lad,
+引诗：And a pair o’ willin hands,
+引诗：And you sall ha’e my breists like stars,
+引诗：My limbs like willow wands.
+引诗：⁣
+引诗：And on my lips ye’ll heed nae mair,
+引诗：And in my hair forget,
+引诗：The seed o’ a’ the men that in
+引诗：My virgin womb ha’e met. . . .
+引诗：(1926)
+引诗：⁣
+引诗：呵，谁已先我而来，姑娘
+引诗：他又怎样进的门?
+引诗：一个我没生就已死的人，
+引诗：是他干了这坏事情。
+引诗：⁣
+引诗：只留给我一点贞操，
+引诗：在你那尸体般的身上?
+引诗：没有别的可给了，丈夫，
+引诗：无论找古今哪个姑娘。
+引诗：⁣
+引诗：但我能给你好心肠，
+引诗：还有一双肯干的手，
+引诗：你将有我的双乳如星星，
+引诗：我的身子如杨柳。
+引诗：⁣
+引诗：在我的唇上你会不再介意，
+引诗：在我的发上你会忘记，
+引诗：所有男人传下的种
+引诗：曾在我处女的子宫聚集……
+引诗：(1926)

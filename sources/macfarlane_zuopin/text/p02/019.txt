@@ -1,0 +1,322 @@
+# 地名翻译对照表
+
+原：（按正文出现顺序）
+原：设得兰群岛 Shetland
+原：内维尔海角 Grind of Navir
+原：朱拉岛 Jura
+原：布雷切岩洞 Breachan's Cave
+原：奥湖 Loch Awe
+原：东安格利亚 East Anglia
+原：布雷克兰 Brecklands
+原：莱姆里吉斯断崖 Undercliff at Lyme Regis
+原：坎维岛 Canvey Island
+原：费希河谷 Glen Feshie
+原：凯恩戈姆山脉 Cairngorms
+原：庇护石 Shelter Stone
+原：威尔特郡庄园 Wiltshire estate
+原：兰诺克沼泽 Rannoch Moor
+原：费希菲尔德荒野 Fisherfield Wilderness
+原：本奥尔德山 Ben Alder
+原：北哈里斯 North Harris
+原：乌拉戴尔峭壁 Sron Ulladale
+原：拉斯角 Cape Wrath
+原：克洛莫悬崖 Clo Mor
+原：布雷里厄赫山 Braeriach
+原：利恩半岛 Lleyn Peninsula
+原：恩利岛 Ynys Enlli
+原：加尔韦洛奇群岛 Garvellochs
+原：斯凯利格·迈克尔岛 Skellig Michael
+原：斯尼姆 Sneem
+原：贝尔法斯特湖 Belfast Loch
+原：罗拉科山脊 Druim Rolach
+原：北罗纳岛 North Rona
+原：马恩岛 Manx
+原：沃尔伯斯威克 Walberswick
+原：戈达海底盆地 Gorda Basin
+原：达-艾里 Dal’Arie
+原：阿尔金峡谷 Glen Arkin
+原：克隆基尔 Cloonkill
+原：艾尔萨岩岛 Ailsa Craig
+原：鸟游滩 Swim-Two-Birds
+原：密斯山 Sliebh Mis
+原：艾高峰 Cruachan Aighle
+原：艾莱岛 Islay
+原：博尔凯恩山谷 Glen Bolcain
+原：斯凯岛 Isle of Skye
+原：科鲁什克山谷 Coruisk
+原：安纳普尔纳峰 Annapurna
+原：楠达德维峰峡谷 Nanda Devi
+原：恩戈罗恩戈罗火山口峡谷 Ngorongoro Crater
+原：埃克斯穆尔 Exmoor
+原：门迪普 Mendips
+原：约克郡谷地 Yorkshire Dales
+原：莫法特 Moffat
+原：鬼怨谷 Devil's Beef Tub
+原：阿辛特 Assynt
+原：科河谷 Glen Coe
+原：比安山脉 Bidean nam Bian
+原：斯卡瓦伊格湖 Loch Scavaig
+原：黑库林 Black Cuillin
+原：斯特里峰 Sgurr na Stri
+原：克雷克凹地 Coire na Creiche
+原：苏桑福峡谷 Val de Susanfe
+原：本内维斯山 Ben Nevis
+原：红峰 Sgurr Dearg
+原：拉姆岛 Rum
+原：外赫布里底群岛 Outer Hebrides
+原：巴拉岛 Barra Head
+原：刘易斯岛 Lewis
+原：洛蒙德湖 Loch Lomond
+原：斯利格亨山谷 Sligachan
+原：牧人山 Buachaille Etive Mor
+原：巴湖 Loch Bà
+原：莱登湖 Loch Laidon
+原：黑山洼 Black Corries
+原：韦斯特罗斯 Wester Ross
+原：安提列西山 An Teallach
+原：岩高兰山脊 Crowberry Ridge
+原：基耶蒂省 Chieti
+原：阿布鲁奇山脉 Abruzzi
+原：大萨索峰 Gran Sasso
+原：莫斯堡 Moosburg
+原：炉堆小屋 Tigh Na Cruaiche
+原：巴溪 Abhainn Bà
+原：湖区 the Lake District
+原：查茨沃思庄园 Chatsworth
+原：多塞特林地 Dorset Linglands
+原：坎诺克猎场 Cannock Chase
+原：新森林 New Forest
+原：索尔兹伯里平原 Salisbury Plain
+原：博德明高沼地 Bodmin Moor
+原：蒂特斯通克里山 Titterstone Clee
+原：北约克郡沼泽 North Yorkshire Moors
+原：诺森布里亚沼泽 Northumbrian Moors
+原：奔宁荒原 Pennine
+原：斯坦纳治沼泽 Stanage Moor
+原：威勒尔 Wirral
+原：希哈利恩山 Schiehallion
+原：康科德镇 Concord
+原：戴德姆溪谷 Dedham Vale
+原：斯陶尔河 the Stour
+原：汉普斯特德荒原 Hampstead Heath
+原：秃鼻乌鸦农场 Rookery Farm
+原：塞文河 River Severn
+原：伊普尔突出部 Ypres Salient
+原：萨拉 Sarras
+原：科茨沃尔德 Cotswold
+原：达特福德 Dartford
+原：彭特兰湾 Pentland Firth
+原：本霍普山 Ben Hope
+原：内瓦河谷 Strathnaver
+原：本克利布雷克山 Ben Klibreck
+原：阿尔特纳哈拉 Altnaharra
+原：大流地沼泽 the Flows
+原：塞伦盖蒂平原 Serengeti
+原：艾伦沼泽 Bog of Allen
+原：兰开夏苔藓地 The Lancashire Mosses
+原：奥弗涅 Auvergne
+原：朗代尔 Langdale
+原：阿克内斯 Achness
+原：基尔多南 Kildonan
+原：赛尔 Syre
+原：北海 North Sea
+原：罗萨镇 Rosal
+原：尼夫岛 Eilean Neave
+原：拉塞岛 Raasay
+原：汤格村 Tongue
+原：埃里博尔湖 Loch Eriboll
+原：福伊纳文山 Foinaven
+原：金洛赫伯维 Kinlochbervie
+原：桑德伍德湾 Sandwood Bay
+原：小罗纳岛 Rona
+原：赫塔岛 Hirta
+原：苏拉岛 Sula Sgeir
+原：福拉岛 Foula
+原：费尔岛 Fair Isle
+原：斯科默岛 Skomer
+原：斯科克霍姆岛 Skokholm
+原：女巫河谷小屋 Strathchailleach
+原：巴恩希尔 Barnhill
+原：阿德卢萨村 Ardlussa
+原：朱拉海峡 Sound of Jura
+原：科里弗雷肯大漩涡 Corryvreckan Whirlpool
+原：伦巴第平原 Lombardy plain
+原：贝多莱纳 Bedolina
+原：威尔士王子角 Cape Prince of Wales
+原：一吨补给站 One Ton Depot
+原：法罗群岛 Faeroes
+原：斯匹次卑尔根群岛 Spitzbergen
+原：楚科奇海 Chukotse Sea
+原：弗兰格尔岛 Vrangelya
+原：姆斯尔山崖 Leitir Mhuiseil
+原：洛亚尔峰 Loyal
+原：巴伦 Burren
+原：伦敦德里市 Londonderry
+原：西部群岛 Western Isles
+原：南尤伊斯特岛 South Uist
+原：本贝丘拉岛 Benbecula
+原：戈尔韦 Galway
+原：利斯坎诺 Liscannor
+原：阿莱恩岛 Árainn
+原：伊尼斯梅因岛 Inis Meáin
+原：伊尼斯奥里尔岛 Inis Oírr
+原：阿伦群岛 Aran Islands
+原：香农 Shannon
+原：朗德斯通 Roundstone
+原：皮克山区 Peak District
+原：舞礁 Dancing Ledge
+原：斯沃尼奇镇 Swanage
+原：贝克尔斯村 Beccles
+原：诺里奇 Norwich
+原：韦托 Veytaux
+原：罗什德内山 Rochers de Naye
+原：北肯特低地 North Kent Downs
+原：独树丘 One Tree Hill
+原：阿利金山 Beinn Alligin
+原：托里登 Torridon
+原：花谷森林 Flowerdale Forest
+原：奥克尼群岛 Orkney
+原：梅肖韦古墓 Maes Howe
+原：锡利群岛 Scilly Isles
+原：多得山 Dod Hill
+原：雷德斯代尔 Redesdale
+原：贝尔希尔劳 Bellshiel Law
+原：萨顿胡 Sutton Hoo
+原：德本河 River Deben
+原：卡瑟尔乔曼 Cathair Chomain
+原：利特里姆 Leitrim
+原：斯莱戈 Sligo
+原：罗斯康芒 Roscommon
+原：梅奥 Mayo
+原：利默里克 Limerick
+原：斯基伯林 Skibbereen
+原：加劳恩山脉 Garraun
+原：查纳峰 Bin Chuanna
+原：基拉里半岛 Killary
+原：罗斯路 Rosroe
+原：韦斯特波特 Westport
+原：克罗帕特里克山 Croagh Patrick
+原：穆雷斯艾格里 Mureisc Aigli
+原：姆威尔雷山 Mweelrea
+原：杜湖/黑湖 Doo Lough/Black Lough
+原：路易斯堡 Louisburgh
+原：德尔斐庄园 Delphi Lodge
+原：斯特罗帕布埃山口 Stroppabue Pass
+原：格兰基恩河 Glankeen River
+原：鲍兰森林 Forest of Bowland
+原：里布尔河 the Ribble
+原：伦河 the Lune
+原：巴特米尔 Buttermere
+原：布里伯利湖 Bleaberry Tarn
+原：红矛峰 Red Pike
+原：高阶峰 High Stile
+原：高岩峰 High Crag
+原：肯菲格 Kenfig
+原：米德尔塞克斯 Middlesex
+原：阿拉斯 Arras
+原：凯西克 Keswick
+原：斯科费尔峰 Scafell
+原：洛多尔瀑布 Lodore Falls
+原：斯凯尔瀑布 Scale Force
+原：莫斯瀑布 Moss Force
+原：贝里圣埃德蒙兹 Bury St Edmunds
+原：奥尔顿 Alton
+原：莫赫悬崖 Cliffs of Moher
+原：切德峡谷 Cheddar Gorge
+原：埃文峡谷 Avon Gorge
+原：北奇德奥克村 North Chideock
+原：布里德波特 Bridport
+原：多尔切斯特 Dorchester
+原：泰伯恩刑场 Tyburn
+原：金斯威 Kingsway
+原：威塞克斯丘陵 Wessex Downlands
+原：威腾汉姆坡 Wittenham Clumps
+原：鸽舍 Dove Cottage
+原：布兰兹比府 Brandsby Hall
+原：达拉谟 Durham
+原：格里塔河 River Greta
+原：柯卡汉姆 Kirkham
+原：伊德里斯峰 Cadair Idris
+原：纽堡修道院 Newburgh Priory
+原：达拉谟大教堂 Durham Cathedral
+原：库珀山 Copper Hill
+原：丹海山 Denhay Hill
+原：杰恩山 Jan's Hill
+原：伯顿布拉德斯托克 Burton Bradstock
+原：切瑟尔海滩 Chesil Bank
+原：邓步尔 Dumble
+原：奥克门特 Okement
+原：北康沃尔 North Cornish
+原：休尔文山 Suilven
+原：奥福德角 Orford Ness
+原：斯科尔特海角 Scolt Head
+原：布莱克尼角 Blakeney Point
+原：邓杰内斯角 Dungeness
+原：阿伯丁 Aberdeen
+原：福维 Forvie
+原：辛普森沙漠 Simpson Desert
+原：邓洛恩海湾 Dun Loughan Bay
+原：普尔 Poole
+原：苏必利尔湖 Lake Superior
+原：尤尔河 the Ure
+原：斯韦尔河 the Swale
+原：蒂斯湾 the Tees
+原：莫克姆 Morecambe
+原：绍森德 Southend
+原：金斯顿 Kingston
+原：阿伯多维 Aberdovey
+原：塔克拉玛干沙漠 Taklamakan Desert
+原：布兰克索姆山脊 Branksome Chine
+原：马莫尔斯山 Mamores
+原：奥尔河 River Ore
+原：维多利亚大沙漠 Great Victoria
+原：克孜勒库姆沙漠 Kizil Kum
+原：莫哈韦沙漠 Mojave Desert
+原：卡拉哈里 Kalahari
+原：恩布尔顿 Embleton
+原：切维厄特山 Cheviot massif
+原：金斯林 King's Lynn
+原：霍尔克姆湾 Holkham Bay
+原：索恩汉姆森林 Thornham Woods
+原：安蒂波迪斯群岛 Antipodes Islands
+原：达格南 Dagenham
+原：科利顿 Coryton
+原：伍德姆沃尔特村 Woodham Walter
+原：荒野之地 The Wilderness
+原：布莱奈 Blaenau
+原：邓尼奇 Dunwich
+原：索厄 Soay
+原：莱恩登 Laindon
+原：桑德斯利 Thundersley
+原：普利皮阿特 Pripiat
+原：切尔默河 River Chelmer
+原：莫尔登 Maldon
+原：丹吉半岛 Dengie Peninsula
+原：黑河 the Blackwater
+原：克劳奇河 the Crouch
+原：蒂灵厄姆 Tillingham
+原：布拉德韦尔 Bradwell
+原：圣切德修道院 St Cedd's
+原：拉斯廷厄姆村 Lastingham
+原：斯泰弗顿橡树林 Staverton Thicks
+原：彼得伯勒 Peterborough
+原：斯坦福德 Stamford
+原：卡德伯里 Cadbury
+原：格拉斯顿伯里 Glastonbury
+原：金德瀑布 Kinder Downfall
+原：莱迪鲍尔水库 the Ladybower reservoir
+原：班福德村 the village of Bamford
+原：梅尔南塔尔马坎 Meall nan Tarmachan
+原：塔曼拉塞特 Tamanrasset
+原：霍加尔山 Hoggar Mountains
+原：查拉曼山谷 Chalamain Gap
+原：班福德边缘 Bamford Edge
+原：莫利赫 Morlich
+原：圣基尔达岛 St Kilda
+原：黑山 Black Mountains
+原：阿德纳默亨半岛 Ardnamurcha
+原：莫纳利亚山 Monadhliaths
+原：诺福克湖区 Norfolk Broads
+原：瓦伊河 the Wye
+原：沃什湾 the Wash
+原：达特穆尔高地 Dartmoor

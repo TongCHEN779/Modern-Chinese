@@ -1,0 +1,208 @@
+# 第七章 条件的变化（三）　等呼对韵母的影响
+原：等呼对韵母的影响，主要有三种情况：(一)韵头u]iu]与韵尾[m]的异化；(二)韵头[i]与韵尾[i]的异化；(三)韵头[i][y]使主要元音前化。分别叙述如下：
+
+# （一）韵头[u][iu]与韵尾[m]的异化
+原：如上文卷上第一章所述，春秋时代侵部字有合口一等和合口三等。合口一等的韵母是[uəm],合口二等的韵母是[oəm],合口三等的韵母是[uəm]，到了战国时代，这些字分化为冬部，这就是：[uəm]→[um][u];[oəm][om][eu];[uəm][um][u]。这是一种异化作用，因为[u][o][iu]([y])都是圆唇元音，[m]是唇音，唇与唇有矛盾，所以韵尾转化为[n]。例如：
+原：例字　春秋音　战国音
+原：冬　[tuəm]　[tun]
+原：农　[nuəm]　[nun]
+原：宗　[tsuəm]　[tsun]
+原：宋　[suəm]　[sun]
+原：中　[tuəm]　[tiun]
+原：宫　[kuəm]　[kiun]
+原：虫　[duəm]　[dug]
+原：螽　[tuem]　[t iun]
+原：终　[tuem]　[t un]
+原：忡　[tu]　[t‘iun]
+原：穷　[guəm]　[giun]
+原：冲　[duəm]　[dun]
+原：躬　[kiuəm]　[kiun]
+原：戎　[nuəm]　[niun]
+原：融　[λenm]　[λuη]
+原：:　[t uəm]　[t un]
+原：众　[tuəm]　[t un]
+原：崇　[dzuəm]　[dzun]
+原：风　[puəm]　[pun]
+原：豐　[puəm]　[pun]
+原：隆　[liuəm]　[lun]
+原：仲　[duəm]　[dun]
+原：降　[xoəm]　[xeun]
+原：绛　[koəm]　[keun]
+原：侬　[nuəm]　[niun]
+原：浓　[nuəm]　[niun]
+
+# （二）韵头[i]与韵尾[i]的异化
+原：(1)佳皆韵的发展　佳皆韵在隋唐时代读[ai]，今汉口、长沙、广
+原：州、厦门、潮州、福州等地仍读[ai]，北方话在《中原音韵》时代于见系开口字插进了韵头[i]，成为[iai]，今成都、梅县仍一部分字读[iai]，但是由于韵头[i]和韵尾[i]的矛盾，今北京、济南、西安、太原等地读[ie]或[ia]，韵尾[i]消失了。现在把隋唐、元代、今汉口、成都、北京列表比较如下：
+注：县仍一部分字读[iai]：成都声母读[t,te,c],梅县声母读[k,k,h]。
+原：例字　隋唐音　元代音　汉口　成都　北京
+原：皆　[kai]　[kiai]　[kai]　[tciai]　[teie]
+原：阶　[kai]　[kiai]　[kai]　[tciai]　[teie]
+原：街　[kai]　[kai]　[kai]　[kai]　[teie]
+原：佳　[kai]　[kia]　[teia]　[teia]　[teia]
+注：　[kai]　[kia]：“佳”字读[kia]是例外。但“佳”读如“家”，在南北朝某些方言里已经是这样了。
+原：解　[kai]　[kai]　[kai]　[teiai]　[teie]
+原：界　[kai]　[kai]　[kai]　[teiai]　[teie]
+原：介　[kai]　[kiai]　[kai]　[teiai]　[tcie]
+原：戒　[kai]　[kai]　[kai]　[tciai]　[teie]
+原：鞋　[xai]　[xai]　[xai]　[xai]　[cie]
+原：蟹　[xai]　[xai]　[xai]　[cai]　[eie]
+原：懈　[kai]　[xai]　[xai]　[cai]　[eie]
+原：械　[xai]　[xai]　[kai]　[tciai]　[eie]
+原：邂　[xai]　[xai]　[xai]　[eai]　[eie]
+原：隘　[ai]　[iai]　[nai]　[nai]　[ai]
+注：]　[nai]　[ai]：“隘”字北京读[ai]是例外。
+原：涯　[nai]　[ai]　[nai]　[gai]　[jia]
+原：崖　[nai]　[ai]　[nai]　[nai]　[jia]
+注：　[nai]　[jia]：“崖”字直到1932年还读[jiai]，见于白涤洲《国音常用字汇》。
+原：今京剧于这类字仍读[tciai,tiai,ciai,iai]是保存《中原音韵》的旧音。
+原：(2)齐祭韵的发展　齐祭韵在隋唐时代读[æi,uæi]，到了元
+注：齐祭韵的发展：厦门齐祭韵字多读[e],其读[i][][ue]者是例外。
+原：代，简化为[i]，解决了韵头[i]和韵尾[i]的矛盾。另一种发展则是取消韵头[i]，例如广州话发展为[ei]，厦门话发展为[e]。兹将隋唐、元代、今北京、广州、厦门列表比较如下：
+原：例字　隋唐音　元代音　北京　广州　厦门
+原：蔽　[piæi]　[pi]　[pi]　[pei]　[pe]
+注：i]　[pi]　[pi]：北京方式最普遍，如济南、西安、太原、汉口、成都、扬州、苏州、长沙都是北京方式。
+原：敝　[biæi]　[pi]　[pi]　[pei]　[pe]
+原：闭　[piæi]　[pi]　[pi]　[pei]　[pi]
+原：批　[piæi]　[pi]　[pi]　[pai]　[pue]
+原：迷　[miæi]　[mi]　[mi]　[mei]　[be]
+原：米　[miæi]　[mi]　[mi]　[mei]　[bi]
+原：低　[tiæi]　[ti]　[ti]　[tei]　[te]
+原：底　[tiæi]　[ti]　[ti]　[tei]　[ti]
+原：帝　[tiæi]　[ti]　[ti]　[tei]　[te]
+原：第　[diæi]　[ti]　[ti]　[tei]　[te]
+原：弟　[diæi]　[ti]　[ti]　[tei]　[te]
+原：提　[diæi]　[t‘i]　[t‘i]　[t‘ei]　[te]
+原：题　[diæi]　[t‘i]　[t‘i]　[tei]　[te]
+原：梯　[tiæi]　[t‘i]　[t‘i]　[tei]　[te]
+原：体　[tiæi]　[t‘i]　[t‘i]　[t‘ei]　[te]
+原：蹄　[diæi]　[t‘i]　[t‘i]　[tei]　[te]
+原：泥　[niæi]　[ni]　[ni]　[nei]　[nī]
+原：犁　[liæi]　[li]　[li]　[lei]　[le]
+原：礼　[liæi]　[li]　[li]　[lei]　[le]
+原：丽　[liæi]　[li]　[li]　[lei]　[le]
+原：厉　[læi]　[li]　[li]　[lei]　[le]
+原：继　[kiæi]　[ki]　[tei]　[kei]　[ke]
+原：稽　[kiæi]　[ki]　[tei]　[kei]　[ke]
+原：鸡　[kiæi]　[ki]　[tei]　[kei]　[ke]
+原：9
+原：际　[tsiæi]　[tsi]　[tei]　[t∫ei]　[tse]
+原：计　[kiæi]　[ki]　[tei]　[kei]　[tse]
+原：济　[tsiæi]　[tsi]　[tei]　[t∫ei]　[tse]
+原：齐　[dziæi]　[tsi]　[tei]　[t∫ei]　[tse]
+原：妻　[tsiæi]　[tsi]　[tei]　[t∫ei]　[tse]
+原：契　[kiæi]　[k‘i]　[tei]　[kei]　[k‘e]
+原：启　[kiæi]　[k‘i]　[tei]　[kei]　[ke]
+原：系　[xiæi]　[xi]　[ei]　[hei]　[he]
+原：繫　[xiæi]　[xi]　[ei]　[hei]　[he]
+原：西　[siæi]　[si]　[ei]　[∫ei]　[se]
+原：细　[siæi]　[si]　[ei]　[∫ei]　[se]
+原：洗　[siæi]　[si]　[ei]　[∫ei]　[se]
+原：艺　[niæi]　[i]　[ji]　[nei]　[ge]
+
+# （三）韵头[i][y]使主要元音前化
+
+# （1）麻韵齐齿呼、戈韵齐撮呼的元音前化
+原：麻韵在隋唐时代读[a]，元代麻韵齐齿字分化出来，成为车遮韵，读[e]，到了清代，受卷舌声母的影响，麻韵齐齿知照系字又分化出来，读[ə]。这是因为韵头[i]是前元音，影响到后面的元音发音部位也向前移了。现在以隋唐音、元代音、今北京音、苏州音、成都音列表比较如下：
+原：例字　隋唐音　元代音　北京　苏州　成都
+原：爹　[tea]　[tie]　[tie]　[tia]　[tie]
+原：姐　[tsia]　[tsie]　[teie]　[tsia]　[teie]
+原：且　[tsia]　[tsie]　[teie]　[tsia]　[teie]
+原：些　[sia]　[sie]　[cie]　[si]　[si]
+注：]　[cie]　[si]：“些”字苏州、成都读[si]是例外。
+原：邪　[zia]　[sie]　[eie]　[zia]　[eie]
+原：嗟　[tsia]　[tsie]　[tcie]　[tsia]　[tcie]
+注：tsie]　[tcie]：“嗟”又读[tye]。
+原：写　[sia]　[sie]　[cie]　[sia]　[cie]
+原：泻　[sia]　[sie]　[eie]　[sia]　[cie]
+原：谢　[zia]　[sie]　[cie]　[za]　[eie]
+原：爷　[jia]　[jie]　[jie]　[hia]　[jie]
+原：耶　[jia]　[jie]　[jie]　[hia]　[jie]
+原：也　[jia]　[je]　[jie]　[ha]　[jie]
+原：野　[jia]　[jie]　[jie]　[hia]　[jie]
+原：夜　[ja]　[jie]　[jie]　[hia]　[jie]
+原：(以上精系及喻母)
+原：遮　[teia]　[teie]　[tșə]　[tso]　[tse]
+原：者　[teia]　[teie]　[tșə]　[tse]　[tse]
+注：　[tșə]　[tse]：苏州“者”读[tse],“扯”读[tse],是例外。
+原：蛇　[dzia]　[eie]　[eə]　[zo]　[se]
+原：奢　[eia]　[eie]　[eə]　[so]　[se]
+原：赊　[eia]　[eie]　[ə]　[so]　[se]
+原：车　[teia]　[teie]　[tșə]　[tso]　[tse]
+原：扯　[teia]　[teie]　[te]　[tse]　[tse]
+原：捨　[eia]　[cie]　[sə]　[so]　[se]
+原：舍　[eia]　[eie]　[eə]　[so]　[se]
+原：社　[zia]　[eie]　[eə]　[zo]　[se]
+原：射　[dzia]　[cie]　[şə]　[zo]　[se]
+原：惹　[nia]　[rie]　[eə]　[za]　[ze]
+原：(以上知照系)
+原：由上表可以看出，只有苏州话精系字和喻母字保存了隋唐韵母ia]，其余都变了。成都话在这方面接近《中原音韵》的读音，因为一律读车遮韵[e]。
+原：戈韵开口三等“茄”字，合口三等“靴”、“瘸”字也依照这个发展规律，由[ia][ua]变为[ie][ye]。
+原：例字　隋唐音　元代音　北京　苏州　成都
+原：茄　[gia]　[tee]　[tee]　[ga]　[teie]
+原：靴　[xua]　[eye]　[eye]　[eio]　[eye]
+原：瘸　[giua]　[tcye]　[tye]　[teye]
+
+# （2）月屑薛业怙葉韵的元音前化
+原：月韵在隋唐时代读[iet,uet,屑韵在隋唐时代读[iæt,uæt],薛韵在隋唐时代读[iæt,iuæt],业韵在隋唐时代读[iep]，怙韵在隋唐时代读[iæp],葉韵在隋唐时代读[æp]。到了元代，一律转化为[e，ye]。到了明代，除知照系字外，也都读[ie，ye]。这也是元音前化。例如：
+原：例字　隋唐音　元代音　今北京
+原：鳖　[piæt]　[pie]　[pie]
+原：别　[bæt]　[pie]　[pie]
+原：撇　[pæt]　[pie]　[pie]
+原：灭　[miæt]　[mie]　[mie]
+原：跌　[diæt]　[tie]　[tie]
+原：蝶　[diæp]　[tie]　[tie]
+原：叠　[diæp]　[tie]　[tie]
+原：帖　[t‘iæp]　[t‘ie]　[t‘ie]
+原：铁　[tiæet]　[t‘ie]　[t‘ie]
+原：捏　[niæt]　[nie]　[nie]
+原：猎　[læep]　[lie]　[lie]
+原：列　[liæp]　[lie]　[lie]
+原：劣　[luæt]　[lye]　[le]
+注：]　[lye]　[le]：北京“劣”字读[lie]是例外，今西安读[lye]。
+原：接　[tsiæp]　[tsie]　[tcie]
+原：结　[kiæt]　[kie]　[teie]
+原：杰　[giæt]　[kie]　[tcie]
+原：节　[tsiæt]　[tsie]　[teie]
+原：洁　[kiæt]　[kie]　[tcie]
+原：截　[dziæt]　[tsie]　[tcie]
+原：切　[tsiæt]　[tsie]　[teie]
+原：歇　2　[xiet]　[xe]　[cie]
+原：协　[xiæp]　[xie]　[eie]
+原：血　[xiuet]　[xie]　[eye]
+注：xiuet]　[xie]：“血”字《中原音韵》读[xie]是例外。
+注：　[xie]　[eye]：今北京白话也说[ie]。
+原：泄　[sæt]　[sie]　[eie]
+原：噎　[?iæt]　[jie]　[je]
+原：葉　[jæp]　[jie]　[jie]
+原：业　[niep]　[jie]　[jie]
+原：绝　[dzæt]　[tsye]　[teye]
+原：怯　[kiep]　[kie]　[te‘e]
+原：掘　[giuet]　[kye]　[teye]
+原：缺　[kuæt]　[k‘ye]　[teye]
+原：薛　[sæt]　[sie]　[eye]
+注：　[sie]　[eye]：“薛”是齐齿字，北京读[cye]是例外。今西安、汉口读[cie]。
+原：雪　[siuæt]　[sye]　[eye]
+原：悦　juæt]　[jye]　[jye]
+原：阅　[juæt]　[jye]　[jye]
+原：月　[niuet]　[jye]　[jye]
+原：越　[guet]　[jye]　[jye]
+
+# （3）药觉韵的元音前化
+原：这是近代晚起的变化，而且不很普遍。药韵齐齿字在隋唐时代读[ak]，到了元代，变为[au]；到了明清时代，变为[][au]；到了现代北京话里，除知照系字外，多数变为[ye]。觉韵在隋唐时代读[ok]，在宋代读[eak],到了元代，变为[au][au];到了明代，变为[au][u]。到了现代北京话里，觉韵见系字一律变为[ye]。
+注：多数变为[ye]：“药”“嚼”“脚”等字读[iau]，则是保存了元代的旧音。
+注：韵见系字一律变为[ye]：“壳”字读[iau]则是保存了元代的旧音。
+原：例字　隋唐音　元代音　今北京
+原：虐　[niak]　[jau]　[nye]
+原：略　[liak]　[liau]　[lye]
+原：却　[kiak]　[kau]　[teye]
+原：确　[kok]　[kau]　[tye]
+原：削(文言)[siak]　[siau]　[ye]
+原：学　[8ok]　[xiau]　[eye]
+原：岳　[gok]　[jau]　[jye]
+原：乐(音乐)[gok]　[jiau]　[jye]
+原：约　[?iak]　[jau]　[jye]
+原：角(文言）[kok]　[kiau]　[teye]
+原：觉　[kiau]　[teye]
+原：爵　[tsiak]　[tsiau]　[teye]
+原：鹊　[tsiak]　[tsiau]　[teye]

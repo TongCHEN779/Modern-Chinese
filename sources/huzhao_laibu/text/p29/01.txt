@@ -1,0 +1,249 @@
+# 人名索引
+原：A
+原：阿尔坎 F.Alcan F. 126
+原：阿尔诺 Arnauld 31,35,87,147
+原：阿奎那，托马斯 Thomas Aquinas 3,6—9,13,209
+原：阿里阿德涅 Ariadnes 163
+原：阿瑟，约恩 John Arthur 224
+原：阿洛伊(伊本·鲁世德) Averroes 5
+原：阿维森纳(伊本·西纳) Avicenna 5
+原：艾顿 E.J. Aiton 155
+原：艾梅丽 Amelie 154
+原：艾森可夫，保罗 Paul Eisenkopf 175
+原：安瑟伦 Anselm 200
+原：奥尔登伯格，亨利 HenryOldenburg 126
+原：奥菲斯 Orpheus 10,11
+原：奥古斯丁 Augustine 3,9,10,133,188,210,211,213,217
+原：奥古斯都 Augustus 3,149,152
+原：奥斯滕斯，雅各布 JacobOstens 42
+原：B
+原：巴吕齐 Baruzi 126,150
+原：巴特勒，乔瑟夫(巴特勒主教） BishopButler 189
+原：白晋 Joachim Bouvet 11—13,18,29—31,132,135—137,140,142,143,145—147,155,156,159—161,163—167,169,170,174,188,197,198,204,205,208,217,220
+原：柏拉图 Plato 5,6,9—12,19,120,191,192,205,213,227
+原：柏应理 PhilippeCouplet 22,125,144,182,216,217
+原：拜尔 Bayle 104,178,190,205,206
+原：贝朗，康拉德·巴索尔德 ConradBartholdBehrens 159
+原：彼得大帝 Peter theGreat 50,134,151,152,228
+原：毕达哥拉斯 Pythagoras 10—12
+原：毕诺，维吉尔 Virgile Pinot 32,34—36,168,190
+原：宾，威廉 William Penn 203
+原：伯夫，阿尔伯特 Albert Burgh 43
+原：伯里埃，保罗 Paul Beurrier 11,12
+原：伯纳德，爱德华 EdwardBernard 160
+原：伯内特，托马斯 Thomas Burnett 133,148,149
+原：伯尼特，吉尔伯特 Gilbert Burnet 148,149
+原：博吉斯 Borges 58
+原：博斯，巴托洛梅乌斯 Bartholomaeus des Bosses 50,132
+原：博斯，德斯 Des Bosses 213—215
+原：博因堡，约翰·克里斯蒂·冯 Baron Johnn Christian von Boineberg 126,127
+原：布尔歇，路易斯 Louis Bourget 134
+原：布拉特，汉斯-斯蒂芬 Hans-Stephan Brather 129,153,154,204
+原：布里农，玛丽 Marie de Brinon 175
+原：布伦瑞克的公爵鲁道夫 Duke Rudolphof Brunswick 134
+原：布罗索 Brosseau 125
+原：布内格，赫伯特 Herbert Brege 117
+原：C
+原：陈荣捷 Wing-Tsit Chan 20—22,26,216
+原：成吉思汗 ChinggisKhan 18
+原：D
+原：达·伽马,瓦斯科 Vasco da Gama 5
+原：达斯卡尔，马塞洛 MarceloDascal 102,162
+原：达斯卡尔 Dascal 162,163
+原：丹尼尔 Daniel Papebroch 27,144,150
+原：德尔图良 Tertullian 191
+原：德范克，约翰 John DeFrancis 165
+原：德里格 Feodorico Pedrini 29
+原：德蒙塞，勒内-亨利 René-HenrideCrux deMonceaux 176
+原：狄奥尼修斯 Dionysius 10,191
+原：迪唐斯 Dutens 149,155,161,183,188
+原：杜德美 PierreJartoux 29,134,154
+原：多尔衮 Dorgon 18
+原：E
+原：铎罗，查尔斯·托马斯 Charles Maillard de Tournon 36
+原：俄狄浦斯 Oedipus 11
+原：恩格斯 Engels 193
+原：恩斯特，兰格拉夫 LandgrafErnst von Hessen-Rheinfalls 141,211
+原：F
+原：斐拉莱特 Philalethe 90
+原：费奇诺，马尔西略 Marsilio Ficino 10
+原：冯塔尼-佩里森，保罗 PaulPellisson-Fontanier 131,150
+原：冯友兰 FungYu-la 20,21
+原：弗朗克，奥古斯都·赫尔姆努斯 Augustus HermannusFrancke 149,152
+原：伏尔泰 Voltaire 70,178
+原：伏羲 Fuxi 12,13,20,22,30,135,165—167
+原：福柯 Foucault 58
+原：福西厄斯，艾萨克 Isaac Vossius 30,31
+原：G
+原：该隐 Cain 30
+原：高本汉(珂罗倔伦) Karlgren 25
+原：哥伦布 Columbus 5
+原：格拉斯赫尔茨，艾米丽 EmilyGrosholz 120
+原：格里尔 Guerrier 152
+原：格洛孝滋 Grosholz 205
+原：郭弼恩 Charles LeGobien 141
+原：H
+原：哈纳克 Aldolf von Harnack 149,153,154
+原：海德格尔，马丁 Martin Heidegger 110
+原：海姆，迈克尔 Michael Heim 110,134,149
+原：含 Ham 30
+原：合，雅各 Jacob Hop 148
+原：何丙郁 Ho PengYoke 158,166
+原：赫胥黎，阿道斯 Aldous Huxley 9
+原：黑格尔 Hegel 193
+原：洪若翰 Jean de Fontaney 136,216
+原：忽必烈汗 KublaiKhan 4
+原：怀特海 Whitehead 193
+原：霍伊维尔，格尔德 Gerd van Heuvel 134
+原：霍伊维尔 Heuvel 134
+原：J
+原：基尔希 Kirch 134
+原：基尔希基尔德，特弗里德 Gottfried Kired 134
+原：基歇尔,阿塔纳修 AthanasiusKircher 11,12,17,126,130,197
+原：吉,爱德华 Eduard Gee 149
+原：加尔文 Chauvin 175
+原：杰利，尼古拉斯 NicholasJelley 86
+原：K
+原：卡素朋，伊萨克 IsaacCasaubon 11
+原：卡泽,塞萨尔 Cesar Caze 134
+原：考尔巴赫，弗里德里希 Friedrich Kaulbach 120
+原：科尔贝特 Colbert 169
+原：科尔伯特,吉恩·巴蒂斯特 Jean Baptiste Colbert 156,169
+原：科尔特斯，赫尔南 Hernan Cortes 5
+原：科汉斯基，亚当 Adam Kochanski 132
+原：科雷尔，福彻德 FoucherdeCoreil 127,152,228
+原：克莱门特十一世 Clement XI 36,227
+原：克雷，埃德温·范 Edwin Van Kley 29
+原：孔泰，路易斯·乐 Louis Le Comte 125
+原：寇瑟尔特 Kortholt 167,183
+原：库克，丹尼尔 DanielJ.Cook 49,50,182,193
+原：L
+原：拉赫，唐纳德 DonaldLach 3,4,6,49,147,149—151,155
+原：拉克罗兹 Maturin Veyssière LaCroze 164,165,167,198
+原：拉鲁贝尔，西门 Simon de la Loubère 125,170
+原：拉罗克，丹尼尔 DanielLarroque 140
+原：拉罗克 Larroque 161
+原：莱福特，弗朗索 FrancoisLefort 152
+原：赖利，帕特里克 PatrickRiley 62,178,199,203,204
+原：雷蒙(德雷蒙),尼古拉斯·德 Nicholasde Remond 50,183
+原：李约瑟 JosephNeedham 25,158,192,193,205
+原：里奥，多米尼克 DominickIorio 189
+原：理雅各 JamesLegge 20,189
+原：利安当 Antoione de Sainte-Marie(Antonio Caballero a Santa-Maria) 125,182—184,187,188,191,214,216,217
+原：利玛窦 MatteoRicci 13,17,18,28,32—34,37,168,182,215
+原：梁宏仁 Artus de Lionne 190
+原：龙华民 Nicholas Longobardi 31,125,182—184,187,188,191,193,216—218
+原：卢多尔夫，海因里希·威廉 HeinrichWilhelmLudolf 152
+原：卢多尔夫，希布 HiobLudolf 134,160
+原：卢瑟福 Rutherford 58,68,70,71,110
+原：鲁保禄 Paul Rule 23
+原：鲁道夫，恩诺 EnnoRudolph 117,147
+原：鲁西德，伊本(阿维洛伊) IbnRushd 5
+原：陆伯嘉 Brocard 29
+原：路易十四 LouisXIV 5,126,127,156
+原：罗思文,小亨利 HenryRosemontJr 21,22,49,50,158,182,193
+原：罗素-库迪拉特 Russell-Couturat 55
+原：洛克，约翰 John Lock 44
+原：M
+原：马尔凯蒂，安尼巴尔 Annibal Marchetti 213
+原：马格里尔，沃尔德 WoldemarGuerrier 134
+原：马格努斯 MagnusWedderkopf 64,68
+原：马可·波罗 Marco Polo 4
+原：马勒伯朗士,尼古拉 NicholasMalebranche 31,60,79,80,87,125,183,189,190, 193,207
+原：马里亚尼 Mariani 143
+原：马利亚贝基，安东尼 Antoine Magliabechi 150
+原：马修斯 Matthews 21,198,216
+原：麦克雷，罗伯特 RobertMcrae 86,87
+原：梅尔，康拉德 KonradMel 149
+原：梅耶尔，格哈德 GerhardMeier 211
+原：梅佐 P.des Mazeaux 190
+原：美世 Mercer 198
+原：门泽尔 Mentzel 164,165
+原：蒙田，米歇尔·德 MicheldeMontaigne 14—16,39,44,45
+原：孟德卫 David Mungello 23,28—31,125,182,190,197,219
+原：米兰米克，乔治 GeorgeMinamiki 31,34,37
+原：米勒，安德烈亚斯 AndreasMüller 130,131,155,164,189
+原：闵明我 ClaudioPilippo Grimaldi 132,135,137,139,144—147,150,151,155, 159—161
+原：摩尼 Mani 3,66,184
+原：摩西 Moses 10,11,190
+原：莫雷尔，安德烈亚斯 AndreasMorell 152
+原：莫雷尔 Morell 142,148
+原：默克尔，弗兰兹·鲁道夫 FranzRudolfMerkel 147—150,175
+原：默瑟，克里斯蒂亚 Christia Mercer 14
+原：N
+原：南怀仁 Ferdinand Verbiest 28,29,157
+原：牛顿 Newton 207
+原：努尔哈赤 Nurhaci 18
+原：诺亚 Noah 11,12,30,132,189
+原：欧尔班，费迪南德 FerdinandOrban 132,175
+原：欧几里得 Euclid 4,28,29
+原：P
+原：帕斯卡 Pascal 31,32
+原：庞蒂皆瑞 Pondicherry 128
+原：培根，弗兰西斯 FrancisBacon 129,157,206
+原：普雷休斯,文森特 Vincent Placcius 149
+原：普鲁塔克 Plutarch 15
+原：Q
+原：秦家懿 Julia Ching 134,219
+原：诠释(赫尔墨斯) Hermes 10—14,16
+原：S
+原：萨彻，汉斯 Hans Zacher 134
+原：塞缪尔 Samuel Chappuzeau 140
+原：赛义德，爱德华 Edward Said 127
+原：施罗克，卢卡斯 LucasSchrock 133,159
+原：施潘海姆，埃策希尔 EzechielSpanheim 198
+原：史景迁 JonathonSpence 12,28,29,33,34,37,38,139,143
+原：斯宾诺莎 Spinoza 8,26,36,38,40—48,50,51,55,56,60,69,73,80,85,86,97,107,111,119,189,190,217,221,222,227
+原：斯皮泽尔,戈特利布 GottliebSpitzel 11,159
+原：斯皮泽尔 Spizel 11,17,126,130,166
+原：苏菲 KurfürstinSophie 132,150,159,175,176,178
+原：苏拉特 Surat 128
+原：琐罗亚斯德 Zoroaster 10—12,30
+原：T
+原：泰奥菲勒 Theophile 84,89,90,99,104,107
+原：泰奥菲勒斯 Theophilus 192
+原：泰勒,查尔斯 Charles Taylor 224
+原：坦泽尔 Wilhelm Ernst Tentzel 134,150
+原：汤若望 JohannAdam Schall 28,157
+原：特里萨 Theresa 74
+原：特里斯梅季塔斯，赫尔墨斯 Hermes Trismegistus 10
+原：提维诺特，玛尔什代锡 Melchisedech Thevenot 139
+原：田浩 HoytTillman 24
+原：托兰德，约翰 JohnToland 133
+原：托马修斯 Thomasius 198
+原：托尼迈，勒内-约瑟夫 René-JosepheTournemine 132
+原：W
+原：维德迈尔,丽塔 RitaWidmaier 155,159,162—164,166,167
+原：韦伯，约翰 John Webb 30,31
+原：维纳，菲利普 PhilipWiener 127,152,228
+原：维特森，尼古拉斯 NicholasWitsen 134,160
+原：卫匡国 MartinoMartini 30,125
+原：卫礼贤 Richard Wilhelm 21
+原：魏茨泽克，卡尔·弗里德里希·冯 Carl Friedrich von Weizsacker 117
+原：沃利斯，约翰 John Wallis 149
+原：沃特曼，约翰 John Waterman 134
+原：沃珠，安东尼 Antoine Verjus 49,50,132,140,145,151,163,205,206,215
+原：乌尔里希，赫尔佐格·安东 HerzogAnton Ulrich 152
+原：伍安祖 On-cho Ng 27
+原：X
+原：西马，尼古拉·阿戈斯蒂诺 NicolasAgostino Cima 133
+原：西纳，伊本(阿维森纳) Ibn Sina 5
+原：希波吕托斯 Hippolytus 3
+原：席文，纳丹 NathanSivin 138,157,158
+原：夏洛特，苏菲 SophieCharlotte 132
+原：夏皮罗,艾米 AmyShapiro 224
+原：雪堡的赫伯特主教 Lord Herbert of Cherbury 47
+原：Y
+原：雅布隆斯基，丹尼尔·恩斯特 Daniel ErnstJablonski 154
+原：亚当 Adam 11,30,132,155,161
+原：亚历山大的克莱门特 ClementofAlexandria 3,9
+原：耶利米 Jeremiah 10
+原：耶稣 Jesus 6,8,11—13,16—20,22—24,28—32,34,35,37,49,50,125,126,132—134,136,141—154,157,168,177,182,187,199,203,205,209,210,212,216,219,227,232
+原：以诺 Enoch 13,30
+原：殷铎泽，普罗斯佩罗 ProsperoIntercetta 125,126
+原：犹大 Judas 64
+原：Z
+原：詹启华 LionelJensen 17,23,28,33
+原：张诚 Jean Franucois Gerbillon 29
+原：中纳，乔安·雅各布·朱利叶斯 Johann JacobJulius Chuno 141,148,151,152
+原：宙斯 Zeus 21

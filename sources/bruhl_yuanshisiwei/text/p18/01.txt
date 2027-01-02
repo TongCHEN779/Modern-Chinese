@@ -1,0 +1,295 @@
+# 专名译音对照表
+原：Abipones 阿比朋人
+原：Adio 阿地奥人
+原：Africa, Central 中非
+原：Africa, East 东非
+原：Africa，Equatorial 赤道非洲
+原：Africa, South 南非
+原：Africa, West 西非
+原：Akele 艾凯里族
+原：Alcheringa 阿尔捷林加
+原：Aleutian Language 阿留申语
+原：Amatongo 亚马东果
+原：America, Central 中美洲
+原：America, North, Indians of 北美印第安人
+原：America, South 南美洲
+原：Andaman Isl. 安达曼群岛
+原：Angola 安哥拉
+原：Arungquiltha 阿龙魁尔塔
+原：Aruntas 阿龙塔人
+原：Ashanti 阿散蒂人
+原：Assyro-Babylonians 亚速巴比伦人
+原：Australian Aborigines 澳大利亚土
+原：Azande 阿赞迭人
+原：Aztecs 阿芝特克人
+原：Badi 巴地
+原：Bafioti 巴菲奥蒂人
+原：Baganda 巴千达人
+原：Bahima 巴希马人
+原：Baining 拜宁人
+原：Balogi 巴洛吉
+原：Bancroft, H. 班克洛弗特
+原：Bangala 班加拉人
+原：Ba-Nkuma 巴恩库马人
+原：Bantus 班图人
+原：Baralong 巴雷郎族
+原：Ba-Ronga 巴隆加人
+原：Basutos 巴苏陀人
+原：Ba-yaka 巴亚卡族
+原：Bengal 孟加拉
+原：Bennett， A. 宾尼特
+原：Bentley， Mrs. H.M. 宾特里夫人
+原：Bentley, W.H. 宾特里
+原：Bergaigne, A. 柏尔根
+原：Bergson， H. 柏格森
+原：Berkeley 贝克里
+原：Best, E. 柏斯特
+原：Bismark Archipelago 俾士麦群岛
+原：Boas, F. 伯阿斯
+原：Borneo 婆罗洲
+原：Bororo 波罗罗人
+原：Bosman 波斯曼
+原：Bougainville 布根维尔岛
+原：Brazil 巴西
+原：British Columbia 英属哥伦比亚
+原：Brooke, E. 布鲁克
+原：Brooke (Rajah) 布鲁克大公
+原：Brough Smyth 布劳·斯密特
+原：Brown, W.H. 白劳恩
+原：Brun 布伦
+原：Buin 布因
+原：Bushmen 布希曼人
+原：Caingua 该隐瓜人
+原：Calabar 卡拉巴尔
+原：California 加利福尼亚
+原：Callaway, C.H. 卡拉威
+原：Cameroons 喀麦隆
+原：Canada 加拿大
+原：Catlin, G. 凯特林
+原：Cavazzi 卡瓦茨
+原：Ceylon 锡兰
+原：Chaco 恰科
+原：Chamers, J. 乔梅尔斯
+原：Chamberlain，A. 钱伯兰
+原：Charlevoix 查理洼
+原：Cherokees 契洛基人
+原：China，Chinese 中国，中国人
+原：Chiriguanos 直利瓜尼人
+原：Churinga 珠灵卡
+原：Codrington, R.H. 柯德林顿
+原：Comte， A. 孔德
+原：Conant 柯南特
+原：Congo 刚果
+原：Couvade 库瓦迭
+原：Crawfuld 克劳福德
+原：Crooke, W. 克鲁克
+原：Cushing,F. 喀申
+原：Dacota 达科他人
+原：Dahomey 达荷美
+原：Dapper, O. 德柏尔
+原：Dayaks 达雅克人
+原：De Groot, J. J. M. 格罗特
+原：Dènè-Dindjié 地尼丁杰人
+原：Dennet, M. 邓尼特
+原：Dobrizhoffer，M. 多布尼茨霍菲尔
+原：Dorsey, A. 多尔赛
+原：Du Chaillu 杜·查鲁
+原：Durkheim, E. 杜尔克姆
+原：Edelfelt, E. D. 艾德费尔特
+原：Egypt 埃及
+原：Ehrenreich, P. 艾林芮希
+原：Ellis， A. B. 艾利斯
+原：Eskimo 爱斯基摩人
+原：Ewe-Language 埃维语
+原：Eylman， E. 艾依尔曼
+原：Eyre, E. J. 埃尔
+原：Fang 芳人
+原：Fetich, Fetish 灵物
+原：Fiji, Fijians 菲吉，菲吉人
+原：Fischer, G. A. 菲雪尔
+原：Fison 费松
+原：Fletcher，A. 弗勒捷尔
+原：Fox, C. E. 福克斯
+原：Frazer, J. 弗莱节尔
+原：Gaboon 加蓬河
+原：Gage 盖吉
+原：Gallatin 加拉丁
+原：Gatschet, A. 盖捷特
+原：Gillen 纪林
+原：Gordon， E. M. 戈登
+原：Gottschling， E. 戈特什林
+原：Grey, Geo. 格莱
+原：Grierson 格利尔森
+原：Guaranis 瓜拉尼人
+原：Guevara， T. 桂瓦拉
+原：Guiana 圭亚那
+原：Haddon， A. 海顿
+原：Hagen 哈根
+原：Hahn, Thos 韩
+原：Hartland 哈特兰
+原：Hawtrey 豪特利
+原：Hennepin 恩聂平
+原：Henry, V. 亨利
+原：Hertz, R. 赫茲
+原：Hetherwick 赫特维克
+原：Hewitt 赫维特
+原：Hidatsa 希达查人
+原：Hikuli 希库里
+原：Hill Tout 希尔·陶特
+原：Hopi 戈壁
+原：Hottentots 霍屯托茨人
+原：Howitt, A. W. 豪维特
+原：Hubert胡伯特
+原：Huichols 回乔尔人
+原：Hume 休谟
+原：Hurons 休伦人
+原：Igorots 伊哥洛人
+原：India, Indian Tribes 印度，印度的部
+原：Indian Archepelago 印度尼西亚
+原：Indo-China 印度支那
+原：Inhamba 英哈姆巴
+原：Initiation 成年礼
+原：Intichiuma 英迪修马
+原：Iroquois 易洛魁人
+原：Iruntarinia 伊隆塔利尼亚
+原：Itongo 伊东果
+原：Japan，Japanese 日本，日本人
+原：Java 爪哇
+原：Jetté, Fr. 热弟
+原：Jewitt, J. A. 杰维特
+原：Junod, H. A. 玖诺
+原：Kafirs卡弗尔人
+原：Kai 卡伊人
+原：Kant, I. 康德
+原：Kingsley, Mary 金斯黎小姐
+原：Kirengo 基林果
+原：Klamath 克拉马特人
+原：Kombo 柯姆波
+原：Korea 朝鲜
+原：Kourita 库利他
+原：Kruijt, A. C. 克雷特
+原：Kurdaitcha 库尔达伊恰
+原：Kurnai 库尔纳依人
+原：Kwei 鬼
+原：Lang， A. 恩德鲁·兰
+原：Laos 老撾
+原：Lapps 拉伯人
+原：Law of participation 互渗律
+原：Lawes, W. G. 劳斯
+原：Leibnitz 莱布尼茨
+原：Leonard, A. G. 列奥纳德
+原：Le Testu, G. 迪斯秋
+原：Lisoka 里佐卡
+原：Livingstone, D. 李文斯通
+原：Loango 罗安哥
+原：Local relationship 地方亲属关系
+原：Lumholtz, C. 鲁蒙霍尔茨
+原：Macdonald 麦克唐纳
+原：MacGee 马克吉
+原：Madagascar 马达加斯加
+原：Maier, H. 迈尔
+原：Malaya， Malays 马来亚，马来人
+原：Malebranche 马勒布朗士
+原：Mallery， G. 马列利
+原：Mandans 曼丹人
+原：Mansfeld, A. 曼斯菲尔德
+原：Maoris 毛利人
+原：Marimo 马利莫
+原：Marett 马利特
+原：Marshall Archipelago 马绍尔群岛
+原：Masoka 马卓卡
+原：Mathews, R. 麦秋斯
+原：Mauss 毛斯
+原：Meinhof, K. 敏霍夫
+原：Mexico 墨西哥
+原：Melanesians 美拉尼西亚人
+原：Micronesia 密克罗尼西亚
+原：Moffat 莫法特
+原：Moloki 莫洛基
+原：Mooney, J. J. 孟尼
+原：Monteiro 蒙泰罗
+原：Moquisies 莫亏纪
+原：Mossi 莫希人
+原：Motu 摩图族
+原：Muimu 穆伊木
+原：Mulogi 穆洛吉
+原：Mulungu 穆隆古
+原：Muzimu 穆齐木
+原：Namaquas 纳马奎人
+原：Narrinyeri 纳利涅利人
+原：Nassau, R. H. 纳骚
+原：Nekedzaltara 尼凯德查尔达拉
+原：Neuhauss, R. 纽豪斯
+原：New France 新法兰西(加拿大)
+原：New Guinea 新几内亚
+原：New Hebrides 新赫布里底群岛
+原：New Mexico 新墨西哥
+原：New Pomerania 新玻麦拉尼亚
+原：New South Wales 新南威尔士
+原：New Zealand 新西兰
+原：Nganga 恩甘加
+原：Nias 尼亚萨湖
+原：Nicobar Isl. 尼科巴群岛
+原：Nurtunja 鲁尔通涅
+原：Ondaqui 翁达克
+原：Orenda 奥连达
+原：Papua, Papuans 巴布亚，巴布亚人
+原：Paraguay 巴拉圭
+原：Parkinson, R. 巴金松
+原：Pechuël-Loesche 柏惠尔-勒舍
+原：Philipenes 菲律宾人
+原：Pia 彼亚族
+原：Polynesians 玻里尼西亚
+原：Powell 波威尔
+原：Quanza River 宽查河
+原：Queensland 昆士兰
+原：Ribot, Th. 瑞柏
+原：Rivers, W.H.R. 瑞维尔斯
+原：Rohde, E. 罗德
+原：Roscoe,J. 罗斯科伊
+原：Roth, W.E. 罗特
+原：Sagard， Fr. 萨加尔
+原：Samoa 萨摩亚
+原：San Cristoval 圣克立斯托巴尔
+原：Santals 散塔尔人
+原：Sarawak 沙捞越
+原：Saretas 萨利塔族
+原：Savage Island 塞威吉岛
+原：Schomburgk， R. 索蒙堡克
+原：Schoolcraft, H. R. 斯库尔克拉弗特
+原：Sierra Leone 悉拉雷奥尼
+原：Sioux, Siouans 苏茲人
+原：Skeat, W. W. 斯凯特
+原：Smithsonian Institute 斯密孙学院
+原：Socrates 苏格拉底
+原：Solomon Isl. 所罗门群岛
+原：Spencer, Herbert 赫伯特·斯宾塞
+原：Stevenson, Mrs. 斯蒂文森夫人
+原：Sumatra 苏门答腊
+原：Tamaur, Tamate 塔毛尔，塔麻提
+原：Tanna 塔讷岛
+原：Tarahumares 塔拉胡马尔人
+原：Tasmanians 塔斯马尼亚人
+原：Torres Straits 托列斯海峡
+原：Totem 图腾
+原：Turner 图涅尔
+原：Thurnwald, R. 杜恩瓦尔德
+原：Tylor, E. B. 泰勒
+原：Usener, H. 乌节尼尔
+原：Victoria 维多利亚(澳)
+原：Von Martius 马尔齐乌斯
+原：Von den Steinen 封·登·斯泰年
+原：Von de Wall 封·德·瓦尔
+原：Wachaga 瓦萨加人
+原：Wakan，Wakanda 瓦康，瓦康达
+原：Webster 韦伯斯特
+原：Westermann, D. 魏斯台尔曼
+原：Westermarck 魏斯特马克
+原：Wyatt，Gill 希尔·怀特
+原：Yahgans 耶更人
+原：Yakuts 亚库梯人
+原：Yaos瑶人
+原：Yoruba 约鲁巴人
+原：Zambesi 三比西河
+原：Zulu, Zulus 朱鲁人
+原：Zuñis 朱尼人

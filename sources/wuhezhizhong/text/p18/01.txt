@@ -1,0 +1,122 @@
+# 译名对照表
+表头：译名｜原名
+表行：阿尔维耶拉｜Goblet d’Alviela
+表行：阿伦特｜Hannah Arendt
+表行：阿纳诺｜Aynpo
+表行：安东尼｜Marcus Antonius
+表行：奥尔波特｜Gordon W. Allport
+表行：奥热罗｜Pierre-F.-C. Augereau
+表行：奥古斯都｜Augustus
+表行：巴拉斯｜Paul-F.-J. Barras
+表行：释迦牟尼｜Buddha
+表行：比劳－凡尔纳｜Billaud-Varennes
+表行：比希纳｜Ludwig Buchner
+表行：伯吉斯｜Watson Burgess
+表行：布尔热｜Paul Bourget
+表行：布朗热｜Georges Boulonger
+表行：布罗伊尔｜Josef Breuer
+表行：布吕尔｜Bréal
+表行：达维｜Davey
+表行：达武｜Louis-Nicolas Davout
+表行：戴鲁莱德｜Paul Deroulede
+表行：丹东｜Georges Danton
+表行：德哈考特｜D’Harcout
+表行：德布瓦｜Collot d’Herbois
+表行：德思福斯｜Admiral Desfosses
+表行：德穆兰｜Camille Des Monlins
+表行：德索布｜Desaubes
+表行：德拉卢｜Delarue
+表行：狄摩西尼｜Dernosthenes
+表行：迪尔凯姆｜Emile Durkheim
+表行：朱利安·费利克斯｜Julian Felix
+表行：弗洛姆｜Erich Fromm
+表行：弗洛伊德｜Sigmund Freud
+表行：伏尔泰｜Francois M. A. Voltaire
+表行：阿道夫·吉约｜Adolphe Gulliot
+表行：戈宾诺｜Joseph-Arthur de Gobineau
+表行：贝拉·德·格拉热｜Bérard des Glajenx
+表行：格兰维尔｜Joseph Glanvill
+表行：龚古尔兄弟｜Edmond & Jule Goncourt
+表行：华莱士｜Alfred Wallace
+表行：赫拉克利特｜Heracleitus
+表行：赫利奥加巴勒｜Heliogabalus
+表行：霍尔姆斯｜Oliver W. Holmes
+表行：荷马｜Homer
+表行：加里波第｜Giuseppe Garilbaldi
+表行：加瓦尔尼｜Paul Gavarni
+表行：成吉思汗｜Ghergis Khan
+表行：凯撒｜Cæsar
+表行：科拉蒂尼｜Enrico Corradini
+表行：科佩｜Francois Coppee
+表行：克列孟梭｜Georges Clemenceau
+表行：哥伦布｜Christopher Columbas
+表行：孔代｜The Great Conde
+表行：孔斯坦｜Ernest Constans
+表行：库东｜Georges Couthon
+表行：库朗热｜Fustel de Coulange
+表行：拉肖｜Lachaud
+表行：拉马丁｜Alphonse de Lamartine
+表行：拉维斯｜Lavisse
+表行：拉扎斯菲尔德｜Paul F. Lazarsfeld
+表行：兰｜Ramband
+表行：兰克｜Otto Rank
+表行：勒南｜Ernest Renan
+表行：勒絮尔｜Daniel Lesueur
+表行：雷恩｜Christopher Wren
+表行：雷赛布｜Ferdinand de Lesseps
+表行：李凯尔特｜Heinrich Rickert
+表行：利德莱尔｜Emil Lederer
+表行：路易十四｜Louis XIV
+表行：路易十八｜Louis XVIII
+表行：路易·拿破仑｜Louis Napolon
+表行：路德｜Martin Luther
+表行：卢梭｜J.-J. Rousseau
+表行：罗伯斯庇尔｜Lord Wolseley
+表行：罗斯｜E. A. Ross
+表行：马拉｜Marat
+表行：马雷｜Hugues-B. Maret
+表行：马塞纳｜Andre Massena
+表行：梅因｜Henry Maine
+表行：麦考利｜Thomas B. Macaulay
+表行：麦克道格尔｜William McDougall
+表行：穆罕默德｜Mahomet
+表行：莫勒斯霍特｜Jacob Moleschott
+表行：摩西｜Moses
+表行：缪拉｜Joachim Murat
+表行：拿破仑·波拿巴｜Napoleon Bonaparte
+表行：内伊｜Michel Ney
+表行：纽曼｜Franz Neumann
+表行：奥列弗｜E. Olliver
+表行：奥尔特加－加塞特｜Jose Ortegay Gasset
+表行：帕克｜Robert Park
+表行：帕斯卡尔｜Blaise Pascal
+表行：皮阿｜Felix Pyat
+表行：基内｜Edgar Quinet
+表行：萨伏那罗拉｜Girolamo Savonarola
+表行：圣保罗｜Saint Paul the Apostle
+表行：圣伯夫｜Charles-Augustin Sainte-Beuve
+表行：圣女贞德｜Saint Joan
+表行：圣德肋撒｜Saint Therese
+表行：圣鞠斯特｜Louis de Saint-Just
+表行：斯宾塞｜Herbert Spencer
+表行：斯布勒尔｜Spuller
+表行：索邦｜Sorbonne
+表行：塔列朗｜Talleyrand
+表行：塔尔德｜Gabriel Tarde
+表行：泰纳｜Hippolyte Taine
+表行：提比略｜Tiberius
+表行：梯也尔｜Adolphe Thiers
+表行：梯比留斯｜Tiberius
+表行：托克维尔｜Alexis de Tocqueville
+表行：托马斯｜William I. Thomas
+表行：陀斯妥耶夫斯基｜Dostoievsky
+表行：旺达姆｜Dominique-R. Vandamme
+表行：维伊奥｜Louis Veuillot
+表行：维克多·雨果｜Victor Hugo
+表行：文德尔班｜Wilhelm Windelband
+表行：吴士礼｜Wolseley
+表行：沃尔斯利｜Lord Wolseley
+表行：沃拉贝勒｜Vaulabelle
+表行：西盖勒｜Scipio Sighele
+表行：西蒙｜Jules Simon
+表行：隐士彼得｜Peter the Hermit

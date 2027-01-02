@@ -1,0 +1,177 @@
+# 译名对照表
+原：阿倍　Wilhelm Abel
+原：阿多尔诺　Theoder W. Adorno
+原：阿克顿　John E. E. D. Acton
+原：阿什内　A. S. Eichner
+原：阿什莱　William James Ashley
+原：爱因斯坦　Albert Einstein
+原：奥本海默　Robert Oppenheimer
+原：伯伦汉　E. Bemheim
+原：伯希和　Paul Pelliot
+原：亨利·贝尔　Henri Berr
+原：贝克尔　Carl L. Becker
+原：毕达哥拉斯　Pythagoras
+原：毕歇尔　Karl R. Bücher
+原：柏拉图　Plato
+原：波拉尼　Karl Polanyi
+原：彼德·伯克　Peter Buck
+原：勃兰特　Loren Brandt
+原：波里比乌斯　Polybius
+原：柏林　Isaiah Berlin
+原：波普尔　Karl Popper
+原：布劳克　Marc Blaug
+原：布林顿　Clan Brinton
+原：布洛赫　Marc Bloch
+原：布罗代尔　Fernand Braudel
+原：布伦塔诺　Ludwig Joseph Brentano
+原：达尔文　Charles Robert Darwin
+原：达伦多夫　Ralf Dahrendorf
+原：丹尼森　Edward F. Denison
+原：德奥皮克　D. V. Deopik
+原：德谟克利特　Democritus
+原：狄尔泰　Wilhelm Dilthey
+原：杜尔阁　A- R- J Turgot
+原：笛卡尔　Rene Descartes
+原：厄谢尔　Abbott Payson Usher
+原：恩格斯　Friedrich Engles
+原：凡勃伦　Thorstein B. Veblen
+原：费尔巴哈　Ludwig A. Feuerbach
+原：费弗尔　Lucien Febvre
+原：费耶阿本德　Paul Karl Feyerabend
+原：费正清　John K. Fairbank
+原：伏尔泰　FrancoisM. Voltaire
+原：福格尔　Robert William Fogel
+原：福柯　Michel Foucault
+原：弗里德曼　Milton Friedman
+原：弗兰克　Andre G. Frank
+原：甘德森　G. A. Gunderson
+原：哈贝马斯　Jüergen Habermas
+原：哈耶克　Friedrich A. Hayek
+原：郝若贝　Robert M. Hartwell
+原：海德格尔　Martin Heidegger
+原：赫尔德　Johann G. Herder
+原：赫克舍尔　Eli Filip Hecksher
+原：赫拉克利特　Heraclitus
+原：荷马　Homer
+原：赫西俄德　Hesiod
+原：黑格尔　George W. Hegel
+原：亨普尔　Karl G. Hempel
+原：霍布士　Thomas Hobbes
+原：霍金　Stephen W. Hawking
+原：霍克海默　Max Horkheimer
+原：胡塞尔　Edmund Husserl
+原：伽达默尔　Hans-George Gadamer
+原：吉登斯　Anthony Giddens
+原：基欣　JosephKitchin
+原：杰文斯　William Stanley Jevons
+原：卡尔　Edward H. Carr
+原：卡甘　Philip Cagan
+原：凯恩斯（J. M.)　John Maynard Keynes
+原：凯恩斯（ J. N.)　John Neville Keynes
+原：坎宁翰　William Cunningham
+原：康德　Emmunuel Kant
+原：康拉德　Alfred Conrad
+原：康德拉捷夫　Nikolai D. Kondratieff
+原：康芒斯　John R. Commons
+原：克拉克　John Bates Clark
+原：克拉潘　John Harold Clapham
+原：克劳斯　Richard A. Kraus
+原：克里斯塔勒　Walter Christeller
+原：柯林伍德　Robin George Collingwood
+原：克罗奇　Benedetto Croce
+原：科塞　Lewis Coser
+原：柯文　Paul A. Cohen
+原：孔德　August Comte
+原：孔多塞　Jean-Antoine Condorcet
+原：库恩　Thomas S. Kuhn
+原：库兹涅茨　Simon Smith Kuznets
+原：魁奈　Fransois Quesnay
+原：拉弗　Arthur B. Laffer
+原：莱布尼兹　Leibniz
+原：赖特　Gavin Wright
+原：兰普雷希特　Karl Lamprecht
+原：兰克　Leopold von Ranke
+原：朗格诺瓦　Ch. Langlois
+原：勒高夫　Jacques Le Goff
+原：里昂惕夫　Wassily Leontief
+原：李嘉图　David Ricardo
+原：李凯尔特　Heinrich Rickert
+原：李维　Livy
+原：李约瑟　Joseph Needham
+原：李斯特　George Friedrich List
+原：列宁　Vladimir Ilich Lenin
+原：列维-斯特劳斯　Claud Lévi-Strauss
+原：林德尔　Peter H. Lindert
+原：鲁滨逊　James Harvey Robinson
+原：卢曼　Niklas Luhmann
+原：卢卡齐　George Lukács
+原：卢梭　Jean-Jasques Rousseau
+原：罗宾逊　Joan V. Robinson
+原：罗希　August Lösch
+原：罗斯托　Walt W. Rostow
+原：马尔库塞　Herbert Marcuse
+原：马克思　Karl Marx
+原：马林诺夫斯基　Bronislaw Kaspar Malinowski
+原：马歇尔　Alfred Marshall
+原：马立博　Robert Marks
+原：麦迪森　Augus Maddison
+原：麦克斯韦　James C. Maxwell
+原：迈耶　John Meyer
+原：芒德尔　Robert A. Mundell
+原：孟德斯鸠　Montesquieu
+原：穆勒　John Stuart Mill
+原：米尔斯　Chales Wright Mills
+原：米切尔　Wesley Clair Mitchell
+原：莫诺德　Gabuel Monod
+原：诺斯　Douglass C. North
+原：牛顿　Issac Newton
+原：帕森斯　Talcott Parsons
+原：培根　Francis Bacon
+原：彭慕兰　Kenneth Pomeranz
+原：皮朗　Henri Pirenne
+原：濮德培　Peter C. Perdue
+原：奇波拉　Carlo M. Cippola
+原：萨缪尔森　Paul Anthony Samuelson
+原：萨伊　Jean-Baptiste Say
+原：桑巴特　Werner Sombart
+原：色诺芬　Xenophon
+原：瑟诺博斯　Ch. Seignobos
+原：施坚雅　G. William Skinner
+原：施穆勒　Gustav von Schmoller
+原：舒茨　Alfred Schutz
+原：斯宾格勒　Oswald Spengler
+原：斯宾诺莎　Baruch de Spinoza
+原：斯宾塞　Herbert Spencer
+原：斯拉法　Piero Sraffa
+原：斯坦因　Aurel Stein
+原：亚当·斯密　Adam Smith
+原：苏格拉底　Socrates
+原：索洛　Robert M. Solow
+原：塔西佗　Tacitus
+原：泰勒斯　Thales
+原：汤普逊　James Wessfall Thompson
+原：汤因比　Arnold Toynbee
+原：特纳　Frederic Jackson Turner
+原：涂尔干　Emile Durkheim
+原：托马斯　Robert P. Thomas
+原：托尼　Richard Henry Tawney
+原：瓦尔拉斯　M. E. L. Walras
+原：M.韦伯　Max Weber
+原：A.韦伯　Alfred Weber
+原：韦尔　David Weir
+原：维柯　Giovanni Battsla Vico
+原：文德尔班　Wilhelm Windelband
+原：沃尔夫　Eric R. Wolf
+原：沃勒斯坦　Immanual Wallerstein
+原：席德　RalphW. Hidy
+原：希尔德布兰德　Bruno Hildebrand
+原：希克斯　John R. Hicks
+原：希罗多德　Herodotus
+原：西斯蒙第　J. C. L. Sismondi
+原：休谟　David Hume
+原：熊彼特　Joseph Alois Schumpeter
+原：修昔底德　Thucydides
+原：许内门　Ralph W. Huenemann
+原：亚里士多德　Aristotle
+原：亚历山大　Jeffrey C. Alexander
+原：伊壁鸠鲁　Epicurus

@@ -1,0 +1,30 @@
+# 缩略词表
+原：A G. W. Leibniz. Sämtliche Schriften und Briefe. Deutsche Akademie der Wissenschaften (ed.). Multiple vols. in 7 series. Darmstadt/Leipzig/Berlin: Akademie Verlag,1923-.
+原：AG G. W. Leibniz. Philosophical Essays. Trans. By Roger Ariew and Daniel Garber. Indianapolis:Hackett,1989.
+原：AT Oeuvres de Descartes. Ed. by C. Adam and P. Tannery. Rev. edn. , Paris: Vrin,1964-1976.
+原：C G. W. Leibniz. Opuscules et fragments inédits de Leibniz. Ed. by Louis Couturat. Hildesheim:GeorgOlms Verlagsbuchhandlung, 1966.
+原：CD G. W. Leibniz. Causa Dei. Appendix to the Tbeodicy. Cited by section number. Original text in GP VI , translation in E. M. Huggard, Theodicy ( London: Routledge andKeganPaul,1951).
+原：CSM R. Descartes. The Philosophical Writngs ofDescartes. Trans. by John Cottingham , Robert Stoothoff, and Dugald Murdoch. Cambridge: Cambridge University Press,1994.
+原：CSMK R. Descartes. The philosophical Writings of Descartes. Trans. By John Cottingham, RobertStoothoff, Dugald Murdoch, and Anthony Kenny. Vol. 3. Cambriedge : CambridgeUniversityPress,1994.
+原：Cult G. W. Leibniz. “De cultu Confucii civili." Cited by section. Original text in W 112-114. English translation byDanielCook and Henry Rosemont Jr. ,Writings on China.(Chicago:OpenCourt,1994)
+原：Dascal G. W. Leibniz. Leibniz :a Language, Signs and Thought. Ed. by Marcelo Dascal. Philadelphia:John Benjamins PublishingCompany,1987.
+原：Discourse G. W. Leibniz. Discourse sur la Théologie naturelle des Chinois. Cite by section. Original text in Loosen and Vonessen(1968). English translation in Cook and Rosemont,WritingsonChina.
+原：DM G. W. Leibniz. Discourse on Metaphysics. Cited by section number. Original text in GP IV ; translation in AG.
+原：Dutens G. W. Leibniz. Opera Omnia. Ed. by Louis Dutens. Geneva,1768.
+原：GM G. W. Leibniz. Die Mathematische Schriften von Gottfried Wilhelm Leibniz. Ed. by C.I. Gerhardt. 7 vols. Berlin and Halle: Weidmann,1849-1855.
+原：GP G. W. Leibniz. Die philosophischen Schriften von Gottfried Wilhelm Leibniz. Ed. by C. I. Gerhardt. 7 vols. Berlin: Weidmann, 1875-1890; repr. Hidesheim: Georg 0lms,1978.
+原：Grua G. W. Leibniz. Textes in édits. 2vols. Ed. by Gaston Grua. New York: Garland Publishing,1985.
+原：K G. W. Leibniz. Die Werke vonLeibniz. Ed. byOnno Klopp. Hannover,1864-1884.
+原：L G. W. Leibniz. Philosophical Papers and Letters. Trans. By Leroy E. Loemker. 2nd edn. Dordrecht:D.Reidel,1969.
+原：LBr G. W. Leibniz. Reference to unpublished Leibniz correspondence,Preserved in the Niedersächsische Landesbibliothek,in Hannover,Germany.
+原：M G. W. Leibniz. “Monadology. ”Cited by section number. Original text in GP VI ; translationinAG.
+原：Essay Locke, John. An Essay Concerning Human Understanding. Ed. by Peter Nidditch. Cited by book,chapter,section, and page. Oxford:Clarendon Press,1979.
+原：Ethics Benedict de Spinoza. The Ethics. Trans. by Edwin. A Spinoza Reader: The Ethics andOther Works,Princeton, Princeton University Press, 1994.Citedbybookand proposition(p),definition(d),and scholium(s).
+原：NE G. W. Leibniz. New Essays on Human Understanding. Citedby book, chapter, and section. Original text in A VI, vi ;translation in RB.
+原：NS G. W.Leibniz. NovissimaSinica. Cited by section. Original text inH. G. Nesselrath and H. Reinbothe, DasNueste über China (Koln:Deutsche China-Gesellschaft, 1979). English trans. By Donald Lach, inCook and Rosemont, Writings on China.
+原：PD G. W. Leibniz. “Preliminary Discourse on the Conformity of Faith and Reason. ”In Theodicy. Cited by section number. Original text inGP VI. Translation in Hubbard, Theodicy.
+原：PNG G. W. Leibniz. “Principles of Nature and Grace Founded on Reason." Cited by section number. Original text inGP VI. translation in AG.
+原：Remarks G. W. Leibniz. “Remarks on Chinese Religion.” Cited by section. Original text in GP Ⅱ ,380-384. English trans. in Cook and Rosemont, Writings on China.
+原：RB G. W. Leibniz. New Essays on the Human Understanding. Trans. ByPeter Remnant and Jonathon Bennett. Cambridge : Cambridge UniversityPress,1981.
+原：T G. W. Leibniz. Theodicy. Cited by section number. Original text in GP VI. translation in Hubbard,Theodicy. Citedby section number and page in Hubbard(H).
+原：W G. W. Leibniz. Leibniz Korrespondiert mit China. Ed. by Rita Widmaier, Frankfurt: V. Klostermann,1990.

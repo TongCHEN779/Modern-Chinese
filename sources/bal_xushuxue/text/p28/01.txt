@@ -1,0 +1,250 @@
+# 部分术语译名对照表
+表头：原文｜译名
+表行：accumulation｜累积
+表行：achrony｜含混
+表行：actant｜行动元
+表行：actantial model｜行动元模式
+表行：actantial subject｜行动元主体
+表行：action｜行动
+表行：actor｜行动者
+表行：address｜讲述
+表行：addressee｜受述者
+表行：aesthetic｜美学
+表行：agent｜代言人
+表行：ambiguity, ambiguous｜歧义，含混的
+表行：anachrony｜错时
+表行：announcement｜预告
+表行：anticipation｜预述
+表行：anticipation-within-retroversion｜追述内的预述
+表行：apostrophe｜呼语
+表行：application｜应用
+表行：arbitrariness｜任意性
+表行：argumentation｜论证
+表行：argumentative｜议论的
+表行：art history｜艺术史
+表行：artifact｜人工成品，人工产品
+表行：aspect｜特定方面
+表行：attribution｜赋予
+表行：attributive sign｜关联符号
+表行：authentication｜证实
+表行：author｜作者
+表行："death of the author"｜“作者之死”
+表行：author-function｜作者—功能
+表行：authority｜权威性
+表行：autobiography，autobiographical｜自传，自传的
+表行：autohistory｜自我历史
+表行：baroque｜巴罗克
+表行：biblical｜圣经的
+表行：cautionary tale｜训诫故事
+表行：censorship, censor｜检查制度，检查
+表行：character｜人物
+表行：character-bound narrator｜与人物相连的叙述者
+表行：character-effect｜人物效果
+表行：characteristics, traits, features｜特征
+表行：characterization｜特征化
+表行：character qualification｜人物禀赋
+表行：chronology｜时间顺序
+表行：chronology homonymy｜时间顺序的同形异义
+表行：classification｜分类
+表行：competence｜能力
+表行：communication｜交流
+表行：comparison｜比较
+表行：connotation｜蕴涵
+表行：constructivism｜构成主义
+表行：content｜内容
+表行：context｜语境
+表行：contiguity｜邻近性
+表行：corpus｜资料体
+表行：crisis (vs development)｜转折（相对于展开）
+表行：cultural analysis｜文化分析
+表行：cultural studies｜文化研究
+表行：deconstruction｜解构
+表行：deixis｜指示词
+表行：description, descriptive｜描写
+表行：detective fiction, novel｜侦探小说
+表行：determination｜确定
+表行：deviation｜偏离
+表行：dialogue｜对话
+表行：direct discourse｜直接话语
+表行：direction (of anachrony)｜方向（错时的）
+表行：distance｜距离
+表行：development (vs crisis)｜展开（相对于转折）
+表行：durative anachrony｜持续错时
+表行：elementary series｜基本序列
+表行：element｜成分
+表行：ellipsis｜省略
+表行：event｜事件
+表行：external iteration｜外部概括
+表行：external retroversion｜外在式追述
+表行：fabula｜素材
+表行：flashback (see retroversion)｜倒述（见追述）
+表行：focalization｜聚焦
+表行：focalized object｜聚焦对象
+表行：focalizor｜聚焦者
+表行：frame (spatial)｜结构，框架（空间的）
+表行：frame reference｜参照系
+表行：free indirect discourse｜自由间接引语
+表行：frequency｜频率
+表行：gender｜性别
+表行：grammar，grammatical｜语法，语法的
+表行：helper｜帮助者
+表行：hero, heroine｜主人公
+表行：heteroglossia｜多声部性
+表行：hinge｜结合部
+表行：hint｜暗示
+表行：homology｜同质性
+表行：hypothesis｜假定
+表行：icon, iconic sign｜圣像，圣像符号
+表行：iconography｜肖像画法
+表行：identification｜认同，同一
+表行：ideology｜思想，思想意识
+表行：imagination｜想象
+表行：implied author｜隐含作者
+表行：indirect discourse｜间接引语
+表行：interdiscursivity｜杂语性
+表行：internal retroversion｜内在式追述
+表行：internal anticipation｜内在式预述
+表行：internal monologue｜内心独白
+表行：intertextuality｜互文性
+表行：irony, ironic｜反讽，反讽的
+表行：isochrony｜等时
+表行：iteration, iterativity｜重复，重复性
+表行：iterative anticipation｜重复性预述
+表行：legendary character｜传奇人物
+表行：level of focalization｜聚焦层次
+表行：level of narration｜叙述层次
+表行：linearity, linear｜线性，线性的
+表行：location (place)｜场所（地点）
+表行：logic｜逻辑
+表行：logic of events｜事件逻辑
+表行：lyric｜抒情的
+表行：manipulation｜操纵
+表行：meaning｜意义
+表行：medium, media｜媒介，手段
+表行：memory, memories｜记忆，回忆
+表行：metaphor, metaphorical｜隐喻，隐喻的
+表行：metonymy｜换喻
+表行：mirror-text｜镜子—本文
+表行：mise en abyme｜落人深渊，转移隐喻法
+表行：mixed anticipation｜混合式预述
+表行：mixed retroversion｜混合式追述
+表行：modality， modal｜样式
+表行：mode｜模式
+表行：modernism， modernist｜现代主义，现代主义者
+表行：monologue｜独白
+表行：motivation｜发生条件
+表行：narcissism｜自恋
+表行：narratee｜受述者
+表行：narrative｜叙述
+表行：narrative cycle｜叙述圈
+表行：narrative grammar｜叙述语法
+表行：narrative situation｜叙述状况
+表行：narrative system｜叙述系统
+表行：narrative text｜叙述本文
+表行：narrativity｜叙述性
+表行：narratology｜叙述学
+表行：narrator｜叙事人，叙述者
+表行：naturalism｜自然主义
+表行：naturalization｜自然化
+表行：nomenclature｜命名
+表行：non-narrative comments｜非叙述评论
+表行：non-perceptible (np)｜不可感受的
+表行：object (vs process)｜对象（相对于过程）
+表行：object (vs subject)｜客体（相对于主体）
+表行：objective anachrony｜客观性错时
+表行：objectivity, objective｜客观性，客观的
+表行：Oedipus complex｜俄狄浦斯情结
+表行：ontology｜本体论
+表行：opponent｜对抗者
+表行：order, ordering｜顺序，编排
+表行：otherness, other｜他者性，他者
+表行：paralipsis｜侧面省略
+表行：pause｜停顿
+表行：perceptible (p)｜可感受的
+表行：perception｜感受
+表行：periodization｜周期性
+表行：personal language｜个人语言
+表行：perspective｜透视，视角
+表行：philosophy of language｜语言哲学
+表行：place (location)｜地点（场所）
+表行：poetics, poetic｜诗学，诗学的
+表行：point of view｜视点
+表行：postmodern，postmodernist｜后现代，后现代主义者
+表行：poststructuralism，poststructuralist｜后结构主义，后结构主义者
+表行：power｜施动者
+表行：power (sender)｜发送者
+表行：predicate｜谓词
+表行：predictability｜可预见性
+表行：pre-text｜前一本文
+表行：probability｜可能性
+表行：process (vs objec)｜过程（相对于对象）
+表行：pseudo-ellipsis｜假省略
+表行：pseudo-iteration｜假重复
+表行：pseudo-scene｜假场景
+表行：punctual anachrony｜点状错时
+表行：qualification｜禀赋、限定
+表行：quotation, quoting｜引用，引述
+表行：reader, reading｜读者，阅读
+表行：realism, realist｜现实主义，现实主义者
+表行：realist novel｜现实主义小说
+表行：receiver｜接受者
+表行：reception｜接受
+表行：referential characters｜参照人物
+表行：repetition｜重复
+表行：retroversion｜追述
+表行：rhythm｜节奏
+表行：Russian formalists｜俄国形式主义者
+表行：scene｜场景
+表行：seeing｜看
+表行：self-reference｜自我指涉
+表行：self-reflection｜自我反映
+表行：semantic axis｜语义轴
+表行：semantics, semantic｜语义学，语义的
+表行：semiotics｜符号学
+表行：sender: see power｜发送者
+表行：sequential ordering｜次序安排
+表行：show, showing｜显示
+表行：sign｜符号
+表行：sign system｜符号系统
+表行：similarity｜相似
+表行：slow-down｜减缓
+表行：space｜空间
+表行：span｜跨度
+表行：speaker, speaking agent,｜讲述者，讲述代言人，讲述
+表行：speaking subject｜主体
+表行：speech｜讲述行为
+表行：speed｜速度
+表行：story｜故事
+表行：story-teller, story-telling｜故事讲述人，故事讲述
+表行：stream of consciousness｜意识流
+表行：structuralism, structuralist｜结构主义，结构主义者
+表行：structure｜结构
+表行：subject｜主体
+表行：subjective anachrony｜主观性错时
+表行：summary｜概略
+表行：suspense｜悬念
+表行：suzjet｜素材的组合
+表行：synonymous characters｜同义人物
+表行：tempo｜速度
+表行：text｜本文
+表行：textual description, text description｜本文描述
+表行：text interference｜本文互渗
+表行：thematized space｜主题化空间
+表行：theme｜主题
+表行：theory｜理论
+表行：third person｜第三人称
+表行：time｜时间
+表行：time of the story (ts)｜故事时间
+表行：topos｜场地
+表行：tragedy｜悲剧
+表行：truth value｜真实价值
+表行：value｜价值
+表行：value judgment｜价值判断
+表行：vision in language｜语言视象
+表行：visuality, visual｜视觉性，视觉的
+表行：visual narratology｜视觉叙述学
+表行：witness, witnessing｜目击者，目击
+表行：women’s culture｜女性文化
+表行：world-view｜世界观
+表行：writer｜作者
+表行：writing｜写作

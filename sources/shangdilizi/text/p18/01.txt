@@ -1,0 +1,18 @@
+# 历史注解及参考文献
+原：听科学家们谈论历史时，必须保持几分警惕，因为他们的版本和职业的、学者型的科学史家笔下的历史不一样。我们不妨把它叫做“赝史”(fake history)，而物理学家费恩曼称之为“传奇史”(conventionalized myth-history)。为什么会这样呢？科学家(当然也包括我们)把历史当作说教材料的一部分：“你看，这就是科学的发展过程。首先是伽利略，然后是牛顿和他的苹果……”可事实并没有这么简单，推进或阻碍这一发展过程的大有人在。在科学上，一个新观念的演变过程可能非常复杂——即使在传真机出现之前的年代也是这样：一支简单的鹅毛笔就坏事有余。
+原：在牛顿的时代就出版了大量的文章、书籍、通信和讲稿，而争夺第一个发现者荣誉的优先权之战则早在牛顿以前就开始了。历史学家们把这些东西都搜罗出来，罗致了有关这些人物和观念的浩瀚文献。然而，从讲故事的角度来说，还是传奇史好用，因为它屏蔽了夹杂在真实生活中的噪声。
+原：至于文献来源，当一个人积50年物理学工作经历来总结这些知识的时候，他是很难准确指出每一个事实、每一处引述和每一条信息的确切来源的。事实上，科学中有些最好的故事根本就没有来源，但它们已成为科学家们集体意识的一部分。这些故事是“真的”，不管它是否确实发生过。但我们还是参考了一些书目，下面列出了其中较好的几本书供读者参阅。我们这里开列的书目并不全面，也不是说它们就是本书引用信息的原始出处或最好的文献资料。书目的排列也没有什么特别的顺序，只不过是一个实验物理学家想到哪里就写到哪里的结果而已。本书参考了牛顿的几个传记版本，特别是约翰·梅纳德·凯恩斯(John Maynard Keynes)的版本，以及Richard Westfall, Never at Rest, Cambridge: Cambridge University Press, 1981.对于本书的撰写，以下两本著作提供了非常宝贵的资源：Abraham Pais, Inward Bound : Of Matter and Forces in the Physical World , New York: Oxford University Press, 1986.William Dampier, A History of Science , Cambridge: Cambridge University Press,1948.此外，下列传记也为本书提供了很大的帮助：Walter Moore, Schrödinger : Life and Thought, Cambridge: Cambridge University Press, 1989.David Cassidy, Uncertainty : The Life and Science of Werner Heisenberg, New York: W.H.Freeman, 1991.John Allyne Gade, The Life and Times of Tycho Brahe, Princeton: Princeton University Press, 1947.Stillman Drake, Galileo at Work : His Scientific Biography, Chicago: University of Chicago Press, 1978.Pietro Redondi, Galileo Heretic, Princeton: Princeton University Press,1987.Emilio Segré, Enrico Fermi, Physicist, Chicago: University of Chicago Press, 1970.我们受惠于以下三本书：Heinz Pagels, The Cosmic Code, New York: Simon & Schuster, 1982.Heinz Pagels, Perfect Symmetry, New York: Simon & Schuster, 1985.Paul Davies, Superforce, New York: Simon & Schuster, 1984.有些不是科学家写的书也为本书提供了丰富的轶事、引言和其他可贵的信息，其中最重要的有：
+原：Philip J. Hilts, Scientific Temperaments, New York: Simon & Schuster,1982.
+原：Robert P. Crease and Charles C. Mann, The Second Creation : Makers of the Revolution in Twentieth-Century Physics, New York: Macmillan, 1986.
+原：本书开始描写的宇宙起源景观更像是哲学而不是物理学。芝加哥大学的理论物理学家兼宇宙学家米歇尔·特纳评价说这种猜测是合理的。查尔斯·C·曼发表在《集萃》杂志上名为“137”的文章为本书描述“137”这个奇异的数字提供了很好的详细资料。为了解德谟克利特、留基伯、恩培多克勒和苏格拉底以前其他哲学家的信仰，我们还参考了大量的书目，其中包括：
+原：Bertrand Russell, A History of Western Philosophy, New York: Touchstone, 1972.
+原：W. K. C. Guthrie, The Greek Philosophers : From Thales to Aristotle, New York : Harper & Brothers, 1960.
+原：W. K. C. Guthrie, A History of Greek Philosophy, Cambridge: Cambridge University Press, 1978.
+原：Frederick Copleston, A History of Philosophy : Greek and Rome, New York: Doubleday, 1960.
+原：W. H. Auden, ed., The Portable Greek Reader, Viking Press, 1948.
+原：书中大量的日期和细节查阅了一套可能让人在图书馆里花费宝贵的数小时的多卷本文集：
+原：Charles C. Gillispie, ed., The Dictionary of Scientific Biography, New York: Scribner's, 1981.
+原：其他文献资料还包括：
+原：Johann Kepler(论文集)，Baltimore:Williams & Wilkins，1931.
+原：Alan J. Rocke, Chemical Atomism in the Nineteenth Century, Columbus: Ohio State University Press, 1984.
+原：第9章中伯特兰·罗素忧郁的引文，引自他的《自由者的崇拜》(AFree Man's Worship , 1923)。

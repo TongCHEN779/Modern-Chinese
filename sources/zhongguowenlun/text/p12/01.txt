@@ -1,0 +1,293 @@
+# 第三十一篇情采 (The Affections and Coloration)
+原：表达内外相符的词组很多，“情”和“采”合在一起也是这个意思。像通常的情况一样，这种搭配法有助于限定这一类词语的一个或两个组成部分的意思（这并不妨碍它们与其他词语搭配，其中的意思被改换或扩大了)。在《文心雕龙》以前和以后的文学批评里也可以见到“采”，但频率没有这么高，而且，在其他地方，“采”不是一个技术性术语，所以也就不能像在这里这样得到分别对待。“采”的基本意思是有光彩的外表，经常由许多亮丽的颜色组成。它的基本意思，尤其是它吸引和打动读者的能力，让人联想到文学修饰。刘勰让“采”和一个更常用的范畴“情”搭配成对，以一篇的篇幅讨论它们，这样一来，就突出了“采”作为“情”的外在补充的特殊意义。“采”通常与“文”构成“文采”一词，它在本篇的意思非常接近“文”的一个最严格的意思（只不过在“文”的意思里，修饰被认为是必要的)。
+引：圣贤书辞，总称“文章”，非采而何？夫水性虚而沦漪结，木体实而花尊振：文附质也。虎豹无文，则尊同犬羊；犀兕有皮，而色资丹漆：质待文也。若乃综述性灵，敷写器象，镂心乌迹之中，织辞鱼网之上，其为彪炳，缛采名矣。
+引：The writings of Sages and good men are collectively called “literary works” (文*—章*), and what is this but coloration?{[136] The nature (性*) of water is its plasticity (虚*, “empty"), and ripples form in it. The normative form of wood is solid (实), and flowers blossom on it. In both cases the pattem shown externally](文*) is contingent upon substance (质*). On the other hand, if tigers and leoparls had no patterns, their bare hides would be the same as those of dogs and sheep;[137] rhinoceroses and wild bulls have skins, but the color they have depends upon red laequer.138] In these cases the substance (质*) is dependent on the patterning. When it comes to the overall transmission of our spiritual nature (性 *—灵) or the ample delineation of images of thing. [literally “vessels”],[139] we inscribe our minds in the “tracks of birds" {the written word and weave phrases on fishnet [paper]. And the brilliant glitter of this is given the name “lush coloration."
+注号：[136] 关于这一段文字的所指，注家经常引《论语·公治长》：“夫子之文章，可得而闻。”“文章”的本来意思大体指“外在行为、举止、教养”。随着该词的所指变成“文学作品”，《论语》中该词的用法也被读者理解成这个意思了。刘勰非常肯定地认为文章就是“采”，这可以用何晏的《论语注》来解释，何晏以“明”注“章”，以“采”注“文”（陆侃如引)。经学家尤其是刘勰同时代的经学家对经文的解释，往往可以告诉我们，刘飙为什么要把某一段经文作为权威来直接引用或暗用（虽然在刘的时代，《论语》作为儒家经典的地位尚未得到确立)。
+注号：[137] 这里指孔子的弟子子贡的说法，见《论语·颜渊》：“文犹质也，质犹文也。虎豹之鞋，犹犬羊之荐。”
+注原：[138] 此处曲折地暗用了《左传·宣公二年》的说法，大意是说，要想以兽皮制盔甲，丹漆是必不可少的。因此，事物也不能缺少外在色彩。
+注号：[139] “敷写器象”很可能指“赋”。
+注原：[140] 请注意“性”和“情”是同源词，有时可互换。这里本来应当用“五情”，但为了避免用同一个字，刘勰使用“五性”代之，从中产生了“情”。
+注原：[141] 这段细致的辩论固然不符合逻辑，但它刚好为我们了解骈体文如何组织结论提供了一个好例子。“丧言不文”这个陈述却可以引出这样的对偶句：“除了丧言以外，常言未尝质。”
+原：刘勰首先为“采”提供了一个尊贵的谱系，让它与经典所尊崇的价值建立起血缘关系，并且还像他通常所做的那样，确立了它与事物本性的有机联系。他通过树和水的例子得出了一个顺理成章的结论：复杂精制的外表是随事物的本性而定的。虽然本篇含有为文采辩护的成分，但刘勰却在他所列举的一系列非同小可的典故中提供了相反的情况：事物的本性也可能是随其外在文采而定的。这是一个极端的、在传统语境并非完全不可理喻的观点，它推翻了通常的等级秩序，抵御了那种关于“文”的最老生常谈的说法“文”可能不过是浮华的修饰。
+原：下一个不那么成问题的论点发挥了《原道》篇的立场。“文”是事物本质属性的外在表现，人之“文”也就是心的外在表现。心“镂”在文字之中，请注意这里使用的“镂”字，一个艺术家可以在不要“性灵”的情况下镂刻出事物的形状。但二者不是模仿和被模仿的关系，这里使用了“述”字，孔子说自已“述而不作”（见《论语·颜渊》），这里的“述”沿袭了它在孔子那里的意思。至于传达外在于心的东西（“器 象”即事物之形象，字面意思即“容器”)，二者就多少是模仿和被模仿的关系了。用在这里的“写”字有多层意思：起初指“倾泻出来”，后来也指“泄露”，所以引申为“暴漏”或“反映”，到了刘勰的时代，又引申为“摹写”，比如把一个文本摹写下来，成为一个写本。大概“写”的主导意思是某物在不同媒体或不同背景的再次出现：事物从实在世界转化为文字。
+原：心和物的闪亮世界被落实在所谓“白纸黑字”上；刘勰想强调的是，这个“白纸黑字”的转写自有其光彩，它传达了被转写的原物的性质。这种体现在语言中的魅力就是“采”。虽然它休现在语言之“中”，可它不是语言自身的魅力，确切地说，它是“情”的魅力。
+引：故立文之道，其理有三：一曰形文，五色是也；二曰声文，五音是也；三曰情文，五性是也。五色杂而成黼黻，五音比而成韶夏，五性发而为辞章，神理之数也。
+引：There are three basic principles (理*)in the Way of setting forth pattern (文*). The first is the pattem of shapes, which is constituted of the five colors (色 *). The second is the pattem of sounds constituted of the five tones. The third is the pattern of the affections (情*) constituted of the five “natures”(性*).140] A mixture of the five colors forms the patterns of imperial brocade. The conjunction of the five sounds forms the Shao-xia [ a legendary piece of ceremonial music ]. The five natures come forth and they are pieces of language (辞 * —章 *). This is the fixed number (数 *) of divine principle (神 *一理*).
+原：在这里，刘勰最直接地表述了他的那个非同一般的观点：从字面意思上讲，“情”就是文学的媒体，正如“色”是锦绣的媒体，“声”是音乐的媒体。与其说语言只是媒体，不如说语言是产品，正如一片织锦或一段音乐作品是它们各自媒体的产品。按照这个模式，刘勰回到那个一再出现在《文心雕龙》中的自觉论（voluntarism)：他把情感说成客体，它被操纵和被表现（作家使用情感作文犹如一个织锦工人选择彩色丝线编织图案，或者一个作曲家用音符创作音乐)。与此同时，他还想让情感作为表现客体的条件，非自觉地出现在表现过程之中。
+引：《孝经》垂典，丧言不文；故知君子常言，未尝质也。老子疾伪，故称“美言不信”；而五千精妙，则非弃美矣。庄周云，“辩雕万物”，谓藻饰也，韩非云，“艳乎辩说”，谓绮丽也。绮丽以艳说。藻饰以辩雕，文辞之变，于斯极矣。研味孝老，则知文质附乎性情；详览庄韩，则见华实过乎淫侈。若择源于泾渭之流，按辔于邪正之路，亦可以驭文采矣。夫铅黛所以饰容，而盼倩生于淑姿；文采所以饰言，而辩丽本于情性。故情者文之经，辞者理之纬；经正而后纬成，理定而后辞畅：此立文之本源也。
+引：The Book of Filial Piety has given us an authoritative statement that language at funerals should not be patterned (文* ); wen conclude from this that in ordinary times the language of a superior person is never plain (质*). [14i] Lao-zi hated falseness, and thus claimed “Beautiful words are not to be trusted”;[142] yet his five-thousand word 「book gives us the subtle essences (精—妙 *), by which we can see that he himself did not reject beauty. Zhuang-zi speaks of [ how the ancient kings had “ a discrimination that adorned the thousands of things," by which he meant fancy omament.[143] Han Fei speaks of “ alluring and brightly colored arguments," by which he meant an intricate loveliness.[144] However, an intricate loveliness in “alluring arguments" and fancy omament in “a discrimination that adorns” represent and extreme in the devolution (变*) of writing (文*—辞*). If we reflect studiously on the flavor (味 *) of what was said in the Book of Filial Piety and by Lao-zi, we realize thal pattem and plainness (文*—质*) are contingent upon one's nature and the state of the affections (性 * —情 * ); on the other hand, if we look carefully over what was said by Zhuang-zi and Han Fei, we see that flower and fruit (华—实 *, “floweriness and substance”) have gone past the mark into excess and dissoluteness. If we select well between the sources of the [clear river] Jing and the [muddy river] Wei, if we guide the halter, choosing between the paths of what is proper (正 * ) and what is warped, [145] then we can guide the coloration of pattem (文*—采*).
+注号：[142] 此句直接引自《老子》第81章，该句子的第二分句是“美言不信”。
+注号：[143] 语出《庄子·天道》篇。这里的“雕”即“通过雕刻使之精美”（它跟《文心雕龙》的“雕”是同一个字)，该词用在这里颇为费解，而且非常不符合《庄子》一贯反对雕琢的态度，以至刘勰不得不作出补充说明，刘勰在后面几行对它的处理方式似乎表明，他是把这一段作为反对意见来阅读的：
+注号：[144] 刘勰这里错误引用了《韩非子》的原文（或采用了异文)，“采”被读成另一个字“乎”
+注号：[145] “正”和“邪”既可指字面意思上的正路和弯路，也可指“正路”和“离轨”，后者携带强烈的价值判断。刘勰这里玩了一个语义双关的游戏。
+引：Mascara is a means to adorn the face, but the glance and the dimpled smile arise from a pure loveliness of manner. Likewise the coloration of patten is a means to edorn words, but the beauty of an argument has its basis in the affections and individuating nature (情 *—性 *). Thus the affections are the warp of pattern (文"), and diction (辞*) is principle's woof. The woof can be formed only after the warp is straight; diction can expand itself only after principle is set. This is the origin and basis of setting forth patten (or “literature," 文*).
+原：好比奏鸣曲，刘勰各章节所表述的真理不过是用以编织一再出现的意识形态母题的术语或问题的各种变奏：他试图把“采”说成是任何内在条件的必不可少的外在光彩，同时又不能摆脱那种与之对应的焦虑：修饰性文采不过是装饰而已，是可有可无的东西。真正的美只能来自内部；而外在部分“辞”（也就是文学的措辞）和文彩只起到增强作用，尽管它们必不可少，就像衣物少不了布、丝、毛等原料。
+引：昔诗人篇什，为情而造文；辞人赋颂，为文而造情。何以明其然？盖风雅之兴，志思蓄愤，而吟咏情性，以讽其上，此为情而造文也；诸子之徒，心非郁陶，苟驰夸饰，鬻声钓世，此为文而造情也。故为情者要约而写真，为文者淫丽而烦滥。而后之作者，采滥忽真，远弃风雅，近师辞赋，故体情之制日疏，逐文之篇愈盛。故有志深轩冕，而泛咏皋壤，心缠机务，而虚述人外。真宰弗存，翩其反矣。夫桃李不言而成蹊，有实存也；男子树兰而不芳，无其情也。夫以草木之微，依情待实，况乎文章，述志为本，言与志反，文岂足徵？
+引：The works of the former poets of the Book of Songs are wen* produced for the sake of how they felt (情*). In contrast, the poetic expositions and panegyrics of the [later] rhetors produced feeling (情 *) for the sake of wen * . How am I aware this is so? What stirred (兴*) the Airs (风*) and Odes (雅*) was a repressed intensity in their thoughts and what they were intent upon (志 *—思 *); and “they sang forth their affections and their natures” too criticize those in power. [146] This is producing wen* for the sake of feeling. The philosophers and their ilk felt no swelling emotion, yet made an illicit display of hyperbolic omament to buy themselves fame and fish for glory in the age. This is producing feeling for the sake of wen* . That which exists for the sake of one's feelings is concise, essential, and depicts what is genuine. That which exists for the sake of wen * is seductively beautiful and excessive. Later writers chose the excessive and overlooked the genuine, cast the Airs and Odes from them, taking their masters closer at hand, from the writers of poetic expositions. Thus works that embody the affections get daily more scarce, and pieces that go chasing after wen * become ever more abundant. The consequence is that there are some whose ambitions (志*) lie deep among great carriages and erowns, but who will chant idly of the moorlands; some whose minds are embroiled in stratagems and duties will vainly describe that which transcends the mundane world. In such people that something which is truly in control of the self no longer survives:[147] they fly swiftly in the opposite direction. Peach and plum trees, though they never speak, have paths beaten to them; it is because they bear fruit. [148] And if a male plants an orehid, it will not be fragrant: men lack the right quality of the affections. 49] If even lesser things like plants and trees depend on circumstance (or “the affections,” 情 *) and substance (or“fruit," 实 *), it is all the more so in works of literature, whose very basis is the transmission of that upon which mind is intent. If the words contradict that upon which mind is intent, what is to be proved by writing?
+注号：[146] 这里是对《诗大序》的引用和阐释：
+注号：[147] 这里指《庄子·齐物论》中的一个精彩段落，其中，自我被描述为不断变化的情感的聚集，情感随着对实体存在物即统一体的中心的反映而变化，它是万事万物的真正主宰，即“真宰”：
+注号：[148] “桃李无言，下自成蹊”出自《史记》中的《李广传》。它的意思是说，自身有魅力就无需汲汲于美名，他人自会被吸引过来。这里，刘飙多少扭曲了该警句的意思，他强调桃李之所以有魅力是因为它们能结出果实，而“实”这个字也可以指文章之“质”。附带提醒读者注意，刘勰动辄斥责他的同时代人因过于求新而忽视了过去，可他自己却常常扭曲他所引用的古代资料的意思。
+注原：[149] 这一小段大概是出自《淮南子》的民间传说。
+原：汉代作家扬雄在他的《法言》中对《诗经》的诗人和后世辞赋家作了区分：“诗人之赋丽以则，辞人之赋丽以淫。”扬雄和多数汉代批评家所关心的文学的社会伦理学问题在这里被转化为真和假的对立。伦理学问题虽然没有消失，但它被真实性问题推到后台去了。
+原：刘勰把中国传统中一个长期存在但始终没有明说的问题明说了出来。这个关于真实的假定是《诗大序》的一个核心假定：诗非自觉地表达了人的真实情感。另一方面，按照通常的说法，辞人（辩者和赋作家）多少有点骗人，因为一个让别人走上迷途的人，他自己一定是不糊涂的。真实性问题与自身具有价值的写作构成了相互对照的一对儿：《诗经》中的诗发自预先的情感（情），读者可以通过文本发现作家的真实情感；辞人的情况则不同，作品的感情特质被操纵了，为的是让读者为文学作品而迷恋文学作品，为作家本人而迷恋作家。这种对辞人的攻击态度在西方传统中也不希奇，甚至那个真实与否的问题也可以见到。但是，西方传统为文学作品提供了第三种模式即诗歌的虚构性，它本身就是一种不透明的神秘的事实。
+原：对于真实性问题，刘勰在这里说得很清楚，可是在《文心雕龙》的其他地方（例如在下一篇即《熔裁》篇），他的措辞让你不能不得出相反的结论：作品的“情”是被有意识地选择的。
+引：是以联辞结采，将欲明理；采滥辞诡，则心理愈翳。固知翠纶桂饵，反所以失鱼。“言隐荣华”，殆谓此也。是以“衣锦褧衣”，恶文太章；“贲”象穷白，贵乎反本。夫能设模以位理，拟地以置心，心定而后结音，理正而后摛藻；使文不灭质，博不溺心，正采耀乎朱蓝，间色屏于红紫；乃可谓雕琢其章，彬彬君子矣。
+引：Thus when we compose words (辞*) and form coloralion, our aim should be to clarify natural principle (理 *). The more excessive the coloration and the more bizarre the words, then the more the principles in the mind (心 *—理 *) will be concealed. It is well known that a fishing line of kingfisher feathers and cassia as the hait tums out to be a way not to catch fish. [150] This is what is meant by the saying of Zhuang-zi]: “Words are hidden by lash and glitier." Thus the line [ from the Book of Songs ], “Robed in brocade covered by a plain shift," expresses hostility to excess showiness of pattem, The Image of the hexagram Ben treats whiteness as the ultimate color: here a reversion to basies is valued. Set a model that gives prineiple (理) a place, determine a ground on which mind can stand securely; then only after mind is set firmly, the tones form, and only after principle is proper (正 *), omament is applied. Keep the patteru (文*) from destroying the substance (质 * ); keep breadth [ of learning] from engulfing mind; the proper coloration (正 * —采 *) will gleam in red and indigo, the interspersed colors will exclude the pink and purple [garish colors]: after all this, we can say that the piece (正 *) is carved and chiseled, [the work of] a superior person in whom pattern and substance are in balance. [51]
+注号：[150] 该逸事见现已失传的《阙子》，引自百科全书《太乎御览》第834卷：“鲁人有好钓者，以桂为饵，黄金之钩，错以银碧，垂翡翠之纶，其持竿处位即是，然其得鱼不几矣。”
+注原：[151] 描述词“彬彬”出自《论语·雍也》：“质胜文则野，文胜质则史。文质彬彬，然后君子。”
+引：赞曰：言以文远，诚哉斯验。心术既形，英华乃赡。吴锦好渝，舜英徒艳。繁采寡情，味之必厌。
+引：Supporting Verse
+引：“By patterm words go far” :[152]
+注号：[152] 语出《左传·襄公二十五年》。
+注原：[153] 因为它朝花夕落。
+注原：[154] 要了解刘勰如何以微妙的方式利用经典的权威，这是一个极好的例子。这里，他使用了《易·系辞传》中的一个句子，用他想要表达的文学术语替代了原文中的字宙论术语。该句的原文是这样的：“天地设位，而易行乎其中。”
+注原：[155] 该句逐字引用《系辞传》中的句子，该引文在《通变》篇的解说中已经提到。“刚”和“柔”指《易》卦象符号中的阴文（断横）和阳交（不断横）。它们用在这里的意思是说，文学作品的生长过程和文学史的发展过程与卦象所展示的那种原型结构从底线到端线的发展是一致的。
+引：We can see the proof that this is true.
+引：When mind's ways take on outer shape,
+引：The splendor is ample.
+引：But the brocades of Wu bleed and fade easily,
+引：The kapok's blossom are alluring in vain.153]
+引：Dense coloration that lacks feeling
+引：Will always cloy when we savor (味*) it.
+
+# 第三十二篇 熔裁 (Casting and Paring)
+原：前面六篇处理的是关于文学作品的产生的最一般性的理论概念。《熔裁》及其以下七篇（《声律》、《章句》、《丽辞》、《比兴》、《夸饰》、《事类》、《练字》）处理创作的技术层面。这几篇的开头和结尾一再提到文学是一个有机过程的观点；可它们主要关注的是文学艺术家必须审慎判断。
+原：“熔”和“裁”都是工艺词。“熔”属于金属冶炼领域的技术术语；运用到文学上指相对无形的内在创作因素（情感、思想等）必须被纳入到规范形式之中。“裁”（更恰当的翻译应当是“cutting to pattem”）以裁剪、制作衣服的隐喻为基础，在这里指一切多余的东西都要裁去。
+原：与“熔”相比，“裁”被引申得更为充分，该词在早期文学思想中有着特殊的回响。文学作品的自然发生过程似乎天然具有某种融合之势，对此，陆机在《文赋》里时时表示惊叹；刘勰同意陆机的感觉，并责备陆机允许这种多余的东西保留在他的作品里。除了明显的冶炼金属和裁制衣服的隐喻，“熔裁”一词还暗含一种耕作模式：首先要考虑到生长，生长是一个有机过程，它可以被促进，但不能完全为入力所控制（例如上一篇讨论的“采”必须发自真情）；一旦成长起来，就有多余物造成的危险——野草和藤蔓会威胁到庄稼的健康。在这个阶段，工具可以自由发挥效用：必要的剪裁完全处在技艺范围之内。到了本篇的后面部分，创作的要求使刘勰意识到要擅长“繁”的才能（以平衡那种擅长“简”的才能)；但毫无疑问，刘勰推崇的是“简”。
+引：情理设位，文采行乎其中。刚柔以立本，变通以趋时。立本有体，意或偏长；趋时无方，辞或繁杂。蹊要所司，职在熔裁；括情理，矫揉文采也。规范本体谓之熔，剪截浮词谓之裁。裁则芜秽不生，熔则纲领昭畅，譬绳墨之审分，斧斤之斫削矣。骈拇枝指，由侈于性，附赘悬胧，实侈于形。一意两出，义之骈枝也；同辞重句，文之肮赘也。 一When the places of the affections and basic principle have been set, then pattem and coloration move in their midst.154] The basis is established as either firm or yielding;
+引：There are normative forms by which “the basis (本, “root") may be established,” but the concepts may incline too far in one direction or another. There is no limited rule in “answering the requirements of the moment," yet language may be too dense or mixed. To command the key points along this path, one must attend to casting and paring. To do so one must apply the straightedge to the principles of the affections (情*—理*)，and one must regulate the coloration of pattem (文*—采*). To take the basic normative form as one's model is called “casting."[156] To cut away superfluous (浮, “floating”) diction is called “paring.” If one pares, no weeds will grow; if one casts, the main lines of the discourse will be visible and extend. These may be compared, on the one hand, to the reflective judgments of divisions made in using the straightedge and, on the other hand, to the way in which an ax is used to cut something down to size. Webbed toes or an extra finger comes from some superfluity in nature; tumors and bulbous protrusions are truly a superfluity in the [human] form.[157] When the same idea appears twice [in a work], it is the webbed toe or extra finger of some truth; identical wording and redundant sentences are the tumors and bulbous protrusions of writing.
+注号：[156] 冶炼金属的类比在这里不好把握。刘勰的意思不过是说，规范应当成为那一类型的作品的模子。
+注号：[157] 这段话基本引自《庄子·骈拇》的开头部分，庄子用这个意象说明，对“文”和行为之细部的关注是不必要的、多余的。
+注原：[158] “事”即事物或事件。该词也用以指来源，比如提到历史事件、人、逸闻趣事、著名的见解等都属于“事”，把成对的事或一类事取出来，就可以展开议论了。因此，这一句指从早期文本中搜集资料。关于创作的这个层面，刘飙有专章讨论。
+注原：[159] “游心窜句”出自《庄子·骈拇》，它在那里是贬义词，用以描述“骈于辩者”。
+原：刘勰从《系辞传》里为各种成功的发展过程得出了一个普遍公式：“立本”、“趋时”。可是，任何成功过程都天然具有某种多产性，其结果令人不安。那种走向散乱和枝权纵横的趋势不是作家的错儿，而是正确行事的必然后果。沙漠突然变为丛林，而作家想要的是两个极端之间的状态——茁壮而井然有序的庄稼。作家希望“通”，希望“纲领昭畅”，可繁茂阻塞了通道。为防止“繁”，作家必须依据规范—标尺或人的身体几何学来“裁”，否则就无法裁断什么地方出现了冗余。在拒绝多余、追求精练的背后潜藏着一个经典律令：“辞达而已矣。”它出自《论语·卫灵公》。
+引：凡思绪初发，辞采苦杂，心非权衡，势必轻重。是以草创鸿笔，先标三准：履端于始，则设情以位体；举正于中，则酌事以取类；归餘于终，则撮辞以举要。然后舒华布实，献替节文；绳墨以外，美材既斫，故能首尾圆合，条贯统序。若术不素定，而委心逐辞，异端丛至，骈赘必多。
+引：Whenever thoughts first emerge, there is a problem in the way the coloration of the language (辞*—采 *) is all mixed together; the mind lacks an even balance, so the momentum always is too light or too heavy. Thus, to write a masterwork, you must first set up three standards: in the first stage, establish the feeling (情 *) in order to set the normative form in its place; in the second stage, consult events (事*) in order to match categories; 15s] in the final stage, gather the phrases (辞 ×) together in order to bring out the essentials. Only then can you spread forth the flowers and fruit (华—实*), giving measure to your writing by decisions about what to use and what not to use. Then, whenı you cut away from the excellent timber whatever lies beyond the straightedge, the beginning and end can come together perfectly, with an orderly sequence all the way through. But if your technique is not determined from the start and you go chasing after phrases however you please, then outlandish principles will come in masses, and you will always have many webbed toes and tumors.
+原：在上几篇所描述的“有机”阶段，刘勰不仅解释了“文”的天然运作，而且还给作家提供了若干驾驭和充分利用那些运作的建议：滋养才能、掌握多种形式、回归本原之“体”等等。但是，在论技艺的这些篇章里，刘勰把作者的控制更深入地糅合到这个过程之中。在《情采》篇，刘勰提到“为情而造文”，他假定“情”自然发生，是预先给定的，根本不考虑可能产生于情的“文”。虽然不能说这与要求真实是绝对矛盾的，可这种工具主义的提法似乎有接近“为文而造情”的危险，也就是他所谓的“设情以位体”。我们已经知道“体”来自情，但刘勰并没有要求我们去设定“情”以便制造理想的“体”。前面几篇为我们提供了一个文学日历，它像指导农民种庄稼的日历那样，告诉我们如何应时而作，在这一篇我们又得到了一个步骤详细的指导手册。
+引：故三准既定，次讨字句。句有可削，足见其疏；字不得减，乃知其密。精论要语，极略之体；游心窜句，极繁之体；谓繁与略，随分所好。引而申之，则两句敷为一章；约以贯之，则一章删成两句。思赡者善敷，才核者善删；善删者字去而意留，善敷者辞殊而意显，字删而意缺，则短乏而非核；辞敷而言重，则芜秽而非赡。
+引：昔谢艾王济，西河文士。张骏以为艾繁而不可删，济略而不可益，若二子者，可谓练熔裁而晓繁略矣至如士衡才优，而缀辞尤繁；士龙思劣，而雅好清省。及云之论机，亟恨其多，而称清新相接，不以为病；盖崇友于耳。夫美锦制衣，修短有度，虽玩其采，不倍领袖，巧犹难繁，况在乎拙？而《文赋》以为榛楛勿剪，庸音足曲，其识非不鉴，乃情苦芟繁也。
+引：When these three standads are set, next give careful consideration to words and sentences. If there are sentences that can be excised, we can tell that the writing is too loose, If not a word can be deleted, we know that it is dense. An argunent that gets the essence and indispensable words characterize the supremely terse style (体); “ a mind wandering at its leisure through intricately carved sentences”characterizes the supremely lush style.159? The lush and the terse are preferences that follow from the [writer's nature. If one is disposed to draw matters out, then a couple of sentences can be elaborated into a whole work; if one is disposed to terse unity, then a whole work can be cut back into a couple of sentences. A person whose thoughts are abundant is a master of elaboration; one whose talent is intensive is a master at cutting things back. The master at cutting things down gets rid of words while preserving the idea (意*), while the master of elaboration uses different language (辞*) so that the idea is crystal clear. But if the idea disappears when the words are cut back, then it is defieiency of talent and not intensive depth; if the words are redundant when the language is elaborated, it is a jungle and not abundance.
+引：Some time ago | in the Jin there were two literary men of Xi-he, Xie Ai and Wang Ji. In the opinion of {their contemporary Zhang Jun, Ai was lush, yet nothing could be cut out of his work; Ji, on the other hand, was terse, but nothing could be added to his word. Writers like these two may be deseribed as well-versed in casting and paring—they are the cognoscenti of lushness and terseness. Lu Ji’s talent was superior, but there was an inordinate lushness in his compositions. The thought of his brother, Lu Yun, was inferior; but Lu Yun always favored clarity and brevity. When Lu Yun wrote about Lu Ji, he repeatedly deplored his brother's excesses; yet he claimed that [in La Ji’s work] clarity and novelty were conjoined, and because of such conjunction, he reafly could not consider Lu Ji’s excesses a fault. This is probably nothing more than a brother's proper show of respect. When one cuts clothes out of lovely brocade, there are striet measures of length. However much one may delight in the brocade's bright colors, one cannot , simply for that reason, double the [ length of] sleeves and put the collar into disorder. If even such artful writing [as Lu Ji’s] has problems with lushness, just think how it will be for a clumsy writer. In the “Poetic Exposition on Literature, " it was Lu Ji’s opinion that“thorn bushes and medlars need not be cut down” and that “ordinary tones complete the song." It was not that his comprehension was unclear; rather is was that he had no heart to pare away lushness.
+原：刘勰在两种对立的话语模式中进退维谷，二者把刘勰的行文引向截然不同的方向。前一种模式是西方读者所熟悉的，它试图论述一个观点，要论述一个观点就需要论据（逻辑论据或权威论据），而且需要证明另外一些观点是不正确的或没有价值的。[160]后一种模式深深地植根于刘勰正在使用的骈偶修辞，该模式基本上是描述性的，它或者把论题逐级划分为两部分，或者通过一连串的补充和矫正来展开论述。[161]要想坚持某一观点就需要排斥其他观点，而那种要求完整和不断补充的冲动往往与前者构成矛盾。我们发现《文赋》比较纯粹地使用了第二种模式，我们还注意到，本篇的立场从某些方面看补足了暗含在《情采》篇中的“繁”。
+注号：[160] 中国本土传统中也可以找到这种话语，但是，刘勰受过佛学训练，这使他更容易贴近那种更严格的论证传统。
+注号：[161] 在一套有序的对立平衡中完成一个完整的描述或一连串的补充运动，这两种观念或模式或许都可以追溯到《易经》。《易经》有一种无所不包的要求，它真可谓这方面的一个无与伦比的代表。
+原：从这一段里可以明显看出两种话语模式的冲突。在本篇的开始部分，刘勰强烈反对任何繁冗：“一意两出，义之骈枝也；同辞重句，文之胧赘也。”它主张一种单一立场，即写作越简练越好。可是，骈偶修辞的原则要求，好的风格应当成双成对，相互补足，所以要有繁也有简。这样一来，在上一部分的第一段，刘勰不得不赞美“繁”；而且，他这里使用的词汇与他上文批评冗余所用的词汇一模一样。[162]
+注号：[162] 大多数描写丰美的词汇都是如此，但贬义词被迫用子褒义意思的情况，最精彩的例子就数引自《庄子》的“游心窜句”了。
+原：刘勰一方面感到需要描述出成双成对的写作风格，另一方面也意识到冲突的存在；在下一段里，他试图引人谢艾的例子来解决这个冲突。谢艾是一个非常不起眼的人物，若不是为了引人张俊的评语，谢艾根本不会被挖掘出来。谢艾（至少按照张俊的说法）具有兼容并包的特点，即所谓“繁而不可删”。这样一来，刘勰借助权威的力量回避了问题，躲开了那个显而易见的事实：“繁”在这里的意思必须与刘勰上文所描述的“两句敷为一章”大为不同。可是，一旦引入权威，刘勰就可以返回到他起初对“简”的赞美，继而转弯抹角地谴责陆机，既谴责陆机本人创作中的“繁”，也谴责他在《文赋》里对自由散漫采取纵然的态度。刘勰引用了陆机自己的话（第153行和第216行）来反驳他。
+原：在一篇的结尾处，刘勰经常重申那个有机模式，尽管它并不是前文的有机延伸。“熔裁”的真理其实包含在裁剪衣服的隐喻而不是生命体的末端关节里。
+引：夫百节成体，共资荣卫，万趣会文，不离辞情。若情周而不繁，辞运而不滥，非夫熔裁，何以行之乎？
+引：A hundred jointed segments constitute a body/form (体*), and they all depend on the circulation of blood and qi * . Likewise, thousands of impulses (趣 * ) conjoin in a literary work, but none can depart from language and the affections (or “giving linguistic expression to the affections," 辞*—情*). Except by casting and paring, how can one make the affections complete without getting over-lush, and make the language function without letting it go to excess?
+引：赞曰：篇章户牖，左右相瞰。辞如川流，溢则泛滥。权衡损益，斟酌浓淡。芟繁剪秽，弛于负担。
+引：SupportingVerse
+引：Each work has windows and doors
+引：That look back and forth on one another.
+引：The language is like the current of a stream:
+引：If it floods, it flows over its banks.
+引：Weigh additions and excisions on the balance;
+引：Deliberate whether it's too dense or too thin.
+引：Pare away lushness, cut down the weeds
+引：To lighten the burden you carry.
+
+# 第三十四篇 章句 (Paragraph and Period [Stanza and Line])
+原：“章句”处理诗歌和散文的两个基本划分单位，相当于我们所谓的“sentences”(句了)，在早期中国讨论章句问题的文章中，这是最详细的一篇。为充分领会中国传统对章句问题的认识，现代读者必须暂时搁置那个关于语法的通常假定—在一切传统之中，语法都是一个不言自明的描述范畴。传统中国关于语言的说法与印欧传统对语言的说法大为不同，印欧传统对语言的描述以语法为基础。古代中国其实没有“sentence”这个概念（为此，当然也就没有任何语法、名词、动词等概念）；我们使用这个概念只是出于方便，虽然犯了时代错误。[163]
+注号：[163] 符号学虽然在中国先秦时期就发展起来，但对符号学的兴趣到西汉时期就基本消失了，从汉代到19世纪，对语言的描述（主要见于经学和诗学）始终没有脱离修辞和论辩等更大的领域。这个十分散乱、不成体系的传统与西方的语法和修辞学传统很难找到相似之处。在中国传统中，大多数语法功能都是从词汇层面来处理的。存在少量宽泛的范畴如“助词”（虚词），宋代以降，有了“实词”和“虚词”、“活词”和“死词”等；然而，最常见的指涉范畴是语义范畴，它们来自词典编纂学传统（例如有“植物”、“人事”等，而没有“名词”）。句法与范围更广的话语组织、句子排列法（taxis）不加区分。西方语法学中的句法和句子排列法皆用一套灵活的表达次序的词汇来描述，使用的是一些诸如“推”、“转”、“逆”、“回”等字眼。总之，语言的纯粹的形式特征跟具体话语的意思没有被区别对待。
+注原：[164] 也就是给它们以界限，以容纳它们。
+注原：[165] 不清楚这里的“位”指句中之字词还是章中之句。
+原：“句”是一个“停顿”（就像该词被用于描述散文一样)。直到刚刚过去不久的近代，中国文本大都不使用标点符号；读者一边浏览文本一边做标点，以标明自然停顿，划分语句段落，这就是所谓“句”。有时“句”标明完整的句子，有时标明的只是分句；在赋和描述性散文里，一系列描述性复合词或名词经常构成一“句”；“句”也是一首诗的“行”。多数印刷文本分“章”，但有些不分章（《文心雕龙》的早期版本不分章，而现代版本在分章上出人极人。虽然从另一个层面看，《文心雕龙》各篇本身就是“章”)。学习如何句读、划分章节、断句就叫“章句”，本篇的标题即“章句”。“章句”是学习文献（如“经”）的最早形式，而且至今仍是最初等的形式。在现存的早于刘勰的文献中，“章句”一词通常用以指阅读和学习；在现存文献中，《文心雕龙》首次把“章句”放到创作中来考虑。
+原：有许多完全相同的词被用于诗歌的划分，在下文的翻译中，读者可以用“stanza”（节）替代“paragraph”（段），用“line”（行）或“couplet”(对句)替代“period”(句段)。
+引：夫设情有宅，置言有位；宅情曰章，位言曰句。故章者，明也；句者，局也。局言者，联字以分疆，明情者，总义以包体，区畛相异，而衢路交通矣。
+引：In setting forth the affections there are lodgings; (164) in setting down language, there are positions. 165 The lodging given to [a particular] affection is known as a “unit”(章*, “paragraph,” “stanza,” “chapter”); setting the positions of language is known as period-making (句). [Etymologically zhang * means “to make clear,”and ju means “to close off." In “closing off language,” we link words together and define boundaries; in “making clear the affections," we gather together some truth (义*) and embrace it in a form (体 *). The bounded areas are distinct from one another, but highways and roads permit intercourse and passage through (通*).
+原：刘勰对这两个概念的讨论既简明又有说服力，他大概取用了经学的通常说法。[166]“句”只是把一组词语聚集起来，形成一个有疆界的单位，隔开前文和后文；“句”要求读者把句中词语放在一起读。“语法”或一段文本的构成取决于这样断句还是那样断句（标点符号稍有变化，一个段落的意思就可能大不一样)，所以就有这样一个基本的组织原则：给词语分组，使它们彼此分开。[167]这里采用的是把文本划分为容器或“宅”，大容器包含小容器。既然“句”经常不是完整表述，而且它的意思通常取决于一个段落的其他部分的语境，所以“句”只不过是词语的容器。[168]它们用音律给它们所结合的词语施加影响。这些“容器”产生各种可能的关系，但它们自身不是意义单位。[169]“章”是意义单位，或按刘勰的说法，是某种情感的单位（不要忘记，“情”的相互作用是文学作品的媒介）。
+注号：[166] 在孔颖达的《正义》里可以找到十分近似的说法。《正义》是对“经书”注疏的再注疏，它虽定型子唐代早期，其实概括了从3世纪到唐代的经学成果。见郑奠和麦梅翘编《古汉语语法学资料汇编》，208ff。
+注号：[167] 英语中也有同类情况，或许最恰当的例子是莎士比亚的十四行诗：移动一个逗号会如此严重地影响对诗行的理解。
+注号：[168] 唐代经学家成伯玛将“言”和“句”区别如下：“续有后语以继之，如途巷之有委曲，乃谓之句。”见《毛诗指说》（“四库全书”本），9b。
+注号：[169] 《文心雕龙》尤其如此，虽然它与经学上的说法保持一致。后世学者有时把“句”说成意义单位。
+原：关于“句”和“章”怎样相互配合而产生意义，刘勰用路来说明，路穿行在若干界限分明的领地之间（与偶然的关系结构刚好相反）。谈论语言和心理的关系或基本规范怎样具体表现出来等问题，刘勰手头一贯掌握着若干复杂词汇；可在这里，当论及句子排列这样的复杂问题时，没有什么现成的术语供刘勰使用。文本的组织以最宽泛和不确定的方式来处理，它被视为从一点通向另一点的过程。当然，应当指出的是，这种高度不确定的关系结构与汉语的句子排列法（尤其在该时代的散文里）的实际情况实在太符合了，当句子从一个停顿过渡到另一个停顿，经常没有明显的从属关系，有时甚至连隐含的确定关系都没有；从许多方面看，刘勰的描述是相当准确的：一段话的意思好像是从许多“句”的集合中冒出来的。
+引：夫人之立言，因字而生句，积句而为章，积章而成篇。篇之彪炳，章无疵也；章之明靡，句无玷也；句之清英，字不妄也；振本而末从，知一而万毕矣。
+引：When a person sets down language,[170] periods (句) are produced out of written characters (字); the accumulation of periods makes a paragraph (章*); the accurnulation of paragraphs forms a whole work. The brilliance of the whole work lies in the flawlessness of the paragraphs; the luminosity of the paragraph resides in the lack of imperfections in the periods; the clarity of the periods lies in the lack of falseness in the words (字, the “characters"). From a stirring of the root, the branch tips follow suit; if one thing is known, all is encompassed.
+注号：[170] “立言”是“三不朽”之一（见曹丕《论文》)。它是一个充满承诺的词。
+原：从这一段关于语言的描述里，我们可以看到一种与传统宇宙发生论密切相关的古老的论证结构一一从一到多，从最基本的要素走向繁盛；这里，“字”是基本要素，然后逐级增长。而且上一级决定着下一级的成败。在《体性》篇，我们也见到一个与之类似的文学教学模式：“器成采定，难可翻移。故童子雕琢，必先雅制，沿根讨叶，思转自圆。”成功取决于良好的开端；因此，必须明白好的开端在哪里，必须确定最基本的东西。
+原：无论是早期关于戏剧诗（dramatic poetry）的说法，还是现代关于概要(outline)的观念，西方传统强调的是从一般到具体的过程；后世中国诗学文本和《文心雕龙》的另外一些地方也表达过类似观点。但是，这里看重是的真理和精确语言的融合和统一。要想把话说好，必须首先选择恰当的字，这个原则与围绕《春秋》的解释学传统关系密切，即所谓《春秋》“一字见义”。[171]该传统也是那种句法学的理论基础，也就是那种遵循感知次序或事件结构的句子的自然排列法。[172]
+注号：[171] 又见宗经》。
+注号：[172] 又见《宗经》和《定势》。1173] 指早期吟咏和运用《诗》的做法，也就是从“诗三百”的某首诗里取出一句或一段，以说明自己的意思（不是指“诗三百”的创作)。《孟子》中的咸丘蒙断章取义之事是这种做法的最佳例证，孟子对他的解释提出强烈反对（见第一章）。按照刘勰的说法，断章取义似乎成了“诗三百”最初创作之法。有多少《诗经》的注疏家倾其心力和智慧以证明《诗经》中的每一字都恰到好处，每一行都必不可少；考虑到这一点，刘勰的说法真可谓独树一帜。
+引：夫裁文匠笔，篇有大小；离章合句，调有缓急；随变适会，莫见定准。句司数字，待相接以为用；章总一义，须意穷而成体。其控引情理，送迎际会，譬舞容回环，而有缀兆之位；歌声靡曼，而有抗坠之节也。
+引：In literary craftsmanship, works vary in size; in the division of paragraphs and the joining of periods, there are distinctions of speed in the melody. There are no predetermined standards in following mutations and meeting the right occasion. A period governs several words and depends on their connection for its ability to function. A paragraph encompasses a single truth (义); here the concept (意*) must be exhausted, and the form, complete. In the way they draw in the affections and principle, meeting each and sending it off at the right moment, it is like the circling movement of dancers, each with his or her own position on the dance platform, or like a singer's voice delieately holding the notes, with clear sections of swelling and diminuendo.
+原：你看，刘勰多么轻松地从那个相对呆板的容器和地域模式进入这个生动的跳舞模式，前者是由道路贯通的，后者则以对微妙变化的直觉把握为基础。对随机应变的兴趣让我们回想起陆机的《文赋》，歌者和舞者在那里也是一个突出隐喻。如同《文赋》的情况，驾驭能力主要表现在随机应变的本能反应。像轮扁一样，刘勰无法说出其中的奥妙，也不想做这样的尝试：他只能说必须“这样做”，必须“根据随时需要做出直觉反应”。
+引：寻诗人拟喻，虽断章取义，然章句在篇，如茧之拍绪，原始要终，体必鳞次。启行之辞，逆萌中篇之意，绝笔之言，追媵前句之旨；故能外文绮交，内义脉注，附萼相衔，首尾一体。
+引：If we consider the way in which the poets of the Book of Songs made metaphorical references, even though they may sometimes have made their point (意*) in detached stanzas,173) still the stanzas (章*) and lines (句) in a piece are like silk drawn from a cocoon, starting from the beginning and carrying it through to the end,[174] the form always in layered suecession [as with fish scales]. The periods that begin the joumey anticipate the concepts (意*) in the middle of the composition; the words used at the close go back to carry through the significance of the previous lines. In that way the external pattem interconnects like lacework, and the inner truth (义 * ) pours though the veins, as the calyx contains the flower, head and tail being one unified form.
+注号：[174] 该词被《系辞传》用来描述《易》的优点。
+原：这就是刘勰的结构单位模式，一种典型的有机模式。亚里士多德所说的诗歌单位以相互依存的各部分为基础，相比之下，刘勰所强调的是不那么确定的线性单位。更重要的区别在于，刘勰强调错综复杂性，就像生命体的各种输送管和脉络一样，我们还应当注意，这种错综复杂的结构被说成器皿，让“义”去“注”。这里的单位基本上是与有机生命有关的运动单位。这种说法俨然西方美学所谓的“多样统一”(unity of multiplicity)，只不过它更接近浪漫主义的有机理论。接下来，有机模式又被社会关系所取代，社会关系是文本各要素之关系的一个样本。
+引：若辞失其朋，则羁旅而无友，事乖其次，则飘寓而不安。是以搜句忌于颠倒，裁章贵于顺序，斯固情趣之指归，文笔之同致也。
+引：If some period should lose its friends, it will have no companions on its joumey; the event (事 *) will stray from its proper sequence, and it will find no resting place, drifting and lodging only temporarily. [175] Thus, in seeking lines, one should reject inversions of the proper order; and in cutting paragraphs to shape, one should value sequence. This is indeed the natural direction of the impulse of the affections (情 * —趣*), the shared accomplishment of rhymed and unrhymed writing (文一笔).
+注号：[175] 《文赋》第143—150行和第169—174行也谈到不合群的字词或句子的孤立无援状态。“次第”之“次”也可以读作“寄寓之所”。
+原：以下省略了若干段落，它们讨论诗行的不同长度，各种声律变化，以及如何使用虚字等。
+引：赞曰：断章有检，积句不恒。理资配主，辞忌失朋。环情革调，宛转相腾。离合同异，以尽厥能。
+引：SupportingVerse
+引：There are standards in dividing paragraphs,
+引：But no constants in combining lines.
+引：The principle depends on matching the dominant [concept];
+引：A void letting language lose its companions.
+引：Let the affections revolve in time with the melody,
+引：Rolling around, each mounting up beyond the others.
+引：Dividing and joining likenesses and differences,
+引：Thus you will do all possible in this [章 * —句].
+
+# 第三十五篇 丽辞 (Parallel Phrasing)
+引：造化赋形，支体必双，神理为用，事不孤立。夫心生文辞，运裁百虑，高下相须，自然成对。
+引：When Creation (造—化*) unfurled the shapes (形*) [of things]，the limbs of all bodies (体*) were in pairs. In the functioning of spirit's principle (神*—理*), no event (事) occurs alone. And when mind generated literary language (文*—辞*), giving thought to all manner of concerns and cutting them to pattern, by Nature (自然*) parallelism was formed, just as [the concepts of] high and low are necessary to one another.
+原：在第一段的开头，作者以白然界两两对称的特点为根据，证明了文学上的骈偶也是合理的。在《文赋》第143一150行，陆机把文学作品中的孤立因素作为一个问题来讨论。刘勰把它视为一个绝对原则：“辞”和“事”需要配对，正如生命有机体有相互配合的肢体一样。“高下相须”的模式特别重要：骈偶结构中的一个句子之所以具有价值和意义在于它跟它的对句所构成的关系，这正如相对的性质互相界定一样。本篇的其余部分讨论骈偶的不同类型；与下几个世纪的骈偶分类系统相比，这些分类尚显粗略。
+
+# 第三十六篇 比兴 (Comparison and Affective Image)
+原：《文心雕龙》的大多数理论篇章既是针对诗歌的也是针对散文的。在讨论“比兴”时，刘勰的考虑范围仅限于《诗经》以来的诗歌领域，并把主要力量放在《诗经》的注疏传统上。[176]刘勰延伸了“metaphor”（隐喻）的用法（甚至比其现代用法还广），他的关注点与西方隐喻理论的关注点略有不同：刘勰说“比显而兴隐”，“兴”超出理性领域，这使它跟“比”大为不同。由于“兴”的运行机制是“隐”的，它实施于“内”，因此它直接作用于“情”，无需理性（understanding）的调节，
+注号：[176] 关于“比兴”的解释史，余宝琳《中国传统的意象阅读》一书作了详细讨论。
+引：《诗》文宏奥，句韫六义；毛公述传，独标“兴”体，岂不以“风”通而“赋”同，“比”显而“兴”隐哉？故“比”者，附也；“兴”者，起也，附理者切类以指事，起情者依微以拟议。起情故“兴”体以立，附理故“比”例以生。“比”则蓄愤以斥言，“兴”则环譬以记讽。盖随时之义不一，故诗人之志有二也。
+引：The Book of Songs has breadth and profundity, and within it are contained the Six Principles. Yet in Mao's commentary, the only notice is given to the form (体*) of affective image (兴* ) [177] This is surely because Feng [an “Air”] communicates (通*) [clearly and exposition (赋) does the same; comparison (比) is overt; only xing" is covert (or “latent," 隐).[178] Bi* is based on contiguity; xing* rouses. That which has continuity in some principle (理*) cleaves to some shared category (类) and thereby indicates some matter (事*). On the other hand, that which rouses the affections depends on something subtle for the sake of reflective consideration. The affections are roused, and thus the nomative form of xing* is established. When there is contiguity in some principle, an exemplary case of bi * appears. In bi * the accumulation of strong feeling is expressed in a verbal complaint. In xing * there is a cireling comparison19] to record their criticisms (feng* ). This is probably because the conditions of the times were different, and thus the intent (志*) of the poets of the Book of Songs took two forms.
+注号：[177] 《诗经》毛注没有标出何处是“赋”或“比”，只注出了“兴”。
+注号：[178] 关于这一句，引出了无数解释。例如，刘勰为何根本不提“六义”中的“雅”和“颂”，按照周振甫的意见，或许提到“风”也就包含了“雅”和“颂”。这句话的要点大概是说，除了“兴”以外，读者很容易看出“六义”之所在，因为“兴”不容易看出，所以毛注里需要把它单独标出来。
+注原：[179] “譬”与“比”是同源词。
+原：“比”和“兴”无法跟它们在《诗经》解释学传统中的起源分开，二词后来的历史变迁自然无法脱离它们在该传统中的用法。《诗经》中的“风”诗经常被说成是对统治者的评判，它们不采用直说的方式（赋)，而采用比兴之法，是因为要回应社会的凶兆。在比较安全的时代使用“比”，在无法公开表达抱怨的时代就只能使用“兴”这种更隐秘的方式了。刘勰的意思并不是说，一切后起的比兴用法都必然起源于那些最初的社会环境；他不过在解释这两种不同的模式是在什么历史动因下产生的。
+原：刘勰首先提出了《诗经》注疏中的一个标准问题：毛诗为何独标兴体？为回答这个问题，刘勰以传统次序列举了“六义”中的前四个：“风、赋、比、兴”（“雅”和“颂”是不成问题的，所以不需要提)，并表明这“四义”中唯独“兴”是隐微的，所以需要注家来点明。
+原：“比”和“兴”之间的一系列区别相当隐晦，在翻译的时候，我尽可能保留其字面意思。二者的区别表现在两个基本方面：一隐一显，一理一情。现代西方文学思想强调隐喻和代喻（substitution tropes），这里自然会碰到难题；必须再次强调的是，由于中国传统基本上抛弃了符号理论，更倾心于那种融合了动机、环境和心理的语言观，所以它没有发展出tropes (比喻）和figures（辞格）理论。在西方语境中，“比”是比喻，但“兴”不是，换句话说，“比”用语言指代其他事物，而“兴”则用语言兴发某种反应。“比”之中的比较以常“理”和共同的“类”为基础，也就是西方隐喻理论所谓的“第三项”（tertium aliquid)。“兴”以联想为基础，它发生在内心面非外部世界，因此是隐微的。“比，附也”的说法来自“比”字的词源学解释；它在这里的隐含意思是，根据某种“理”（勇猛），两个事物（阿喀琉斯①和狮子）就可以比并在一起。由于这种比附发生在外在世界面非反映外物的内心活动之中，所以它是明显的。
+注号：① 阿喀琉斯（Achilles)是荷马史诗《伊利亚特）中的希腊英雄。
+原：仔细考察，固然可以在“兴”（有感发力的形象）里发现某种隐喻基础，但中国传统文学思想中的“兴”处在西方隐喻理论领域之外：“兴”不是一个言辞如何从其“本来的”意思被带到一个新意思，它是某物在语言中的表现如何能够神秘地兴发某种反应或唤起某种情绪。这样的反应，就像它的发生一样，是前反思的（prereflective），超出知性范围。刘勰试图用“环臂”来阐明“兴”的观念，可“环臂”一词相当隐晦，它的一个意思大概指为维持隐秘关系而转弯抹角。[180]对“兴”的经典解释大多喜欢采用“托”这个词，也就是“托物寄情”说，被托之物浸满作家的感情，一经阅读的碰撞，这些情感就发泄出来。[181]另一个用以释“兴”的词是“喻”。在下一段，刘勰论“兴”兼用“托喻”。强调的重点应放在“兴”之“隐”上，正是“隐”的特性使它与必须藏在心里的强烈情感相配。
+注号：[180] 用“譬”来谈论“兴”很可能来自经学释“兴”的惯用语“取譬引类”。关于这些定义，参考余宝琳《中国传统的意象阅读》第58—59页。不过，该词经常与其他解释相连，例如“托事于物”以及表达激发内心情感的若干词汇。“环”是刘勰比较喜欢的词，它经常与隐秘之物相连：弯来转去，没有行迹。
+注号：[181] 应当指出，“托”一作“记”，二择一，许多现代注家倾向于“记”。
+注原：[182] 这种表达模式出自《左传·成公十四年》，见《宗经》篇第49个注释。
+引：观夫兴之托喻，婉而成章，称名也小，取类也大。关雎有别，故后妃方德；尸鸠贞一，故夫人象义。义取其贞，无疑于夷禽；德贵其别，不嫌于鸷鸟；明而未融，故发注而后见也。
+引：When we consider the intended points lodged (托—喻) in xing*, the work is completed by subtle indirectness.+82] “The words it uses are small, but their implications by categorical analogy are large."[183]) “Guan sing the ospreys” makes a distinction [between the sexes], and thus the Queen Consort is compared [ to those birds in virtue (德 * ); the dove is pure and true, thus the lady is likened to it in righteousness (义*).「[184] In the latter case, the principle (义*) is to be found only in the dove's purity; do not pursue [ the connection between the dove and lady as if it were an ordinary bird. In the former case, the virtue that is valued is distinction; do not disapprove of the osprey because it is a bird of prey. “It is getting brighter but not yet full sunlight”: 「t8s] thus they can be visible only after commentary has been given.
+注号：[183] 语出《系辞传》，用以描述卦象。刘勰脑中大概总想着那些“象”，尤其在这里。
+注号：[184] “关雎”指《诗经》第一首；“尸鸠”指《诗经》第20首。二诗都使用鸟的意象，据说，它们指女人的美德。毛诗把这两个意象划归“兴”类，二鸟的特点与被谈论的女人的品性有相同之处（即“方”或“象”）。
+注原：[185] 引文出自《左传·昭公五年》，这里指在这二诗之中理解“兴”。
+注原：[186] 所有这些都是出自《诗经》的明喻或隐喻。
+原：刘勰碰到一个棘手的问题，他试图用自己的说法把一个隐微的模式直白化。为了直白而符合“逻辑，”他不得不使用一个不那么恰当的对比，来描述“兴”是怎么运作的。为了清楚地说明“显”和“隐”两种不同模式的运作，他显得有点磕磕绊绊。他担心读者把“兴”所包含的对比理解得太实：“无疑于夷禽。”要理解“比”需要先思考，“兴”则可以即时领悟。正因为它是即时领悟，所以就容易给后人造成困难，因此就需要注释。加上注释是为了避免读者把“兴”混同为“比”。不是说后妃“像”鱼鹰；而是说鱼鹰让读者想到一种配偶关系，它引导我们正确理解后妃。
+引：且何谓为“比”，盖写物以附意，言以切事者也。故金锡以喻明德，珪璋以譬秀民，螟蛉以类教诲，蜩蟾以写号呼，浣衣以拟心忧，席卷以方志固：凡斯切象，皆“比”义也。至如“麻衣如雪”，“两骖如舞”，若斯之类，皆“比”类者也。楚襄信谗，而三间忠烈，依《诗》制《骚》，讽兼“比”“兴”。炎汉虽盛，而辞人夸毗，诗刺道丧，故“兴”义销亡。于是赋颂先鸣，故“比”体云构，纷纭杂遇，倍旧章矣。
+引：What then is bi *? It is to describe a thing (物*) in such a way as to attach (附,“be contiguous”) a concept (意 * ) to it, to let one's words sweep forth so as to cleave to some matter (事*). Thus gold and tin refer to illustrious virtue; jade tablets are used as comparisons with an outstanding person; the caterpillar of the moth is likened to the process of education; cicadas describe a lot of noise; washed robes imitate a melancholy in the heart; a mat rolled up is a simile for firmness of intent; in all these cases [the situation] cleaves to the image (象*), and every one has the principle (义 * ) of bi* .186] Lines like “Robes of hemp like the snow” or“The two trace horses seem to dance” are all bi * . [187] King Xiang of Chu trusted slanderers, yet Qu Yuan was fiercely loyal [even though banished by the king]. Qu Yuan constructed his Li Sao along the lines of the Book of Songs; and in his indirect criticism (讽), he combines both bi * and xing* . When the Han was in the heights of its glory, the rhetors were servile; the Way of criticism we find in the Songs perished, and as a result the principle of xing* was lost. Then poetic expositions (赋) and odes (颂) had primacy, and the form of bi* constructed profuse and disorderly cloud-shapes, turning their back on the former statutes.
+注号：[187] 它们也是《诗经》中的诗句。
+原：因为采用了同一个“赋”字，所以多数批评家认为，汉代宫廷作家的“赋”与《诗经》“六义”中的“赋”一脉相承。刘勰自已在前面论“赋”的篇章里也表达过同样看法。然而，在本篇里，只有“比”和“兴”是被直接讨论的对象，所以他把赋体文学重新划归到相对鲜明的模式即“比体”之下。既然刘勰认为“比”劣于“兴”，他重新归类其实是为了表达他的文学退化论，也就是说，跟《诗经》和《离骚》的黄金时代相比，汉代文学衰落了。在汉代宫廷作家的奴颜媚骨之下，“兴”消失殆尽，因为“兴”不但来自内心即作家的真实感情，而且作为一种批评方式，也可以直刺统治者的内心。刘勰重新归类还有另一个动机：在他看来，许多汉赋作品是充满比喻的，面《诗经》中的赋体指不加比喻的“铺陈”，二者难以协调。
+引：夫“比”之为义，取类不常：或喻于声，或方于貌，或拟于心，或譬于事。宋玉《高唐》云，“纤条悲鸣，声似竽籁”，此比声之类也；枚乘《菟园》云，“焱焱纷纷，若尘埃之间白云”，此则比貌之类也；贾生《鹏赋》云，“祸之与福，何异纠繹”，此以物比理者也；王褒《洞箫》云，“优柔温润，如慈父之畜子也”，此以声比心者也；马融《长笛》云，“繁缚络绎，范蔡之说也”，此以响比辩者也；张衡《南都》云，“起郑舞，茧曳绪”，此以容比物者也。若斯之类。辞赋所先，日用乎“比”，月忘乎“兴”，习小而弃大，所以文谢于周人也。
+引：The principle (义*) of bi has no constant in the way it makes categorical analogies (类*). Comparisons may be made by sound, by appearance, by [state of] mind (心), or by event (事*). A comparison by category of sound can be seen in Song Yu's “Poetic Exposition on Gao-tang”:
+引：The thin twigs sing sadly,
+引：Their sound like pipes and ocarinas.
+引：A comparison by categories of appearance can be seen in Mei Sheng’s “Rabbit Garden":
+引：Fleeting and in profusion,
+引：[The birds] are like dust among the white clouds.
+引：A comparison of things to principles (理 *) can be seen in Jia Yi’s “The Owl":
+引：How different from the twining of a cord
+引：Is good fortune's relation to ill fortune.
+引：Sound is compared to [a state of] mind in Wang Bao's “Transverse Flute” [in which the music is described as]:
+引：Gentle and full of kindliness,
+引：Like a father caring for a son.
+引：Resonance is compared to good argument in Ma Rong’s “The Long Flute”:
+引：Opulent and continuous [music]:
+引：The oratory of Fan [Ju] and Cai [Ze].
+引：Manner is compared to a thing in Zhang Heng’s “Southern Capital”:
+引：Then arose the dancers from Zheng,
+引：Silkworms spinning their threads.
+引：Cases like this are foremost in poetic expositions. But continual use of bi * led to a forgetfulness of xing*; and habitual practice (xi) of the lesser along with rejection of the greater makes their writing inferior to that of the Zhou.
+原：刘勰首先举明喻的例子，它们使用了各种表示相似的词语。最后他又提供了两个隐喻，它们都没有使用表示相似的词（如“像”），但都接近明喻，因为二者都与它们所指的对象直接并置。
+原：这里发生了一点儿微妙变化。尽管在大多数最有名的“兴”的例子里，有一些据说是因社会的完美而发的（如《诗经》第一首），但刘勰接受了那个传统看法，即把“兴”与直接的讽谏联系起来：因为受到痛苦和义愤的压抑，所以“兴”是隐的，有压抑就意味着外部世界存在威胁（正如《诗大序》说“风”是“说者无罪”)。可是，用纯文学术语来说，“兴”被认为是更有效，更“大”的模式。辞赋作家丢弃了这种“大”模式即“兴”，结果他们的作品远不及《诗经》。可是，在《诗经》时代，为什么也要决定用“比”还是用“兴”？刘勰的回答是“概随时之义不一，故诗人之志有二”。汉代作家选择辞赋是因为“习”，也就是说，他们的选择取决子文学环境和时代文学实践的风气和习惯。在这里，我们看到了划分经典时代和后世文学史的滥觞，在经典时代，文学和社会是一个没有裂缝的统一体，而后世则受制于习气和有意识的选择。[188]
+注号：[188] 这个区分在17世纪作家王夫之和叶燮那里得到更充分的发展。
+引：至于扬班之伦，曹刘以下，图状山川，影写云物，莫不织综“比”义，以敷其华，惊听回视，资此效绩。又安仁《萤赋》云，“流金在沙”，季鹰《杂诗》云，“青条若总翠”，皆其义者也。故比类虽繁，以切至为贵，若刻鹄类鹜，则无所取焉。
+引：When we reach writers like Yang Xiong and Ban Gu, and all those since Cao Zhi and Liu Zhen, they depicted the mountains and streams, perfectly delineated clouds and creatures; we find that every one wove the principle of bi* into his woks in order to display the splendor of those things, startling the ears and dazzling the eyes; they depended on this for their success. We see this principle in Pan Yue's“Fireflies”:
+引：Drifting gold upon the sands
+引：Or in Zhang Han's “Unclassified Poem”:
+引：Green branches like massed kingfislier feathers.
+引：Though the category of bi* is rich and various, perfect likeness is what is valued. If a person carves a snow goose in the resemblance of a duck, there is nothing to be gained from it.
+引：赞曰：诗人比兴，触物圆览。物虽胡越，合则肝胆。拟容取心，断辞必敢。攒杂咏歌，如川之涣。
+引：SupportingVerse
+引：The bi * and xing* of the poets of the Songs
+引：Observed perfectly whatever they encountered.
+引：Though things were as far apart as Hu [in the north] and Yue [in
+引：the south],
+引：When put together, they were as liver and gall.
+引：To imitate appearance and get the heart
+引：Decisive words must be used with daring.
+引：Then gathered into poetry and song,
+引：They will sweep along like a stream.
+
+# 第四十篇 隐秀 (Latent and Out-standing)
+原：虽然“隐”“秀”这一对概念在《文心雕龙》之前就已存在，但把它们运用到文学上却完全是刘勰个人的首创。“隐”处理的是“潜台词”(subtext)，无论我们把“潜台词”理解为西方语境中的“meaning”（意义)还是中国语境中的“含蓄”，总之，这都是重要的一篇。不幸的是，本篇文本残缺不全，有一大段缺文刚好发生在关键处，即通常展开一篇之观点的地方。[189]
+注号：[189] 据称，有一篇文本包含了本篇的缺文；但所有学者都认为它出自明代人的伪造。近年来，《文心雕龙》的一位重要专家詹镇对这段文本的真实性提出了有力支持。见詹错《文心雕龙的风格学》，第78—105页。反驳詹镇的意见见杨明照《学不已斋杂著》，第501—516页。
+原：按照西方文学思想传统，既然推崇深度，与深度相对的词“秀”就必须降格为肤浅。可是，“隐”所具有的概念上的（或情感上的）深度在这里并不是一个独立价值；它需要“秀”作为对立的或补充的特性与之相配。[190]“秀”虽不具深度却是一种优点：它具有直接而“惊人”（striking）的效果。
+注号：[190] 我用一个代分字符的词“out-standing”来译“秀”，这样做是为了让读者联想到“秀”的词源，即某种突出(stands out)的或显著的特性，同时又暗示其优秀(excellence)之意。如果直接译为“excellence”，“秀”的“突出”性就被淹没到一般意义上的“优秀”之中了。
+注原：[191] “颖”即稻麦的穗，该隐喻接近“秀”的最初词义，“秀”后来的通常意思都是从这个最初意思引申出来的
+引：夫心术之动远矣，文情之变深矣，源奥而派生，根盛而颖峻，是以文之英蕤，有秀有隐。隐也者，文外之重旨者也；秀也者，篇中之独拔者也。隐以复意为工，秀以卓绝为巧，斯乃旧章之懿绩，才情之嘉会也。
+引：The ways of mind go far indeed; and the mutations of the affections in literature go deep. When the source is profound, branching streams grow from it; when the root flourishes, the ear of grain stands lofty.[19]] Thus, in the bright flowering of literature, there are latent elements (隐) and the elements that stand out (秀). The latent is the layered significance that lies beyond the text (文*); the out-standing is that which rises up uniquely within the piece. The latent is fully accomplished in complex and muftiple concepts. The out-standing shows its craft in preeminent superiority. These are the splendid achievements of old works, an excellent conjunction of talent and affections.
+原：要想确定刘勰笔下那些既对立又互补的关系，总是相当困难，这里的“隐”和“秀”也是如此：我们无法肯定，“隐”和“秀”代表两种不同文本的不同写作，还是同一文本的两个缺一不可的不同方面（如果是后者，我们仍不能肯定它们是同时的还是一前一后的)。有时候刘勰似乎想指两种不同类型的写作，可是，开头这一段强烈表明了二者的关系是一种有机关系，它们出现在同一文本：根深所以花秀，秀花是深根的明证。
+原：“重旨”的观点值得重视。这里把“旨”译为“significance”（意味），“旨”这个词跨越了一系列英文概念：它经常是文本中的“aims”（目标）或“intended meaning”（原意），但它是严格意义上的作家所坚持的并赋予作品的价值，它经常不是文本给读者留下的直接印象，而是最终“意思”。因此它恰好与潜台词相配。
+原：在“隐”的概念中，“重”和“文外”的观点也同样重要。“重”不仅指多，面且也指重叠。这种词义的模糊也表现在同一段的“复义”一词上(“复义”是“重旨”的同义词，采用不同说法是出于修辞需要)。我们无法确定刘勰这里究竟指什么：或者指表面之下隐藏着一个单一的原意（在解释经典如《诗经》时，读者就可能作这样的假设)；或者指文本确实包含多层意思（如果按照下一段所提到的《易经》模式，就可能得出这个结论)。
+原：“文外”一词是后来的若干“X外”如“言外”、“象外”等说法的祖先。这些词与后来的“含蓄”一词关系密切，“含蓄”是自觉或非自觉地保持在文本表面之下的丰富的原意或情感，这些意思或情感虽然被抑制了，但其压力隐约透漏在文本表面。本篇的缺文有一段可靠文字保存在12世纪张戒的《岁寒堂诗话》里，该段的意思更接近晚唐和宋代所发展的“含蓄”观：“情在词外曰隐，状溢目前曰秀。”[192]看来，文“外”的“隐”可以是“旨”也可以是“情”，在下一部分又成了“义”。后世所说的“文外”的含蓄通常并不包含有机论，但在刘勰的叙述里，有机论是重要内容：这些特性不仅在文本表面看不见，而且它们是文本成长的根。“秀”是与之相对但不无关联的品质，它一点不隐藏，但能顿时打动读者。[193]
+注号：[192] 张戒《岁寒堂诗话》，见丁福保辑《历代诗话续编》，第456页。
+注号：[193] 你可能注意到“隐”是“兴”的特性。虽然“秀”并不直接让人想到“比”，但刘勰所列举的“比”的例子可以被视作“秀句”。
+引：夫隐之为体，义生文外，秘响旁通，伏采潜发，譬爻象之变互体，川渎之韫珠玉也。故互体变爻，而化成四象；珠玉潜水，而澜表方圆。
+引：When the latent is a normative form (体*)[in itself], a truth (义*) is dominant beyond the text (文 *—外); mysterious resonances get through (通 *) all around, and hidden coloration (采 *) emerges from the sunkenness. One may compare it to the way in which the lines and images in a hexagram mutate to form another hexagram, or how rivers may contain pearls and jade. Thus when the individual lines mutate in the form of a hexagram, they transform into the Four Images [the four component digrams]. Pearls or jade sunken under the water will form round or square ripples.
+原：本段开头一句与上一段的主要区别关键在“为体”上。“隐”似乎既可以是任一文本的一个方面，也可以是某一文本之“主”。间接证据如“秘响”和“伏采”标明了“隐”的存在。怎样寻觅这些“秘响”的来源？刘勰把解释《易经》卦象的方法摆出来，作为类比。
+原：用卦象变化来比拟“隐”的运作方式，除了刘勰，再无第二人，这也是整部《文心雕龙》最具启发意义的文学意义模式。这种模式有可能提供一种方法，以理解独立于作者内心的文学文本意义的运作，可是，或许正因为它切断了意义与环境的关系，所以实际上未能得到后世的发展。
+原：《易经》卦象符号的运作系统十分复杂，三言两语很难说清楚。简单地说，一个卦象就是一个变化阶段的图式，它由六条或断或连的线条组成，以从下向上的顺序观看。卦象的性质取决于两个三画卦怎样相互交糅。这种相互交糅会产生关键线条，它们决定着一个卦象怎样化出或化入另一卦象（另一卦可以是六十四卦中的下一卦，也可以是对卦或补卦）。因此，每一卦不仅就其自身而言是一个变化阶段，而且从整体上看，这个阶段也跟它的对卦、补卦、上卦、下卦构成一个链子。刘勰这里使用了两个与卦象变化有关的专门术语：“变象”和“互体”。
+原：显然，刘勰只想从一般意义上把该模式运用于“隐义”：表面文本暗含“隐义”，就好比在转化关系中，一个卦象包孕着另一个卦象。因此，我们观察表面的同时，还想到产生这个表面的潜在状态，或者按照有序变化，文本将必然走向什么状态。因此，文本不是因为再现而是因为它包孕着之前、之后、对立或互补状态而具有意义。基于同样道理，那个民间说法——水中的珍珠和玉石使水面泛起不同的波纹——也说明了“隐”表露于外的道理。大段缺文就发生在这里。它后面的那个段落也被我省略了。
+引：凡文集胜篇，不盈十一；篇章秀句，裁可百二：并思合而自逢，非研虑之所求也。
+引：Excellent works usually do not make up even a tenth of a literary collection; and within a work, the out-standing lines are scarcely two in a hundred. In both cases [ whole works and out-standing lines], we happen on them by a peculiar conjunction of thought; they are not to be sought by studious reflection.
+原：“隐”可能是整个文本的特性，也可能是文本中的某一段落的特性，但“秀”更像是出现在行或段中的瞬间效果。它与《文赋》第123—132行所描写的“警策”有几分相似。
+原：本段还有一个重要观点（只是轻轻点到，没有深入）往往被人忽视：优秀之作是偶然的（虽然刘勰一定不会否认，为获得这样的偶然，多学多练是必要的前提)。不如陆机那么经常，但刘勰有时也承认创作中的自觉努力是有局限的。在下面几段，刘勰看到了陆机所看不到的东西：为达到“隐”和“秀”这两个理想目标，人们自觉努力，可努力也可能适得其反，弄巧成拙。那么，到底是什么使真正的“隐秀”不同于走向反面的“隐秀”呢？刘勰以下段的“自然会妙”作为回答，也就是说，它们非人力之所及。
+引：或有晦塞为深，虽奥非隐，雕削取巧，虽美非秀矣。故自然会妙，譬卉木之耀英华；润色取美，譬缯帛之染朱绿。朱绿染繒，深而繁鲜；英华曜树，浅而炜烨；隐篇所以照文苑，秀句所以侈翰林，盖以此也。
+引：Sometimes mere obscurity and concealment are considered to be depth; though there may be some quality of mysterious profundity, it is not “the latent." Or intricate craftsmanship may aim at the artful; though it is lovely, it is not “the out-standing.”Only Nature (自—然*) can bring together these subtleties (妙*), like plants and trees that are splendid in their flowering. A beauty obtained by added colors is like dying plain silk red and green. The silk dyed red and green is deeply colored, rich, and fresh. But the flowers that gleam on the trees have a shallow color, yet a glorious one—this is the way an out-standing line shines in the garden of letters.
+原：后世文学思想中的几个核心关注在本篇隐约成型。最重要的当然是“言外”之“意”或“情”，但本段结尾几个不太起眼的意象也很耐人寻味。根据本篇前面部分的内容，我们本以为作者会尽情展示“秀”的光彩，但出乎意料的是，作者所赞美的是自然的和“浅的”色彩。过于眩目的东西是俗气的、容易令人厌烦；不那么极端的东西反而更强烈地打动我们。这是余韵和含蓄美学的一个重要发展阶段，该美学可一直追溯到《乐记》（见第二章)。在这种矛盾修辞——既浅淡又有光彩的花——之中，“隐”和“秀”的区别有些模糊了；在二者之中，都有某种东西被控制在表面之下（虽然对于“秀”的情况，被抑制的不是他物而是外露的程度）。这种约束性以及与之相连的自然性成为后世美学思想的一个常见主题，尤其见于《二十四诗品》（见第六章，特别是《绮丽》品）。
+引：赞曰：深文隐蔚，餘味曲包。辞生互体，有似变爻。言之秀矣，万虑一交。动心惊耳，逸响笙匏。
+引：Supporting Verse
+引：Deep writing has latent richness,
+引：Lingering flavor folded minutely within.
+引：The words give rise to a change in form [as in a hexagram],
+引：Something like the mutation of [a hexagram’s] lines.
+引：When language is out-standing,
+引：All reflections join as one,
+引：Stirring the mind, startling the ear,
+引：Like the lofty resonance of a Sheng or Pao [ two musical instruments].
+
+# 第四十三篇 附会 (Fluency and Coherence)
+原：《附会》篇与《章句》篇处理一个基本相同的问题：文本内部的组织和线性统一。既然不必讨论一个文本的分段问题，所以本篇更详尽地讨论了统一问题。或许应当提出这样一个观点：不那么全面的倒可能是更可取的：刘勰给我们列举了一连串互不相称的隐喻和模式，它们都处埋统一问题，但角度略有不同。
+原：以“fluency”（流畅）译“附”确实过于自由了。“附”的字面意思是“依附”，它是使文本保持线性统一的连续性。那种流畅的、不间断的过程比较接近英语的“fluency”；我们以“flow”（流动）来称呼这种没有曲折、断裂的文本。搭配词“会”是总体上的“连贯”。刘勰在篇中有“附辞会义”的说法，所以注家通常以语言的统一和概念的统一分别解释“附”和“会”。[194]这样解释不是不可以，但本篇的其他段落否定了这个说法。我觉得应当强调“附”和“会”之间的一个更基本的对立：“附”是实现在过程之中的线性统一，而“会”是被领会为整体的片断的统一。有“附”面无“会”或有“会”而无“附”都是可能的。
+注号：[194] 可以简单地把“附辞会义”读作常见的“互文”结构（“A和B是X和Y”被表述为“A是X和B是Y”)，那么，该词组的意思不过是“附会辞义”，即让语言和意思保持流畅和统一。
+引：何谓附会？谓总文理，统首尾，定与夺，合涯际，弥纶一篇，使杂而不越者也。若筑室之须基构，裁衣之待缝缉矣。
+引：What is meant by fluency and coherence? —to bring together the principles of a literary work, to unity the beginning and the end, to determine what is to be added and what excluded, to have concord between the boundaries, [195] to fill out and organize the whole piece so that it will be varied without transgressing [ the limits of variety into confusion]. It is like the necessary laying of the foundation and building the frame in constructing a house, or like the way in which making clotbes depends on sewing and fine stitching.
+注号：[195] 周振甫和陆侃如都把这里解释为各章节的和谐。
+原：“文理”既可指本质上的文学创作之“理”，也可以指表现在作品之中的外在世界之“理”。类似“文理”这样的词有助于模糊我们本想弄清楚的二者间的界限：构成文学作品之“理”与运行在外在世界的“理”相互默契。
+原：最初那两个建房和制衣的程序说明，先有一个蓝图或计划，然后作家才动手创作。这个计划提供“基构”；只要作家把空隙填满，就严丝合缝了。这是一个皆大欢喜、简单易行但不那么令人鼓舞的创作模式；不过，该模式很快就消失、永不回返了。到了下一部分，我们发现正在制作的既非房屋也非长袍，而是人的身体。
+引：夫才量学文，宜正体制，必以情志为神明，事义为骨髓，辞采为肌肤，宫商为声气；然后品藻玄黄，摛振金玉，献可替否，以裁厥中：斯缀思之恒数也。
+引：When a talented youth studies literature, he sbould have the proper model of form. He should take the affections and intent (情 志) as the element of spiritual understanding (神*—明); take events (事*) and truths (义*) as the bone and marrow; take Ianguage and coloration (采 ") as the skin and flesh; take musical qualities as the voice and qi * . Only then can he judge the categories of [ Heaven’s] purple and [Earth's] brown,[196] strike forth the tones of metal and jade, suggest the best course or come up with alternatives to a bad course, and in that way judge what is fitting. This is the constant order (数*) of linking thoughts (思*) together.
+注号：[196] 这与判断修饰是否适当有关。“玄”和“黄”是两个基本颜色，分别指天和地
+原：《附会》篇以说教而不是描述见长；这种对教学的兴趣和学院腔很符合刘勰当时的身份：一个刚从寺院出来的年轻人，他对于文学的说法与当时贵族文学圈子正流行的说法大为不同。刘勰提出了一个高下有别的阶段说，它从最基本的要素逐渐外发。写作中的最基本要素是“情”和“志”，与之相应的是人的内心（“神明”）。遵循这个发生顺序，作家创造出一个有声音的生命体。请注意，中间那些阶段固然也是有血有肉，但是，使第一阶段即“情志”得以外化的要素是最后阶段即声音阶段。这种有机的有生发力的内外统一的说法与先有蓝本再赋诸实践的说法迥然有别。可是，刚一提出这个内外统一的观点，刘勰就跑到另一套模式去了，也就是统一一与多的模式。
+引：凡大体文章，类多枝派，整派者依源，理枝者循干。是以附辞会义，务总纲领，驱万涂于同归，贞百虑于一致，使众理虽繁，而无倒置之乖，群言虽多，而无棼丝之乱；扶阳而出条，顺阴而藏迹；首尾周密，表里一体：此附会之术也。
+引：From a general point of view,[197] a literary work usually has many branchings [like a tree and divisions into multiple watercourses. Keeping these watercourses correct depends on the source; to organize (理*) the branchings requires following the trunk. So to make the words flow (浮) and the truths cohere (会), one must endeavor to keep the overview and main points together. Travel swiftly down ten thousand paths, but come to the end together; formulate a hundred different concerns into a single unity.[198] Despite their complexity, one must keep a large number of prineiples from the error of being put in the wrong order; and despite their multiplicity, one must avoid letting the hosts of words fall into the confusion of tangled threads. Branches are put out to take in the sunshine, while the traces are hidden where there is shade. Beginning and end are an integral whole; inside and outside are the same form (体 *). This is the technique of fluency and coherence.
+注号：[197] 这里的“大体”也可以按字面意思解释为“篇幅大的”，有了大篇幅这个前提，才有后面所描述的组织原则。
+注号：[198] 这是对《易·系辞传》中被归之于孔子的一句话的自由发挥。
+原：这里有两种模式——有枝权的树和有支流的江河。刘勰关于有机统一体的观点在这里得到清晰表述。西方读者对“多样统一”的观点自然并不陌生，树的模式还有一个方面需要强调：多样性是外在形式，而那个统一“枝”和“派”的“干”在多样性之内或之后。统一应当始终是多样的题中应有之义（“藏迹”）；它不应当是有机体的外在结构，就像刘勰在本篇开头所说的模式那样。既然一切细目都是原始统一体的有机延伸，那么过于注重细节就会扰乱整体。
+引：夫画者谨发而易貌，射者仪毫而失墙，锐精细巧，必疏体统。故宜诎寸以信尺，枉尺以直寻，弃偏善之巧，学具美之绩：此命篇之经略也。
+引：夫文变无方，意见浮杂，约则义孤，博则辞叛；率故多尤，需为事贼。且才分不同，思绪各异，或制首以通尾，或尺接以寸附；然通制者盖寡，接附者甚众。若统绪失宗，辞味必乱；义脉不流，则偏枯文体。夫能悬识凑理，然后节文自会，如胶之粘木，石之合玉矣。是以驷牡异力，而六辔如琴；驭文之法，有似于此。去留随心，修短在手，齐其步骤，总辔而已
+引：A painter may be attentive to a hair and change the [overall] appearance [ in a portrait]; an archer may focus on a single strand and miss the wall. Too sharp attention to some fine point of craft necessarily distances one from the goveming unity of form. So we should bend the inch to make a reliable foot and twist the foot for the sake of the straight yard, reject craft in some one-sided excellence, and study the achievement of integral beauty. This is the enduring generality in producing a piece.
+引：The mutations of literature have no bounds, and the points of a view in concepts are various and unstable. If too terse, your truth will be solitary; if too extensive, the words may get out of control; insouciant haste brings many excesses; in hesitation the matter may get out of hand. Moreover; the measures of talent that people have are not the same; each differs in what his thoughts touch upon. Some work from the beginning straight through to the end; some join parts together by the inch and foot. I suspect, however, that those who work all the way through are few, while those who join [small sections] are many. In unifying sentiments, if you lose sight of what's important, the flavor of the words (辞*—味*) will be confused; and if the veins through which a truth passes do not admit smooth flow, then the form of the work will become desiccated. Only after deep consideration of the whole pattem of pores in the skin will the sections naturally achieve ccherence, as glue sticks to wood, as white tin mixes with yellow gold.[199] A team of four horses may
+注号：[199] 在汉语中，这些豆让人联想到“文”即身体上的“纹样”。有锡则坚硬，有金则有韧性，有二者的合金，才可以铸得好剑。原文“豆之合黄”简直匪夷所思，就算学富五车的注家也弄不明白（只有陆侃如例外，他提供了一个颇有创意的解释，它出自医学上用豆子治疗黄疸的知识。译文采取了校勘中的一种意见)。
+注原：[200] 该比喻出自《诗经·小雅·车章》。
+引：they drive together on both sides of the carriage, one axle unifying all the spokes.[201] The method of guiding a work of literature resembles this. One goes off or lingers as the mind wishes; -xn] keeping the reins tight or loose lies in the power of one's hand. [203] To make them prance together in an even pace is nothing more than gathering the reins together.
+注号：[201] 隐喻杂糅在汉语修辞中不算毛病，但是，一方面是握缰绳的手，另一方面是在车毂处汇合的辐条，二者相比，太不吉利，虽然看上去栩栩如生。一个运动中的马车的隐喻堆积在另一个运动中的马车隐喻之上。
+注原：[202] “去留”是从驾车隐喻延伸出来的，虽然在文学语境中，把它理解为作文中的“删除或保留”也毫不牵强。
+注号：[203] “修短”既可以是“紧和松”，也可以是“长和短”，指文章的长度、各部分或节奏。
+原：本篇开头所暗示的那种审慎和周密的组织在这里得到明确认可（“尺接以寸附”）；可是，在另一个模式的比照之下，它的价值降低了（“制首以通尾”)，按照这个模式，写作过程就像驾驭马车。作品似乎进入到它自己的力量轨道之下，作家的任务是控制那些力量，以引导或约束它们。
+引：故善附者异旨如肝胆，拙会者同音如胡越。改章难于造篇，易字艰于代句，此已然之验也。昔张汤拟奏而再却，虞松草表而屡谴，并理事之不明，而词旨之失调也。及倪宽更草，钟会易字，而汉武叹奇，晋景称善者，乃理得而事明，心敏而辞当也。以此而观，则知附会巧拙，相去远哉！
+引：Those who are expert at contiguity can put different significances together as close as liver and gall, while those clumsy at coherence can take even the same tones and leave them as far apart as Hu in the far north and Yue [in the far south]. To revise a work is more difficult than producing one, and to change a word is harder than to redo the sentence. This has long been a proven fact. Long ago, Zhang Tang twice had to withdraw a memorial on which he had worked much; Yu Song was often reprimanded for the position papers he drafted. In both cases the principle and the matter at hand were not clear; and the language and significance had lost the melody. But when Ni Kuan changed the draft [of Zhang Tang's memorial] and when Zhong Hui altered some words [in Yu Song's position papers], Han Wu-di exclaimed at how marvelous the former was and Jin Jing-di praised the excellence of the latter. Then the prineiple was grasped, and the matter at hand was clear; the mind showed quickness, and the language was appropriate. Considering these examples, we can realize how far apart are skill and clumsiness in contiguity and coherence.
+原：上文建议作家不要过于注意细节；细节应当来自对整体的把握。在这里，我们发现统一性和整体的成功可以靠细节实现，修改工作中的一个小小改动就能导致截然相反的结果——彻底失败或完美无缺。
+引：若夫绝笔断章，譬乘舟之振楫；会词切理，如引辔以挥鞭。克终底绩，寄深写远。若首唱荣华，而媵句憔悴，则遗势郁湮，风不畅。此《周易》所谓“臀无肤，其行次且”也。惟首尾相援，则附会之体，固亦无以加于此矣。
+引：When you stop your brush and end a work, it is like raising the oars when you ride in a boat. Making the words cohere and the prineiples be apposite is like drawing in the reins and shaking the whip. To end well and truly achieve something will send something off with it. [204] If you sing out splendidly in the beginning, but the lines in the bridal train [of the lovely opening are dreary, the residual momentum will become bogged down and blocked, and the lingering wind (风 *) will not spread. This is what the Book of Changes means by “no skin on the thighs—cannot proceed."[205] If only the beginning and end connect, there is nothing to add in the form (体 *) of fluency and coherence.
+注号：[204] “寄深写远”四字含有猜测的成分，原文有缺损。
+注号：[205] 这是对《易·夫卦》之一爻的判断，该卦主凶，预兆在事情的最后阶段将遇到障碍。
+原：这里出现了一个优美隐喻——把提笔比作划桨，它暗示出中国文学传统所看重并不断发展的种价值：言有尽，但尚留“遗势”，是这种“势”把文本带到真正的终点。一个作品的意义经常被描述为“归”一旅程的目的地。可是，这种“归”发生在语言停止之后，最后阶段是由文本的“遗势”完成的。
+引：赞曰：篇统间关，情数稠迭。原始要终，疏条布叶。道味相附，悬绪自接。如乐之和，心声克协。
+引：Supporting Verse
+引：The piece's unity is stabilized.
+引：The numbers of the affections are in layers.
+引：Beginning with origins and properly ended,
+引：The sparse branches spread with leaves.
+引：The flavor of the Way lies in contiguity,
+引：Diverse sentiments joining together,
+引：As hamony in music,
+引：The mind's voice blends. [206]
+注号：[206] 这里指汉代作家扬雄的名言：“言为心声。”

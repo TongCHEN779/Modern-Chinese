@@ -1,0 +1,27 @@
+# 4.7 参考文献
+原：Austen-Smith, D. 1990. “Information Transmission in Debate. "American Journal of Political Science 34:124—52.
+原：Axelrod, R. 1981. “The Emergence of Cooperation Among Egoists."American Political Science Review 75:306—18.
+原：Ball, L. 1990. “Time-Consistent Policy and Persistent Changes in Inflation." National Bureau of Economic Research Working Paper # 3529 (December).
+原：Barro, R. 1986. “Reputation in a Model of Monetary Policy with Incomplete Information." Journal of Monetary Economics 17:3—20. Bhattacharya, S. 1979. “Imperfect Information, Dividend Policy, and the Bird in the Hand’ Fallacy.” Bell Journal of Economics 10:259—70. Cho, I.-K., and D. Kreps. 1987. “Signaling Games and Stable Equilibria." Quarterly Journal of Economics 102:179—222.
+原：Cho, I. – K., and J. Sobel. 1990. “Strategic Stability and Uniqueness in Signaling Games." Journal of Economic Theory 50:381—413. Cramton, P., and J. Tracy. 1992. “Strikes and Holdouts in Wage Bargaining: Theory and Data. "American Economic Review 82:100—21. Crawford, V., and J. Sobel. 1982. “Strategic Information Transmission.”Econometrica 50:1431--51.
+原：Dybvig, P., and J. Zender. 1991. “Capital Structure and Dividend Irrelevance with Asymmetric Information." Review of Financial Studies 4:20119.
+原：Farrell, J., and R. Gibbons. 1991. “Union Voice." Mimeo, Cornell University.
+原：Fudenberg, D., and J. Tirole. 1991. “Perfect Bayesian Equilibrium and Sequential Equilibrium." Journal of Economic Theory 52:236—60. Harsanyi, J. 1967. “Games with Incomplete Infortnation Played by Bayesian Players, Parts I, II, and III." Management Science 14: 159—82,320—34, 486—502.
+原：Kennan, J., and R. Wilson. 1992. “Bargaining with Private Information." Forthcoming in Journal of Economic Literature .
+原：Kohlberg, E., and J. -F. Mertens. 1986. “On the Strategic Stability of Equilibria." Economietrica . 54: 1003—38.
+原：Kreps, D., and R. Wilson. 1982. “Sequential Equilibrium." Econometrica 50:863—94.
+原：Kreps, D., P. Milgrom, J. Roberts, and R. Wilson. 1982. "Rational Cooperation in the Finitely Repeated Prisoners’ Dilemma." Journal of Economic theory27:245-52.
+原：Leland, H., and D. Pyle. 1977. “Information Asymmetries, Financial Structure, and Financial Intermediation." Journal of Finance 32:371—87. Matthews, S. 1989. “Veto Threats: Rhetoric in a Bargaining Game."Quarterly Journal of Economics 104:347—69.
+原：Milgrom, P., and J. Roberts, 1982. “Limit Pricing and Entry under Incomplete Information: An Equilibrium Analysis." Econometrica 40:443—59.
+原：Mincer, J. 1974. Schooling, Experience, and Earnings. New York:Columbia University Press for the NBER.
+原：Myers, S., and N. Majluf. 1984. “Corporate Financing and Investment Decisions When Firms Have Information that Investors Do Not Have. " Journal of Financial Economics 13:187—221.
+原：Nalebuff, B. 1987. “Credible Pretrial Negotiation." Rand Journal of Economics 18:198—210.
+原：Noldeke, G., and E. van. Damme. 1990, “Signaling in a Dynamic Labour Market." Review of Economic Studies 57:1—23.
+原：Rogoff, K. 1989. "Reputation, Coordination, and Monetary Policy."In Modern Business Cycle theory. R. Barro, ed. Cambridgr: Harvard University Press.
+原：Samuelson, W. 1984. "Bargaining Under Asymmetric Information."Econometrica 52:995—1005.
+原：Sobel, J. 1985. “A Theory of Credibility." Review of Economic Studies52:557-73.
+原：Sobel, J., and I. Takahashi. 1983. “A Multistage Model of Bargaining.” Review of Economic Studies 50:411—26.
+原：Spence, A. M. 1973. “Job Market Signaling." Quarterly Journal of Economics 87:355—74.
+原：Spence, A. M. 1974. “Competitive and Optimal Responses to Signaling: An Analysis of Efficiency and Distribution." Journal of Economic Theory8:296-332.
+原：Stein, J. 1989. “Cheap Talk and the Fed: A Theory of Imprecise Policy Announcements." American Economic Review 79:32—42.
+原：Vickers, J. 1986. “Signaling in a Model of Monetary Policy with Incomplete Information." Oxford Economic Papers 38:443—55.

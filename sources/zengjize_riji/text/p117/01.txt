@@ -1,0 +1,160 @@
+# 二画
+原：九疑堡　Konigsberg，今加里宁格勒
+原：力发铺尔城　Liverpool，利物浦
+原：力检子大花园　Regent's Park
+
+# 三画
+原：三德威崎岛　即夏威夷群岛
+原：土耳吉斯坦　即今苏联吉尔吉斯地区
+原：勺伦市　Thuanan
+原：马哂色二、马赛儿　Marseille，马赛
+
+# 四画
+原：木司姑　Moskva，莫斯科
+原：太音江　Tyne R．泰恩河
+原：太姆士新报　The Times，泰晤士报
+原：比得和旅　Petrodvorets，彼得宫城
+原：日斯巴尼亚　西班牙
+原：丹国　丹麦王国
+原：乌里治　Woolnich
+原：计倪　几尼
+原：巴德布郎园林　Bois de Boulogna
+
+# 五画
+原：古尼师柏尔格　哥尼斯堡，今加里宁格勒
+原：本思　Pence，便士
+原：布司科甫　Pskov，普斯科夫
+原：布赖吞　Brentwood，布伦特伍德
+原：卡利、加利　Calais，加来
+原：电气灯　电灯
+原：代模斯　Thames，泰晤士
+原：皮鲁国　秘鲁国
+原：立德　Litre，公升
+原：加尔果达　加尔各答
+
+# 六画
+原：西明大教堂　英国威斯特敏斯特教堂
+原：地立　decalitre，十升
+原：地西美德　decimetre，分米
+原：地喀　decagram，十克
+原：迈当　metre，米
+原：师特体恩　Stettin，现什切青Szczecin
+原：师坦达德新报　The Standard，旗帜报
+原：刚八渡　Comprador，买办
+原：丢尼斯　Tunis，突尼斯
+原：佛来星根　Vlissingen，菲林根
+原：多发尔、多福尔　Dover，多佛尔
+原：多密尼克、多米尼克　多米尼加
+原：衣德库伦　Köln，科伦
+原：米国　美国
+原：米新卡纳尔峡　Messina，墨西拿海峡
+原：约尔克　York，约克
+
+# 七画
+原：麦西哥　墨西哥
+原：苏爱斯新河　苏伊士运河
+原：苏葛兰德　苏格兰
+原：克力门宫　克里姆林宫
+原：克来德江　Clyde R．克莱德河
+原：杜法尔　Dover，多佛尔
+原：李子福尔吉　Lichfield，利奇菲尔德
+原：坎满　Country，野地
+原：丽发尔铺尔　Liverpool，利物浦
+原：吞不力其委尔斯　Tunbridge Wells，坦布里奇韦尔斯
+原：伯灵　柏林
+原：伯理玺天德　President，总统
+原：佛尔刻师吞　Folkestone，福克斯通
+原：佛郎　franc，法郎
+原：希令　先令
+原：库伦　Cologne，科隆
+原：君师博罗　Conterbury，坎特伯雷
+原：阿尔萨司　Alsace，阿尔萨斯
+原：阿尔白尔特宫殿　Royal Albert Hall
+原：阿密阳、阿密雍　Amiens，亚眠
+原：阿摩斯庄、阿摩斯通、阿马斯汤　阿姆斯特郎
+原：纽卡色尔、纽喀塞尔　Newcastle，纽卡斯尔
+
+# 八画
+原：昔昔利　Sicilia，西西里
+原：坡尔子茂次、波尔子茂次　Portsmouth，朴次茅斯
+原：罗勒音省　Lorraine，洛林
+原：罗塔淡　Rotterdam，鹿特丹
+原：依士本　Eastbourne，伊斯特本
+原：依敦布拉　Edindurgh，爱丁堡
+原：彼德尔火福　Petrodvorets，彼德宫城
+原：舍弗尔德　Sheffield，设菲尔德
+原：庚辛墩博物院　British Kensington Museum
+原：波利赛　Port Said，塞得港
+
+# 九画
+原：玻利非亚　Bolivia，玻利维亚
+原：柏尔邻　柏林
+原：柏京邯宫殿　Buckingham Palace，白金汉宫
+原：柏明邯　伯明翰
+原：哈威雅国　Hawaii，夏威夷王国
+原：科龙　Cologne，科伦
+原：科龙比　哥伦比亚
+原：科郎埠　Colombo，科伦坡
+原：美碟　Meuse，默兹
+原：宫司堡　今加里宁格勒
+原：退姥司江　Thames R．泰晤士河
+原：费嘎洛新报　Le Figaro，费加罗报
+原：轶兼司、轶瞻士、轶瞻司　圣詹姆士宫
+
+# 十画
+原：泰穆司新报　The Times，泰晤士报
+原：哥龙埠　Colombo，科伦坡
+原：埋尔　miles，英里
+原：格林尼志天文馆　格林威治天文台
+原：格林蕊乞水师书院　格林威治海军学校
+原：格洛佛纳嘎勒立　格洛佛纳画馆
+原：倭里雍　Amiens，亚眠
+原：倭格师福尔德　Oxford，牛津
+原：爱丁布尔　Edinburgu，爱丁堡
+原：爱洛佛蛮　isle of，Man，马恩岛
+原：爱铣、爱森　Essen，埃森
+原：拿波利　Napoli，那不勒斯湾
+原：桑立　Hectolitre，百升
+原：桑的美德　Centimetre，厘米
+原：桑喀　Hectogram，百克
+
+# 十一画
+原：理检滋花园　Regent's Park
+原：勒力色宫　Elysee Palace，爱丽舍宫
+原：曼吉斯塔　Manchester，曼彻斯特
+原：密利美德　Millimetre，毫米
+原：维尼遂拉　Venezuela，委内瑞拉
+原：维雅巴伦　Virbais
+原：绿马尼国　România，罗马尼亚
+
+# 十二画
+原：博陇　Bologne-Sur-Mer，滨海布洛涅
+原：博郎花园　Bois de Bowlogne，布伦拟园
+原：韩诺佛尔　Hanover，汉诺威
+原：葡桃洋　大西洋
+原：森比德堡　圣彼得堡
+原：森金司宫殿　St．James's Palace
+原：森梯纽新报　Saturday News，周末报
+原：塔尔巴哈台　今新疆塔城地区
+原：遂士　瑞士
+原：温则尔　温莎
+原：喀马　gram，克
+原：喋啡　咖啡
+
+# 十三画
+原：赖比利亚　利比里亚
+原：路嘎　Riga，里加
+原：微尔巴楞　Virbalis，威尔巴林
+原：福克师登　福克斯通
+原：赛奇会　博览会
+
+# 十四画
+原：嘉德密画馆　Royal Academy of Arts，皇家美术馆
+
+# 十五画
+原：噜噜太司特文　Present，照会
+原：德律风　telephone，电话
+原：德福尔　Dover，多佛尔
+
+# 十九画
+原：赙尔次大桥　Forth Bridge

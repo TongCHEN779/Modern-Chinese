@@ -1,0 +1,166 @@
+# 1. 知识、政治和高等教育的未来：对发生在全世界范围内的转变所作的评论性考察
+原：汉斯·韦勒〔1〕
+注号：〔1〕本文源于对国际学术交流的政治问题的研究，参见 Han： N. Weiler. “The Political Dilemmas of Foreign Study". In Comparative Education Review 28，2(May 1984). pp. 168-179;以及关于世界银行在支持第三世界国家教育研究中所起作用的研究，参见 Hans N. Weiler.“Technology and Polities in the Production of Knowledge: Some Notes on a New World Bank Initiative to Build Educational Researen Capacity in Developing Countries". In NORRAG News 10(July 1991). pp. 19—23。作为本文的基础，这篇文章更早的译文发表在1991年5月在委内瑞拉的加拉加斯联合国教科文组织召开的关于高等教育的讨论会上、参见 Hans N. Weiler. “The International Politics of Knowledge Production and the Future of Higher Education". In Gustavo Lopez Ospina (ed.), New Conterts and Perspectives. Caracas: UNESCO/CRESALC, 1992. pp. 33-51;另见 Knowledge Across Cultures: Universities East and West (Wuhan and Toronto: Hubei Education Press and OISE Press，1993)，pp.4—29。2001年5月作者出席了在柏林召开的基金会国际大会，并借此机会修改了这篇文章，参见 Hans N. Weiler. Wissen und Macht in ener Welt der Konflikte : Zur Palitik der Wissensproduktion(Berlin: Böll-Stiftung, in press).
+原：自20世纪下半叶开始，知识生产的主流秩序发生了重大转变。在这个时代，我们借以判断知识有效性和准确性的标准(即关于知识的哲学基础或认识论基础），以及知识生产所依赖的结构设置(structural arrangement，即关于知识的社会基础和制度基础)已经受到挑战，而且还将继续面临更加强有力的挑战。这些挑战来自世界各地，出于不同的缘由。但总的来看，它们都代表着这样一个非常时刻的到来，即我们对于什么是“知识”、什么不是“知识”的观念正在发生转变。其结果正如雷尼·柯沙里(Rajni Kothari)所言，“人们对现代知识系统的危机感正在日益加深”〔2〕-不确定性和自由的显著结合，可供依赖的标准的丧失与自由开发知识新途径的结合，彻底质疑知识生产的既定规范与满怀喜悦地期待新的开端的结合。
+注号：〔2〕Rajni Kothari. “On Humane Governance”. In Alternatives, Vol. 12, No. 3. 1987. p. 283.
+原：本文首先探讨这场转变的性质和范围，认为这种转变是一种深刻的政治变革过程，对这一过程的理解在很大程度上取决于对知识与权力之间密切关系的认识。在此背景下，本文第三部分主要考察知识秩序发生特别明显变化的三个方面的问题，即发展问题、性别问题和民主问题。文章最后概述这一转变的性质与结果对未来国际知识生产秩序所产生的重要影响，并着重阐述它对高等教育哲学与结构性导向方面的深远影响。
+
+# 一、现存知识秩序的转变
+原：限于主题和篇幅，本文不可能对现存知识秩序所发生的所有转变及其所面临挑战的方方面面作全方位的讨论。有关这方面的文献很多，这些文献反映出基于不同文化传统的各种不同观点之间的差异与争鸣，这些观点出自非洲的埃克(ClaudeAke)、麦树理(Ali A. Mazrui)和豪恩顿德基（Paulin Hountondji)，亚洲的阿拉特尔斯（Syed Alatas）、南蒂（Ashis Nandy），北美洲的费伊〔3〕(Brain Fay)、库恩(Thomas Kuhn)、吉尔兹(Clifford Geertz)、斯特厄(Nico Stchr)和罗思(Paul Roth)，拉丁美洲的冈萨雷斯(Pablo Gonzalez)利埃斯科巴（Arturo Escobar）、欧洲的福柯（Michel Foucault)、鲍曼（Zygmunt Bauman)、利奥塔(Jean-Francois Lyotard)、富勒(Steve Fuller)、诺沃特尼(Nowotny)以及“文化主义”的研究项日等，此处恕不一一列举。
+注号：〔3〕这些作者和其他作者的论文收录在文末的参考书目中。
+原：本文将集中讨论这场转变中的以下问题：
+原：——“统一科学”的认识论传统的解体及其后果；
+原：——对认知性(cognitive)、约定性(normative)和审美性(aesthetic)知识加以综合的新尝试：
+原：——新的认知方式的出现。
+原：在讨论上述问题的过程中，我会特别关注与社会和人类有关的那些知识。虽然现存知识秩序的转变涉及几乎所有的知识领域，但是，这场转变对我们认识多少和如何认识社会生活现象的影响尤为严峻、更为深刻。
+小题：1. 挑战“统一科学”的传统
+小题：(1)失去共识
+原：知识的哲学共识受到侵蚀的个重要表现，就是“统一科学”的认识论传统正在受到根本性的怀疑，即人们质疑：是不是所有类型的知识，不论其对象如何，都具有相同的评价标准和认知策略。这种同一性和共识性的假定，反映了自然科学在知识等级体系中的至高无上的地位，以及它以自已确认的标准施加于整个知识世界的不容置疑的权威性。这种科学理性主义观念与社会科学、行为科学中的实证主义传统有着非同寻常的联系。从历史上看，社会科学和行为科学也正是通过亦步亦趋地仿效自然科学的认识规范而得以形成的。用帕森斯(Talcott Parsons)在评论韦伯(Max Weber)的著作时讲过的直率甚至有些偏激的话说，就是“没有‘自然的'科学与人文的’科学之分，只有‘科学’与‘非科学’之分；任何经验性的知识，只要是有效的，它就是科学的”〔4〕。
+注号：〔4〕Talco:t Parsons. “ Value-Freedom and Objectivity". In Frec R. Dallmayr and Thomas A. McCarthy(1977). Understanding and Social Inquiry. Notre Dame: University of Notre Dame Press. p. 61.
+原：伴随着以下各个方面所取得的重要进展：德国社会学中关于实证主义的论争〔5〕，现象学和阐释学社会研究的出现〔6〕，非西方的〔7〕和女权主〔8〕义认识论与日俱增的影响，以及后结构主义和后现代主义思潮的骚动〔9〕等，自然科学范式的霸权地位及其对社会研究的适用性已经彻底地动摇。这一过程导致了一种新的知识观，那就是，知识同时存在着更大的差异性和更多的偶然性。在这种观念下.科学正当性的传统原则已经让位于知识标准的更多具体性和更少的惟一标准性。
+注号：〔5〕Theodor W. Adornc et al(1976). The Positrvist Dispute in German Sociology . London: Heinemann.
+注号：〔6〕Hans-Georg Gadamer(l981). Reason in the Age of Scienre. Cambridge, MA: MIT Press. Jurgen Habermas(1973). Knowledge and Human Interests. London: Heinemann. John B. Thompson(1981). Cratical Hermeneutics : A Study in the Thought of Paul Ricorur and Jurgen Habermas. Cambridge: Canbridge University Press,
+注号：〔7〕Kothari(1987). “On Humane Governance". Ashis Nandy. "From Outside the Imperium: Gandhi’s Cultural Critique of the West". In Alternatives, Vol. 7, 1981. pp. 171– 194. Ashis Nandy. "Shamans, Savages and the Wildemess: On the Audibility of Dissent and the Future of Civilizations”. In Alternatives, Vol. 14, No. 3, July. 1989. pp. 263–277.
+注号：〔8〕Mary Field Belenky, et al(l986). Women's Ways of Knowing : The Development of Self , Voice , and Mind, New York; Basic Books. Sondra Farganis(1986). Social Reconstruction of the Feminne Character. Totowa, NJ: Rowman and Littlefield. Sandra Harding (1986). The Science Question in Feminism. Ithaca: Cornell University Press.
+注号：〔9〕Gilles Deleuze and Felix Guattari(1987). A Thousand Plateaus: Capitalism and Schizophrenia. Minneapolis: University of Minnesota Press. Michel Fouealt(1971). The Order of Thing : An Archaeology of the Human Sciences. New York: Pantheon. Michel Foucault(1972). The Archaeology of Knowledge. New York, Pantheon. Jean-Franeois I.yotard (1984). The Postmodern Condition: A Report on Knowledge. Minneapolis: University of Minnesota Press.
+原：在这场转变过程中，一些曾经拥有不可动摇地位的观念遭遇重创、受到质疑，比如“客观性”(即与观察者无关的、被观察“对象”的独立性)，“确定性”(指没有疑问和毫不含糊)，“预见性”(即“如果—那么”推论的可靠性），以及“定量化”（即对事实作量化描述的特殊合法性）。虽然取代上述范畴绝非轻而易举，但是，挑战它们在知识界普遍的统治地位的尝试已经对社会研究和教育研究领域产生了很大的反响。在这场转变过程中，有两个值得注意的结果，一是关于普遍性知识和个别性知识(即规范性知识和特案性知识)相对“价值”的争论，二是关于“阐释”(explanation)和“理解”(understanding)之间差异的争论。
+小题：(2)规范性与特案性知识
+原：人们对知识生产的普遍性和个别性何者更为重要的问题一直存有争论，关于社会现实的普遍“法则”或者类似法则的论断是绝对适用还是与时俱进也有争论，探讨这些争论对我们应该是颇有启发的。关于这场争论有许多不同的说法，如“特殊性”与“一般性”、“理论”与“日常生活”、“规范性”与“特案性”、“抽象化”与“具体化”、“连续性”与“非连续性”、“深度”与“广度”等。〔10〕具体地说，争论的焦点在于，对一个特定的社会领域，以下两者中哪一个对知识生产具有更为“重要”的意义。
+注号：〔10〕Karl-Otto Apel(1984). Understanding and Explanation. A Transcendental-Pragmatic Perspective. Cambridge. MA: The MIT Press. Peter Winch(1958). The Idea of a Social Science and its Relation to Philosophy. London: Routledge and Kegan Paul. Traugott Schofthaler and Dietrich Goldschmidt (1985, eds. ). Soziale Struktur und Vernunfi : Jean Piaget’s Mode -ll entwickelten Denkens in der Diskussion kulturvergleichender Forschung. Frankfurt: Suhrkamp.
+原：——是超越一系列个案和具体背景来得出决定学习结果的一般性结论，还是在个特定环境中去获得学习发生和发展的过程特征？
+原：——是去识别全国性或世界范围内政府的教育收益模式，还是去重建和理解决定个人或团体教育投资决策的经济运行“模型”(the economic calculus)?
+原：——是从各种不同的机构背景下抽象出一种普遍适用的组织行为理论，还是去理解一个特定组织的目标与它所处环境及其成员社会性之间的相互作用，从而形成一种独特的“机构文化”？
+原：——是开发和完善一个人口增长和变化的全国性或国际性模型，还是去认识影响人们在生育、健康、资源分配和迁徙方面作出决定的文化、社会和经济因素？
+原：当然，人们能够而且也应该强调这两种不同知识之间的彼此互补性。但也应该看到，在这两种选择之间明显地存在着侧重点转换的问题。这种转换同时说明了它们在研究策略、方法上的显著变化：深人的个案研究、历史分析、人种学研究、传记式分析、过程、内容和关键事件分析，以及对人文和社会事实的解释性研究等，正在与历史悠久的、基于取样技术的“假设一验证”方法展开竞争，而后者通过甄别样本的错误，将所获得的一般性结论推演为普遍性理论。
+小题：(3)阐释与理解
+原：与上文讨论的情况类似，阐释与理解之间关系的争论是科学共识日渐侵蚀的另个反映。它认为“阐释一个行为就是预测下一个相关行〔11〕为”〔12〕的观点是颇有疑问的。同时，对于“理解”一个给定情境的全部背景和动态，与在一个普遍性法则背景下“阐释”一个事件，这两者之间的相对重要性也需要予以重新评估。事实上，我们费尽心机研制的许多预测模型，不论是有关选举的，还是有关消费行为的，或者是有关战争的，都无助于抵挡我们的诧异或惊喜，也难以防范不期而至的结果，甚至一些平庸之事。之所以会这样，问题不在于数据本身的缺失，而在于我们在预测未来行为的能力方面存在着根本的缺陷。可以说，从本质上预测一个实体的行为要比分析原子、分子和细胞的运动更加难以把握。“我们用于理解社会生活的中心概念与科学预测活动的中心概念是互不相容的。当我们谈到对社会发展作科学预测的可能性时……严格地说，我们其实并没有真正理解我们自己在说些什〔13〕么。”鉴此，关于“阐释”与“理解”的哲学争论因而成为反思我们认知方式的一个重要课题。在这方面，卡尔-奥托·阿佩尔(Karl-OuoApel)的著作占据了举足轻重的地位。
+注号：〔11〕Paul A. Roth(1987). Meaning and Method in the Social Sciences: A Case for Methodological Pluralism. Ithaca NY: Cornell University Press. p. 3.
+注号：〔12〕Winch(1958). The Idea of a Social Science. p. 94.
+注号：〔13〕Apel(1984). Understanding and Er planation. Cf. Fred R. Dallmayr and Thomas A. McCarthy(1977). Understanding and Socıal Inguiry. Notre Dame: University of Notre Dame Press.
+小题：2. 认知性、约定性和审美性知识：走向新的综合
+原：限定在认知的框架之内给知识下定义是科学理性主义的一个重要特征。这样一来，属于约定性和审美性领域的伦理、文学、艺术等作为“非科学”而被排除在科学知识之外。这一观念必然导致人们将“价值中立”看作是科学与社会科学的先决条件。〔14〕
+注号：〔14〕帕森斯认为，“科学与任何特定历史文化的价值并无相关”。参见Parsons(1977). Value Freedom and Objectivity. p. 60.
+原：在为建构一种新的知识观而努力的过程中，人们势必要对这种人为的知识割据状况提出挑战。哈贝马斯不无遗憾地指出，传统的科学理性主义将自身局限于一种纯粹“认知一工具性”的观念当中，使之失去了与“道德一实践性”知识和“审美一表现性”〔15〕知识相互作用的可能性。这一结论与帕特南(Putnam，1987)〔16〕、莱朋尼兹(Lepenies，1988)〔17〕和伦克(Lenk，1986)〔18〕等人的观点，与罗思(Roth)主持的题为“理性主义论坛”的社会科学哲学研讨会上的观点不谋而合。〔19〕南蒂也表达了对西方理性主义“机械论”倾向的忧虑，他认为这与“犹太一基督教宇宙观中的雄性原则”一脉相承。
+注号：〔15〕Jurgen Hebermas(1985). Die neue Unubersichtlichkeit. Frankfurt: Suhrkamp. pp. 134-137.
+注号：〔16〕Hilary Putnam(1987), The Many Faces of Realism : The Paul Carus Lectures. La Salle, I.: Open Court. pp. 53-56.
+注号：〔17〕Wolf Lepenies (1988). Between Literature and Science : The Rise of Sociology. Cambridge: Cambridge University Press.
+注号：〔18〕Hans Lenk(1986, ed. ). Zur Kritik der wissenscha ftlichen Rationalitat. Freiburg: Alber. pp. 349-463.
+注号：〔19〕Roth(1987). Meaning and Method.
+原：对上述种种批评的答案就反映了一种新的知识观，这种知识观寻求解决认知性、约定性和审美性等知识领域的分离状态。其中，“关于“现实”建构〔20〕于社会”〔21〕的认识导致了一个更为明确的认识，那就是“观察者”的文化背景，也即约定性倾向，是知识生产过程中的一个基本要素。“观察者”的种种偶然性无疑都会在这一过程和结果中有所反映〔22〕。就这一点而言，非西方和女权主义思潮的重要性再次得到了体现，因为它在帮助人们更好地去理解知识生产的文化决定性方面是有其独到之处的。〔23〕
+注号：〔20〕Ashis Nandy. “The Traditions of Technology". In Alternatrves, Vol. 4, No. 3, 1978-1979. p. 373.
+注号：〔21〕Peter L. Berger and Thomas Luckmann(I967). The Social Construction of Reulity: A Treatise in the Sociology of Knowtedge. Garden City. NJ: Anchor Books.
+注号：〔22〕Stephen Greenblatt(1991). Marvelous Possessions: The Wonder of the New World. Oxford: Clarendon Press.
+注号：〔23〕Syed Hussein Alatas. “The Captive Mind and Creative Development”, In International Social Science Journal, Vol. 26, No. 4, 1976, pp. 691—700. Pablo Gonzalez Casanova(1981). The Fallacy of Social Science Research : A Critical Examination and New Qualitative Model. New York: Pergamon. Harding(1986). The Science Question in Feminism.
+小题：3. 超越科学：新的认知途径
+原：传统科学理性主义创设了一套特定的标准用以判定知识的合法性，同时在大学、研究所、出版界和基金会中建立起一套完整的机制来监督和强化这些标准的推行。然而，在这套标准的绝对权威性特权有所削弱的同时，另外一些曾被认为缺乏足够合法性的知识已经开始汇人学术研究的主流，与那些“更号确立起来的知识”展开了积极的竞争。
+原：这一进程的结果之一，就是认可将“普通的”或“民间的”知识(用以区别“科学的”或“正规的”知识)作为一个重要资源，用来认识社会现实状况。〔24〕福柯（Michel Foucault）认为，“受制性知识(subjugated knowledges)……因其不够成熟或不够精致而被认为是不合格的知识，即幼稚的知识，它位于知识等级体系的底层，在认知性或科学性规定的标准之下……实际上是一类流行的知识”〔25〕。这类知识不仅仅是作为科学家所生产知识的有益补充，有时甚至还享有更多的合法性。在一篇题为“非洲饥荒：谁的知识更重要？”的文章中，格兰(Gran)提供的一个例证表明，非洲农民关于什么能够、什么不能够促进非洲农业发展的经验性知识，要比那些来自政府和国际机构正式的研究报告显得更加合理。〔26〕南蒂则一直呼吁，要“恢复本土性知识”，从而使这些知识得以挽救和保存下来。因为，在经历智力殖民化的过程之后，这类知识已经陷人困境，被边缘化甚至被废弃。〔27〕
+注号：〔24〕Margaret Sutton. Social Sciences and Ordinary Understanding : Coming ts Terms with Tourism in Bali. Unpublished Ph. D. dissertation. Stanford, CA: Stanford University.
+注号：〔25〕Michel Foucault(1980). Power/Knowledge: Selected Intervnews and Other Writings, 1972—1977. New York:Pantheon. p. 82.
+注号：〔26〕Guy Gran. “Beyond African Famines: Whose Knowledge Matters”. In Alternatives, Vol. 11, No. 2.1986, pp. 275-296.
+注号：〔27〕Ashis Nandy. “Recovery of Indigenous Knowledge and Dissenting Futures of the University". In Sohail Inayatullah and Jennifer Gidley (2000, eds.). The University in Transformation : Global Perspectives on the Futures of the University. Westport, CT: Bergin & Garvey. pp. 115-123.
+原：在哈贝马斯倡导重建一种包含约定性和审美性知识的更为完整的知识观之后，先前横断于科学知识与非科学知识之间的鲜明界限愈发显得问题重重。我们知道我们可以从各类艺术家的作品中获得关于社会现实状况的精辟的见解，这类艺术家包括著名作家、著名画家和雕塑家以及著名电影制片人等。
+原：莱朋尼兹为我们理解社会研究中这种“新”的矛盾心理提供了个颇有见地的视角，他指出，当我们反观欧洲社会学作为一门学科在19世纪和20世纪发展历程时，我们会发现目前的这种情况其实并不新鲜。从历史上看，社会学“一直在模仿自然科学的科学定向与转向文学领域的解释学倾向之间摇摆不定”〔28〕，从而表现为“社会学的不稳定状态，它作为“第三种文化’介于自然科学和人文科学的两极之间”。〔29〕赛德(Edward Sad)则从另一视角出发探讨了社会学与文学之间的上述关系，他强调，有必要厘清文学批评和权力分析之间，也即“世界、文本和批评家”〔30〕之间的密切联系。这一观点已经引出了“阐释政治学”(politics of interpretation)的话题，赛德在其最新著作《对流亡的反思》(Reflections on Exile)中以各种令人感兴趣的方式对此展开了讨论。〔31〕
+注号：〔28〕Lepennes(1988). Benween Laterature and Scienme. p. 1.
+注号：〔29〕Ibid. p. 7.
+注号：〔30〕(G) Edward W(1983), Suid, The World, the Tert, and the Crtic. Cambridge: Harvard University Press.
+注号：〔31〕Edward W(2000). Said, Reflections on Exile and Other Essays. Cambridge: Harvard University Press. pp. 118ff.
+原：正是在上述问题上的一些突出进展，才导致了现存知识秩序转变这一极为重要现象的发生。除此之外，其他类似的、有意义的进展还包括：
+原：—社会研究1.作中过去“观察者”与“对象”之间泾渭分明的关系正在变得模糊不清，这就引发了各种各样的“行动”研究或参与性研究；〔32〕
+注号：〔32〕Fals Borda. “The Challenge of Action Research”. In Development, 1981, No. 1, pp. 55-61. Gran, 1986. Nelly P. Stromquist(1982). Action Research: A New Sociological Approach. Ottawa: lDRC.
+原：——对知识生产和技术变革之间关系的一些传统假设进行了重新检讨：〔33〕
+注号：〔33〕Manuel Castells. “High Technology, World Development, and the Structural Transformation: The Trends and the Debate". In Alternataves. Vol. 11, 1986, pp. 297– 343. Jacques Ellul(1967). “The Technological So ciety". New York: Knopf. Amilcar (). Herrera(198l), “The Generation of Technologies in Rural Areas”. In World Development, Vol. 9. pp. 21—35. Herbert Marcuse(1981). One Dimensional Man : Studies in the Ideology of Advanced Industrial Society. Boston; Beacon. Nandy. The Traditions of Technology,1978-1979.
+原：在知识生产过程中和知识生产政治问题，语言的作用正在H益受到重视。〔34〕
+注号：〔34〕Roland Barthes (1970). Writing Degree Zero. Boston: Beacon. Murray Edelman( 1977). Political Language : Words That Succeed and Policies That Fail. New York, Academic Press. Edward W. (1983). Said, The World , The Text and the Critic.
+
+# 二、变化中的知识政治
+原：上述所有进展极大地改变了我们对于知识及其生产过程的思维方式，不过在考察我们现存知识秩序的转变过程中，最重要的可能是，我们日益认识到了知识与权力之间的密切联系。这一认识在很大程度上应该归功下福柯的开拓之作，以及他对于知识秩序、知识稳定性、知识权威、知识调节性权力等高度精辟的〔35〕论断。〔36〕在知识与权力之间关系的诺多方面中，我想强调：
+注号：〔35〕Foucault(1980). Power/Knowledge. 另见 Arturo Eseobar. “Dis course and Power in Development: Michel Foueault and the Relevance of his Work to the Third World". In Aiternatives. Vol. J). Winter 1984—1985. Pp. 377 - 400. Mare DuBois. “The Governance of the Third World: A Foucauldian Perspective on Power Relations in Development". In Alternatives. Vol. 16. No. 1, Winter 1991. pp. 1–30.
+注号：〔36〕Edward W. (1983). Said, Refiections on Exile, p. 239.
+原：一现存知识秩序中知识“等级制”的重要特征：
+原：知识与权力之间“相互合法化”的关系；
+原：一一当代知识秩序的“跨国度”现象；
+原：口益增长的“商业化”倾向是现代社会知识生产政治经济学中的一个关键因素
+小题：1. 知识生产领域中的等级制
+原：等级制最为典型地体现了权力。它反映了一个既定的秩序中高低排行状况，其等级差别通过统治与被统治、价值尺度、尊严和影响力等因素得以呈现。无论在哪、不管它以何种形式出现，等级制都对应着权威与权力的结构，因此从根本上说它是一种政治现象。在知识界，等级制具有一种广泛而又深人的结构性特征，具体表现在：
+原：——传统上不同的“知识领域”被赋予了不平等的地位，呈阶梯状。自然科学类的知识因其自身的科学性受到尊重，在知识阶梯中占据制高点，与此同时，其他“软性的”、“不太精确”的知识门类则相应地处于较低的地位上。
+原：在有关知识生产的制度设置(institutional arrangement)方面，一些机构由于多种原因，比起其他机构享有更高的地位和尊严，机构与机构之间也形成了等级体系。在这个体系中，占据统治地位的像马克斯一普朗克(Max-Planck)研究所、格兰兹·伊科尔斯(GrandsEcoles)、一些著名的私立大学、组织严密的智囊团和耗资巨大的咨询机构如兰德公司(Land)和神圣罗马帝国国际公司(SRI international)。这种机构间的等级体系，首先表现为在一国内部创立了知识政治。但也不限于此，在下文中我们可以发现这种等级制在国际范围内还有新的变化。
+原：一知识等级制同样表现在学术机构的“内部”政治学中，如在教师与学生之间、高级研究人员与初级研究人员（资深的和年轻的教授)之间、行政人员与学术人员之间、主管与普通职员之间同样存在着不平等的关系。
+原：上述三类范畴中的知识等级关系，大体上是以一种广泛的或者至少是一种传统上的共识为基础，即在知识界什么才是建构学术地位和权威的真正标准。前面我们已经指出，知识秩序正在发生转变，其结果是传统的知识标准正面临着挑战，因此建立在这些标准之上的认识论的和机构间的等级制变得越来越有争议。由此而引发的冲突正是新知识政治的一个重要组成部分。
+小题：2. 知识与权力：相互合法化
+原：在研究知识与权力二者之间关系的诸多方式中，有一种方式特别具有启发性，那就是重点考察二者之间可以通过怎样的相互作用从而提高彼此的合法性。有人将知识与权力之间的这种关系形容是一种“共生”关系。一方面，权力使知识以及现有的知识生产模式合法化，另一方面，知识反过来义总是被用来证明现有权力使用机制的合法性。上述这对关系的前者，即在知识合法化过程中政治权威的作用，充分表现在国家对知识标准的行政控制方面。这种控制通过以下这些方式得以实现：教育上的考试要求，公共服务领域或专业界的特别准人资格，或者是国家有选择地对某种研究施以物质方面的和政治方面的支持等。更有甚者，现代国家的某些典型特征，如它的突出的官僚政治性质、它与技术进步的密切联系甚至可以说对于技术进步的依赖性以及它所固有的竞争性文化特征等，促使国家选定自已有能力控制并且感兴趣的那些知识，继而使之合法化。〔37〕
+注号：〔37〕Hans N. Weiler. “Die Production yon Wissen and die Legitimation der Macht: Zur pelitischen Okonomie des internationalen Forschungssystems". In Walter sülberg (1988, ed. ). Demokratisierung und Partizipation im Entwicklungsprozess. Frankfurt: IK(). pp. 17 · 38. Hans N. Weiler.“The International Politics of Knowledge Production and the Future of High er Edication". In Gustavo Lopez Ospina (1992. ed. ). Neu Conterts and Perspettrves. Caracas: UNESCO,CRESAtC. Pp. 33 – 51. Hans N. Weiler. “Wissen und Herrschaft in einer Welt der Konflik:e: Die politische okonomie der internationalen Wissensproduktion und die Rolle der UNESCO". In Peter Haungs et al(1992, eds. ), CIVITAS -Widmungen fur Bernhard Vogel zum 60. Geburtstag, Paderborn: Schoringh. pp. 649-659.
+原：从这对关系的另一侧面看，知识作为一个重要的资源，支撑着现代国家的合法性，并为其根基通常并不牢固的权威披上合法性的外衣。关干知识在合法性方面的潜力，有一种很有说服力的理沦主张。用伯杰(Berger)和勒克曼(Luckmann)的“象征宇宙论”(symbolic universes)的话说.就是“置制度化的秩序于弥天大伞之下”。〔38〕更为明确和具体地说，国家为了强化其自身的合法性.而倾向于更多地宣扬知识尤其是科学知识的地位与尊严。专家委员会为实施政策变革而作的可行性研究、对社会服务项目所作的系统性评估以及其他所有类似的措施都证明，现代国家在寻求增强自身合法性的过程中知识地位是何等的重要。同理，知识作为一种工具在调停冲突和社会控制方面的有效性也可以得到证明。〔40〕南蒂对此作了更进一步的阐述。他指出：“随着日常生活中越来越多领域对“科学化’的崇尚，以及参与式政治退让于专家政治，汇集众多专家真知灼见的大学已经演变成为当今时代全球化政治舞台上的一个主角，抛开它的其他使命不说，大学的确在帮助实现公共事务“专家意见’合法化，继而强化了专家统治的合法性。”〔39〕
+注号：〔38〕Berger and Luckmann(1992). The Social Construction of Reality. p. 102.
+注号：〔40〕Nandy(2000). Recovery of Indigenous Knowledge. p.116.
+注号：〔39〕Hans N. Weiler. “Legalization, Expertise, and Participation: Strategies of Compensatory Legitimation in Educational Policy”. In Comparative Education Revew, Vol. 27. No. 2, June 1983. pp. 259—277. Alvin W. Gouldner(1970). The Coming Crisrs of Western Sociology. New York: Basic Books. p. 50. Marcuse(1964), One Dimensional Man, pp. 158—159.
+小题：3. 跨国度的知识系统
+原：知识生产的参照系和知识政治并不仅仅局限于一个机构或一个国家内部，它还有其国际空间。知识交流沿着各种不同的渠道在世界范围内渗透，现代通讯媒体为新知识的即时传播提供了技术保证。但是，这个看起来开放的国际知识系统往往掩盖了这样一个事实，即当今社会无论是知识生产还是知识消费都存在着分配不均的情况。确实，国际化的知识生产系统最典型的特征是分工。在这种分工体系中，诸如设立理论体系和方法论标准等关键性工作，长期以来一直是少数国家或机构的特权，而国际社会的其他成员则须照章办理。知识生产分工上的这种极端不均衡现象，对应着国家之间的经济影响力和政治权力的不平等状况，而这正是人们近些年来批判分析的焦点。〔41〕这个问题还导致了西方社会科学的示范性的霸主地位受到挑战，其所推崇的“新的、多元的知识政治生态学”〔42〕也受到了抨击。让我们结合权力与知识相互合法化的观点对此进行分析。在当今世界的许多地方，一个国家正试图决定原本是跨国度的知识生产系统的合法性。与此同时，这些学术研究和知识生产的跨国系统反过来又促使国家之间地位差别即中心与边缘的合法化，从而使国际关系自身格局中的跨国权力结构也得以合法化。
+注号：〔41〕John Brenkman(1987). Culture and Domination. Ithaca NY: Cornell University Press. Carmen Garcia Guadilla(1987). Producciony Transferencia de Paradigmas Teoricos en la Investigacion Socio-Educativa. Caracas：Tropykos. 另见她最近写的一篇论文 Globalization，Regional Integration，and Higher Education in Latin America. 此论文为“全球化与高等教育：来自南方的观点”研讨会（南非开普顿，2001年4月27-29日）中心发言。 Paulin J. Hountondji(1983). African Philosophy: Myth and Reality. Bloomington: Indiana University Press. Kothar(1987). Armand Mattelart, Transnationals and the Third World: The Struggle for Culture. South Hadley, MA, Bergin and Garvey, 1983.
+注号：〔42〕Nandy(1989). Shamans, Savages and the Wilderness, p. 267.
+原：当然，这里真正有争议的问题并不仅仅就知识生产和研究领域而言的，其实这是一个极为复杂的关系网络。在这个网络中，知识生产只是若干彼此制约、相互关联的因素之一。依靠这些因素的共同作用，现存的国际范围内的政治秩序得到加强并合法化。跨国知识生产系统与跨国的权力系统难分难解，在这中间，出版机构、研究基金、咨询公司、测试机构、专业协会以及发展援助组织等所有因素共同参与形成了一股强有力的统治力量，尽管它们各自的贡献并不均等。越来越多的亚洲、非洲和拉丁美洲学者们开始对知识与权力之间这种结盟关系提出了挑战(其他的一些组织和机构如加拿大国际发展研究中心、瑞典发展中国家研究协作机构以及联邦大学也加人了声援的队伍），这一事实已经发展成为新的国际知识政治中最为突出的一个亮点。
+小题：4. 知识生产的商业化
+原：当代知识生产政治经济学最具决定性的一个方面就是现代社会中知识的日益商业化。诚然，某些知识确实有其经济效用，但是如此普遍而深人地使用经济学和商业术语来对待和处置知识创造问题却是现代性的一个重要组成部分。这与知识生产成本的不断增加有关，因而也与知识生产者所依赖的外部财政资助有关。这类资助通常总是有它自身的经济目标和政治目的，资助新知识的生产只不过是这其中的一个方面的目的。然而，更为重要的是，现代经济活动最根本的特征已经表现为如此明显地依赖于范围不断扩展、日趋复杂的最新知识，从而使知识与生产率和利润率之间的联系变得密不可分。这种情况不仅适用于在工业及其他工程方面产生效用的“硬科学”，而且也适用于关于社会和心理过程的“软知识”，这些知识在处理劳工问题、提高生产率及其他“社会工程”方面具有重大意义。
+原：结果，…套完整的、全新的权力关系浮现于知识界。这些关系受制于知识的商业消费者的利益和资源，并以多种形式表现出来，从产业界与大学之间直截了当的研究合同到慈善基金对于研究计划的微妙影响，从工业界出资在大学内部建立研究机构(如斯坦福大学的综合系统中心）到企业自设研究中心与学术界其他的知识生产者展开不同程度的竞争等。无论具体机构如何设置，知识生产商业化的总体趋势加深了当代知识生产系统的政治方面的利益。即知识政治已经变得越来越像是生产和利润政治，它无可争辩地成为当今世界最为有效的政治动力。
+
+# 三、新的话题：发展、性别与民主
+原：现存知识秩序转变所带来的影响已经涉及人类知识的许多不同领域，甚至波及神圣的自然科学领域。〔43〕但这种影响主要还是集中于人文与社会科学领域。在诸多变迁当中，以下三种论述更为明显地显示出“新认知方式”的冲击，这就是发展的观点、性别角色和民主的含义。下面我们将就知识领域的上述问题分别给予简要说明。
+注号：〔43〕Naney Cartwright(1983), How the Laws of Physics Lie. Oxford: Clarendon Press. James Gleick(1967), Chaos: Making a New Science. New York: Viking.
+小题：1. 发展
+原：过去20年中关于“发展”新概念的论战激烈绝非偶然，因为我们思考发展问题的知识基础发生了变化，而这个变化在这场论战中起到了至关重要的作用。格兰(Gran)认为非洲国家发展中的挫折基本上反映了外部强加的知识政治的影响，其结果是否定地方本土知识的合法性。〔44〕关于发展的新观点凸显于那些“悖论”之中，埃斯科巴认为这样的“悖论”正在许多第三世界国家不断浦现。这表明有关发展的新论述与和平的主题越来越接近〔45〕了。〔46〕吉纳多(Jinadu)则看重主流的发展观与非洲国家社会科学现状之间的联系。他认为，发展就是技术、技能不断改进和效率的不断增长，而鼓励社会科学重结果的功利主义者的发展观则倾向于忽视发展过程和发展理论中的关键的约定性问〔47〕题。〔48〕在这点上，埃莉斯·波丁(Elisc Bouiding)的观点是值得注意的，他认为作为经济增长的发展观与作为科学范式发展观之间必有…种值得注意的关系
+注号：〔44〕Gran(1986). Beyond A frican Famines.
+注号：〔45〕の Escobar. Discourse and Power in Development ,1984 –1985.
+注号：〔46〕Bjorn Hettnc. “Transcending the Eurcpean Model of Peace and Development". In Alternatives. Vol. 10. No. 4, 1985. pp. 453 – 476. Hans Bosse( 1978). “Vetwaltete Unterentwicklung: Funktionen und Verwertung der Bildungsforschung in der staatlichen Entwicklungspolitik". Frankfurt: Suhrkamp. p. 37ff.
+注号：〔47〕L. Adele Jinadu. The social sciences and development in Africa : Ethiopía, Mozambique, Tanzania and Zimbabwe (Stockholm; SARFC, 1985, SAREC Report RI: 1985). p. 19. 另 见 Bosse(1978). Vetwaltete Unerentwicklung. pp. 191,198: R. Chambers(1983). Rural Development.' Putting the Last First. New York: Longman.
+注号：〔48〕Elise Boulding. “Cultural Perspectives on Development: The Relevance of Sociology and Anthropology". In Alternatives, Vol. 14. No. 1, January 1989, p. 107.
+原：在这场讨论中，南蒂(Nandy)提出了一种或许是最有见地的观点。他认为，发展就是对当今世界最热衷的(甚至可以说也是最聪明的)慈善事业的·种微妙的颠〔49〕覆。他甚至对许多最近几年备受关注的某些标新立异的发展概念表示怀疑，如“可持续发展”“经济-生态均衡发展”、“本土发展”等。他认为这些概念都是同一世界观的产物，这种世界观已经引发了现有科学、解放和发展等主流概念的产生，真正的挑战在于建构“后现代科学”和“后发展世界”，〔50〕
+注号：〔49〕Nandy(1989). Shamans, Savages and the Wilderness, p. 269.
+注号：〔50〕Ibid, p. 270.
+原：上述论点与其他相同论述的共同特点或者说是很大程度上的相似之处在于，特别强调从转变中的知识政治的背景出发来看待这场发展观的论述和争〔51〕论。〔52〕用格兰(Gran)的话说，“不论是给发展下精确的定义、还是运用关于发展方面正确的知识，其核心部分都在于减少权力差别。不论是在一个特定的场合之内还是在不同的层级之间，权力差别从根本上决定了知识的解释权和关于知识重要性的认定权，继而也就决定了建立在这种知识之上的政策的有效性。〔53〕
+注号：〔51〕Majid Rahnema (1997. ed., with V.etoria Bawtrec). The Post-Development Reader. London; ZE) Books, Magnus Blomstrom and Bjorn Hettne (1984 , eds. ). Development Theory in Transition : The Dependency Debate and Beyond. London: Zed Books. Hettne(1985). Transcending the European Model of Peace and Development. D. L. Sheth. Alternative Development as Political Practice. In Alternatives, Vol. 12. 1987. pp. 155 –171.
+注号：〔52〕Gran(1986). Beyond African Famines. p. 287.
+注号：〔53〕Belenky el al (1986). Women's Ways of Knowing. Farganis C986). Social Reconstruction of the Feminine Character.
+小题：2.性别
+原：与发展的论述类似，有关性别的论述也不仅仅是重新定义一个概念的尝试。它的内容即性别在人文和社会事务分析中的重要性，与认识论上的一个基本主张有关，即女性具备从事“新型认知”的能力。这个论述同时还与当代女权主义运动的政治目标关系密切。
+原：女权主义学者的重要贡献在于帮助人们更好地去理解性别在社会和教育体系建构方面的作用，其中也包括发展〔54〕的作用和渗透于我们观念之中的诸如绩效、成就、成功、竞争乃至知识本身等父权制思想的种种表现形式〔55〕的作用。但是，在此之上还有一个更为重要的目标，就像桑德拉·哈丁(Sandra Harding）在5种“研究方案”中所描述的那样〔56〕，将重新彻底地认识性别在知识生产过程中的作用与知识生产机构(如大学)中争取妇女参与和争取妇女权力的政治斗争结合起来加以研究。〔57〕
+注号：〔54〕Sue Ellen Charlton(1984). Women in Third World Development. Boulder: Westview. Chandra Mohanty(1984). “Under Western Eyes: Feminist Seholarship and Colonial Discourses”. In Boundary Two, Vol. 12, No. 1. Spring/Fall pp. 333–357. Kathleen Staudi(1985). Women, Foreign Assistance , and Advocacy Administration. New York; Praeger.
+注号：〔55〕Carole Pateman(1988). The Sexual Contract. Stanford: Stanford University Press.
+注号：〔56〕Harding(1986). The Science Question in Feminism. pp. 20-24.
+注号：〔57〕Jill K. Conway et al (1987, eds. ). Learning About Women : Gender, Politics, and Power. Ann Arbor: Unversity of Michigan Press.
+小题：3.民主
+原：执政者如何赢得人民的拥护和支持，即如何最大限度地体现民主的远大目标，是政治思想史上的一个永恒的话题。近年来这个话题又再度出现，成为一个生动而又富有意义的论题。这其中有许多原因，包括对民主概念的新的理论兴趣〔58〕，对西方传统代议制民主制度的生命力和合法性的〔59〕益关注〔60〕，以及当代社会统治方式从专制走向民主的显著转型，这种变化在拉丁美洲、东欧和中欧以及非洲的表现尤为〔61〕明显。〔62〕
+注号：〔58〕Carole Pateman (1970). Participation and Democratic Theory. Cambridge: Cambridge University Press.
+注号：〔59〕Michel J. Crozier et al(1975). The Crisis of Democracy : Report on the Governability of Democracies to the Trilateral Commission. New York; New York University Press. Jurgen Habermas(1975). Legitimation Crisis. Boston: Beacon,
+注号：〔60〕Guillermo O’Donnell, Philippe C. Schmitter, and Laurence Whitehead (1986, eds.). Transitions from Authoritarian Rule: Prospects for Democracy, Baltimore: Johns Hupkins Press.
+注号：〔61〕Pateman(1970). Participation and Democratic Theory, Benjamin Barber(1984). Strong Democracy: Participatory Politics for a New Age. Berkeley: University of California Press.
+注号：〔62〕Gran(1986). Beyond African Famanes.
+原：关于民主的论述与我们上文已经讨论过的发展和性别论述一样具有双重模式。一方面，它致力于探讨政治统治制度中民主本质的一些基本定义问题，特别是代议因素和参与因素的相对重要性问题。〔63〕另一方面，它也是知识政治的一个论述，具体地说，它是关于知识生产过程民主化的问题。关于这一方面具体表现，如格兰倡导在非洲提高参与式研究中研究“对象”的权力意识〔64〕；南蒂也将其笔下的“僧人”(shaman)形象描述为明察秋毫之士，从而不可能与当权者同流合污。
+注号：〔63〕Nandy(1989). Shamans, Savuges and the Wilderness. p. 266.
+注号：〔64〕Steve Fuller(2000). The Governance of Science : Ideology and the Future of the Open Society. Buckingham: Open University Press.
+原：在这一点上，特别重要的是关于知识生产领域统治结构的争论，即“科学治理”的问题。在这个问题上存在着一个明显的悖论，即在过去的时间里，知识和学问直接促进了社会的民主化，但是它却断然拒绝将自身纳入民主化的程序规范之中。〔65〕
+注号：〔65〕Ibid. , p. 135.
+
+# 四、新知识政治和高等教育的未来
+原：迄今为止我们所描述的转变过程及其深远的政治意义，在很大程度上与承担当今世界知识生产、知识传播任务的组织设置和制度安排有关。它在高等教育哲学和结构导向方面有许多特别引人注目的分支，从反思高等教育组织中传统学科的作用到学术评价的标准，从研究议程设立中的地方和区域自治的问题到职业主义本质方面可能发生的变化等。为了阐明这些变化的性质和范围，在本文结束之前，我将就高等教育机构所面临的重要问题作简要考察和总结。
+小题：1. 认可和分析知识的政治
+原：在世界各地的学术领域和学术机构中不同程度地存在着这样一种奇怪的倾向，即忽视复杂的政治动力学网络，面这种网络却包围并制约着特定领域的知识生产。那种认为高等教育能够安身于“政治风云变幻”(the hot and cold wind of politics)之外的观点，不仅是错误的，而且是幼稚的。自从20世纪60年代的早些时候，阿什比委员会(AshbyCommission)在一份关于尼日利亚高等教育的报告中杜撰出这个术语以来〔66〕，上述观点的不当之处并没有发生一丝改变。但是，令人大惑不解的是，在支撑现代高等教育的诸多学科领域中，人们对于知识政治研究所付出的精力却是少之又少。当然诺沃特尼(Nowotny)〔67〕和斯特厄(Stehr)的重要成果以及一些学者如莱朋尼兹从社会学〔68〕、电奇(Ricci)从政治科学角度〔69〕所作的精辟分析算是例外。以下事实对上面的观点更有说服力，即如本文前面所提到的那样，知识在政治权威的合法化方面继续发挥着重要作用，其影响涉及并渗透到广泛的政策领域，从核能政策到劳动关系，从教育到对外贸易等。过去，学术研究人员在评价知识与权力者之间关系时，往往是从自己的价值观念出发来加以判断的。对他们来说，现在的当务之急就是自觉而又系统地致力于揭示和分析遍及学术机构的知识与权力关系的种种表现.从外部财政资助到外国培训的影响，从关于人文科学到自然科学之间的竞争的真正原因到女性和少数民族争取认同时所遇到的障碍等。
+注号：〔66〕Investment in Education; The Report of the Commission on Post School Certificate and Higher Education in Nigeria. Lagos: Federal Minıstry of Education. 1960. p. 31.
+注号：〔67〕Helga Nowotnv et al( 1991). The New Productton of Krowtedge: The Dynamics of Science and Research in Contemporary Societies. London: Sage.
+注号：〔68〕Nico Steh: and Richard V. Ericson(1992). The Cultare and Power of Knowledge: Inquiries into Contem porary Soreties. Berlin'Now York; de Gruyter. Nico Stehr(2001). Wissen nond Wirtstha ften: Die gesellehu / fthchen Grundlagen der modernen Okonomie. Frankfur-- Main: Suhrkamp.
+注号：〔69〕Lepemes(1988). Beturen Literature and Science.
+小题：2. 学科与知识生产的结构
+原：尽管知识的性质和知识生产的方式都发生了巨大的变迁，然而左右着高等教育结构的传统的学科体系却仍在大行其道，这多少有些令人费解。原先学科之间的界限如今已经变得模糊不清了，比如经济学和政治学之间、社会学和心理学之问，甚至是在社会科学和人文科学之间。现在，发生在学科内部的理论上和方法上的变化，通常要超过不同学科之间所发生的变化。同样重要的是，超越原有学科界限的新的知识领域不断涌现，大量新兴学科正成为新思想的源头活水，这些学科如生物遗传学、符号系统论、组织行为学和社会工程学等。
+注原：avid M, Ricci(1984). The Tragedy of Politual Science: Poliucs, Scholarshu p, and Democracy. New Haven: Yale University Press.
+原：虽然这样，传统的学科体系仍然继续主导着我们学术生活的分工结构，由此可见支撑这种状况的既定结构的力量是多么强大，这些结构因素包括专业协会（附带养老金计划和医疗保险服务）、学术期刊、出版利益和基金机制等。员然跨学科研究中心和研究项目普遍存在于世界各地的大学中，但是学科仍然为学术人员遴选和晋级提供着参照框架，它在选择有效方法来判定知识成果的正确性方面仍旧起着最终的决定作用。虽然我们转变了认知的方式，虽然我们认同打破学科界限开展多学科协作，虽然我们为逃战知识教条而作出了种种努力，但是所有这些都还没有真正动摇学科在我们学术生活结构中的地位和作用。就学术机构内部的知识政治而言，传统学科体系的作用及其生命力仍是一个难以突破的壁垒。〔71〕
+注号：〔71〕Wolf Lepenies Benimm und Erkenntnis (1997). Uber die notwendige Ruckkehr der Werte in die Wissenschaften. Die Sozialwissenschaften nach dem Ende der Ceschichte. Frankfurt/Main:Suhrkamp. pp. 93-94.
+小题：3. 学术评价：知识鉴定的传统与多元化
+原：毫无疑问，学术评价是知识政治的一个最有争端的领域。因为，毕竞它是针对学者、学生、研究计划、著作手稿以及出版物所作出的评价，这个评价决定了学术行当中一些主要的利害关系，如同行认可、学术名望及学术影响、研究经费，以及最为重要的成果出版等、在高等教育界，学术评价通常采用“同行审阅”的方式进行.但这种评价还会受到来自行政当局、机构主管和外部资助者等方面不同程度的工扰。揭示这个过程的复杂关系以及阐明其中交织若的各方利益之间的关系本身，就值得另外行文专门讨论。因此：在这里我把要讨论的问题限定在关于现存学术评价过程固有的保守性方面，以及它对知识生产多样性变革所产生的阻碍作用。为防误解，我首先得承认，对待像评价知识质量这样细致而又敏感的事情：定程度上的小心和保守确实可能是稳妥之举。但是，我还是要说，现行学术质量评价体系最终往往成为探索新的知识生产方式的一种阻力和障碍。
+原：正是如此，知识的等级制才得以彰显出自身权力的效力。“高高在上”的认识论、学术研究的体制、学术机构及研究人员，这些在知识繁行过程中对“新的生长点”拥有最终裁定权的种种因素，通常以现存规范为标准判定新的知识。这样，他们对那些为人熟知而非陌生的、那些已有定论而有待验证的东西给予认可和褒奖，倒也就不足为怪了。结果显然，他们的判定势必会倾向于认可规范性知识而非特案性知识，是阐释而非理解，是关于现实的认知性陈述而不是对其进行包括约定性和审美性理解在内的整体把握。社会研究方面的一些新形式，如内在解释、参与研究、文本和理解分析，以及那些更为普遍地渗透着历史学和人种学的学科(如社会学），在接受评价的过程中必然会遭遇许多问题和困难。在现行的学术评价结构框架下，知识有强大与孱弱之分。新的知识秩序所面临的最人挑战之一就是要废弃和消除这个差别，而学术评价程序似乎尤其需要加以变革。
+小题：4. 知识的多元化和分权化
+原：雷尼·柯沙里(Rajni Kothari)在对今日知识界的许多不同观点有所把握的基础上，对“单一思想文化的同一性”的观点感慨万分，他认为解决问题的答案在于“重申道德宇宙性，即尊重求真视角和求知路径的多元化”。无独有偶，布伦克曼（Brenkman)同样呼叮人们“对自称为有晋遍性’的西方传统加以相对化并给予重新解释”可是，分布十世界各地、总体上大同小异的高等教育系统面对如此重大的挑战远末作出应有的反应。规范的、制度化的正统农然紧紧维系着与研究项目设置、激励、资助和传播等权力的联系，只是偶尔有些放松。学术研究和教学活动方面的一些新的概念，如女性研究、本科教育中的多元文化研究、和平研究以及环境研究等要想建立起自身的学术地位和合法性还需要假以时日。尽管存在着一些例外(本文中的许多引文就是这样的一个例外），总的看来，非西方世界的许多研究仍旧倾向于采纳西方知识生产的策略与标准，渴望在那里获得认可、奖励、资助和出版。强大的国际组织如世界银行，对什么是符合要求的研究设立了一套明确而又普遍的标准，并借助于他们在政治上的权力和经济上的实力，确保这些标准得以严格遵守。对既定知识规范如有任何偏离，都将难免为此付出昂贵代价。〔72〕
+注号：〔72〕Kothari(1987). On Humane Governance. p. 284.
+原：在这种情况下，国际知识秩序的分权化和民主化的问题便成为高等教育机构最为紧迫和最为重要的一项任务。改革必须一如既往地从自身做起。首先，要在高等院校内部不断增进知识多元化的认识，切实加强学校的民主管理，积极探求新的不同的知识形式〔76〕其次，联合国及其附属的专门机构应该意识到它们有义务去培育种新的国际知识秩序，这一秩序必须能够反映并体现出对于世界范围内知识丰富多样性的支持，继而有助于消除受技术、通讯和商业利益驱动的同一化和标准化的负面影响。作为国际知识民主化的守护者，联合国系统有望再次成为高等教育机构改革力量的一个关键伙件，为其挑战“单一思想文化的同一性”，突破顽司不化、余威犹存的传统知识秩序助上一臂之力。发展、性别和民主等一系列重要论述应该成为工作重心，围绕这个重心，联合国系统与高等教育机构之间通力合作的关系是完全可能建立起来的。
+注号：〔76〕Hans N. Weiler. "Continuity and Change in U. S. Higher Educa tion: Challenges to the Established Order of Knowledge Product.on". In Zeitschri ft fur internattonale erziehungs-und sozialwissenscha ftliche Forschung. Vol. 7, No. 1, 1990. pp. 1-15.
+注原：Brenkman(1987). Culture and Domination. p. 230.
+注原：Sohail Inayatullah and Jennifer Gicley (2000, eds. ). The Universtty in Transformation : Global Perspe tives on the Fuures of the Univervity. Westport, CT: Rergin &- Garvey.
+注原：I) Hans N. Weiler. “Technology and Politics in the Producuon of Knowledge: Some Notes on a New World Bank Initiative to Build Educational Research Capactty in Developing Countries". In NORRAG News, No. 10. July 1991. pp. 19-23.
+原：杨建国翻译

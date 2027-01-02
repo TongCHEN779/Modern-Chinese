@@ -1,0 +1,177 @@
+# 英语中的强调手段
+原：每种语言都有它的强调手段。这是因为人们在说话作文的时候，常有强调自己所思所感的需要。现代英语有些什么强调手段呢？本文拟从一个中国学生的需要出发，对此加以探索。
+原：表面上看起来，现代英语的不少强调手段，似乎和其他语言相差无几。例如为了引起别人注意，最直截了当、简单易行的办法莫过于大叫一声，说汉语的人可以叫，说英语的人也可以叫，原理是一样的。但是，叫出来的声音却不相同。汉语中叫声“喂！”英语中也许该说“Say”或“Isay”(Isay, Smith, can you lend me your pencil?),如果是在打电话还会变成“Hello” (Hello, is that you, John?);汉语中叹声“唉”,英语中老一点、文绉绉一点的办法是说“alas”，近一点的办法也许是不作一声，只靠姿势和后面句子中的语调与用词等等来表达，而英语中的“eh”则根本不是叹气，而是提出询问、征求同意、表示得意等等的声音(Not a bad book, eh?)。学外语就是要学这些具体细节，光知道原理是不解决问题的，要学地道外语，首先要着重外语与本族语之间的巨大的、细微的、无所不在的差别。
+原：这当然不是说，在运用强调手段方面英语与其他语言毫无相同之处。英语中为了强调黑暗而说pitch dark，为了强调洁白而说snow white，这是同汉语中的“漆黑”、“雪白”无论在形象的选择、短语的结构和语法上的作用等方面都是大体一样的。但是我们只消观察一下，就会发现：这种相同是所运用的手法的相同，亦即是修辞或文学手法的相同，而所用的语言材料则是完全不同的。对于我国学生说来，首先需要重视的还是语言材料，尤其是最简单最普通的基础材料。掌握了语言材料之后再进而研究特殊的修辞或文学手法，则不但手法易学，对于英语本身的表达性能也可以有进一步的了解了。
+小题：二
+原：先说英语语音里的强调手段。
+原：语音贯穿全部说话活动。下文要谈到的词汇与句子种种，在说话里要能达意——且不说强调—都离不开语音。这里只是为了叙述上的方便，才从强调着眼，抽出若干语音现象来讨论一下。
+原：要强调句子里的一个词，在语音里有四种办法：1.在要强调的词出现之前，略作停顿(pause)；2. 增加该词中一个或一个以上音素的音长(length)；3. 加强其中一个或一个以上音节的重音(stress)；4. 运用特别的语调(intonation)。
+原：事实上，2，3，4各项总是同时并用的，而以语调为主。
+原：运用停顿来加强效果是常有的事。会说话的人说到要紧地方，为了引起听者特别注意，往往略作停顿，然后，戏剧性地说出重要词语。说下面一句话
+引诗：I must say this is disgusting.
+原：可以一气呵成，也可以在disgusting之前略作停顿；如果其他情况相同，后者的强调效果要大过前者。但是这停顿不可过长，只能像唱歌时，空出半拍似地一顿，后面的词语立刻接了上来，才会有力。
+原：关于音长，一个音的绝对音长虽然难定(这是因为音的变化十分复杂，随着邻音的不同而长短不一)，相对音长却是可以判断的。在相等的条件下，英语元音中[i:, a:,:, u:,ə:]等音比其他元音为长，双元音也属长音之列。长音本身就易引人注意，延长起来也比较方便。例如loathe[louð]一词，它本身的双元音[ou]就有足够的音长，再略延长，就特别加强了它“憎厌”的词义。辅音在一定情形下也可以延长，延长了也能起加强词义的作用，例如fickle[fikl]一词，由于[i]是个较短的元音，也不易延长，于是人们延长摩擦辅音[f]，而延长了也确能更加突出其“易变”的词义。另外有一种情况是：为了节奏上的原因，但也为了强调，人们将idea[ai'diə], sarcastic [sa:' kæstik]等词的第一音节放长来读，而重音一般不变。但是单音的延长毕竟有个限度过了限度就不像这个音了，而且还会破坏整个句子的节奏与速度—因此又有人为了强调而去采用多音节词，他们不说how vexing而说how aggravating，不说colourful而说flamboyant，不说dazed而说flabbergasted，等等。这几对词未必都是严格的同义词，每对之中究竟哪个词更恰当也要看上下文等其他因素，不能一概而论，但这情况也告诉了我们：多音节词也可作为加强意义的手段之一，我们不能将它们一律看作艰深“大字”而加以反对。
+原：在音长方面，我国学生需要注意下列各点：1.给长元音、双元音以及词尾的[1,m,n]等音以足够的音长，比较普遍的现象是音长不足；2.但不可因此而忽略了词中某些音节的弱化，正因有弱化音节才显出重读音节之长；3.注意辅音在许多情况下不能延长，尤其不要在发爆破音时加上一个类似[ə]的额外音，如将clear [kliə]读成[kəliə]，或将make [meik]读成[meikə]。总之，增加音长看似简单，实则需要训练，不只要练单音单词，而且要在有内容的连贯的语句中结合重音和语调一起来练，才会练得更有效果。
+原：用重音来强调一词有两种办法：1.加强原有的重读音节，例如exaggerate [ig'zædçəreit]一词，当人们将[zæ]读得较重的时候，容易使听的人加深“夸大”的印象。2.增加一个重音，例如为了强调而将until, unless从通常读作 [ən'til,ən'les]变成读作['^n'til, 'An'les]；或将原有的次要重音提高到主要重音的强度，例如artificial一词普通读作[a:ti'fil]，但在需要将它强调的句子里可将它读作['a:ti'fifl]，如在说No, it's notnatural, it's artificial的时候。
+原：在一个句子里，句子重音(sentence stress）所在的词总是意义重要的词。在一般情形下，句子重音总是放在实义词上，即名词，主要的动词，指示代词，疑问代词，等等；虚词(formwords)则一般不重读—但也有例外。当人们说It's not only a road, but the road或They're for it, but not of it 的时候，a，the，for，of等词都须重读，因为它们在意义上重要。意义是决定因素。
+原：我国学生首先要将词、句的重音放对。读多音节词时不可只顾主要重音，也要注意次要重音，其他音节也要发得从容，错落有致，有节奏感。还要注意重音不只是音量大，有时音量不大（如向人作耳语）仍然可以读出重音。
+原：上述音长和重音种种是从说话的人的角度出发的，未将听的人考虑在内。但是说的人尽力长读、重读的音未必是听者印象最深的音。有语音学家以名词insult ['insAlt]为例，指出当人们用一种质问或愤激的口气来说此词时，往往将第二音节[sAlt]读得很用力，但是听的人仍然觉得重音在[in]。另一方面，有时重读的音节甚至可以不说出声，而听者由于惯常的语言(linguistic）反应自己默默在心里加上了这个音节。伦敦公共汽车上售票员要乘客买票的时候，常常说一声['kkju:](= Thank you)，便是一例。如果说心理因素难于捉摸，那么音的质和量却是有客观标准的。量主要是音长，已如前述。但是仅仅音长不足以使远处的听者听得清楚，音质是另一必须考虑的因素。音质主要指音的响亮程度。在连续说话中，如果语调较平，音长与重音不变，元音比辅音响亮；元音之中，开元音、半开元音(即[a—a,ε—]等音）比闭元音、半闭元音（即[i—u, eo]等音）响亮；辅音之中，[m, n, η,l, r]等音比其余响亮，摩擦音(即[f,v,θ,ð,s,z, ∫,3]等音）比爆破音（即[p,b, t, d, k, g]等音）响亮。响亮而又有足够音长的音，说的人用力发出，音高（pitch）又符合语调的需要，就能给听的人一种强烈的突出之感。当人们说Oh, we had a foul passage (呵，我们这次坐船风浪大极了)时，这当中foul [faul]一词中的双元音[au]不但属于“长音”，而且是响亮的开元音，[1]又是接近元音的比较响亮的辅音，词头的[f]也可以放长来读，这些因素加上恰当的重音和音高，合起来就能使词义更为突出，造成强调效果。
+注原：Alt]为例：A. C. Gimson, Introduction to the Pronunciation of English (London, 1962), p. 221.
+原：从上面的分析可以看出，音长、重音、音质三者之间关系密切，发生作用时是一齐出动的。这一点，在语调里更是看得清楚。但是语调的灵魂却是音高(pitch)。语调的型式就是音高变化的各类型式：当音高上升时，语调是升调；下降时，是降调；介乎二者之间、在一定时间内不升不降的，就是平调。
+注原：的，就是平调：关于语调的主要型式，琼斯认为可分两种，即降调（Tune1）与升调（Tune 2)，一般英语教学上多半采用他的分法。但是也有别的分法，近来有人主张分成四种主要型式，即降调，升调，高调，平调。见Barbara M. H. Strang, Modern English Structure (London, 1962),§ 50-55。
+原：语调在英语里起十分重要的作用。一位语言学家将语调中新的类别的出现看作现代英语的五大特点之一，认为以前由词形变化来表示的曲折细致的意义现在已由语调来表示了。作为一种强调手段，语调也是十分有力。但是语调的情况却很复杂。还有一个大问题，就是美国英语的语调与英国英语显著不同，而这里所谈语音种种，包括语调在内，暂时还只能以英国南方的标准发音（即所谓Received Pronunciation）为对象。
+注原：语调来表示了：C. L. Wrenn, The English Language (London, 1949), p. 8.
+原：除去比较难学的类型（如曲折调）之外，足以造成强调效果的语调主要可分四类:
+注原：主要可分四类：关于强调性的语调，种类很多，这里只举出比较易学的几例。详见Roger Kingdon, The Groundwork of English Intonation (London, 1958), pp. 38-67。
+原：第一类，将重要的话全都提到比邻近句子要高得多的音高来说，使之突出。这是人们在兴奋、高昂的时候常常不知不觉要采用的语调。
+原：第二类，将重要的话用特别压低的音高来说，与第一类恰恰相反，但是同样达到突出的强调效果。这是人们在心情激动、沉重、气愤的时候常用的语调。
+原：第三类，为了加强对照而采取特别语调。
+原：第四类，对其中一词作特大的强调。在这一类里，除了语调本身发生主要作用之外，还要利用重音和音长作为辅助手段。琼斯，认为这里语调实际上产生了副词的力量，等于是增加了very，extremely，a great deal等字样。
+注原：eal等字样：Daniel Jones, Outline of English Phonetics. 8th ed. (Cambridge, 1956), p. 298。但不只Jones 作如是观，30年前一个外国的研究者已经提出了这样的看法：“Thus, in English, intonation is often the sole bearer of a function which in other languages is performed by adverbs and only corroborated by intonation. To this might be added that word-order is relatively fixed in English so that intonation often has to express shades of meaning which in other languages are rendered by inversion." (Maria Schubiger, The Role of Intonation in Spoken English [St. Gall, 1935], p. 4.)
+原：英语语调在表达情感上的重要性，我国学生应该给以充分估计。英美人士谈话的时候，有时词句中并无什么特殊字样，全靠语调来表达讽刺、挖苦、不悦、反对等等的言外之意，曲折之情，同他们打交道的和做翻译的人如何可以不辨！在我们自己的说话中，过多利用升调可以造成一种打不定主意或是有所不满的印象，而太多的降调又容易使人感到口气严厉，毫无商榷余地。如果这些是我们的本意，当然应该这样利用语调；问题是有时本无此心，而语调用得不对，引起了误解。总之，无论为了更好了解或使用英语，我们都应加强语调的训练。但是为了获得正确的语调，除了应该在语音本身下功夫外，还应大力提高全面的英语水平。语音必须结合意义，语调感必须结合成语感。
+原：以上是语音里最基本的强调手段。此外还有一些与语音有关的强调因素，附带在此一提。
+原：拟声词：汉语可以用“砰的一声”来形容“门关上了”，英语也有类似的拟声词：The door banged shut这句话比The door was shut要“有声有色”。同样，如果我们比较He banged the door同He shut the door两句话，也可看出前者表示关门人盛怒而去，后者则只是客观叙述“他关了门”而已。由于拟声词都是给人“当时当地”的实感的动词，既具体，又生动，学生应该掌握。除了bang之外，还可注意下列常用的拟声词：blare, bubble，clap，cluck，flare, hiss, murmur，mutter, patter, whirr, whisper, whistle,等等。
+注原：le,等等。：关于这类词是否真的拟声，是有争论的。有人指出英语中表达“唠叨、发牢骚”一意用拟声词mutter，但在法、德语中则用marmotter与murren，它们也都拟声，然而声音不一样，因此认为拟声词不是真的拟声，而是沿用已久的习惯词（见Randolph Quirk, The Use of English [London, 1962], p. 43)。但是不论起源如何，这些词的表达作用主要在于它们象征、模仿某些动作的声音一点是无疑的。
+原：除了这些动词之外，我们还可提到一些副词，它们也用声音加强了表达力，如He had the answer all pat (他早有准备，对答如流，强调其人之不怕被问倒，也暗示其人能言善辩，但所答未必可靠)；He wasplumbcrazy(美国英语中说法：他完全是发狂了); I clean forgot the whole thing (我完全忘了这件事);It'swayoverthere(美国英语说法：那地离这儿远得很)，等等。它们都是口语中常用的，在句中都须重读。
+原：“回声词”：例子如dilly-dally，shilly-shally（动词：动摇，拖延),hocus-pocus(名词、动词：欺骗）；hugger-mugger（形容词、副词：偷偷摸摸，乱七八糟）；pell-mell（副词：乱糟糟地）；roly-poly(名词、形容词：圆滚滚，胖嘟嘟）；等等。它们也是口语用词，也是靠声音加强了意义。但是必须注意一点，即它们大多含有滑稽、狼狈、见不得人之类的意思，往往表示了说话者不赞成的态度。在一般情况下，这类词不用为宜，尤其不可多用，满口双声叠韵如念符咒，不是正常的语言。
+原：然而我们却不能因此就否定了双声叠韵的作用，或将它们仅仅看成一种文学手法。“回声词”的例子证明它们在随意体的口语里常起作用。更重要的是，它们也在成语的构成里作了贡献：as blind as a bat, to chop and change, part and parcel, rough and ready, spick and span,等等含有双声；fair and square, high and dry, by hook or by crook, wear and tear,等等运用了叠韵。它们历史悠久，至今还有生命。双声用在讽刺语里，如top types;也用在戏谑语里，如sweet sixteen;它见于报纸标题，如Man Missing;出现在商品广告，如It drip dries;它震响在口号里，如宪章派革命者之叫More pigs, less parsons,或今天反对核讹诈的人士之喊Ban thebomb;它在正式场合的演讲和文告里也不是罕见之物，不少英美的政治人物喜欢用with might and main, areas of agreement, a matter of momentous meaning之类的话；它也是一些英美文人所爱弄的文字游戏的一种，在一个英国文学刊物的较近一期里，光是题目就有Drugs, Drinks and Dreams; Dogs and Deflation of Demons; Meetings of Minds; More on Musil; Language, Lexicography and Literature一大堆。总之，它的方面很广，不能一概而论；但是从强调着眼，有一点是肯定的：耽于双声叠韵终必走向陈腐的套语，而偶一用之则可加深印象。
+小题：三
+原：现在让我们来看看词汇手段。
+原：我们仍然从最常见的一类开始。
+原：代词：-self,-selves都是强调词。如果要强调“写这文章的人是我，不是别人”，比较简便的办法有两个：一个办法是说I wrote it，说时重读I；另一个办法是不重读I而加 myself,说I myself wrote it,或I wrote it myself。在某些特殊情况下，-self也可以放在句首，例如Myself I knew nothing about it，意为“别人怎样我说不清，至于我自己，我对那事是毫无所知的”。
+原：副词：ever起强调作用。有两类ever:一类是真正的副词，如在下列语句中：the best ever, if I ever catch him, the brightest boy Iever met;另一类实际上是后缀，专门用在疑问代词和疑问副词后面，造成强调效果，如whatever，whyever, whenever，wherever，however等。要说“究竟为什么？”不必尽想“究竟”两字在英语怎样表示，只需简单说声“whatever for?”也就达意无遗了。
+原：比较语（形容词、副词)：上面所举例子中，best与brightest就是强调词—它们总是重读的。一般的比较级形容词、副词也一样起强调作用，如better，more earnest，more carefully done之类。如想更加强调，也可加些修饰语，如说far more ardent，very much more honest之类。与此相联的还有一类,即not half bad, not nearly so bad, I couldn't care less之类，形式上似有比较，实则不与他人相涉，只是故意轻描淡写，从反面来求强调罢了。
+原：某些词缀：hyper- (hypersensitive, hypercritical）；out-(outnumber, outmanoeuvre); over- (overdo, over-confident, over-hastily)；super- (super-eminent, super-subtle)；等等。这些词缀不仅有强调作用，而且易于用来构成新词。以上是前缀。至于后缀，-ever之例如上述，不赘。
+原：零星的强调词：any（It won't help you any—美国英语用法； = in any way), at all (if he comes at all), enough (That's not good enough), even (Even John didn't know), much, very much (much the best buy， very much the gentleman严然绅士派头), only too + 形容词(We had expected him to get angry over it, but he was only too glad to be informed), single ( the greatest single event in the war, every single one of his promises has been broken), some (some fight美国英语用法；= remarkable), sure enough（He said he would come and, sure enough, he turned up at nine), that (It grew that big),等等。
+原：这些强调词掌握了很有用处，但须注意一点：不要以为它们只是强调词。它们除了起强调作用之外，多数还有其实义的一面。例如 enough，在not good enough，not quickly enough等短语中是强调词，但在Have you had enough，he has enough experience to see through it 等语中则是实义词。
+原：以上都属于本质的英语，人人可用，外国学生尤其需要掌握。
+原：自然，此外还有许多其他词汇手段，是人们常常用以强调的：副词如awfully，terribly，frightfully；形容词如heavenly，beastly，smashing，shocking；副词+形容词组合如simply beautiful，absolutely first-class, incredibly naive；名词如nightmare, blessing;说法如 Haven't seen you for ages, what on earth are you doing, who the devil is he,等等。
+原：这些词语通常总是用在朋友闲谈和私人通信之内，亦即主要属于口语体。还有两个特点需要注意。第一，有些词语是所谓赌咒语(swear words),英美不少人满口“魔鬼”“地狱” (hell, no!, what the hell, go to hell; damn good 或damned good, by George, by God, for God's sake; none of your bloody business；等等)，颇有一些上层人士为了表示洒脱，作出骇世惊俗姿态而大用特用它们，而一般人用它们则只是为了强调。第二，awfullyinteresting之类作为强调手段，毕竟是初级的，粗糙的。不但如此，由于用得多用得滥，它们的强调作用已经大大减弱。过去美国的广告喜欢用thrilling, stupendous, sensational等字样来鼓吹某些商品（如电影与新书)，现在这些词已经像一个破铜号那样声音嘶哑、浑身无力了，逼得广告公司不得不另寻说法，如说We can't guarantee this will make you sit up all night—it just reads well。形容词与副词的过分堆积也是应该避免的。避免了许多不必要的形容词之类反可以突出本质的东西，因此在通常情况下absolutely first-class不如first-class那样肯定，比喻性的a bloody thief也没有实义性的a thief那样斩钉截铁地指出了其人确系小偷。
+原：但是我们也不能由此就走到另一极端，认为凡是副词一形容词组合都应该将副词去掉才会使形容词显得有力。明显的例外是verygood(very重读)终究比good强调。这里的决定因素是意义，但也有一个语音上的原因。有些形容词可以借语调的帮助而获得强调力量，如huge，enormous，lovely之类，另外有一些形容词则不能如此，如good，hot，long, thick之类便是，要强调它们得另加very，rather之类的副词。
+注原：之类的副词。：请参阅Daniel Jones前引书，第298页注20。
+原：由于强调过甚反而无力，英语的使用者之中——尤其是英国资产阶级人士又有改用低调(understatement）以求强调者。上面提到过的not half bad就属于此类。低调有各色各样，这里只想提出一点谈谈，即有一大批低调词语在形式上含有“不”、“非”之类的否定字样，例如noless，lessthan well, less than just, not excluding, not without, not a little, not over-fond of (I am one of those who are not, shall I say, overfond of X), not happy ( I’m not happy about that phrase ), there is no love lost between them, their relations were not a source of strength to him, she is not an actress and always has difficulty in controlling her feelings，等等。这类话口语中也有用的，但是笔头上似乎用得更多。本文作者曾在一个短时期内，在几个英美学术性刊物内连续看到这些句子：the description does less than justice to the variety of her experience, the reviewer is less than just to the Renaissance, he does less than justice to Browning's immense luck in many telling lines, his book does less than justice to the subtlety of his mind,等等，几个作者不约而同地用了is less than just或does less than justice这个“低调语”，可见它不但书卷气重，而且也已成为套语了。
+原：成为套语的结果是：强调力量逐渐消失。于是又出现了力求新鲜以造成强烈印象的企图。就词汇来说，这企图体现在两个方面：一个是创造新词，另一个是旧词新用。前者多见于随意口语和报纸文章，如admass, to baby-sit, to bellyland, to update, to upgrade, to downpoint, to uppoint, I'm a regular twelve o'clocker ( = I regularly come at twelve),但是真正的新词是不多的，有所创造也往往朝起夕落；多的倒是旧词新用。以近二十年来流行英美资产阶级人士之间的“时髦词”(vogue words)为例，ambivalent, commit, communication（如communication theory), confrontation, context, conventional forces, deterrent, establishment, image, massive, persona, status seekers，traumatic，等等，都是旧词而获得了新义。
+注原：往往朝起夕落：科技医药上的新词如fallout，isotope，penicillin不在此列。它们随新创造、新发明而出现，为数不少，而且生命力强，但与强调无关，因此不加论述。
+原：但是这类词只能保持一个短时期的新鲜，过一阵就不起多少强调作用了。
+小题：四
+原：前面谈的是词汇方面的一些强调手段及其短长。词汇有其重要性，然而往往吸引了学生们过多的注意。词汇里的强调手段需要逐一去学，差不多每个都是独特的；语法上的强调手段却不是如此，一经学会，可以在许多地方应用。
+引诗：最简单的例子是英语助动词do的强调用法：
+引诗：⁣
+引诗：Do come in.
+引诗：I do think you went too far.
+引诗：She does like the book.
+引诗：They did show up.
+原：除了要按人称和时态（只限于一般现在时和一般过去时）在本身形式上作相应的变化（do，does，did）以外，do的强调用法只有两个特点：1.它需要重读；2.它在句中的位置是紧放在主要动词之前。学会了这两点，任何人都可以将这个助动词用好，而且到处可用。因此，它是一个最为简便、广泛可行的强调手段。
+原：英语动词在时态方面有现在、过去、将来的进行时。进行时的用法之一是作生动的描述，是加强气氛，是着重一时的情态。
+原：假如要表示英美一位资产阶级主妇在敷衍宾客，我们可以有许多种说法：
+引诗：1. She pretended to be sweet to everybody.
+引诗：2. She affected a great sweetness.
+引：3. She turned on her special smile for the occasion.
+原：这些都是在词汇范围内做文章，各有千秋，意义也不尽同；现在我们要提出另外一个办法：
+引诗：4. She was being sweet.
+原：它未必比上述三句好，但它开辟了新境界，即不用词汇手段而用语法手段来强调其人之故作姿态。试将句4与She was sweet相比，这分别便很明显。说was sweet是一种经常状态，而说was being sweet则强调了“一时权宜之计”。
+引诗：Shall的用法里也包括了强调用法，例如：
+引诗：⁣
+引诗：You shall go. (命令)
+引诗：He shall be told. (表示决心)
+引诗：They shall not pass. (“决不让敌人通过!”)
+原：不过这类用法似乎正在减少（在美国则连简单的将来时也是三个人称不论单复数一律都用will了)。
+原：虚拟式动词should与would的多种用法之中，也有一种易于造成强调效果。我们先举例：
+引诗：If I were you, I wouldn't do it.
+原：这是基本形式。在口语中实际应用时，它往往变成了：
+引诗：I wouldn't do it.
+原：而在英国有些大学师生的口里，它又经常变成了：
+引诗：I shouldn't do it.
+原：这是一种貌似委婉、客气实则有力的强调说法。假如有人问：“Shall I give him all the books?”你如认为不妥，可以说：“I shouldn't.”注意在这种句子前面，很少加yes或no的先行语，与一般的回答句不同，此中原因之一是前面本应有IfIwere you一个表示假设的从句。
+原：现在我们来谈句子结构。从文体的角度来看，也为教学的方便着想，我们认为有三类句子，即：
+引诗：1. 随常口语里的句子；
+引诗：2.经过整理的口语句子；
+引诗：3.一般书面语里的句子。
+原：真正的随常口语体句子是比较杂乱的，充满了重复，充满了附加语，而且与一般的看法相反，往往是很长的，连界限都不清楚的：
+引：he—seemed of course he had that kind of n er I I’m er I I er I I er er are you northern by any chance I was going to say that kind of northern—er—scepticism or at least questioning mindwhich er—but of course he would mislead you with that he er he gave you the impression that he only er you know he gave you the impression that he wassceptical and at times sceptical and nothing elsebut I think he er—I think he appreciated the course there you know—from one or two things he said when I bumped into him
+注原：into him：此例是英国语言学家Randolph Quirk记录下来的，说话的是一个读英语的英国大学毕业生，见Quirk所写“Colloquial English and Communication,” Studies in Communication (London, 1955), p. 182。
+原：自然，即使在随常口语之内，也有不同情况，有人讲得比上例更杂更长，有人则讲得稍微修整一些，但是上例仍不失为一个典型。显然，我们在实际教学中不能以这样的典型口语为学习对象。颇有一些同志主张学生要学“活的口语”，但是真正活的口语却是不可学的。教学时间有限，教的材料总是要经过严格挑选的，这就是为什么教学上总是要求规范化的语言，而不是任何语言都可进入课堂。就口语而论，我们教的是舞台口语，广播口语，小说口语，会话教科书口语—总之是经过整理甚至加工的口语，即上述的第二类。
+原：照理说，一般书面语应该包括了整理过的口语。英语书面语与口语的分别从来也不是过去中国文言与白话的分别，何况近年来书面语更是在努力向口语靠拢。但是将二者分开来仍然对教学有好处。书面语一方面诚然有与口语十分接近的种类，另一方面又有一些在词汇与句型上表现某些独特性的种类，如法律文书，外交文书，科学教科书，比较严肃的报纸社论，某些正式的演讲稿，某些说理文，某些历史著作，某些文艺散文，等等。学生熟悉了这类文章写法上的特点，才能更好地了解与翻译它们，同时在书面语的对照之下也会对口语的特点体会更深，加以足够的实践，可以逐渐做到说的是话写的像书—而目前一部分学生的问题却正在于说的像书写的是话。
+原：从句子方面说，虽然多数型式是书面语和整理过的口语共有的，但又各有各的独特型式，例如口语中的惊叹句(exclamation）和附加语结构（parenthesis)，书面语中的颠倒结构（inversion）和圆周句（the periodic sentence)。书面语中也能运用惊叹句和附加语结构，但毕竟口语用得更多；至于颠倒结构与圆周句，则主要属于书面语。真正共同的一点是：四者都可以用来强调。
+原：惊叹句的强调作用，举例自明：“How wonderful! What a man!”在口语里，这类句子用得极多，它的结构可以十分简单，不需说出动词。
+原：所谓附加语结构是指在连续说话中间，暂时中止主句的进行，用附加语来作了点明或评论之后，再让主句继续下去的一种说话方式，所强调的是附加语后面的词语。附加语在此的作用类似我们在语音部分所举出的“停顿”。附加语可以是一个惊叹词，如：
+引诗：I am, oh, so pleased.
+原：可以是一个短语，如：
+原：I rememberoh how vividly!—her laughing eyes.
+原：也可以是一个子句，如：
+引：We’re looking desperately for somewhere to live keep your fingers crossed, we may find something yet!
+原：有时所采取的方式不是中断主句，而是让主句说完，但立刻补充一句，强调语藏在补充部分，如：
+引诗：Then it rained and how it did rain.
+原：有时附加语也可以放在句首：
+引诗：Poor thing, she never had a chance.
+原：附加语的位置和语法作用的各种变化说明了它的灵活，灵活正是口语的一个特点，然而灵活又自有其道。例如上列第一句中的oh，它可以放在句首，但不能放在句尾；在句子中间，它一般也不能放在主词Ⅰ之后，亦即不能说：
+引诗：I, oh, am so pleased.
+原：一定要这样放，也须重复I，变成：
+引诗：I, oh, I am so pleased.
+原：但是必须补充一点，即在运用适当的语调的时候，oh的位置又可以灵活些，即使上述I,oh,ampleased也是可能的，但这不是一般该学的。应该注意的倒是：一切附加语都应该用与句子其余部分不同的特别语调来说。
+原：现在来看颠倒结构。颠倒结构也有多种多样，我们此处是指这样两类：
+引诗：1. There may have been a handful of tanks, but an
+引诗：army there was not.
+引诗：2. Only then did I notice him.
+原：第一类中把an army放在there was not之前，颠倒了通常的位置，为了强调不是整个军队。这类颠倒简单易行，但不是只有英语才能办到。更典型的是第二类，它的主要特点是：由于要强调then，前面用了only，从而引起了后面词序的变化。英语正面陈述句的典型词序是：主语一动词一宾语，但是现在变成了：助动词—主语—主动词—宾语。助动词及其用法是英语的特点之一，学生必须掌握，否则许多句子造不成，提问(Did he come?)不成，强调(上面提过的He does like it与此处的Only句）也不成。
+原：掌握了助动词的用法之后，用这类颠倒句来强调是不难的，但要注意比较复杂的型式，如：
+引：Only when everybody looked up did I notice that he had arrived.
+原：特别是容易混淆的邻近结构，如：
+引：It was only when everybody looked up that I noticed that he had arrived.
+原：这也是一种强调句型，用词一样，但是结构变了，不需要颠倒词序。
+原：而这样，我们也就进入了所谓“圆周句”。圆周句可长可短，有的长句跨页，像在若干受古罗马雄辩家西塞罗(Cicero)的文风影响的十六七世纪英国议论文章里；有的不过十几字，如上面我们所举的 It is . . . that. . .句。它的要点是：要到句子之末，才知作者真意；所以称为“圆周”，是因为不到句末，意义不能完成，圆圈不能合拢。这里面有一个令人等待的成分，即句末的揭晓——句末变成了一个最重要的位置，也是一个最宜于强调的位置。我们再举几个普通的例子：
+引诗：He felt rather a fool.
+引诗：He touched nothing that he did not adorn.
+引：Though the reactionaries seem to have all power, they are nothing.
+引：It was at such junctures that my embarrassment grew most acute.
+引：Of all those who disapproved of the attachment the fiercest and the most outspoken were her brothers.
+原：随着句子长度的增加，用词也越来越文绉绉的了，即使词汇仍然普通，整个情调里也充满了浓厚的书卷气。从附加语到圆周句，是从灵活多变、当代性强的口头语进入到苦心经营、历史负担重的书面语—我们可以进而讨论修辞与文学手法了。
+小题：五
+原：修辞和文学手法不应看成“秘诀”，它们只是表示人们在表达思想感情时，力求提高语言效果的某些共同趋势。要紧的首先是有话可说，有真知灼见，其次才是讲究说法写法。
+原：有多少手法足以达成强调呢？也多，也少；多的是手法的名目，少的是运用的原则。原则有三：1.对照；2.累积；3.形象化。大部分旧式修辞学教科书上所列举的名目繁多的修辞手法都可以归纳在这三个原则之下。
+原：1.对照以求醒目，以求突出，这是任何语言都用的办法，也是人人都用的办法。语调可以运用对照，创造新词或旧词新用也造成对照，人人说官话而我独操土白，本来讲得很快而忽然郑重其事地放慢速度，都可特别引人注意，造成强调效果。对照即是揭出矛盾：双关语的效力在对照；肖其人之堂皇口吻，表其人之丑恶内心，是嘲讽，也是对照；将本不相干的事物，猝然并列，造成机智，其原则也是对照。文章里的警句之动人，在许多情况下也是由于对照。正因如此，所对照的事物必须构成真正的有意义的矛盾，才能有好的讽刺，好的机智，好的警句；当马克思在他的英文著作里这样总结英国19世纪平民政治家科贝特的矛盾的一生：
+引：William Cobbett. . . was the most conservative and the most radical man in Great Britainthe truest incarnation of Old England and the boldest progenitor of Young England.
+注原：Young England.：卡·马克思和弗·恩格斯：《围绕着十小时工作日法案的斗争》（英文引句转引自Ralph Fox, The Novel and the People [New York, 1945], p. 111)。
+原：我们获得了真正的警句；当王尔德这样地夫子自道：
+引诗：I can resist everything except temptation.
+原：我们只看到了文字游戏。
+原：2.累积指提出大量同类事物以造成深刻印象。重复就是一种累积，有用完全同样的词语的重复，也有用字面不同而意义近似的词语的重复。双声，叠韵，节奏上的平衡和连续是累积。排偶句(the balanced sentence)也是累积。有开账单式的累积：
+引：Money talks, money prints, money broadcasts, money reigns; and kings and labor leaders alike have to register its decrees, and even, by a staggering paradox, to finance its enterprises and guarantee its profits.
+原：有开账单又加上一系列对照的累积：
+引：When Keir Hardie rose to ask questions, there was only one thing for the front bench to do, and that was to lie—lie impudently, spitefully, Pecksniffianly, Tartuffly, in the face of records that littered the earth and facts that blotted out the sky, until at last we ask whether, if the Government could not produce a gentleman to stand up to a real man, it could not at least produce a respectable liar, a brazen, thundering liar, a creature with some strength of evil in him to test the strength of good in his challenger.
+原：以上两例来自萧伯纳。第一例揭穿金钱统治资本主义国家的一切，后面半句还预见到资本主义国家的所谓“国有化”之完全为资本家利益服务；第二例里燃烧着对英国统治阶级的怒火，说法十分尖锐，就在善于强调的萧的笔下，这也是一个特例。
+原：3.形象化，具体化，人格化，借代(metonymy)，比喻，等等，目的都在用形象表现思维，加强人们感受。形象可以是视觉的，也可以是听觉的，前面提到过的拟声词即是用声音表达具体动作的一种努力，也属形象化之列。事实上，形象出现在语言的各个部分；它的作用不只是强调，然而当人们说loud colours (太艳的颜色)、cooked accounts (假造的账目)、it's dirt cheap (价格奇贱)、the music lacks bite (音乐无力)、the old man still has plenty of kicks left (老人劲头还很足)等等的时候，所用形象的强调作用是显然的。而当形象变成滥调的时候，如不问具体情况一律用rosy-cheeked，leaden-footed等比喻来作点缀，那就不但起不了强调作用，而且压根儿不是有效率的语言。那么，学生又从什么地方去学好的形象语言呢？首先是当代的人民的口语。上面举的例子都是极普通的口头词语。口语的书面记录不仅见于对话，讨论，演说，等等，也见于谚语，民谣，工人歌，学生歌，甚至孩子的小诗：
+引诗：A democratic state, they said,
+引诗：A democratic land.
+引诗：They printed little gold-edged notes
+引诗：And hired a silver band.
+引诗：You may say what you like, they said,
+引诗：If you do as you are told.
+引诗：So please keep off grass, my friend,
+引诗：In case the grass is sold.
+原：这是一个13岁的英国孩子写的，对于英国的资产阶级民主挖苦得很厉害，短短八行包含着几个鲜明的形象：金边的钞票，银制的乐器，表示资本家的眼里只有钱财；最妙的是末尾两行，不仅让我们看到英国草地上常有的“勿踏草地”的小木牌，而且将草地同地产买卖联了起来—“神圣的”私有财产，哪能容许穷孩子插足！而语气又是那样绅士味道，从头起这位小诗人就在学着统治阶级人物的口吻说话，为的是要更有力地揭露他们的嘴脸。
+注原：英国孩子写的：选自Poems by Children (London: Routledge and Kegan Paul, 1962)。i这个例子出自Hamlet, II,ii, line16，真是英语史上大胆的一笔：不仅用人名做动词，而且还加上了一个强调性的前缀out-；但是它又是完全符合英语中词类可以在一定条件下互换的特点的。自从莎士比亚创下了先例，后人一直在如法炮制，不但out-HerodsHerod本身成为习语，而且从不同作家不同体裁的文章里出现了模仿性说法：out-Herod Mortimer (Moore), out-Bostoned Boston (Beard夫妇), out-Houdinied Houdini (Christie), out-New Dealing the New Deal (Newsweek, 1945), out-Josephing Joseph (Thackeray), out-Patering Pater (TLS, 1939), out-Quixoting Quixote (Wingfield-Stratford)，等等。这些例子引自市河三喜等编的《引用句辞典》。
+原：另一方面，在掌握了普通的表达方法之后，也该学点优秀作家的语言。各种体裁的优秀作家：诗人，政论家，杂文家，历史作者，哲理文作者，报告文学家，等等。他们从人民语言中取得了好的素材，又对它进行了提炼和加工。口语是语言里变化最大的部分，但是经过优秀作家加工的语言则有比较大的稳定性。稳定不是迟钝；事实上，优秀作家总是使语言尽量发挥其全部表达性能，做到十分锋利。这当中，优秀的诗人总是最理解、最体贴所使用的语言的特性，而在使用语言的时候他又最有胆略—可以纯朴如童言：
+引诗：Why should a dog, a horse, a rat have life,
+引诗：And thou no breath at all?
+引诗：Thou’lt come no more,
+引诗：Never, never, never, never, never!
+原：也可以翻江倒海似地极尽渲染之能事：
+引诗：No; this my hand will rather
+引诗：The multitudinous seas incarnadine,
+引诗：Making the green one red;
+原：可以让谚语放光：
+引诗：All that glisters is not gold;
+原：也可以令新词生根：
+引诗：It out-Herods Herod1.
+原：以上各例都来自莎士比亚。它们都是十分形象化的语言，都做到了强调—除第三例外都做到了极大的强调。
+原：上面有关英语中的强调手段各点论述并不全面，罗列了若干语言现象也只是举例性质，例子本身不尽妥当，而且浅尝即止，有待深入。但是即使这样，我们也有了足够的事实根据，可以小结如下：
+原：1.英语中强调手段极多，最值得注意的不是若干特殊手法，而是与英语本身特点紧密结合的语音、语法与词汇手段。学习者首先要掌握后者，特别是常被忽略的语音和语法手段。
+原：2.口语与书面语各有其特殊的强调手段，虽然又有许多强调手段是两者共有的。学习者须知其区别，然而两者都要学习。
+原：3.强调手段不是一成不变的。有的手段使用得过多过滥，终于失去了强调作用，为新的强调手段所代替。但是仍然有比较稳定的因素：形象语言的强调作用即是其一。
+原：此外，还要补充两点：
+原：1.全局的重要。强调只是语言的若干作用之一，强调手段如没有其他手段的配合对照，也无法产生作用：没有一般叙述，何来突出强调？上面引例多是单词单句，而在实际生活中讲话作文总是成片成篇，有时一个特别强调的声音或词汇也没有，但通篇仍然给人深刻印象；反过来，一贯强调，强调过甚的作家，如卡莱尔(Thomas Carlyle)，是不堪久读的，读者在他的连珠炮的震鸣里很快就感到疲倦。
+原：从学习的角度来看，强调手段只是语言里的小局部，而语言本身则是全局。不致力于英语的全面提高，只去注意英语的某种特殊用法，是本末倒置，而且到头来连特殊用法也学不到；反之，有了好基础，则运用甚至创造特殊用法是会得心应手的。
+原：2.内容的重要。关键在于要有值得强调的思想感情、远大理想和高尚情操才能产生动人的语言，真理是最强音。
+原：1964年
+引诗：司

@@ -1,0 +1,246 @@
+# 口头传统研究中的表演民族志
+原：理查德·鲍曼　唐纳德·布雷德[2]
+注原：本文原标题为“The Ethnography of Performance in the Study of Oral Traditions”，原载《口头传统教程》(Teaching Oral Tradition. Ed. John Miles Foley, 1998, pp. 106—122. New York: The Modern Language Association)一书。本文的中文翻译得到了作者和出版社的授权，特此致谢。——译者注
+注号：[2]唐纳德·布雷德(Donald Braid),1996年在美国印第安纳大学民俗学研究所获得博士学位，现为美国巴特勒大学公民社会研究中心主任。主要研究领域包括民间故事和个人经历叙事，主要著作有《苏格兰流动艺人的叙事：被故事塑造的生活》(2002)等。——译者注
+
+# 一　导言
+原：“表演民族志”一词并非指涉某一种特殊的理论或者分析方法，而是指研究口头传统时的一种一般性方法。这种“以表演为中心”的方法的核心在于，它不再把口头传统仅仅视为文本性的对象(textual objects)，而是将口头传统视为一种特殊的交流行为模式的展示，是实践社会生活的资源。[3]
+注号：[3]有关表演研究历史地位，参见本书中(即《口头传统教程》，下注同——译者注) Zumwalt所作的有关口头传统研究方法的术语表。
+原：自从18世纪晚期现代概念上的“民俗”一词首次出现直到最近，口头传统一直被视为文本性的事象——它们是集体塑造的，是能够跨越地域而传播的、历时久远而持续存在的、充斥收藏室和档案馆的或反映文化的传统性文本。从这些术语看去，口头传统似乎具有自己的生命，只服从于非个人的(impersonal)、超机体的(superorganic)过程和法则。但是这种看法只是一种剥离(abstraction)，它建立于对所讲述的故事、所唱的歌谣、所吟诵的咒语的记忆或者记录的基础之上。从表演的方法来看，我们叫做“口头传统”的象征形式则主要存在于人们的行为当中，植根于社会和文化生活之内。被我们习惯性地视为口头传统素材的文本，仅仅只是对深度情境的(deeply situated)人类行为单薄的、部分的记录而已。以表演为中心的方法，力图超越将口头传统作为去情境化的(disembodied)文本性事象的观点，并从语境和民族志的角度研究这些传统，以期发现那些为这些传统赋予作为既有经验之一部分的形态和意义的个人、社会与文化因素。
+原：在这一新观点的激发之下，“表演”一词具有了几重相互关联的意义，反映着表演民族志方法所关注的问题。最一般性地讲，“表演”是在“行动”(doing)或者“实践”(practice)的意义上被使用的，它以对语境中的口头艺术形式的主动运用（active use）为中心（可参见Paredes and Bauman; Ben-Amos and Goldstein)。将表演视为实践，强调了口头传统作为“生活的必需品”(equipment for living, Burke)的动态的、富有创造性的属性，从而深化了我们对口头传统的理解。
+原：但是，将表演概念化为社会实践，并没有直接导引至艺术性范畴，而我们则将表演作为一种特殊的交流模式，与艺术范畴联系了起来。并非所有的口头传统的实践都呈现出同样的艺术特性和精湛技巧。例如，有些也许只是对艺术性表演的报道、引用，或者摘要。在将表演作为实践的概念基础之上，相关的民俗学和语言人类学著述中，已经出现了一个次一级的、更加有限定的关于表演的意义(Bauman, Verbal Art; D. Hymes, “Breakthrough”)。在这种意义中，表演被理解为一种特殊的交流模式，它依赖于表演者对观众所承担的展示技巧和效力的责任。表演凸显的是交流得以完成的艺术性方式，而不仅仅是交流行为的其他特征。从观众的角度说，表达行为得以完成的技巧及其有效性因此受到公开的品评。在表演中，表达行为也体现出可用于经验升华的特征；表达行为本身的内在品性被加以鉴赏。在这一表述中，观众被明确地涵盖在内，这清楚地表明，这一研究表演的方法是社会互动性的。表演者一观众之间的互动对表演具有模塑性的(formative)——毫无疑问，是本质性的——影响。一个表演者会改造自己的表演，以影响——感动、说服、开导、愉悦——他/她的观众，并期待得到观众的品评作为回应。同样，观众的反应对于表演的展开过程也具有相应的影响(Briggs, Competence)。[4]
+注号：[4]“表演”的另一个含义集中于文化的表演，即象征意义上具有共鸣性的公共事件，例如节日、奇观、戏剧或者集市等，其中体现、实践着某一社区的核心意义和价值，并将之展示出来以引起检查和阐释。在这些事件当中，经常包含着口头传统的表演，它们是研究口头艺术的学者所感兴趣的。但是，要阐明文化表演的所有符号性的、文化的复杂性，需要另一种分析视角，这远远超出了本文美注焦点和范畴(参见Abrahams， “Shouting Match”； Bauman， “Performance"; M. Singer; Stoeltje and Bauman)。
+原：使用“民族志”一词来标定我们研究表演的方法，其目的在于强调：作为文化行为，表演模式的形成在每一个社区中都具有可变的方式，这些方式是具有文化特殊性的、跨文化的和历史性的；在某一特定的文化中，这些表演的形式、模式和功能需要经由经验而发现而不是通过预先的臆想。我们使用这个术语的时候，民族志是指对某一特定社区中文化行为独特的动态过程(dynamics)和文化范式进行的持续考察。由于民族志主要强调田野研究，所以同一个持续的、经验性的考察过程，能够延伸至对历史性个案或者书写资料的考察(例如, Bauman, “Performance”; Foley, Singer, Martin, Language)。
+原：在这篇文章中，我们首先要提出口头传统研究中“以表演为中心的方法”的基本设想和概念，集中地将表演作为一种在艺术上具有显著特性的言说的方式。这一表演观融合了在更加一般性的意义上将表演作为实践的观点。接下来，我们要讨论以表演为中心的分析方法对于语境、传统性(traditionality)、文本性(textuality)和文类等概念所具有的意义。最后，通过考察一个口头故事讲述的特别案例，我们提出如何从以表演为中心的视角来研究叙事性的表演。
+
+# 二　理论基础
+原：将表演视为一种艺术性的交流模式，即主张表演牵涉使用语言的一种方式，一种言说的方式，这一方式对于某一特定言语共同体的成员而言，是一种可以利用的交流资源。这一理解的参照性框架来源于言说民族志(D. Hymes, Foundations; Bauman and Sherzer)，一种研究社会和文化当中的语言的方法，该方法超越了其语言人类学的发源点，而在更加广泛的学科范畴——包括民俗学、文学、古典研究、语言学、言语交流、社会历史，以及宗教研究——里进行探索。言说民族志的方法与语言学的方法不同：语言学的方法只关注作为抽象的、独立的(autonomous)形式系统，或者作为传达思想的工具的语言；而言说民族志则致力于发现说话——即使用中的语言——具有文化特殊性的范式和功能。因此，后者强调的是发生在情境性语境中的说话的行为，是个人以文化上和情境中都得体的和可阐释的方式来说话(和互动)的能力。这里我们所说的“情境性语境”一词，指的是由文化所界定的场景或者事件，说话行为的实施、对说话的阐释和品评等都发生于其间。在言说民族志中，说话的事件是描述和分析的一个核心部分。一些经典的问题，例如“谁说了什么？对谁说的？如何说的？出于何种目的？”都指向说话事件的基本组成部分，也指向——更扩大一些说——表演事件的基本组成部分。
+原：正是吸收了上述洞见，用表演为中心的方法来进行的口头传统研究，考察的是在社会生活的消长中完成一项表演所需要的知识和能力。事实上，在任何交流行为中，表达的技巧和有效性都可能成为关注的核心，就这个意义来说，表演的潜在可能性是永远存在的。因此，表演必须被理解为一种可变的特性，在交流行为所具备的多种功能——告知、说服、愉悦、联络等——中，它或多或少会显得比较突出。相对于其他交流性的功能而言，表演的相对统摄性依赖于表演者对观众承担展示交流的精湛技巧的责任的程度。这一责任的范畴可能从持续的、完全的表演到短暂的、突破性进人的表演不等。在有些情况下，表演的标定可以被公开地用信号表明。例如，一个毫不自信的笑话讲述者经常这样标定他的引言：“我并不擅长讲笑话，但是……”这与一个目击者自信地开始讲述一个难忘的事件、一个他已经讲述了许多次的故事的引言不同(“是的，我知道的是真的。我看见他做了。我恰巧就在商店里看见的，而且我亲眼看见他那么做的。”)(Bauman,“Disclaimers”193)。
+原：要理解表演如何与其他的交流模式不同，援用“阐释性框架”(Bateson; Goffman)的观点是有用的。框架的概念立足于这样的认识基础之上：任何交流行为都结合着一些要素，这些要素的作用在于传递阐释性的指示，它们是提示应该如何理解该交流行为的信号。想想看，挤眼睛传达着这样的信号：“别拿这当真”，或者，提高声音则表示“我真的生气了”。挤眼睛或叫喊充当着有关整个交流行为的一种交流，它们只是这整个行为的一部分，也就是说，它们充当的是“元交流”(Briggs, Learning)。通过为听众提供阐释性指示，这类元交流的信号构成了交流行为的框架。
+原：实际上，表演的框架标明着“我在上场表演呢！瞧瞧我精湛的语言技巧的展示！看看我怎样有技巧地和有效地表达我所说的”。发出表演信号或标定表演框架的具体方式，会因不同的文化而有差异；表演民族志的一个基本部分，就是要发现在某一个言语共同体中表演是如何被标定的。不过，一些标定表演的手段似乎在世界文化中经常出现，尽管它们会表现为不同的组合。要对这些普遍使用的手段列出清单的话，它可能会包括：
+引：特殊的建构框架的套语（“从前”，“你听过有关……的吗？”)。
+引：形式上构成范式的规则或手段(押韵的字词、语法上的平行关系、诗歌的韵律、吟咏的模式、激动或吵闹的声音等)。
+引：特殊的讲话风格或语域(古典式的讲话、不直接的或者影射性的讲话、“尖酸的讲话”、行话等）。
+引：特殊的身体动作(站起来、踱步、点头、模仿性的姿势)。
+引：通常与表演相连的特殊场景(夜总会的舞台、教堂里的诵经台、供说大话者所坐的长凳）。
+引：否认表演（“我不习惯在公众场合讲话……”，“我讲故事不像我的祖父讲得那样好，但是……”)。
+原：以上所列出的并非是完全的清单。标定表演的手段，以及作为一种言说方式的表演的范式、功能和意义，都会因文化的差异而不同，在不同的历史阶段中也有差异。它们必须经验性地被发现，这正是表演民族志的部分任务。
+原：信息的形式建构中至少有一些方面、也就是诗学(poetics)的方面，总是会与表演框架相关，因为表演关注的是表达行为的内在特质，是说话如何得以建构。正因为如此，强调表演并不仅仅属于文本的形式组织，就变得尤为重要。优美的形式只是表演必要的、而不是充分的要素。一篇精心雕琢的韵文或者故事可能会被一位说话人引用、转播，或者报道，但事实上这位说话人却并不愿意为完全展示其精湛技巧而承担责任，不愿意公开接受观众的品评。承担责任(accountability)对于我们所说的意义上的表演是本质性的。所有表演都会在效力和技巧方面受到品评，这些方面包括：它们如何巧妙地适应身边的情境，如何有效地实现自己的目的，是否是娱乐的、说服性的、指导性的、引发激情的，或者具有其他的性质。
+原：认识到表演是一种艺术性的言说的方式，使情境性的(situated)说话行为成为考察的中心，从而将人们的注意力引导到文本与语境的相互依赖关系上来。将情境性语境视为口头表演的一种模塑性要素，则反过来关注口头表演独特地发生于其中的事件的组成。情境性语境对于在其中新出现的文本也许具有模塑性的影响(formative influence),比如在睡眠晚会(slumber party)上[5],经常会鼓励讲述恐怖故事，像“可怕的搭车人”或者“钩子的故事”(“The Hook”)(Brunvand, VanishingHitchhiker)这一类的故事，似乎经常会被晚会中的某个人作为自己朋友的朋友曾经亲身经历的事件来讲述。与此同时，这类故事也使睡眠晚会成其为睡眠晚会；它们是事件的本质性要素。有人也许会说：“假如不讲恐怖故事，就不成其为睡眠晚会。”因此，口头传统的表演，并不仅仅是传统的文本在依照惯例而组织的事件中的展现。将表演作为艺术性的交流而予以关注，就会主张文本和语境都必须作为特定情境中的实现(situated accomplishments)来理解。文本和语境都在表演中新生。由一般性原则、通常的设想(standard scenarios)以及相关传统在以往的呈现所提供的模式，都可被参与者用作一系列惯常性的期待和关联，但是这些模式也可被用作创造性操作的资源，来使新生的文本和语境适合于当时的条件。
+注号：[5]睡眠晚会是十多岁少女们的一种聚会活动，关系密切的女孩子们聚集在其中一的家中一起度过一个夜晚。——译者注
+原：情境性语境并非语境化(contextualization)的唯一参照点。比如在叙事表演中，故事讲述者也许会将他(或她)的表演与物质性的场景因素相连(“故事发生在一个雨夜，就像现在一样”)，与文化信仰和价值标准相连（“男孩女孩外出时把车停在偏僻的地方亲热是危险的”)，与事件的参与者相连(“这事儿的确在我一个朋友的朋友身上发生过”)，与过去的经历相连(“上次我去给某家人做临时保姆，结果吓得要死”)，与其他叙事相连(“就像……那时候一样”)，与以往对该叙事的表演相连(“我从我姐姐那里听来的这个故事”)，如此等等。
+原：参照以往的表演而将某一表演语境化——就像在“老人们过去常说”或者“我从我叔叔那里听来的这个故事”的表述中体现的是口头传统的研究者尤其感兴趣的内容。我们习惯于认为传统性(traditionality)是存在于文化形式之中的特性，它发源于过去，并历时久远，代代相传。但是，认识到这一点会更加有用：传统性的归属物，比如处于交流实践中的一首歌谣、一个故事或者一则谚语，都是当下进行的阐释性建构(interpretive construction),因为表演者会主动在他们自己和以往的表演之间建立起连接。这就是“传统化”(traditionalization)，即与通过表演行为而建构的富有意义的过去相连接的一种创造(D. Hymes, “Folklore's Nature”; Bauman, “Contextualization”)。
+原：至此，本文一直主张：口头传统的形式、功能和意义无法通过将它们视为静止的、与现实相剥离的文本而获得完全的理解；口头传统植根于生产和接受的过程当中。那么，是什么使我们如此容易地将文本视为自足的(self-contained)、独立的事物，而忽视所有这些支撑性的反作用力呢？是什么促使我们将它们从其社会的、文化的和话语的语境中分离出来的呢？这种去语境化过程的核心，是与之密切关联的“加以文本化”(entextualization)过程，即将一段话语以可被抽取出来的(extractable)状态加以呈现的过程，是使一段语言产品成为一个单位、从而能从其所处的语境中抽取出来的过程(Bauman and Briggs; Silverstein and Urban)。这一文本生产的过程，将我们再一次带回到形式，带回到那些形式手段和范式——它们的作用在于使言语产品的一些片段呈现为与其周围言语不相联结并具有内在聚合力的特点。例如，在巴哈马人的故事讲述中(Crowley, I Could Talk 32—40)，开始的序列是：
+引：“邦带！”(Bunday!)+起头套语(例如“从前，一个很好的时代，猴子嚼着烟草并吐出白莱檬”)
+原：结尾的序列则是：
+引：结束套语(例如“假如你不信我的故事是真的，那你就去问问长船工作队的船长”)+“邦带！”
+原：其开始序列和结尾序列都具有这样的作用：它们把一段叙事与其前后的话语分离开来。在开头和结尾之间，其他一些形式手段，例如假装模拟的嗓音、拟声法(onomatopoeia)、使用特殊的发音和成语，重复使用简短的歌谣，都提供了内在的联结，它们将被表演的故事组织成一个具有内聚性的单位，并使文本成为一个有边界的(bounded)、易于去语境化的对象。表演，作为一种高度自反性的交流模式，则进一步强化了这种易感性(susceptibility)：它增强了对说话行为的关注，将该行为予以展示，使之客观化，并在一定程度上使之从周围的情境中提升出来。
+原：对一种语境加以去语境化的可能性，意味着在另一种语境中的再语境化(recontextualization),无论另一种语境指的是在另一个表演中，还是在一个档案文件、民间文学集、故事书或小说之中。去语境化和再语境化可以被理解为是同一个过程的两个方面，尽管时间和其他因素也许会在二者之间起调解作用。由于这一过程具有变异性，也就是说当一个文本被植根于一个新的语境中时，至少会在其形式、功能或意义的一些方面发生改变，而再语境化则将人们的注意力导向文本从以往的诸种语境中携带了什么，在新的语境中它又要求何种新生的形式、功能和意义。对于去语境化和再语境化过程的关注，通过关注一再发生的、对于口头传统的一系列情境性运用当中的互文性联系(intertextual link)，将历史性维度注入到了表演研究之中(Bauman and Briggs; 相关个案可以参见Bauman,“Nationalization”)。
+原：从更传统的角度看，互文性也许看起来存在于同源性文本(即多种版本或多种异文)之间的、可被证明的关系当中，而从以表演为中心的视角来看，互文性再一次呈现为创造性的达成。互文性的联结是在表演之中创造的，其间表演者会或明显或隐含地参照以往的表演来模塑一首歌谣或者故事。但是，互文性并不一定需要只限定于传统文本的再语境化；它也可以被创造性地运用于文类之上(Briggs and Bauman)。文类通常被用作分类性的概念，是将口头传统划分为合乎标准的类型学上的各种范畴——比如幻想故事、传说、神话、歌谣、谜语等——的一种方式，这些范畴中的每一种都具有传统的确定属性。然而，从表演的角度看，文类被更好地理解成了一种话语生产和接受的框架，它由社会所提供并为文化所模塑；它是一种模式(或者参考性框架，或者一整套预期)，能够为将一段言语模塑为形式上得体的、可被理解的话语提供指导。它是区分种属的体系，为表演社区中的成员所运用，也正是我们这里通过民族志式的参考框架——而并非一些学者为了比较目的而提出的更加广泛的分析性类别范畴——所要探求的对象（Ben-Amos, Folklore Genres; Briggs, Competence)。
+
+# 三　两首“卡瑞都”
+原：如果在得克萨斯州和墨西哥交界处的一位墨西哥裔的美国歌手，想用歌曲来讲述一段难忘的有关冲突或者危机的事件的话，他可能会吸收传统的“卡瑞都”(carrido)歌谣形式作为他的模式。[6]因此，一位卡瑞都的歌手在创作一首有关约翰·肯尼迪（JohnF Kennedy)遇刺事件的歌曲时，也许会仿效一首讲述半个世纪以前墨西哥革命事件的卡瑞都，因为新旧创作都运用着同样的文类传统。请注意下面两首卡瑞都在开头和结尾处的诗节上的相似：
+注号：[6]有关墨西哥裔美国人口头传统中的卡瑞都及其他文类的情况，参见本书中Herrera-Sobek的文章。
+小题：玛特毛罗斯之死
+诗：我将演唱以下的诗行，
+诗：所有的人都注意听；
+诗：我将演唱英勇的玛特毛罗斯(Matamoros)的歌谣。
+诗：在1913年6月3号，
+诗：星期二
+诗：的早上10点钟
+诗：露西欧·布兰克(Lucio Blanco)露面了。
+诗：说到这里我要道再见，
+诗：我为所有的事情感到怜悯，
+诗：带着悲哀，我告诉你
+诗：我们失去了玛特毛罗斯。
+诗：(引自Paredes, Texas-Mexican Cancionero, 83-85页)
+小题：向肯尼迪致敬
+诗：我将唱给你们听，先生们，
+诗：只有这样我才能表达
+诗：我的悲伤的苦痛，
+诗：我的巨大伤痛和心灵的沉重。
+诗：在1963年，
+诗：在11月22日，
+诗：在达拉斯城，
+诗：他们刺杀了总统。
+诗：先生们，说到这里我就结束了，
+诗：我写的悲剧，
+诗：带着悲伤的苦痛，
+诗：向肯尼迪致敬。
+诗：(引自Dickey，88—89页；英文翻译略有改动)[7]
+注号：[7]原文中作者在引用这两首卡瑞都时，同时列出了西班牙文原文和英文翻译。此处只根据其英文列出中文译文，西班牙文原文从略。——译者注
+原：这两首卡瑞都的开头，都有针对歌手、听众和演唱行为自身的自反性的参照，这些是卡瑞都表演的交流性的连接点。接下来就是有关歌谣中叙述的事件发生的时间、地点，以及叙事中的核心角色的身份。两首歌谣都以“戴斯皮底达”(despedida)，即告别语而结束，其中歌手总结了歌谣的情感上的分量，并向观众道别。由此，“玛特毛罗斯之死”和“向肯尼迪致敬”这两首卡瑞都被一系列传统性的结构框架的方法连接了起来，这些方法构成了卡瑞都文类的传统。
+
+# 四　老头领钓鱼
+原：为举例说明以表演为中心的方法为口头传统研究提供的洞见，我们这里简单看一个叙事表演的个案。由于篇幅有限，这里的分析只是提示性的，而不是详尽的。
+原：下面这则叙事，是唐纳德·布雷德于1993年2月6日对邓肯·威廉森(DuncanWilliamson)的田野访谈的记录。威廉森是苏格兰的“流动的人”(Travelling People of Scotland)中的一员，这群人有时被称做“修补匠”(Tinkers)，因为他们以前常常与制作、贩卖和修补锡制用品联系在一起。这些流动的人保持着一种独特的文化认同，尽管他们受到来自相关法律和社会的压力，要求他们放弃自己的生活方式。这一生活方式的最突出特点即包括四处巡回(itinerancy)，这从有关他们的称呼——“走动的人”(“gan aboot folk”)或“流动的人”——中可以看到(参见Gentleman and Swift; Rehfisch)。对威廉森的访谈集中在他的谱系上。当威廉森确认他的许多谱系关系时，威廉森提供了不少富有个性的故事，这些故事中传递着互动关系，而不仅仅是谱系的信息，它们与其他事象一道，使访谈的经验经由表演而得以提升。当威廉森谈到他的一个远房亲戚麦吉·麦克里仁(Maggie MacLearen)时，他评论说她是一位优秀的故事讲述者，并讲述了两个有关她的故事。下面是我们转写的第二个故事。[8]
+注号：[8]在转写该叙事时，我们部分地依据句法结构，部分地依据呼吸停顿，而将故事分小段展示。威廉森表演中突出的身体姿势和辅助语言特征在圆括号中标示；布雷德的反馈语在方括号中标示。如此转写这段故事，我们的主要目的是凸显威廉森用以精心制作其表演的一系列明显的形式手段和构成模式的原则。在分析表演时，转写具有特殊的探索意义，因为形式对于理解表演如何达成、如何取得成效具有核心的作用(参见本书中Dubois有关民族志诗学的文章)。
+诗：1　当时她正给我讲另一个故事。
+诗：老桑迪·卡梅伦，她说，
+诗：她丈夫的父亲，老桑——老头领，
+诗：是一位了不起的渔夫。
+诗：5　他喜欢打鱼。
+诗：他在一些私人的湖里钓鱼，明白吗？[嗯。]
+诗：她真是一个了不起的故事一
+诗：任何事情她都能讲出故事来。
+诗：她说老桑迪，
+诗：10　上帝让他的灵魂安息——
+诗：她不断地发誓
+诗：竭力让你相信故事是真的。
+诗：也许就是真的。
+诗：她说，老头领正在钓鱼，
+诗：拿着一小截棍子和线。
+诗：她说他垂钓的地方
+诗：是哪里的某条私人河流。
+诗：是佩思郡(Perthshire)的某人的财产。
+诗：在——
+诗：20　出现了一位魁梧的绅士，你知道吗？[嗯。]
+诗：绅士。
+诗：穿着高筒防水胶靴，你知道？[嗯。]
+诗：背上背着篮子，
+诗：和盛鱼的袋网，你知道？
+诗：25　真正的绅士，
+诗：他不停地抛出钓钩，抛出钓钩。
+诗：老桑迪却拖上来了(做手势)一条很大的鲑鱼，
+诗：这么大。[嗯。]
+诗：而那位绅士在看着他。
+诗：30　老桑迪取下鱼嘴里的钓钩，
+诗：把鱼扔回了水里。
+诗：绅士一直盯着他，
+诗：同时一次次抛出带着假蝇的钓钩。
+诗：老桑迪的钓钩上挂的只是自己带来的虫子。
+诗：35　他又抛了一次钓钩，明白吗？
+诗：他知道他遇到麻烦了，你知道？[嗯。]
+诗：他又抛了一次。
+诗：那位绅士一直看着他。
+诗：因为他，他想这就是领主，你知道？
+诗：40　他本来钓上一条鱼就行了，但是——
+诗：他又钓上来这么大(做手势)一条鱼。[嗯。]
+诗：绅士又在看着他。
+诗：这跟刚才那次时间上挨得很近。
+诗：他又把鱼从钓钩上取了下来。
+诗：45　“走吧，你这小鱼。”
+诗：他把鱼又放了。
+诗：这次绅士走近前来。
+诗：“请原谅，先生，”他说，
+诗：“你为什么在这里钓鱼？”
+诗：50　他说，“我在这河里钓鱼，”他说，
+诗：“难道你不知道，”他说，
+诗：“你是在私人的领地上？”
+诗：“我不知道这是私人的领地，”他说，
+诗：“我是流动人群的一员，”他说。
+诗：55　“我只想钓上一条鱼。”
+诗：“但是如何找到感觉——
+诗：你看，我在这里已经一个小时了，
+诗：我什么也没钓着。
+诗：你的诀窍是什么？”
+诗：60　“这个嘛，”他说，
+诗：(粗暴的声音)“只需要一把虫子，先生，”他自言自语地说。
+诗：你知道流动的人说话的方式，[唔。]
+诗：有些粗鲁。
+诗：(粗暴的声音)“一把虫子。”
+诗：65　“哦，我看见你把两条大鱼放回河里去了，
+诗：不是吗？”
+诗：他说，“你为什么把它们放走了？”
+诗：他说，“我来告诉你为什么我把鱼放回去了。”
+诗：“那么你为什么把鱼放回去？”
+诗：70　他说，“我的锅只有那么大。”(比了一个比两条鱼小的
+诗：圈)[笑]
+诗：然后他收起鱼线，走开了。
+诗：绅士看着他。
+诗：没再说一句话。[笑]
+诗：那是他摆脱困境的唯一方法，你知道？[唔。]
+诗：75　那人会因为他在那里钓鱼而向他收钱的。
+诗：他说，“啊呀，啊呀，我的小炒锅呀，先生，
+诗：只有那么大，”他说，
+诗：“这两条鱼比我的锅还大，
+诗：所以今天我也不用麻烦了。”
+诗：80　于是他走开了。
+诗：绅士看着他，那位领主，
+诗：一边在水里钓着鱼，
+诗：那条私人的河流。
+原：这样的叙事表演是非常有趣的，它们为探索口头传统与社会生活之间的相互关系提供了场所，因为它们以多种多样的方式植根于人类生活的事件当中。叙事既立足于“叙述事件”(narrative event)本身的基础之上——在此事件中，叙事得以讲述，也同时立足于它们所讲述的“被叙述事件”(narratedevent[s])的基础之上(Bauman, Story)。威廉森的表演，如上面的转写所显示的，事实上涉及三种相互关联的事件：与布雷德的访谈；麦吉·麦克里仁以前给威廉森讲的故事；以及有关桑迪·卡梅伦(“老头领”)和领主(“绅士”)的故事。下面我们来探讨威廉森用来赋予其故事以社会意义的、一些显著的语境化因素。
+原：首先，我们看到，在我们的转写的开头一句，威廉森把他马上要讲的故事与他刚刚讲过的故事联系了起来，由此建立了他的新故事与他当下正在进行的与布雷德的互动的相关性。接着，通过谈到(第3行）老头领是麦克里仁的丈夫的父亲，他进一步发展了这种相关性，因为亲属关系是这次有关谱系的访谈的核心。此外，威廉森把故事既与麦克里仁的语料库相联系，又与她把故事讲述给他的时刻相连；第二种联系是传统化的行为，它把该故事的讲述活动与以往讲述该故事的事件联结了起来，是该故事的再语境化。
+原：在一般的意义上说，1—19行所记录的老头领与绅士相遇部分，被框定为对麦克里仁所讲述故事的报道。14—19行是转移性的：叙述行为开始于第14行，并且，引发故事转折的关节点通过确认那条河流属于私人财产而得到预示。这些都是威廉森自己讲述的相关部分，但是依然在对麦克里仁叙述的报道的框架中呈现。但是，从第20行开始，麦克里仁逐渐淡去，威廉森完全控制了叙事。他先介绍了绅士，随着行为的展开，绅士成为老头领的陪衬；但是在接下来的三行中，通过再度引述绅士两次，他强调了绅士的重要性。
+原：从第20行以下，叙事的主体成为一个紧密结合、复杂而精妙的表演，其中威廉森巧妙地运用了一系列的形式手段，以达成文本结构和艺术性的效果。对此进行全面的形式分析将会远远超出本文的范围，因此，我们将把讨论集中在几个选定的特征上面。
+原：请注意以第29行为基础建立起来的平行关系的效力：“绅士一直在看着他”，还出现在第32、38、42、47、72和81行。这些平行的诗行将叙事分割为几个片段，它们建立起这样的角色关系：老头领是故事中重大行为的主体，绅士则在很大程度上是事态的观望者。而第47行则突破了这个序列：取代观望的是，“绅士走近前来”。这一转变标志着叙事中一个重要的结构关节点，在此威廉森从叙述性的描述转变为引用人物对话，并为结局作准备。
+原：也请注意身体姿势的恰到好处的运用(第41、70行)，它们强调了鱼的大小对于故事要点的重要性。这些身体姿势，与引用的对话——构成了从45行到79行的大部分行动——道，都是表演的重要因素，因为它们表现的是对被叙述行为的模拟性的再次扮演(the mimetic reenactment)，而不是对它的话语性描述。对此行为的具体展现，把被叙述事件引入到叙述事件当中，将二者融合一处，并创造出了直观的、身临其境的效果。
+原：第70行所引述的话是叙事的高潮，是关键性的话语，由此老头领在与绅士的冲突中获得了胜利。威廉森以多种方式表现了这句话的高潮性意义：首先，伴随着老头领的话，他做了一个戏剧性的姿势；第二，他表明这句话的效果是使绅士哑口无言(第73行：“没再说一句话”);最后，再次用精致的形式表演这几句话作为叙事的尾声(第76—79行)，使叙事得以从那一冲突中脱离出来。
+原：老头领从困境——在私人的领地上偷偷钓鱼却被现场捕获——中聪明地逃脱，除了在上面转写的文本中所获得的意义，还在更广泛的“流动的人”的生活语境中具有特殊的意义。“流动的人”经常发现自身处在法律的边缘，或者在此边缘之外，部分原因在于一些别有用心的政策设计将他们边缘化，部分原因在于与主流社会相对立可以作为有力的自我界定的基础。因此，“流动的人”为自己有能力在与他人、尤其是在与特权人物的交往中处于上风而自豪。所以，难怪在他们的叙事语料库中充满了庆祝这类胜利的故事(Braid,“Traveller,”“Negotiation,”“Construction”)。在我们面对的故事中，老头领取得了双重的胜利。首先，他在钓鱼技术上胜过了绅士，他的微不足道的“一小截棍子和线”，以及“一把虫子”，胜过了领主的很好的假蝇钓鱼器。然后，他运用急智把钓着的大鱼扔了回去，并最终运用其语言上的才智——这在流动的人中是受到赞赏的技巧——使领主哑口无言，获得了胜利。
+原：同样明显的，第70行老头领那导致叙事高潮的声明引起了布雷德反馈性的大笑，这标志着这一表演的成功，它有效地打动了观众。的确，威廉森在整个表演中一直照应着观众，指导着布雷德的理解和兴趣，同时用元叙述性的反意疑问句(metanarrational tag ques tions)，诸如“明白吗？”“你知道？”引起布雷德的参与，将表演植根于故事讲述事件当中，并引发布雷德的反馈性回应，比如“唔”、“嗯威廉森在第62—64行和74—75行为故事的阐释提供了进一步的元叙述性的指导，第62—66行强调了“流动的人说话的方式”的核心意义，预示了第70行的故事的关键语，第74—79行总结了这一关键语的效果：它解决了老头领与绅士的冲突问题。
+原：关于威廉森表演的诗学我们还可以说很多——其他平行关系所具有的内聚性的、调节节奏的效果（第30、44行；51—53行；67—69行),关键词组的重复(26和33行；61和64行),引用性的框架(第50—54行)和元叙述性的反意疑问句(第35、36、39行)，运用一系列在语法上不同的关键词(第4—6行)，如此等等。不过，我们邀请读者通过大声阅读转写的文本，恢复表演的鲜活之声，从而参与到我们的探索过程中来。我们深信这样的探索将增进我们对威廉森表演的欣赏。大声阅读转写的文本也许还将增进我们的主张的说服力——我们主张：表演为探索口头传统的形式、功能和意义提供了一个有力的、富于启发性的优越的观察视角。
+
+# 引用书目
+原：Abrahams, Roger D.
+原：1981 Shouting Match at the Border: The Folklore of Display Events. In "And Other Neighborly Names": Social Process and Cultural Image in Texas Folklore. Ed. Richard Bauman and Roger D. Abrahams, 303-321. Austin: University of Texas Press.
+原：Bateson, Gregory
+原：1972 Steps to an Ecology of Mind. New York: Ballantine.
+原：Bauman, Richard
+原：1977 Verbal Art as Performance. Prospect Heights, IL: Waveland Press.
+原：1986a Performance and Honor in 13th-Century Iceland. Journal of American Folklore 99: 131-150.
+原：1986b Story, Performance, and Event: Contextual Studies of Oral Narrative. Cam–bridge: Cambridge University Press.
+原：1992a Contextualization, Tradition, and the Dialogue of Genres: Icelandic Legends of the Kraftaskáld. Rethinking Context. Ed. Alessandro Duranti and Charles Goodwin, 125-145. Cambridge: Cambridge University Press.
+原：1992b Performance. In Folklore, Cultural Performances, and Popular Entertainments: A Communications-Centered Handbook. Ed. Richard Bauman 41-49. Oxford: Oxford University Press.
+原：1993a Disclaimers of Performance. In Responsibility and Evidence in OralDis course. Ed. Jane H. Hill and Judith T. Irvine, 182-196.Cambridge: Cambridge University Press.
+原：1993b The Nationalization and Internationalization of Folklore: The Case Schoolcraft's "Gitshee Gauzinee."Western Folklore 52:247-269.
+原：Bauman, Richard and Charles L. Briggs.
+原：1990 Poetics and Performance as Critical Perspectives on Language and Social Life. Annual Review of Anthropology 19:59-88.
+原：Bauman, Richard and Joel Sherzer, eds.
+原：1989 Explorations in the Ethnography of Speaking. 2nd ed. Cambridge: Cam–bridge University Press.
+原：Ben-Amos, Dan, ed.
+原：1976 Folklore Genres. Austin: University of Texas Press.
+原：Ben-Amos, Dan and Kenneth S. Goldstein, eds.
+原：1975 Folklore: Performance and Communication. The Hague: Mouton.
+原：Braid, Donald
+原：1977 The Construction of Identity Through Narrative: Folklore and the Travelling People of Scotland. In Romani Culture and Gypsy Identity. Ed. Thomas A. Acton, 38-66. Hatfield: University of Hertfordshire Press.
+原：1995 The Negotiation of Cultural Identity Through Narrative: The Travelling People of Scotland. In Texts and Identities: Proceedings of the Third Kentucky Conference on Narrative. Ed. Joachim Knuf, 87-99. Lexington: Narrative Studies Group.
+原：1993 The Traveller and the Hare: Meaning, Function, and Form in the Recontextualization of Narrative. Folklore Forum 26:3-29.
+原：Briggs, Charles L.
+原：1986 Learning How to Ask: A Sociolinguistic Appraisal of the Interview in Social Science Research. Cambridge: Cambridge University Press.
+原：1988 Competence in Performance: The Creativity of Tradition in Mexicano Verbal Art. Philadelphia: University of Pennsylvania Press.
+原：Briggs, Charles L., and Richard Bauman.
+原：1992 Genre, Intertextuality, and Social Power. Journal of Linguistic Anthropology 2:131-172.
+原：Brunvand, Jan Harold
+原：1981 The Vanishing Hitchhiker: American Urban Legends and Their Meanings. New York: Norton.
+原：Burke, Kenneth
+原：1941 Literature as Equipment for Living. In The Philosophy of Literary Form, 293-304. Baton Rouge: Louisiana State Univesity Press.
+原：Crowley, Daniel J.
+原：1966 I Could Talk Old-Story Good: Creativity in Bahamian Folklore. Berkeley and Los Angeles: University of California Press.
+原：Dickey, Dan William
+原：1978 The Kennedy Corridos: A Study of the Ballads of a Mexican American Hero. Austin: University of Texas Center for Mexican American Studies.
+原：Foley, John Miles
+原：1995 The Singer of Tales in Performance. Bloomington: Indiana University Press.
+原：Gentleman, Hugh, and Susan Swift
+原：1971 Scotland's Travelling People: Problems and Solutions. Edinburgh: HMSO.
+原：Goffman, Erving
+原：1974 Frame Analysis. New York: Harper Colophon.
+原：Hymes, Dell
+原：1974 Foundations in Sociolinguistics. Philadelphia: University of Pennsylvania Press.
+原：1975a Breakthrough Into Performance. In Ben-Amos and Goldstein, 11–74.
+原：1975b Folklore's Nature and the Sun's Myth. Journalof American Folklore 88: 346-369.
+原：Martin, Richard
+原：1989 The Language of Heroes: Speech and Performance in the Iliad. Ithaca: Cornell Press.
+原：Paredes, Américo
+原：1995 A Texas-Mexican Canciónero: Folksongs of the Lower Border. 2nd ed. Austin: University of Texas Press, 1995.
+原：Paredes, Américo, and Richard Bauman, eds.
+原：1972 Toward New Perspectives in Folklore. Austin: University of Texas Press.
+原：Rehfisch, Farnham, ed.
+原：1975 Gypsies, Tinkers and Other Travellers. London: Academic Press, 1975.
+原：Silverstéin, Michael, and Greg Urban, eds.
+原：1996 The Natural History of Discourse. Chicago: University of Chicago Press.
+原：Singer, Milton
+原：1972 When a Great Tradition Modernizes. New York: Praeger.
+原：Stoeltje, Beverly J., and Richard Bauman
+原：1988 The Semiotics of Folkloric Performance. The Semiotic Web 1987. Ed. Thomas A. Sebeok and Jean Umiker-Sebeok. 585-599. Berlin: Mouton de-Gruyter.
+
+# 参考书目
+原：Abrahams, Roger D.
+原：1983 The Man-of-Words in the West Indies: Performance and the Emergence of Creole Culture. Baltimore: Johns Hopkins University Press.
+原：Bauman, Richard
+原：1986 Story, Performance, and Event: Contextual Studies of Oral Narrative. Cam–bridge: Cambridge University Press.
+原：Briggs, Charles L.
+原：1988 Competence in Performance: The Creativity of Tradition in Mexicano Verbal Art. Philadelphia: University of Pennsylvania Press.
+原：Coplan, David
+原：1994 In the Time of Cannibals: The Word Music of South Africa's Basotho Mi–grants. Chicago: University of Chicago Press.
+原：Foley, John Miles
+原：1995 The Singer of Tales in Performance. Bloomington: Indiana University Press.

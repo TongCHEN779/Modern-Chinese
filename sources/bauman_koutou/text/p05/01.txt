@@ -1,0 +1,35 @@
+# 表演
+原：表演是一种交流性展示的模式，其中表演者对观众承担着展示交流技巧的责任，它凸显的是话语生产行为得以完成的方式，而不仅仅是交流行为可能担负的其他多种功能。在表演中，叙事行为本身被框定(framed)为一种展示：它被客观化，并在一定程度上被从语境(包括协同文本性[2]语境)背景下抽离出来，允许观众对其内在品性以及引起的反响自由地进行阐释性、品评性的仔细审查。因此，讲故事也是发表(publication)的一种模式，因为在根本意义上，它也把叙事传达给了公众。
+注原：本文是鲍曼教授为《罗特里奇叙事理论百科全书》撰写的“表演”(Performance)词条(Routledge Encyclopedia of Narrative Theory. Eds. David Herman, Manfred Jahn, and Marie-Laure Ryan. London: Routledge, 2005, pp 419—421)。此处的中文翻译得到了鲍曼教授和罗特里奇出版公司总公司Taylor of Francis Book UK的授权，特此致谢。——译者注
+注号：[2]cotextual，指的是话语性的语境，即某个特定文本与另一个文本同时存在和出现的情况。——译者注
+原：除了标明交流性展示(communicative display)的模式外，“表演”一词还可以用来标示事件，在该事件中表演和其他交流性展示形式都富于特性地发生。在人类学的用语中，那些标定时间、限定范围、排定计划并且具有参与性的事件，例如仪式、节日、奇观(spectacle)、戏剧和音乐会等，经常被称作“文化表演”，在这些事件中，一个社会的象征符号和价值观念被呈现和展演给观众。
+原：故事讲述人可以用来标定表演框架的特殊符号手段(semiotic means)——即向观众传达“我开始表演了，瞧，我表达得多么出色、有效”的元交流信息——因不同的历史和文化而有所差异。然而，有些标定方式，比如特殊的套语(如“从前……”)、形式上的技巧(如平行关系、韵律结构)、比喻性语言(如隐喻和明喻)、求诸传统以为表演者应当承担的责任提供参照的标准(如“老人们说……”)、特殊的语域(如古老的语言)，甚至对表演的否认(如“我并不是真正的故事家，但是……”)，等等，都以显著的频繁性，在世界范围的叙事表演的语料库中反复出现。
+原：作为一种互动的结果，表演的一个有机组成部分是观众的协作参与。从观众的角度来看，表演者叙事活动完成的方式、展示的技巧、表达的有效性、适当性或正确性等，都可以进行品评。由于品评为吸引观众参与表演、并欣赏表达行为的内在特性和表演者的精湛技艺开通了道路，因此，表演会带来经验的升华。表演是动人的，它的一个核心特性，即在于通过唤起和满足观众对于形式的期待(formal expectations）——也就是将观众“导入正轨”——以及激起共鸣，从而具有“打动”观众的力量。但是与此同时，表演也充满了冒险，对失败、无能(或者被认为无能)，或者引发出的意想不到的、成问题的情感反应（例如女性表演者被自发地认定为欲望与道德沦丧的对象)的恐惧为其蒙上了阴影。
+原：在一个社会的交流体系的所有话语中，表演形式往往存在于那些最显著地文本化的(textualised)、通常是集结成群的、可记忆的和可重复的形式当中。同样的，在一个社区的交流性的传统语料库当中，表演往往存在于那些被最为有意识地传统化的形式当中，也就是说它们被理解和建构为一个通过互文关系连接起来的更大的重复序列的一部分。在由理查德·谢克纳提出的一个有影响的有关表演的观点中，表演意味着“从来不是第一次”，其本质在于话语的去语境化(decontextualisation)和再语境化(recontextualisation)当中，而后者尤为重要。同时，尽管也存在着相反的看法，但是事实上没有一个表演能够被原封不动地加以重复——表演总是呈现出新生性的维度(emergent dimension)。至于在既成性与新生性之间、传统与创造性之间的动态互动过程，则需要通过对情境中的表演的细致分析来经验性地发现。
+原：对表演进行品评的阐释性过程包含着对互文关系本身的运用，这一互文关系由过去的表演构成，它为对当下的表演进行比较性评估提供了标准。因此，表演者也对以往的表演负有责任，无论在特定的文化和历史背景中衡量这种责任的标准和尺度是什么。将表演与以往的表演相联属要求对二者之间的互文关系进行校准(calibration)。对于正确做法的责任感会促使表演者尽可能复制过去的表演，以展示传统的权威性；同时，表演者也会使自己的表演与过去的传统保持距离，这会凸显其表演的独特性。的确，有关表演的观念体系——以及关于文类的观念体系——会富于特性地彰显和规定某一个特定的校准体系。
+原：像其他的元交流框架一样，表演也容易发生变化。对于叙事表e演的分析要关注从表演转换为别的阐释性框架时，文本会被怎样重新标定，或者相对于某一特定叙事所担负的其他多种功能而言，表演会被怎样加以可变的校准——无论是在一段单独的话语中还是在承继性的重复中。可以理解的是，对于叙事表演的分析一直倾向于以形式和明显或假定的完全表演(fullperformance)的案例为中心。学者们倾向于去发现和记录那些明星表演者的表演，并对那些最为完整的艺术文本情有独钟。但是，假如我们对完全的表演授以优先权，我们就会有所失去，正像如果我们只把富于艺术性组织的文本的呈现当作表演一样。根据再语境化的动态过程来研究表演，为认识文本的再语境化所能运用的多样和富于变动的框架，开辟了新的道路。对于文本的承继性的重复(successive reiterations)——即使有关这些文本的表演是被期待的、情愿的，或者是以公开的、显著的方式呈现的——也可能会被置于各种各样的框架之中，例如被报告、排练、论证、翻译、转播、引用、概述，或者被戏谑地模仿(parodied)等，以表明只有有限的互文关系上的可能性（intertextualpossibilities)。在这里，对于如何校准表演的对话性历程中某一文本的各种承继性重复之间所存在的互文性差异的关注，再一次表明了社会一历史连续性的话语基础。
+
+# 参考书目及建议读物
+原：Bauman, Richard
+原：1977 Verbal Art as Performance. Prospect Heights, IL: Waveland.
+原：1986 Story, Performance, and Event: Contextual Studies of Oral Narrative. Cambridge: Cambridge UP.
+原：Bauman, Richard and Charles L. Briggs
+原：1990 Poetics and Performance as Critical Perspectives on Language and Social Life. Annual Review of Anthropology 19: 59-88
+原：Briggs, Charles L.
+原：1988 Competence in Performance: The Creativity of Tradition in Mexicano Verbal Art. Philadelphia: University of Pennsylvania P.
+原：Burke, Kenneth
+原：1968[1931] Counter-Statement. Berkeley and Los Angeles: University of California P.
+原：Duranti, Alessandro and Donald Brenneis, eds.
+原：1986 The Audience as Co-Author. Special issue of Text 6(3).
+原：Keane, Webb
+原：1997 Signs of Recognition: Powers and Hazards of Representation in an Indonesian Society. Berkeley and Los Angeles: University of California P.
+原：Kirshenblatt-Gimblett, Barbara
+原：1990 Performance of Precepts/Precepts of Performance. In Richard Schechner and Willa Appel, eds. By Means of Performance •Cambridge: Cambridge UP.
+原：Sawin, Patricia
+原：2002 Performance at the Nexus of Gender, Power, and Desire. Journal· of American Folklore 115:28-61.
+原：Schechner, Richard
+原：1985 Between Theater and Anthropology. Philadelphia: University of Pennsylvania P.
+原：Schieffelin, Edward
+原：1996 On Failure and Performance: Throwing the Medium Out ofthe Séance. In Carol Laderman and Marina Roseman, eds. The Performance of Healing. New York: Routledge.
+原：Stoeltje, Beverly J. and Richard Bauman
+原：1988 The Semiotics of Folkloric Performance. In Thomas A. Sebeok and Jean·Umiker-Sebeok, eds. The Semiotic Web 1987. Berlin: Mouton deGruyter.

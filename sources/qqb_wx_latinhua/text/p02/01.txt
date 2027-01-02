@@ -1,0 +1,36 @@
+# Zhonguo Latinhuadi Zemu
+小题：ZHONGUO
+小题：LATINHUADI ZEMU
+小题：I
+原：Zhonguo di “Hanze"（汉字）, dueju kiunzhon she-zae she tae kunnan, zhejou shenshegiaegi neńgo jou zhé hydo shehou ky hio ta, soji ta she zhenzhe-shań, wenhuashań hen-dadi zhanńae. Hienzae, dagia chenjhen bisy zhezao zemu, lijhu "zhujin zemu" di liań zhon hinshe:—i-zhon she "Hanzeshedi", i-zhon she "Romashedi". Danshe dagia du bu da zanchen feichu Hanze, jhenwei Zhonguodi"ushen"bu nen jon zemu biaoshechulae,, bincie sho, Zhonguo"ze"di she-njin, siańtondi tae do, jon zemu pinjin, ziou jonji hunjao, re fenbie bu cinchu. Kishe, Hanze benlae bu she"cere"（词儿）, bu she waeguowen li di"word"; zae hiendaedi Zhonguohud he Zhenguowen li, mei ige Hanze du bugo she ige"induan"(syllabe),re bu she ige cere, ince, jhugo jon zemu pinchulae, bincie zhao Europadi wenze ijan siefa, name, idin bu hue hunjao di, Lijhu, Inguowen Ii, jou "international", jou"consolidation", zhesie cere li di "tion", shenjin she wancyan siantondi, danshe bin bu ince ziou husiańhunjaokilae. Zheju"ushen", je jon bu zho plnchulae, inwei"ushen"bugo she izhon tebiedi"zhonjin"(accent), na she wulun naji guo di wenze du jou di.
+原：Fandue feichu Hanze, kishe she shenshegiaegidi chengien. Tamen(shenshe)kaozho Hanze keji duzhan zheshe, japo pinmin kiunzhon. Zheju sho: jon zemu pinjin, ziou keji sshe go difań di jhen husiań bu nen donde, keji zaochen hydo-zhon wenze, re mejou tonjidi Zhonguoze liao; zhé je mejou do da lijou. Di-i, ge difań di "fańjen", jhugo she lide hen yan, name benlae ziou bu nengo mienkiań tonji, re jao zhezao gi-zhon wenze; di-re, hienzae Zhonguo igin jou i-zhon putonhua, keji zo ibandi biaozhun, zhan-she jonlae zo gonjondi wenze.
+小题：II
+原：Zhonguoze di sowei "ushen", she zue taojendi wenti,—hydo Zhonguodi he waeguodi hiozhé du fei-le hendodi zinli, keshe dagae han she bu nen min-bed giaeshe"ushen"di daoli. Wo zuechu niengiou"Hanze Latinhua" di wenti, ziou zhuj' lao"ushen". Dańshe, wo ziou fagien: "ushen" bin bu she shéme nandondi donsi. lzhao wodi niengiou, LILUNSHAN-DI "USHEN" je keji jon zemu biaoshechulae, in-ce wo gengy Begin zhenfu Giaojubu di "Romaze", giaji siańdańdi siougae, sile i-ge "Zhonguo Latin-she Zemu Caoan". Zhége caoan zhebugo jao shomin"ushen" di lilun. Houlae wo joe niengiou:—shejon-shandi"ushen"(inpin, jańpin, shańshen, kyshen, jhu-shen), she bu she jou u-zhon fenbiede hencinchu di shenjin? Niengiou di giego wo giode shejon shańzhejou san-ge shenjin. Soji wo joe siele di-re-ge cao-an. Di-re-ge caoan je bugo jao fensi putonhua li di SHEJONSHANDI USHEN. Hienzae wo gengy "ushen"di fensi, jhenwei"ushen" zae shejon shań bugo she indiao di bienhua, he waeguowen li di "zhonjin", jousie siańton. Soji, Latinhuadi Zhonguo zemu li jon bu zho ba nazhon hen weisidi fenbie biaoshe zae pinjin shań. Jhugo Latinhuadi Zhonguowen, jao ba"ushen"(ziou suan she shejonshandi"ushen")wan-cyan baocun zae pinfa li, name, zhézhon pinfa idin hen kunnan.
+原：Soji wodi zuchoudi LATINHUADI ZHONGUO ZEMU ziou she jihiadi jańze.
+小题：III
+原：Zhonguo zemu wancyan caejon Latin zemu, bu zengia sindi, bincie bujon hydo fuhao, zishe jon fu-hao, je zhe hienju zue bisydi.
+原：Zhonguo zemu biao jhuhia: a, b, c, d, e (é), f, g, h, i, j, k, l, m, n (ú), o, p, r, s, t, u, w, y, z.
+原：Inwei Zhonguo jou gi-ge zejin she Latin zemu li so mejou di, soji jao jou jihiadi gi-ge fuza zejin: zh, ch, sh, jh, zaezhé han jon i-ge ń: cewae ziou wancyan he Latinwendi zemu ijan. Zheju mujin, na-me, Zhonguo jou hydo fuza mujin (diftong), keshe, du keji jon Latin zemu pinchulae, bubi linwae ky zao sindi zemu. (q, v, x pin waeguo jindi shehou, cae kej jon).
+原：Weizho du kilae biendan kigien, Zhonguo zemu di paelie, keji sian hiamiendi jańze:
+小题：I. Zejin-biao
+表行：b p m f w｜gi ki ni hi｜d t n l r
+表行：zh ch sh jh｜g k ń h｜z c s j
+小题：II. Mujin-biao
+表行：a o e｜ou uae ye
+表行：i u y｜an en in
+表行：ia ie io｜ań eń iń
+表行：ua ue uo｜on un iun
+表行：ae ei ao｜ien uan yan
+表行：iae iou iao｜iań uań ion
+原：Pinjin di guely she hen giendandi.
+原：（1）"g", "k", "h", zae, "a", "o", "e", "u"zhe–cien she ńendi, re zae"i","n", zhecien kioshe jhuandi.（幾(gi)欺(ki)希(hi)许(hy)d.d.).
+原：（2）"w", she "u" di ban-mujin; "j" she "i" di ban-mujin.
+原：（3）"e" zae "b", "p", "m", "f", "w", "d", "t","n", "l", "g", "k", "n", "h"zhehou she “"厄” di shen-jin (=é), zae mujin zhehou je she zhéjań. "e" zae"zh", "ch", "sh", "jh", "z", "c", "s", "r" zhehou kio she i-zhon tebiedi Zhonguo mujin, zioushe “思"ze di mujin.
+原：（4）Zhonguo jou dae-bijindi mujin, lijhu: an, ań d.d. Zhézhon dae-bijindi mujin jou liań-zhon:（1）she jon "n" shaweidi, [2]she jon "n" shaweidi. "an"he "an" di fenbie hen cinchu, soji bisy sie n, cae-nen fenbie "danshe" he "danshe", "en", "in", he"en","cń" di fenbie, ziou bigiao mohu, keji bu idin sie"n". Zheju "un" jongiou she jon "n" shawei, re"on"jongiou she jon "n" shawei, ince "on"di"n"shań ziou jon bu zho gia“".
+原：（5）Fanshe ijishań lienchen cere di ze, du in-dań liensiekilae, lijhu: “因此"siezo"ince".
+原：（6）Fanshe ygien cien i-ge ze he hou i-ge ze lienziekilae, re hou i-ge ze di kaeshe she "i","y""u"."o", name, zhé "i" bienchen "j", "y" bienchen "ju""u" bienchen "wu","o" bienchen"wo". Fanshe ygien"a", "e" di shehou, name zae lian-ge induan zhon-gien gia i-ge “,”（lijhu pin'an平安， hei'an黑暗）.
+原：（7）Ushen di fenbie zhe baocun gi-bijao gi-min-hiendi. Lijhu, "mae" he "mmae", "she" he "sshe"dd. hen-shao gi-ge ze; Zaezhe, "i","u","y", "ji" "wu""ju "di fenbie zhe baocun zue-cinchudi. "in" he"jin","yan" he"juan" di fenbie je she zhejań.  Zonzhe, chu: i, u, y, in, yan, ye zhé lou-ge dandu di zejin jiwae, kita icie jon "i, u, y," kaeshe di induan, du sie "j""w" kaeshe.
+注原：jań.：i 一，意 ji 以，义 u乌，五 wu 无，吴 y 于，遇 iu雨 in 因 jin 银，淫 yan 元 juan 远 wań 王 wuań 汪，望。作者原注。
+原：Wo bieu zhé-ben siaocéz, dedao Kolokolof tonze di hydo bańzhu, wo dueju ta feichań gansie.
+诗：10/X 1929 n.
+诗：Ky Cioube.

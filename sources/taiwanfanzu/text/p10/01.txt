@@ -1,0 +1,33 @@
+# 语系
+原：番族语言各族不同，一族之中复再歧分，故其种类甚多。两族接近之地界住民大都通晓两种语言，常出门者更常能说数种语言，有达七八种者。语言不通，则用手语，常有因此而发生误会，酿成斗争者。番族语言虽有多种，然皆同属马来语系，非劣等语言也；比较南洋现行之马来语大体相似，然差异之点亦不尠。
+
+# 语音
+原：母音a, e, i, o, u, 五音皆全，子音之数自二十至二十三不等，但l,r二音各族皆有之。子音如下：
+原：b, p, m, f, v, d, t, n, l, r, g, k, ng, ny, s, sh, ch, z, j, ts, h, w, y,
+
+# 构造
+原：台湾番语为多缀语，单缀者极少。按其构造可分为“本体语”及“转成语”二种，后者即由前者转成。转成之方法有三：
+原：1，由二个不同的本体语合成。
+原：2，由同一的本体语重复。
+原：3，本体语加接头语或接尾语。
+原：本体语之变为转成语者各品词内皆有。接头语与接尾语如欧语然，能使本体语之意义发生变化，并能变一种品词为别种。盛用接头语与接尾语以构成新语，为马来语之特点，台湾番语亦然。番语之组织及变化有整然之规则，各族虽有多少差异，然大体均相同。语汇颇丰富，惟概括的抽象的语辞甚少，而特殊的具体的则多，例如有“父”“母”二字但无“亲”之一语，又如“善”“恶”，“美”“丑”，“正”“邪”皆用同一语。
+原：兹录蒲嫩族水社番语一段于下：
+诗：Darenguan lasbat thao mindaheb Lin madagad da dalura munai
+诗：水社　四人　为　林　抬　此　舟　来
+诗：Vagulaz。Mun hulun mundalao。Magaluman salan。Mageleh madlug。
+诗：五城。从　山　落下。不好　路。辛苦　久。
+诗：Mahomhoman。Mugagtun maccan。Musaira。Idia folan。
+诗：到夜。已毕　食。将回。有　月。
+原：兹录台湾各番族数目语与巴旦语菲律滨语马来语比较表于下以察其异同之点。巴旦岛(Batan Is.)在台湾与菲律滨之间，其语与野眉族甚相类。菲律滨达加碌语(Dagalog)与台湾番语之类似点亦较马来语为多，由此可察出其关系之疏密也。各番族之语言与马来语等之同异亦不一，渐北则异点渐多，同点渐少；由此亦可见渐北则其关系渐疏，而分离之时期较早也。
+表头：｜1｜2｜3｜4｜5｜6｜7｜8｜9｜10
+表行：Malay｜Sata｜dua｜tiga｜ampat｜lima｜anam｜tujoh pitt｜dilapan｜sembilan｜sa’ploh
+表行：Philippino｜isa｜dalawa｜tatlo｜apat｜lima｜anim｜pitto｜walo｜s’am｜siampo
+表行：Batan｜sa｜do｜lo｜pat｜lima｜nom｜pitt｜wa｜shiei｜pou
+表行：Yami｜ssa｜do’ua｜tulu｜pat｜lima｜nom｜pitt｜wao｜shiba｜pou
+表行：Paiwan｜ita｜lusa｜tiolo｜spat｜lima｜unum｜piechu｜al｜shiba｜tapoloka
+表行：Pyuma｜tasa｜luwa｜telu｜bats｜lima｜nun｜pito｜wal｜shiwa｜pul
+表行：Ami｜chittsai｜tosa｜tolu｜sibbatt｜lima｜anum｜pito｜walo｜shiwa｜pol muktop
+表行：Tsuou｜tsoni｜yuso｜toyu｜sipt｜yeimo｜nom｜pit｜boyu｜shio｜mask
+表行：Bunun｜tasha｜lusha｜tau｜pat｜phinma｜nom｜pitto｜wau｜shiva｜masan
+表行：Saisset｜aha｜lusa｜tolo｜shupat｜lasbu｜Seibushi｜pitto｜shipat｜macaelo｜mapo
+表行：Taiyal｜kouto｜shajin｜toyugal｜payat｜mägal｜mateyu｜pitt｜wa｜shiei｜pou

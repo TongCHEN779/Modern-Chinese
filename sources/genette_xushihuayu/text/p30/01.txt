@@ -1,0 +1,92 @@
+# 术语译名对照表
+表头：原文｜译名
+表行：Abruption n.f.｜突兀
+表行：Achronie n.f.｜无时性
+表行：Alteration n.f.｜变音
+表行：Affinité élective n.f.｜有择亲和势
+表行：Amplitude n.f.｜幅度
+表行：Anachronie n.f.｜时间倒错
+表行：Analepse n.f.｜倒叙
+表行：Analepse externe｜外倒叙
+表行：Analepse interne｜内倒叙
+表行：Analepse proleptique｜预叙性倒叙
+表行：Anaphorique｜头语重复的
+表行：Anisochronie n f｜非等时
+表行：Autodiégétique｜自身故事的
+表行：Apocryphe n.m｜伪经
+表行：Béhaviouriste n.m.｜行为主义的
+表行：Champs temporcl n.m.｜时间场
+表行：Connotateur de mimésie｜完美模仿的内涵体
+表行：Contingence (n.f.) du récit｜叙事偶然性
+表行：Déformation temporelle n.f.｜时间畸变
+表行：Diachronie (n.f.) externe｜外历时性
+表行：Diachronie interne｜内历时性
+表行：Diégèse｜纯故事
+表行：Discours du récit｜叙事话语
+表行：Disdours narratif｜叙述话语
+表行：Discours rapporté｜转述话语
+表行：Discours transposé｜转换话语
+表行：Durée n.f.｜时距
+表行：Ellipse n.f.｜省略
+表行：Ellipse explicite｜明确省略
+表行：Ellipse implicite｜暗含省略
+表行：Ellipse hypothétique｜假设省略
+表行：Emique｜横组合的
+表行：Etique｜纵聚合的
+表行：Etymon｜词源词
+表行：Evanescence psychologique｜心理上的逐渐消逝
+表行：Extrapoler｜用外推法
+表行：Figure｜辞格
+表行：Focalisation｜聚焦
+表行：Hétérodiégétique｜异故事的
+表行：Homodiégétique｜同故事的
+表行：Hyperbole n.f.｜夸张
+表行：Hypotexte n.m.｜次文本
+表行：Inchoatif｜始动的
+表行：Interpolation n.f.｜增添的文字，文字的增添
+表行：Isochronie n.f.｜等时
+表行：Isodiégétique｜同故事的
+表行：Itération (n.f.) externe｜外重复
+表行：Itération interne｜内重复
+表行：Itération génératisante｜推广重复
+表行：Itéraiton synthétisante｜综合重复
+表行：Licence n.f.｜破格
+表行：Métalepes n.f.｜转喻
+表行：Narrataire n.｜受述者
+表行：Narrativité n.f.｜叙述性
+表行：Narratologie n.f.｜叙述学
+表行：Niveau (n.f.) diégétique｜故事层
+表行：Niveau extradiégétique｜故事外层
+表行：Niveau intradiégétique｜故事内层
+表行：Niveau narratif｜叙述层
+表行：Omnitemporalpté-symbolique｜象征全时间性
+表行：Pause descriptive｜描写停顿
+表行：Paralepse n.f.｜赘叙
+表行：Paralipse n.f.｜省叙
+表行：Paratexte n.m.｜准文本
+表行：Prolepse n.f.｜预叙
+表行：Prolepse analeptique｜倒叙性预叙
+表行：Perspective n.f.｜投影
+表行：Perspective narrative｜叙述投影
+表行：Portée n.f.｜跨度
+表行：Polymodalité n.f.｜复调式
+表行：Quasi-monologue intérieur｜准内心独白
+表行：Raconter en changeant de niveau｜换层讲述
+表行：Récit au second degrès｜二度叙事
+表行：Récit itératif｜反复叙事
+表行：Récit singulier｜单一叙事
+表行：Retour n.m.｜回顾
+表行：Relation d'analogie｜类比关系
+表行：Relation de contraste｜对比关系
+表行：Révélation finale n.f.｜最终的顿悟
+表行：Réversibilité n.f.｜可逆性
+表行：Segment diégétique｜故事段
+表行：Situation d'écriture｜写作情境
+表行：Situation narrative｜叙述情境
+表行：Structure (n.f.) en abyme｜纹心结构
+表行：Style (n.m.) direct intégré｜合并直叙体
+表行：Sujet (n.m.) intermédiaire｜中间主体
+表行：Syllepse n.f.｜集叙
+表行：Syllepse itérative｜反复集叙
+表行：Syllepse temporelle｜时间集叙
+表行：Synchronie nf｜共时性

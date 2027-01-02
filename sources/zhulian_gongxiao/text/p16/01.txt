@@ -1,0 +1,131 @@
+# 三画
+表头：译名｜原文
+表行：《大伦理学》｜Grande Morale
+表行：凡布罗｜von Bülow
+表行：马基雅维利｜Machiavel
+表行：马塞尔·德田｜Marcel Detienne
+
+# 四画
+表头：译名｜原文
+表行：巴格里翁｜Baglion
+表行：丹尼斯·达利坎纳斯｜Denys D’Halicarnasse
+表行：牛顿｜Newton
+表行：《书信集》｜Lettres
+表行：尤里西斯｜Ulysse
+表行：尤里乌斯二世｜Jules Ⅱ
+
+# 五画
+表头：译名｜原文
+表行：布拉希达斯｜Brasidas
+表行：布陀｜Butor
+表行：弗密翁｜Phormion
+表行：卡皮托利欧山｜Capitole
+表行：尼采｜Nietzsche
+表行：《尼各马可伦理学》｜Éthique à Nicomaque
+表行：皮耶·欧本克｜Pierre Aubenque
+
+# 六画
+表头：译名｜原文
+表行：安提洛克｜Antiloque
+表行：《回忆录》｜Mémobrales
+表行：列维—布留尔｜Lévy-Bruhl
+表行：《西巴克集》｜Hipparque
+表行：西塞罗｜Cicéron
+表行：西西弗斯｜Sisyphe
+表行：亚里士多德｜Aristote
+表行：伊索克拉底｜Isocrate
+表行：《伊利亚特》｜Iliade
+
+# 七画
+表头：译名｜原文
+表行：阿那克萨哥拉｜Anaxagore
+表行：伯里克利｜Périclès
+表行：《君主论》｜Le Prince
+表行：克劳塞维茨｜Clausewitz
+表行：克罗诺斯｜Chronos
+表行：李希普｜Lysippe
+表行：利维坦｜Léviathan
+表行：忒修斯｜Thésée
+表行：汪德迈｜Léon Vandermeersch
+表行：《我不知是什么及几乎不存在，I，礼貌与时机》｜Le Je-ne-sais-quoi et le Presque-rien, I, la manière et l’occasion
+表行：希波克拉底｜Hippocrate
+表行：辛尼加里亚｜Sinigalia
+表行：阿基里斯｜Achille
+表行：杨柯列维契｜Vladimir Jankélévitch
+
+# 八画
+表头：译名｜原文
+表行：《变动》｜Modification
+表行：波奇亚｜César Borgia
+表行：波赛狄普｜Posédippe
+表行：凯罗斯｜Kairos
+表行：凯撒｜César
+表行：罗亨兹｜Lorenz
+表行：罗母鲁斯｜Romulus
+表行：《欧德谟伦理学》｜Ethique à Eudème
+表行：尚—皮耶·维农｜Jean-Pierre Vernant
+表行：叔本华｜Schopenhauer
+表行：宙斯｜Zeus
+表行：《法篇》｜Lois
+
+# 九画
+表头：译名｜原文
+表行：柏拉图｜Platon
+表行：查理十二世｜Charles Ⅻ
+表行：品达｜Pindare
+表行：修昔底德｜Thucydide
+表行：《战争论》｜De la guerre
+表行：《战争艺术》｜Art de la guerre
+
+# 十画
+表头：译名｜原文
+表行：高尔吉亚｜Gorgias
+表行：《高尔吉亚篇》｜Gorgias
+表行：拿破仑｜Napoléon
+表行：索福克勒斯｜Sophocle
+表行：泰勒斯｜Thalès
+表行：特洛伊｜Troie
+表行：荷马｜Homère
+表行：莫尼克·特瑞德｜Monique Trédé
+
+# 十一画
+表头：译名｜原文
+表行：笛卡尔｜Descartes
+表行：康德｜Kant
+表行：《理想国》｜République
+表行：梅蒂斯｜Mètis
+表行：梅蒂亚｜Médée
+
+# 十二画
+表头：译名｜原文
+表行：《朝臣》｜L’homme de cour
+表行：腓特烈大帝｜Frédéric le Grand
+表行：腓特烈二世｜Frédéric Ⅱ
+表行：普里格琴｜Prigogine
+表行：普罗米修斯｜Prométhée
+表行：雅典娜｜Athéna
+表行：《理性的狡诈》｜Les Ruses de l’intelligence
+表行：奥斯特里兹｜Austerlitz
+表行：《蒂迈欧篇》｜Timée
+表行：葛拉西安｜Gracián
+
+# 十三画
+表头：译名｜原文
+表行：《塞鲁佩底斯传》｜Cyropédie
+表行：塞鲁斯｜Cyrus
+表行：塔皮亚山｜la roche Tarpéienne
+
+# 十四画
+表头：译名｜原文
+表行：赫西俄德｜Hésiode
+表行：赫克利斯｜Hercule
+表行：赫拉克勒斯｜Héraclès
+表行：赫拉克利特｜Héraclite
+
+# 十五画
+表头：译名｜原文
+表行：德勒兹｜Deleuze
+表行：德玛神｜Demas
+表行：德约米尼｜De Jomini
+表行：摩西｜Moïse
+表行：潘尼提乌斯｜Panetius

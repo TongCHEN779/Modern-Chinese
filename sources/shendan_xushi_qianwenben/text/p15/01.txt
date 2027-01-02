@@ -1,0 +1,103 @@
+# 第十二章　休斯《在路上》的及物性系统与深层意义
+题解：本章的基本内容已在欧美文学语义研究的权威期刊《文学语义学》上发表(DanShen，“InternalContrast and Double Decoding: Transitivity in Hughes's On the Road'”, JLS: Journal of Literary Semantics 36 [2007], pp. 53—70).
+原：与前面各章综合采用叙事学和文体学方法所展开的分析相对照，本章将集中对兰斯顿·休斯《在路上》的及物性选择进行文体学分析，因为该作品这方面的文体特征较为突出。笔者在绪论中曾经提到，文体学在西方遭到了不少文学批评家的攻击和排斥，一个重要的原因在于其“循环性”。笔者认为这种“循环性”并非文体学研究的内在特点，而是与文体学家的阐释目的和分析力度直接相关。若目的明确且分析到位，文体分析应该可以读出新意，但确实有不少文体学家未致力于对作品进行新的阐释，而仅仅用文体分析来说明已有的阐释结果。在《认知文体学》一书的序言里，塞米诺(ElenaSemino)和卡尔佩珀(Jonathan Culpeper)明确声称：“本书大部分章节的一个共同目标是解释以往的阐释是如何产生的，而不是对作品做出新的阐释。”①即便关注对同一作品的不同阐释，认知文体学家也往往致力于从认知的角度来解释(处于不同语境中的)先前的读者如何会对同一文本产生不同的反应。①认知文体学研究系统揭示了以往被忽略的大脑的反应机制，说明了读者和文本如何在阅读过程中交互作用。这种研究很有价值，相对于以往忽略读者认知的分析传统而言，也开拓了一条新的研究道路。可是，对于文学批评而言，最重要的是读出新意，读出深度。本章也考虑读者认知，但与通常的认知文体学不同，不是从“通常的读者”或“以往的读者”的角度切入，而是采取了一个较为敏锐的读者的角度。像前面各章一样，本章旨在帮助揭示为以往的批评所忽略的深层意义。诚然，文学意义以不确定性为特征，文学阐释也是仁者见仁、智者见智的问题。但因为文体分析涉及的是具体语言特征所产生的效果，也就具有了一定程度的可判断性可以判断分析是否合乎情理。值得注意的是，文学作品的意义是多层次、多方面的，文体分析往往只能涉及某一方面，对其他方面的研究构成一种补充。
+注号：①Elena Semino &. Jonathan Culpeper, eds. CognitiveStylistics : Language and Cognition in Text Analysis (Amsterdam: John Benjamin, 2002), p. x.
+注号：①CraigHamilton, “Conceptual Integration in Christine de Pizan’s City of Ladies’”, Cognitive Stylistics : Language and Cognition in Text Analysis , ed. Elena Semino and Jonathan Culpeper (Amsterdam: John Benjamin, 2002), pp.1—22; Margaret. H. Freeman, “The Body in the Word: A Cognitive Approach to the Shape of a Poetic Text", Cognitive Stylistics : Language and Cognition in Text Analysis , pp. 23—47.
+原：本章采用的语言学模式是系统功能语法中的及物性系统。及物性系统涉及小句中用动词词组表达出来的各种过程，名词词组表达出来的过程的参加者，以及副词、介词词组表达出来的过程所涉及的环境成分。②这一模式尽管已有近四十年的历史，但依然具有较强的生命力。近来，笔者与研究生合作的两篇论文运用这一模式对加拿大作家希拉·沃森(SheilaWatson)的小说《双钩》进行了新的阐释，分别在英国和美国的期刊上发表，③本章的及物性分析也已在欧美的《文学语义学》期刊上发表(见本章第一个脚注)。这也为说明及物性模式当今在国际文体学界的应用价值提供了例证。其实，就文学文体学而言，关键不在于语言学模式是否新颖，而在于语言学模式是否能帮助说明问题。本章采用及物性模式来分析兰斯顿·休斯的《在路上》，以帮助揭示出以往被忽略的相关文体特征的深层象征意义。
+注号：②详见 M. A. K. Halliday, An Introduction to Functional Grammar, 3rd ed. revised by C. M.I. M. Matthiessen(London:Arnold,2004),Chapter 5;出于对本书读者的考虑，本章将避免进行专业化的语言学分析。
+注号：③Yinglin Ji & Dan Shen, “Transitivity and Mental Transformation: Sheila Watson's ‘The Double Hook’”, Language and Literature 13.4 (2004), pp. 335—348; Yinglin Ji &. Dan Shen, “Transitivity, Indirection, and Redemption: SheilaWatson's The Double Hook’”, Style 39.3(2005),pp.348—362.
+
+# 第一节　内部对照与双重解码
+原：休斯是美国当代著名黑人作家，《在路上》是其最有名的作品之一。这是一个聚焦于种族关系的短篇故事。作品中出现了全知视角与人物限知视角的交互作用。读者开始时随着全知叙述者观察主人公萨金特，看到他如何于饥寒交迫之中求助碰壁，然后奋力破开了一个教堂的门，结果被警察殴打。这时作品暗暗转换为主人公的限知视角，让读者在不知情的情况下进入了男主人公被殴打致昏后出现的梦幻之境：教堂在他的抗争下轰然倒塌，被钉在十字架上的石雕耶稣获得了自由，与他并肩在雪地上走着……警察的棍棒将他从梦中打醒，这时他和读者才知道，其实他已被捕入狱，但他依然坚持抗争。①作品开篇一段是：
+注号：①由于本章从及物性系统的角度切入，因此聚焦于及物性特征明显的作品的前半部分，即主人公进人梦幻之前的部分。
+引：(1)Hewasnot interested in the snow. (2)When he got off the freight, one early evening during the depression, Sargeant never evennoticed the snow.(3)But he must have felt it seepingdown his neck, cold, wet, soppingin his shoes.(4) But if you had asked him, he wouldn't have known it was snowing.(5) Sargeant didn't see the snow,not even under thebrightlights of themain street, falling white and flaky against the night.(6)He was too hungry, too sleepy，tootired.①[(1)他对雪不感兴趣。(2)在大萧条时期的一个傍晚，萨金特从货车上下来时，甚至根本未注意到雪。（3）但他一定感觉得到，雪花正顺着他的脖子往里灌，正在浸湿他的鞋子。
+注号：①Langston Hughes, “On the Road”, in The CollectedWorks of Langston HughesVol. 15, ed. R. Baxter Miller(Columbia: U of Missouri P,2002),pp. 272—276. 因作品很短，故引用时不再另外给出页码，引文中的黑体、下划线和译文中的着重号均为引/译者所加，这一作品的译文均为引者自译。
+引：(4)但如果你问他，他会说他不知道正在下雪。(5）萨金特没有看到黑色夜幕中纷飞的白色雪花，即使在大街上明亮的灯光下也没看到。
+引：(6)他太饿、太困、太疲倦了。]
+原：不难看出，“雪”被强烈地前景化。这一段共有六个句子，“雪”不仅占据了其中四句(1,2,4,5)的句尾焦点，而且这四句中对感知动词的一致否定以及对否定的强调(“never even”、“not even”)都突出了“雪”在读者阅读心理中的位置。“雪”在另外一句(3)中也是十分突出的感知对象。也就是说，“雪”成了认知过程中一个显著的图形(figure)。故事是从中间开始叙述的，开篇第一句“他对雪不感兴趣”突如其来，引起了一定的悬念(“他”是谁？为何对雪不感兴趣？)，在往下阅读时，读者的阐释框架也与之形成冲突：对于一个极度饥寒交迫的人而言，究竟是否对雪“感兴趣”似乎是一个太奢侈的问题，因为只有在基本温饱的情况下才谈得上对严寒之雪的“兴趣”。也就是说，这一看似平常的及物性过程实际上偏离了规约性的“情景草案”(situational script),在读者的阅读心理中位置显要。作者很可能是在通过语篇上的“前景化”和认知框架上的“偏离常规”向读者暗示：主人公与“雪”的关系非同寻常。这一段里出现了四个心理过程，其中三个(notice，know，see)否定过程的实现，另一个(feel)则肯定了过程的实现。韩礼德(M.A.K.Halliday)将心理过程分为“感知”“认知”“愿望”“情感”等四类。②其中“认知”和“愿望”属于较高层次的心理过程，而“感知”和“情感”则属于较低层次的心理过程。根据韩礼德对动词的分类，“notice”,“feel”,“see”都属于“感知”这一较低的层次。①请看下面的比较：
+注号：②Halliday, An Introduction to Functional Grammar , pp. 208—210.
+注号：①Halliday, An Introductionto Functional Grammar , p. 210.
+引：He was so hungry, so sleepy and so tired that he didn't see, didn't feel and didn't notice the snow.(他太饿、太困、太疲倦了，因此没有看到，没有感觉到，也没有注意到在下雪。)
+原：这种描述符合读者头脑中规约性的“情景草案”：处于极度饥饿、困乏和疲倦的状态时，人的各种感官均会变得麻木。但文中的描写却明显偏离了这一常规，将实际上属于同一心理层次的“notice”,“feel”，“see”两极分开，一方面肯定主人公感觉到了雪的存在和作用，另一方面又否定他看到或注意到了雪。否定是断然否定(never even；not even),肯定虽然带有猜测性的情态成分(musthavefelt)，但这一心理过程的“现象”本身(it seepingdown his neck, cold, wet, soppingin his shoes)含有两个物质过程，其动态性(现在分词加强了动态性)体现出主人公感知的敏锐，也让读者觉得主人公的这一感知过程的确存在。既然主人公感到雪正在顺着他的脖子往里灌，正在浸湿他的鞋子，又怎么会不知道正在下雪呢？在第五段中，再次出现了类似的描述：
+引：The bigblack man turned away. And even yet he didn't see the snow, walking right into it. Maybe he sensed it, cold, wet, sticking to his jaws, wet on his black hands, sopping in his shoes. (大个头的黑人转身离开。甚至这时他还没看到雪，尽管他径直走到了雪中。或许他感觉到了雪，凉冰冰的，湿漉漉的，粘在他的脸颊上，打湿了他黑色的双手，浸湿了他的鞋子。)
+原：在韩礼德的分类中，“see”和“sense”属于同一层次的“感知”性心理过程。当感觉依然敏锐，能够“sense”雪的具体作用和动态效果的时候，应该同样能够“see”。但作品再次将属于同一层次的感知过程分化成互为对照的两种心理过程，与读者的相关“情景草案”形成一种冲突。我们知道，“see”实际上有两种不同的含义：一是视觉上的含义(“discern visually”）;二是认知上的含义(“discern mentally after reflection”)①。在描述某人是否能“see”包括雪在内的自然现象的时候，通常仅涉及“see”的视觉含义，不涉及其认知上的含义。作品一再将主人公的“触觉”(feel；sense)与“see”相连，也自然突出了“see”的视觉含义。但这只是表面现象。由于作品一反通常经验，将“see”与“sense;feel”一再直接对立，同时将“see”与认知性质的“know”摆到一个层面上，因此很可能在暗示“see”具有超出感官层面的意义。主人公的触觉一直活跃，饥寒交迫的状态也一直未变，唯一改变了的是从开始“看不到雪”到后来“看到了雪”，而主人公一旦看到了雪(“那天晚上他第一次看到了雪[sawthesnow]”),就开始了对种族歧视的反抗(见下文)。从这一角度来看，作者很可能通过制造“see”与“sense；feel”在同一层面的内部对立，并通过将“see”在语义上与涉及认知和自觉意识的过程(“know”，“interested”)相连，并在因果关系上与种族反抗相连，微妙地从深层激活了“see”的认知上的含义，暗地里用是否能“see”喻指主人公种族反抗意识的是否觉醒。也就是说，作者通过语义关系的重组，改变和深化了“see”的性质。这也改变和深化了“雪”的性质。“雪”不仅在文本表层指涉自然现象，而且在文本深层象征性地指涉种族反抗意识的认识对象。就后者而言，主人公一开始就感觉到了“雪”(种族歧视)的存在，但对它“不感兴趣”—从意识上说较为麻木，因为其种族反抗意识尚未觉醒。不难看出，在阅读过程中，读者需要对“雪”和“主人公是否看到雪”进行表层和深层的双重解码。
+注号：①The New Oxford Dictionary of English, ed. JudyPearsall (Oxford: Clarendon Press, 1998),p.1682.
+原：在上引片段中，“even yet...walking rightintoit”是偏离常规的表达：主人公一直在雪里走，并非此时才步入雪中。此前描写的是主人公向白人牧师多塞特求助，然而，未等这位失业黑人开口说话，白人牧师就一口回绝，关上了门。这是作品第一叙述层首次描述主人公遭遇的种族(以及阶级)歧视。此时，主人公径直走入了这一歧视的境遇中，但他的反抗意识依然没有觉醒。请比较：
+引：(1) The bigblack man turned away. And even yet he didn’t seethe snow,walkingrightinto it.(大个头的黑人转身离开。甚至这时他还没看到雪，尽管他径直走到了雪中。)
+引：(2)The bigblack man turned away and walked into thestreet. And even yet he didn't see the snow, walking right into it. (大个头的黑人转身离开，走到了街上。甚至这时他还没看到雪，尽管他径直走到了雪中。)
+原：在(1)中，“甚至这时”根据语义和句法逻辑涉及的应该是主人公“转身离开”之前所发生的事(即主人公遭到白人牧师的歧视)，而同样的词语在(2)中则只可能涉及主人公再次步入雪中。作品中出现的是(1)，很可能是为了将“雪”与主人公在第一叙述层上直接遭遇的歧视相连，将主人公依然看不到“雪”与他的种族反抗意识依然没有觉醒相连。诚然，(1)中的时态为过去时，而非过去完成时，这也为另一种阐释留下了余地。
+原：让我们考察一下作品接下来(第二至第五段)是如何描述白人牧师与“雪”的关系的：
+引：The Reverend Mr. Dorset, however, saw the snow when he switched onhis porch light, opened the front door of his parsonage,and found standing there before him a big black man with snow on his face, a human piece of night with snow on his face—obviously unemployed.
+引：Said the Reverend Mr.Dorset before Sargeant even realized he'd opened his mouth: “I'm sorry. No!Go right on down this street fourblocks and turn to your left, walk up seven and you'll see the Relief Shelter.I'm sorry. No!"He shut the door.
+引：Sargeant wanted to tell the holy man that he had already been to the Relief Shelter, been to hundreds of relief sheltersduring the depression years, the beds were always gone and supper was over, the place was full, and they drew the color line anyhow. But the minister said, “No,” and shut the door. Evidently he didn't want to hear about it.Andhehad a door to shut.
+引：The big black man turned away. And even yet he didn't see the snow, walking right into it. Maybe he sensed it, cold, wet, sticking to his jaws, wet on his black hands, sopping in his shoes....
+引：然而，当牧师多塞特先生开了门厅的灯，打开住宅的前门时，却看到了雪，而且看到一个脸上带着雪花的大个头的黑人站在自己面前，这是脸上带着雪花的一片人体夜色显然是失业了。
+引：未等萨金特意识到自己开口说话，牧师多塞特先生已经发话：“抱歉。不行！顺着这条街往下走四个街区，然后往左转，走到第七街上，你就会看到救济收容所。抱歉，不行！”他关上了门。
+引：萨金特想告诉这位神职人员，自己已经去了那个收容救济所，在大萧条的这些年里，已经去了上百个收容救济所，床位总是没了，晚饭也吃完了，总是人满为患，再说还有黑白之分。但牧师说：“不行。”关上了门。显然他不想听这些。而且他必须关上门。
+引：大个头的黑人转身离开。甚至这时他还没看到雪，尽管他径直走到了雪中。或许他感觉到了雪，凉冰冰的，湿漉漉的，粘在他的脸颊上，打湿了他黑色的双手，浸湿了他的鞋子……
+原：在第一段中，虽然主人公可以敏锐地感觉到雪在他身上的作用，但却看不到雪即便在明亮的灯光下也视而不见。第二段一开始则强调白人牧师可以看到雪，通过白人牧师的眼睛看主人公，也一再看到主人公脸上的雪。上引文字倒数第二句为关系过程“he had a door to shut”,其中的“had”是文中出现的第一个斜体字(全文仅有五个表示强调的斜体字)。那么，为何作者要强调这一关系过程呢？正如下文将要分析的，在这一作品中，“door”具有明显的象征意义，象征种族歧视以及阶级压迫。①白人牧师“hada doortoshut”很可能在深层喻指他必须维护和坚持种族界限和阶级界限。白人牧师能看到雪，并一再注意到主人公脸上的雪，这同样具有表层和深层的双重意义，读者需要在这两个层次上进行双重解码。在文本表层，白人牧师“看到雪”属于感知性质，说明他在温饱状态下的正常感官活动。而在文本深层，他“看到雪”则象征性地属于认知性质，说明他具有自觉清醒的种族歧视和阶级压迫意识。换个角度，也可以说“雪”进一步提醒和加强了他的这种意识(请注意文中重复出现的“一个脸上带着雪花的大个头的黑人站在自己面前，这是脸上带着雪花的一片人体夜色”)。他对雪的反应与主人公形成了鲜明对照，其深层作用显然是反衬主人公种族和阶级反抗意识的尚未觉醒。
+注号：①See Jeannette S. White and Clement A.White,“Langston Hughes's ‘On the Road': No Path to Freedom”, The Langston Hughes Review 14 (1996), pp. 97—103.
+原：作品第一段中出现的是故事外叙述者的视角，在指称主人公时，采用的是主人公的名字和第三人称代词。在第二段的开头，视角暗地里转换为白人牧师的，让读者直接通过其眼光来观察主人公。不认识主人公的牧师的眼中出现的是“大个头的黑人”，这是文中第一次点明主人公的种族身份。在视角转换回全知叙述者之后，叙述者依然采用了这一表达：“大个头的黑人转身离开。”这一从全知叙述者的角度偏离规约的表达(试比较“萨金特转身离开”)，不仅突出了主人公的种族身份，也使这一指称具有了某种象征意义：主人公是整个黑人种族的代表。从他开始奋力抗争到他的梦境开始的短短半页里，作品中频频出现了具有象征意义的指称词语：从全知叙述者角度观察的“大高个黑人”(bigtallNegro)和“高个头黑色的黑人”(tallblackNegro,这里的“黑色”显然是用于突出种族界限的赘词),从白人行人的角度观察的“大个头的黑色的失业黑人”(big black unemployedNegro,这里的“黑色”显然也是用于突出种族界限的赘词）。与此相对应，叙述者也采用了“白人”(whitepeople)来指涉行人，“白人警察”(white cops)来指涉警察，他们联手压制作为黑人代表的主人公，而主人公则奋力抗争。让我们考察一下作品在描述主人公抗争过程时的及物性选择。
+引：He stopped and stood on the sidewalk hunched over-hungry, sleepy, cold-looking up and down. Then he looked right where he was-in front of a church. Ofcourse!A Church!Sure, right next to a parsonage, certainly a church.
+引：Ithadtwo doors.
+引：Two high arched doors with slender stone pillars on either side. And way up, a round lacy window with a stone crucifix in the middle and Christ on the crucifix in stone. All this was pale in the street lights, solid and stony pale in the snow.
+引：Sargeant blinked. When he looked up, the snow fell into his eyes. For the first time that night he saw the snow. He shook his head. He shook the snow from his coat sleeves, felt hungry, felt lost, felt not lost, felt cold. He walked up the steps ofthe church.. He knocked at the door.No answer, He triedthe handle.Locked. (a) He put his shoulder against the door and his longblack body slanted like a ramrod. (b)Hepushed. Withloud rhythmic grunts, like the grunts in a chain-gang song, (c) he pushed against the door....
+引：(d)Hepushed against the door.
+引：Suddenly, with an undue cracking and screaking the door began to give way to the tall black Negro (e) who pushed ferociouslyagainstit.
+引：By now two or three whitepeople had stoppedin the street, and Sargeant was vaguely aware of some of them yelling at him concerningthe door....
+引：“Uh-huh,”answered the big tall Negro, “Iknow it's a white folks church, but I got to sleep somewhere." (f) He gave another lunge at thedoor. “Huh!"
+引：Andthe doorbroke open.
+引：But just when the door gave way, two white cops arrived in a car, ran up the steps with their clubs, and grabbed Sargeant. But Sargeant for once had no intention of being pulled or pushed away from the door.Sargeant grabbed, but not for anything so weakas a broken door. He grabbed for one of the tall stone pillars beside the door, grabbed at it and caught it. And held it. The cops pulledand Sargeant pulled.Most of the people in the street got behind the cops andhelpedthem pull.
+引：“A bigblack unemployed Negro holding onto our church!"thought the people. “Theidea!”
+引：The cops began to beat Sargeant over the head, and nobody protested. But he held on. And then the church felldown.
+引：他停下脚，佝偻着背站在人行道上，上下看了看，感到又饿又困又冷。然后他又看了看自己在哪在一座教堂前面。当然！一座教堂！的确，紧挨着牧师的住宅，当然会有教堂。
+引：教堂有两个门。
+引：教堂宽阔的白色台阶在夜幕中更加显得一片雪白，两个高高的拱门旁边立着纤细的石头柱子。教堂一扇有图案的圆形窗户中间有一个石头的十字架，十字架上有一个石雕的耶稣。所有这一切在路灯下显得苍白，在雪中显得实实在在的石头样的苍白。
+引：萨金特眨了眨眼。当他往上看时，雪花落入了他的眼中。那天晚上直到这时他才看到了雪。他摇了摇头，抖落了大衣袖子上的雪，感到饥饿，不知所措，没有不知所措，感到寒冷。他走上了教堂的台阶，敲了敲门。没有回应。他扭了扭门把手。锁住了。(a）他用肩膀去顶门，他那长长的黑色身体像送弹棍那样倾斜着。（b）他顶撞着门。他一边像正在干活的囚犯队员似的，有节奏地大声哼着，(c)一边顶撞着门……
+引：(d）他顶撞着门。
+引：在这个高个头黑色的黑人的(e)猛烈顶撞下，突然间，随着一阵吱吱嘎嘎的破裂声，门开始被撞开。
+引：但此时有两三位白人在街上驻足观望，萨金特隐约听到他们为了这扇门冲着他大声嚷嚷……
+引：这位大高个黑人回答说：“啊哈，我知道这是白人的教堂，但我得有地方睡觉。”(f)他又猛地撞了一下门。“哼！”
+引：门被撞开了。
+引：就在门被撞开之时，两个白人警察开着车来了，他们拿着警棍跑上台阶，抓住了萨金特。而萨金特只有这一次不愿被人从门那儿推开或拉走。他想抓住一个东西，但不是那个已经不顶用的破门，他去抓门边一根长长的石头柱子，抓住了它。他紧抓着这根柱子。警察使劲拉他走，他则使劲往回拉。街上的白人几乎都站在警察后面帮着警察拉他。
+引：“一个大个头的黑色的失业黑人抓着我们的教堂门！”白人心想。“岂有此理！”
+引：警察开始用警棍打他的头，没有人提出抗议。但他还是顽强坚持。这时，教堂倒塌了。
+原：首先，让我们看看主人公从消极被动到奋力抗争这一过程中，他在“seeingthe snow”这一方面的变化。上面引文的开头描写了主人公的观察(“上下看了看……然后他又看了看自己在哪”),他不仅看到了教堂的门，也看到了被雪覆盖的台阶。然而，他仍然没有看到雪，这强化了一种文本张力：在雪中行走的主人公视力无损，且可感受到雪在他身上的作用，但却一直看不到雪；此时看到被雪覆盖的台阶，还依然对雪视而不见。而主人公一旦看到了雪，就开始反抗种族隔离和种族压迫。这显然在暗示，主人公究竟是否能看到雪不是一个简单的视觉问题，读者需要在这一方面进行视觉和认知上的双重解码。
+原：上引第二段第一句为占有性质的关系过程，占有对象“twodoors” (两扇门)中出现了文中的第二个斜体字。这个表示强调的修饰语“two”很可能有象征含义：两种界限和歧视种族和阶级(涉及主人公作为黑人和失业工人的双重身份）。主人公在狱中坚持抗争，对着狱警一再大喊：“我也要撞开这个门”，但未能付诸实施。白人牧师对主人公的歧视是通过断然关上大门来体现的，白人警察对主人公的压迫也体现于用牢门将他禁锢。而主人公的反抗则体现于奋力撞开教堂的门，以及晃动和想撞开监狱的牢门。主人公向往的安身之所则是一个“无门”之地。
+原：上引片段中的及物性选择与前文中的明显不同。首先，前文在描述主人公的经验时，选择的是心理过程、关系过程、没有目标(不及物)的物质过程以及未能实现的说话过程。这些过程仅作用于主人公自身，不作用于他人他物。前文甚至略去了主人公敲开白人牧师家门的动作，而是直接描述白人牧师开灯开门之后，发现主人公站在那里。读者看到的是一个完全被动无能的人物。然而，主人公一旦看到了雪，作品中就出现了有目标的物质过程：“他摇了摇头，抖落了大衣袖子上的雪。”主人公饥寒交迫的状态和基本的生存要求均未改变，但看到雪之后，即开始作用于外界，而因为“雪”在某种意义上象征种族歧视，“抖落雪”可视为主人公种族反抗的前奏。紧接着出现了直接对立的两个心理过程“feltlost，felt not lost”，这既可视为一种矛盾状态，又可视为一个改变过程(先“feltlost”，然后“feltnot lost”)。因为“felt notlost”出现在后,形成对“felt lost”的否定，因此在一定程度上肯定了主人公的自觉意识；在象征意义上，这标志着他的种族反抗意识的初步觉醒。此时的主人公一反过去的被动，在发现教堂的门锁着之后，不是转身离开，而是用肩膀去顶教堂的门：“他用肩膀去顶门，他那长长的黑色身体像送弹棍那样倾斜着。”有趣的是，主人公的身体被冬装包裹，根本看不到颜色，作者却采用了“黑色身体”这样的表达法，显然意在凸显种族界限。作者选择了“送弹棍”这一用于描述枪身的词语来形容主人公的“黑色身体”，也很可能在借枪这一武器来喻指种族反抗。具有讽刺意味的是，尽管基督教教义宣传上帝的子民人人平等，但通过主人公之口，教堂则被界定成“白人的教堂”(路过的白人则说是“我们的教堂”),作品的景物描写也特别突出了教堂的白色(见上引文字中的第三段）。雪的白色、教堂的白色、白人的白色相互交织，构成一个象征性的白色歧视黑色的世界。
+原：在上引片段中，用下划线标示出来的三个段落均由一个短句组成，因此在读者的阅读心理中位置突出。这三个段落组成了一个三部曲：
+引：教堂有两道门他顶撞着门门被撞开了
+原：中间一环是叙事的主要部分，由重复出现的表达主人公顶撞大门行为的物质过程不断加强：
+引：(a）他用肩膀去顶门
+引：(b)他顶撞着门
+引：(c）他一边顶撞着门
+引：(d)他顶撞着门
+引：(e)他猛烈顶撞着门
+引：(f)他又猛地撞了一下门
+原：在这么短的篇幅内用六个物质过程重复表达主人公同样的行为显然偏离了表达常规，使主人公顶撞教堂之门的动作前景化，象征着黑人对白人种族歧视的奋力反抗。这六个表达类似经验的物质过程呈现出一种递进关系，体现出作者对及物性系统的精心选择。(a)过程描述的是主人公顶着门的状态(犹如子弹上了膛的枪);(b)、(c)、(d)这三个重复出现的同一物质过程涉及的是顶撞门的动作，它们相互呼应、相互加强，突出体现了主人公锲而不舍的反抗精神；(e)过程中的“猛烈”强调了动作的强度；而(f)过程中的“猛地撞了一下”则强调了动作的突然爆发。
+原：下面出现的是主人公和白人警察之间的对抗。值得注意的是，主人公在那天晚上“第一次”看到雪之后，平生“只有这一次不愿被人从门那儿推开或拉走”，这明确表达出他看到雪之后出现的抵抗意志。接下来的描述(“他抓住……紧抓着这根柱子……使劲往回拉……但他还是顽强坚持”)则突出了他在力量悬殊的情况下，对种族歧视的有意识的顽强反抗。
+原：从主人公看到雪前后及物性过程的明显变化，我们或许可以推断作者意在表达的是：种族歧视被神秘化和“自然化”，①代表黑人种族的主人公以前受到蒙蔽，以为种族歧视是很自然的，没有意识到这是一种社会不公。因此，尽管他开始时“感受”到了“黑白之分”，也就麻木地接受，处于被动和服从的状态。直到他“看到”具有象征意义的雪之后，才从蒙蔽状态中走出来，开始顽强反抗种族隔离和种族压迫。
+注号：①See Catherine Belsey, Critical Practice, 2nd edition (London: Routledge, 2002); Roland Barthes, Mythologies, trans. Annette Lavers (London: Paladin, 1973).
+
+# 第二节　文体分析与文学批评
+原：文学批评不乏洞见，为我们了解作品提供了很大帮助。但有的文学批评流于主观印象，缺乏对作品深入仔细的考察。关于《在路上》这一作品中的“雪”的意象，出现了两种不同的批评类型。一种将“雪”看成帮助制造背景氛围的技巧。譬如，伊曼纽尔(Janes A. Emanuel)观察到文中词语意象的重复：“门”(出现了28次);“雪”(21次);“石头”(12次);“黑色”(9次);“推”(8次);“冷”(7次);“白色”(6次);“困倦”(6次),如此等等。她对此评论道：“从中可以看出意象的范围视觉、听觉、触觉、联觉—修斯创造了一个完整的画面，一个排斥、束缚、压制、寒冷的环境。萨金特的世界是大门紧闭，充满潮湿的雪花和冰冷的石头的世界。”②另一种批评则将“雪”与种族对立中的“白人”一方相连。譬如，罗伯特·博恩(Robert Bone)观察到作品中白色与黑色的对照夜幕中的降雪或黑皮肤上飘落的白色雪花衬托了故事的种族含义。①这些批评家是从读者看“雪”这种固定单一的角度来静态地观察“雪”，没有看到作者通过对及物性过程的选择所微妙表达的主人公在认知层次上对“雪”呈动态变化的反应，以及“雪”相对于黑人主人公和白人牧师的不同象征意义。
+注号：②Janes A. Emanuel, Langston Hughes (Boston: Twayne Publishers, 1967), pp. 95—96.
+注号：①Robert Bone, Origins of the Afro-American Short Story (New York: Columbia UP, 1988),pp.267-268.
+原：珍妮特·怀特（JeannetteWhite）和克莱门特·怀特（Clement White)对主人公第一次看到雪进行了这样的阐释：
+引：萨金特仅仅关注牧师住宅的门，而忘却了周围的一切，没有注意到雪的白色凸显了他的外来者身份……自从几小时前从货车上下来之后，他第一次注意到雪淡白的庄严(palegrandeur)，这是至关重要的。在象征意义上，他可以得到净化，可以比喻地受到洗涤[可能暗指基督教的洗礼]，也正如赞美诗所言，当他在十字架下面寻求上帝的恩典时，可以变得“比雪还白”。㊿
+注号：㊿Jeannette S. White and Clement A. White, “Langston Hughes'sOn the Road': No Path to Freedom", The Langston Hughes Review14 (1996), pp. 97—99.
+原：不难看出，这是跟文本事实相违的主观阐释，在很大程度上曲解了作品的主题意义。从上引作品片段就可看出，《在路上》讽刺了教会的种族歧视，萨金特身受其害，且最后奋力进行反抗。如前所引，萨金特看到雪之后，马上“抖落了大衣袖子上的雪”，作品此时进一步强调了他的种族身份(“黑色身体”、“黑色的黑人”、“黑色的失业黑人”)。以上两位批评家的阐释跟这些文本事实呈相反走向。在这样脱离文本事实的主观阐释中，萨金特第一次看到雪与他第一次奋起反抗种族歧视之间的因果关系完全被埋没。
+原：另一位批评家卡罗琳·沃克(CarolynWalker)对萨金特第一次看到雪进行了较为细致和较有根据的阐释，但她把萨金特的“看”仅仅视为一种感觉：
+引：(1)“大个头的黑人转身离开”，“甚至这时他还没看到雪，尽管他径直走到了雪中”，这有重要意义。(2)长年累月受压迫的人会变得麻木不仁。(3)或者说是近于麻木，因为休斯告诉我们：“或许他感觉到了雪，凉冰冰的，湿漉漉的，粘在他的脸颊上……”……突然间，他看到了。他第一次意识到了。这很可怕。……这是一个转折点，就像一头刚活过来的无声的大个头野兽萨金特慢慢地振作起来准备抵抗。“他摇了摇头，抖落了大衣袖子上的雪，感到饥饿，不知所措，没有不知所措，感到寒冷。”萨金特第一次允许自己感觉和意识到寒冷和饥饿(For thefirst time,Sargeant has allowedhimselfto feel, to be aware of the cold, the hunger).①
+注号：①Carolyn P. Walker, “LiberatingChrist: Sargeant’s Metamorphosis in Langston Hughes's On the Road’”, Black American Literature Forum 25.4 (1991), pp. 746—748.
+原：沃克显然忽略了文中偏离规约的及物性选择，只是依据常识将萨金特“看到”(see)雪阐释成一种感官活动，与“感觉到”(sense)同属一类[请注意(1)至(3)句的逻辑走向。正因为沃克只是把萨金特“看到”雪阐释成一种感官活动，因此她得出结论说：“萨金特第一次允许自己感觉和意识到寒冷和饥饿”，而文本事实则是：萨金特从一开始就感觉到了寒冷和饥饿。在前文中，通过深入细致的文体分析，我们看到了作者两种偏离规约的文体技巧：在涉及“雪”时，不仅将“see”和“sense”(或“feel”)之间的同类相似关系转化为一种对照关系，而且将通常感知性质的“see”与认知性质的“know”相等同。这样就暗暗在文本深层把“看到雪”从感知范畴转换到了认知范畴，而后者正是区分人类与动物的一个范畴。这种转换要求读者对萨金特的“看到雪”进行表层和深层的双重解码，通过这种双重解码，我们可以看到萨金特在感知未变(一直感到寒冷和饥饿)的情况下，认知上的变化(对种族歧视认识的变化），而正是认知上的变化导致了萨金特行为上的变化：从被动无能到有意识的反抗。
+原：此外，通过对《在路上》的及物性选择以及相关文体特征进行深入细致的考察，我们发现“雪”这一意象既超出了感官这一层次，又不仅静态地指涉种族之分中的白人一方，而是有更为深刻和复杂的主题性象征意义。对于萨金特这位黑人代表来说，“雪”是黑人种族反抗意识的认识对象，他从“看不到雪”到“看得到雪”的变化过程是他的种族反抗意识觉醒的过程。但相对于牧师这位白人代表而言，“雪”则与“门”紧密相连，是白人所捍卫的种族歧视和阶级界限的提醒物和加强剂。
+
+# 第三节　隐含作者与真实作者
+原：兰斯顿·休斯自己在谈到这一作品的创作时，未涉及文体层次上的象征意义。他说：“我是在雷诺(Reno)写的这篇故事，描述的是四处漂泊的黑人普通工人如何在寻求救济时遭到歧视。这纯粹是想象，但也源于我在雷诺的经历……我看到忧愁的人们如何挨饿，看到教堂如何不起作用。”①休斯还强调说：“我想到的仅仅是(AllIhadinmindwas)寒冷、饥饿、夜里一个陌生的城市，当地居民没有太受冻挨饿，一个名叫萨金特的黑人流浪汉顶着白雪，面对冰冷的脸、坚硬的门，想去某个地方，但实在太累太饿了。他被人打倒，困在地上，就像耶稣也被这些人用严格的程式困在人造的十字架上。”②不少西方学者对这一作品的解读聚焦于男主人公的境遇，在很大程度上忽略了文体层面的象征意义，③这很可能与修斯自己对该作品就事论事的介绍不无关联。按照修斯自己的描述，这仅仅是一个客观反映黑人如何受难的作品。然而，通过深入细致的文体分析，却可发现作品中的语言特征所表达的丰富象征意义。
+注号：①Quoted in Emanuel, Langston Hughes, p. 92; see Joseph MeLaren ed. The Collected Works of Langston Hughes (Columbia: UofMissouriP, 2003), Vol.14,p. 282.
+注号：②Quoted in Faith Berry, Langston Hughes: Before and Beyond Harlem (Westport, Connecticut:Lawrence Hill,1983), p.224.
+注号：③See MiltonMeltzer,Langston Hughes (New York: ThomasY. Crowell Company, 1968), pp. 188—189; Edward J. Mullen, Critical Essays on Langston Hughes (Boston, Mass. : G. K. Hall,1986),p. 81; RobertBone, Origins of the Afro-American Short Story (New York: ColumbiaUP, 1988);R. BaxterMiller, TheCollectedWorks of LangstonHughes (Columbia:Uof Missouri P,2002),Vol.15, p.6.
+原：就《在路上》这一作品而言，真实作者自己的介绍与文本实际不相吻合，这在某种意义上可视为“真实作者”与“隐含作者”之间的对照。本书第二章详细探讨了“隐含作者”这一概念。从读者解码的角度，所谓“隐含作者”就是隐含在作品中的作者形象，它不以作者的真实存在或者史料为依据，而是以文本为依托。“真实的”休斯聚焦于情节的就事论事的介绍与我们所发现的作品语言丰富的象征意义之间存在较大距离。也就是说，文体分析可帮助我们更好地了解“隐含作者”与“真实作者”之间的相异之处。
+原：本章旨在说明，深入细致的文体分析可能会有助于更好地把握作品的艺术性，尤其是象征性。中外学界以往运用及物性系统进行的文体分析聚焦于不同种类的及物性过程之间的对照，没有关注作者如何利用和分化属于同一层次的及物性过程来达到特定的主题效果。本文对休斯在“感知过程”内部制造的对照(以及读者相应的双重解码)所展开的分析属于一种新的分析层面，希望这能起到一种抛砖引玉的作用。希望有更多的人在进行及物性系统分析时更为关注作者的一些微妙选择，包括在同一种及物性过程内部制造的对照或对立，揭示这些文体选择所传递的深层主题意义。无论聚焦于作品的哪些方面，倘若文体分析能够不断得出具有一定新意和深度的阐释结果，相信文学批评界会改变对它的成见，会将之视为一种受欢迎的文本分析方法。
+原：作为本书重点的下篇共有八章，前面七章均注重将叙事学与文体学相结合，并对文内、文间和文外因素加以综合考虑，这最后一章则转而聚焦于文本，也较为集中地采用了文体学的方法。这种对照有利于我们看到前一种方法对于较为全面的解读文本所具有的优势，同时也有利于看到这一点：较为单一的方法对于揭示文本的某些方面也不无价值。但我们需要充分认识后一种方法的片面性和局限性。若要更全面的解读文本，我们就需要采取跨学科的方法和综合考虑的视角，对文本进行“整体细读”。

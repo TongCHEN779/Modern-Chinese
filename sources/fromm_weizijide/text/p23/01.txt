@@ -1,0 +1,132 @@
+# 《为自己的人》英汉名词对照表
+表头：英文｜中文
+表行：Activity｜能动性、活动
+表行：Adler, Mortimer J｜阿德勒
+表行：Aquinas, Thomas｜阿奎那
+表行：Approval-disapproval｜赞赏—不赞赏
+表行：Aristippus｜阿里斯提普斯
+表行：Aristotle｜亚里士多德
+表行：Assimilation｜同化
+表行：Augustine St｜奥古斯丁
+表行：Authoritarian character｜权威主义性格
+表行：Authority｜权威
+表行：Behavior Patterns｜行为型式
+表行：Bergson, H｜柏格森
+表行：Buddha｜佛陀
+表行：Butler｜巴特勒
+表行：Calvin｜加尔文
+表行：Character｜性格
+表行：——and behavior｜性格和行为
+表行：——dynamic concept of｜动力性格概念
+表行：——the neurotic｜神经病性格
+表行：——and personality｜性格和人格
+表行：——and moral judgment｜性格和道德判断
+表行：Chrysippus｜克吕西普斯
+表行：Cicero｜西塞罗
+表行：Conscience｜良心
+表行：——authoritarian｜权威主义良心
+表行：——humanistic｜人道主义良心
+表行：Destructiveness｜破坏，破坏性
+表行：Dewey, John｜杜威
+表行：Dichotomy｜二律背反
+表行：Dilthey｜狄尔泰
+表行：Dostoyevsky｜陀思妥耶夫斯基
+表行：Doubt｜怀疑
+表行：Epicurus｜伊壁鸠鲁
+表行：Equality｜平等
+表行：Ethical norms｜伦理规范
+表行：Exploitative character｜剥削性格
+表行：Faith｜信仰，信念，信任
+表行：——irrational｜非理性信仰
+表行：——rational｜理性信仰
+表行：Flugel, J. C｜弗路葛
+表行：Freud｜弗洛伊德
+表行：Fromm, E｜弗洛姆
+表行：Goethe｜歌德
+表行：Gordon, R. C｜高登
+表行：Happiness｜幸福
+表行：Hedonism｜快乐主义
+表行：Hegel｜黑格尔
+表行：Heidegger｜海德格尔
+表行：Helvetius｜爱尔维修
+表行：Hippocrates｜希波克拉底
+表行：Hoarding character｜囤积性格
+表行：Hobbes｜霍布斯
+表行：Hokusai｜宏古沙
+表行：Horney, Karen｜霍尼
+表行：Humanistic ethics｜人道主义伦理学
+表行：Husserl｜胡塞尔
+表行：Huxley, Julian｜赫胥黎
+表行：Ibsen｜易卜生
+表行：Intelligence｜智力
+表行：James, William｜詹姆士
+表行：Jefferson, T｜杰斐逊
+表行：Judgment, moral｜道德判断
+表行：Jung, C. G｜荣格
+表行：Kafka, F｜卡夫卡
+表行：Kant｜康德
+表行：Kretschmer｜克雷奇默尔
+表行：Leibnitz｜莱布尼茨
+表行：Linton, Ralph｜林顿
+表行：Love, self-love and selfishness｜爱，自爱和自私
+表行：Luther｜路德
+表行：Lynd, Robert, S｜林德
+表行：——his alienation｜人的异化
+表行：——his relation to existential and historical dichotomies｜人的存在和历史之二律背反
+表行：——his need for orientation｜人的取向之需要
+表行：——his potency｜人的潜能
+表行：——his productiveness｜人的生产性
+表行：——his value judgments｜人的价值判断
+表行：Mannheim, K｜曼海姆
+表行：Marcuse, H｜马尔库塞
+表行：Market character｜市场性格
+表行：McDougall, William｜麦独孤
+表行：Morgan, G. A｜摩根
+表行：Morris, Charles. W｜莫里斯
+表行：Moses｜摩西
+表行：Munsterberg｜姆斯特伯格
+表行：Natorp｜那托普
+表行：Niebuhr, R｜尼布尔
+表行：Nietzsche｜尼采
+表行：Oedipus complex｜奥狄浦斯情结
+表行：Orientation｜取向
+表行：Paracelsus｜帕拉塞耳萨斯
+表行：Paul, St｜圣·保罗
+表行：Pelagius｜佩拉吉阿斯
+表行：Personality｜人格
+表行：Pleasure｜快乐
+表行：Polanyi, K｜普兰尼
+表行：Power｜权力、能力、力量
+表行：Productive character｜生产性性格
+表行：Productiveness｜生产性
+表行：Psychoanalysis, and ethics｜心理分析学和伦理学
+表行：Ranulf, A｜兰纳尔夫
+表行：Receptive character｜接受性格
+表行：Relativism｜相对主义
+表行：Rice, P. B｜赖斯
+表行：Sadism｜虐待狂
+表行：Sartre, J. P｜萨特
+表行：Schachtel, E｜沙赫特
+表行：Scheler, Max｜舍勒
+表行：Schroeder, T｜斯洛德
+表行：Schwarz, O｜施瓦茨
+表行：Self｜自我
+表行：Self-interest｜自身利益
+表行：Selfishness, and self-interest｜自私，和自身利益
+表行：——and self-love｜自私和自爱
+表行：——and submission｜自私和屈从
+表行：Shaftesbury｜沙夫慈伯利
+表行：Sheldon｜谢尔登
+表行：Smith, Adam｜亚当·斯密
+表行：Socialization｜社会化
+表行：Socrates｜苏格拉底
+表行：Sophocles｜索福克勒斯
+表行：Spencer, Herbert｜斯宾塞
+表行：Spinoza｜斯宾诺莎
+表行：Stirner, Max｜斯坦纳
+表行：Sullivan, H. S｜沙利文
+表行：Suppression-repression｜抑制—压抑
+表行：Temperament｜气质
+表行：Virtue｜德性、美德
+表行：Weber, Max｜韦伯
+表行：Wundt｜冯特

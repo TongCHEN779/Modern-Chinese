@@ -1,0 +1,330 @@
+# 中英文名词对照表
+表头：中文｜英文｜中文｜英文
+表行：阿丁克亚｜Athinkaya｜昂栋｜Ngan dong
+表行：阿朗悉都｜Alaugsithu｜巴肯山｜Phnom Bakheng
+表行：阿劳丁·沙｜Alauddin shah｜巴空寺｜Bakong Temple
+表行：阿梨摩陀那｜Arimaddana｜巴朗盖｜Barangay
+表行：阿利教派｜Ari priesthood｜巴利栋｜Balitung
+表行：阿利摩陀补罗｜Arimadapura｜巴厘｜Bali
+表行：阿罗汉｜Shin Arahan｜巴蓬寺｜Baphuon Temple
+表行：阿摩婆胝｜Amravati｜巴戎寺｜Bayon Temple
+表行：阿南陀寺｜Ananda Temple｜巴桑｜Basan
+表行：阿奴律陀｜Anawratha｜巴通·储平攀｜Prathoom Chumpenth Pan
+表行：阿瓦｜Awa｜巴图｜Batu
+表行：阿瑜陀耶｜Ayuthia｜巴芝丹｜Pajitan
+表行：哀牢｜Ai-lao｜柏任村｜Pejeng
+表行：安南｜An Nam｜班黛室利寺｜Banteay Srei
+表行：安汶岛｜Amboinai｜班告｜Ban Kao
+表行：安阳王｜An Duong Vuong｜班加｜Bangka
+表行：安赞｜Ang Chan｜班卡罗特罗教派｜The Pancaratra Sect
+表行：班孟｜Ban Muang｜陈国峻｜Tran Quoc Tuan
+表行：班清｜Ban Chieng｜陈仁宗｜Tran Nhon Ton
+表行：班扎巴那｜Pancapana｜川圹｜Xiang Khoang (Chieng Khouang)
+表行：邦央｜Bang Yang｜川铜｜Xieng Dong
+表行：卑谬｜Prome｜次生国家｜Secondary state
+表行：北山文化｜Bacsonian Culture｜村社(越南)｜Thon Xa
+表行：碧差汶府｜Xiangkhoang｜达布隆寺｜Ta Prohm Temple
+表行：骠｜Pyu｜达尔玛贾｜Darmaja
+表行：骠敏梯｜Pyuminhti｜达尔玛旺夏｜Dharmawangsa
+表行：骠绍梯｜Pyusawhti｜达卡乌｜Dakawu
+表行：宾垒｜Pinle｜达朗·杜沃｜Talang Tuwo
+表行：宾童龙｜Panduranga｜达鲁玛｜Taruma
+表行：彬比亚｜Pyinpya｜达马塞底｜Dhammazedi
+表行：彬尼亚江｜Binnya Kyan｜达摩伐罗沙｜dhammavilatha
+表行：彬尼亚乌｜Binnya U｜达摩罗阁｜Thommo Reachea
+表行：彬尼亚仰｜Binnya Yan｜达图｜Datu
+表行：彬牙｜Pinya｜呾特罗｜Tantra
+表行：波底拉西｜Bodhiramsi｜戴莱洛迦｜Trailokanat
+表行：波列戈寺｜Preah Koh Temple｜丹卡·索空托｜Damkat Sukonthor
+表行：波隆摩罗阁｜Boromoraja｜掸｜Shan
+表行：跋罗婆字母｜Pallawa｜淡柏林｜Tembeling
+表行：勃固(白古)｜Pegu｜淡边文化｜Tampanian Culture
+表行：勃印囊｜Bayinnaung｜淡目｜Demak
+表行：博鲁斯｜Berus｜得楞｜Talaing
+表行：布兰塔斯河｜Brantas River｜德多明帕耶｜Thatominbya
+表行：茶全｜Tra Toan｜德勒帕耶｜Tarabya
+表行：德林达依｜Taninthari｜多汉发｜Thohanbwa
+表行：德萨｜Desa｜多罗磨｜Taruma
+表行：德亚·拉纳维查亚｜Dyah Ranawijaya｜多罗女菩萨｜Dewi Tara
+表行：登科｜Theinhko｜堕罗钵底｜Dvaravati
+表行：迪恩山｜Dieng｜俄厄｜Oc Eo
+表行：底哈都｜Thihathu｜鄂耶曼甘｜Ngayamankan
+表行：底哈都拉摩诃达马亚扎｜Thihathura Mahadhammaraza｜恩达瓦耶｜Endawara
+表行：帝汶｜Timor｜恩普·甘瓦｜Mpu Kanwa
+表行：第悦谬｜Thayetmyo｜法昂｜Fa Ngum
+表行：丁部领｜Dinh Bo-Ljnh｜藩朗｜Phan-rang
+表行：丁洞｜Hang Din｜范·勒尔｜Van Lere
+表行：定耶瓦底｜Dhanyawati｜菲｜Phi
+表行：东巴莱(东湖)｜East Baray｜菲律宾｜Philippines
+表行：东敦枝｜Taungdwingyi｜费法｜Phi Fa
+表行：东湄本寺｜East Mebon Temple｜冯原｜Phung Nguyen
+表行：东山文化｜Dongsonian Culture｜冯原文化｜Phungnguyenian Culture
+表行：东阳｜Dong-duong｜佛逝(平定)｜Vijaya( Binh Dinh)
+表行：东吁｜Taungngu｜佛统｜Parapahton
+表行：洞里萨湖｜Tonle Sap Lake｜弗朗兹·黑格尔｜Franz Heger
+表行：杜班｜Tuban｜扶南｜Funan
+表行：杜布哇(杜波依斯)｜E. Duboiis｜伽鲁达｜Garuda
+表行：杜马坡｜Tumapel｜嘎拉萨坎｜Garasakan
+表行：杜猛公｜Tumenggung｜嘎亚特里｜Gyatri
+表行：度山｜Doson｜干陀利｜Kandari
+表行：端林纳｜Tuanlina｜甘巴｜Kampar
+表行：甘德拉｜Gandra｜海涅·革尔登｜Heine Geldern
+表行：甘烹碧｜Kampengphet｜汉达瓦底｜Hanthawady
+表行：高本汉｜B. Karlgreen｜诃陵｜Kaling
+表行：戈尔曼｜Gorman｜诃罗单(呵罗单)｜Jaratan
+表行：戈拉巴戈｜Grabag｜呵叻｜Korat
+表行：哥姆底河｜Gomati｜和平文化｜Hoa Bing Culture
+表行：格卡温｜Kakawin｜曷利沙跋摩一世｜Harshavarman I
+表行：格利斯短剑｜Keris｜曷利沙跋摩二世｜Harshavarman II
+表行：庚·阿洛｜Ken Arok｜曷利沙跋摩三世｜Harshavarman III
+表行：宫错姜漂｜Kunhsaw Kyaungpyu｜黑诺｜Hino
+表行：共主｜Overlord｜恒河｜Ganga
+表行：古戴｜Kutai｜胡季犛｜Ho-Qui Ly
+表行：古龙山｜Phnom Kule｜胡里班｜Kahuripan
+表行：古里洞穴｜Guri Cave｜虎洞｜Hang Hum
+表行：谷恰伦｜Kok Charoen｜华富里｜Lopburi
+表行：顾迪｜Kuti｜华闾｜Hoa-lu
+表行：瓜克帕｜Gua Kepah｜会安｜Faifo
+表行：瓜木桑｜GuaMusang｜活石｜Living Stone
+表行：瓜却｜Gua Cha｜霍尔｜D. G. E. Hall
+表行：广南｜Quang-nam｜基拉娜｜Kirana
+表行：归仁｜Qui-nhon｜基梭｜Kyiso
+表行：哈里奔猜｜Haripunchai｜吉打｜Jadda
+表行：哈鲁｜Halu｜吉蔑(高棉)｜Khmer( Caomen)
+表行：哈乃斐学派｜Hanafi School｜吉瓦加｜Jinaka
+表行：哈奄·武禄｜Hayam Wuruk｜加姆布｜Jambu
+表行：哈赞罗｜Khazanov｜加苏瓦｜Kyaswa
+表行：贾亚卡特旺｜Jayakatwang｜卡麦斯哇拉｜Kameswara
+表行：贾亚纳嘎拉｜Jayanagara｜卡兰巴｜Kalamba
+表行：尖竹汶｜Chantaburi｜卡郎·勃拉希｜Karang Berahi
+表行：建造寺庙的国家｜Temple-Building States｜坎｜Kan
+表行：谏义里｜Kediri｜柯塔卡普尔｜Kotakapur
+表行：江喜陀｜Kyanzittha｜考里番｜Kauripan
+表行：皎栖｜Kyaukse｜科拉尼(哥拉尼)｜Colani
+表行：杰沙｜Katha｜克杜｜Kedu
+表行：羯林德拉｜Girindra｜克杜坎·布吉特｜Kedukan Bukit
+表行：羯陵迦｜Kallinga｜克拉地峡｜Kra
+表行：金边｜Phnom Penh｜垦孟｜Khean Muong
+表行：金刚乘｜Vajrayana｜孔尼华｜G. H. N. van Koenigswaid
+表行：井里汶｜Cheribon｜库苏玛·娃尔塔妮｜Kusuma Wardhani
+表行：景宫｜Xieng Khong｜坤·邦克朗刀｜Pho Khun Bangklanghaw
+表行：巨石文化(日石文化)｜Heliolithic Culture｜坤博隆｜Khun Borom
+表行：觉苏瓦｜Kyawswa｜坤努阿｜Koum-Nheua
+表行：咖啡园｜Kebon Kopi｜坤泰｜Koum-Thai
+表行：卡查·恩贡｜Gajah Enggon｜拉昂斯边｜Laang-Spean
+表行：卡查·玛达｜Gajah Mada｜拉查戴维·马哈拉查沙｜Rajadewi Maharajasa
+表行：卡加延｜Kagajen, Cagayan｜拉查·伊卜拉欣｜Raja Ibrahim
+表行：卡杰雍｜Kagyun｜拉旦那盘纳｜Ratenapana
+表行：卡拉·戈米特｜Kala Gemit｜拉登·巴达｜Raden Patah
+表行：卡拉绵｜Galamian｜拉登·卡查｜Raden Gajah
+表行：拉登·威查亚｜Raden Wijaya｜黎贵惇｜Le Quy Don
+表行：拉加沙纳嘎拉｜Rajasanagara｜黎恒｜Le Hoan
+表行：拉凯·马达兰·桑·拉图·散查亚｜Rakai Mataram San Ratu Sanjaya｜黎利｜Le Loi
+表行：拉拉·戎戈琅陵庙｜Candi Lara Jonggrang｜黎圣宗｜Le Thanh-ton
+表行：拉马蒂菩提(吴哥王)｜Reamea Thupodei｜黎崱｜Le Trac
+表行：拉玛铁菩提(阿瑜陀耶王)｜Rama Thibodi｜李常杰｜Ly Thuong Kiet
+表行：拉梅逊｜Ramesuen｜李公蕴｜Ly Cong-Uan
+表行：腊瓦查克利｜Lawa Chakir 或 Phya Lawak Chakalat｜立泰｜Luthai
+表行：莱西·根塔由｜Resi Gentayu｜利普翁海岬｜Lipuun Point
+表行：兰甘亨(拉玛甘亨)｜Rama Khamheng｜良瑞｜Yawnghwe
+表行：兰坎登｜Lan Kham Deng｜良吴苏罗汉｜Nyauang-U Sawrahan
+表行：兰那泰｜Lanna Thai｜《列王志》｜Pararaton
+表行：澜沧王国(南掌)｜Lan Xang Kingdom｜林加(地名)｜Lingam
+表行：狼牙修｜Lang-ya-hsiu｜林伽｜Linga
+表行：琅勃拉邦｜Luang Prabang｜林邑｜Lin-yi
+表行：朗嘎武尼｜Ranggawuni｜凌牙斯伽｜Lankasuka
+表行：朗嘎·拉沃｜Rangga Lawe｜陵伽钵婆山｜Lingaparvata
+表行：老挝｜Laos｜刘继宗｜Luu Ky- tong
+表行：老匈国｜Lao Chong｜卢斯｜G. E. Luce
+表行：勒巴克｜Lebak｜卢泰｜Lo T’ai
+表行：勒宫｜La Kun｜鲁道｜Hlutdaw
+表行：勒姆·塔尔｜Lembu Tal｜鲁马江｜Lumajang
+表行：雷石｜Thunderbolt｜吕泰｜Lo Thai
+表行：律陀罗跋摩三世（制矩）｜RudravarmanIII ( Che Cu)｜玛努亚扎｜Manuraza
+表行：罗干河｜Rokan｜麦克亚｜Mekkaya
+表行：罗斛｜Lavo｜曼德勒｜Mandalay
+表行：罗罗琼格朗神庙｜Candi Roro Jonggrang｜曼杜陵庙｜Chandi Mendut
+表行：罗摩罗阁｜Ramaraja｜曼苏尔·沙｜Mansyur Shah
+表行：罗摩迎地区｜Ramannyadesa｜曼荼罗｜Mantra
+表行：罗贞陀罗跋摩二世｜Rajendravarman II｜曼陀罗制｜Mandalas
+表行：洛韦｜Lovek｜曼续伊｜H. Munsuy
+表行：麻若巴歇｜Majapahit｜芒绥｜Muong Sui
+表行：马尔科姆｜Howard Malcom｜毛淡棉｜Mawlamain
+表行：马圭｜Magui｜毛利瓦尔曼｜Mauliwarman
+表行：马哈赛洞｜Hang Mahaxay｜么丘｜Go Mun
+表行：马赫穆德·沙｜Mahmud Shah｜眉山(美山)｜Mison
+表行：马黑沙·查姆帕卡｜Mahisa Campaka｜湄公河｜Mekong River
+表行：马黑沙·朗卡｜Mahisa Rangkah｜湄南河｜Menam River
+表行：马黑沙·翁嘎·特楞｜Mahisa Wonga Teleng｜门杜特｜Mendut
+表行：马吉努｜Maginoo｜门久尔｜Munjul
+表行：马可波罗｜Marco Polo｜闷沧｜Moeun Chang
+表行：马来｜Malay｜闷銮｜Moeun-Luong
+表行：马里｜Mari｜闷纳｜Moeun-Na
+表行：马六甲(满刺加)｜Malacca｜闷努阿｜Moeun-Nheua
+表行：马鲁古｜Moluccas｜闷帕南横｜Moeun Pa-nam Houng
+表行：马尼拉｜Manila｜闷盆｜Moeun-Pen
+表行：玛戈琅｜Magelang｜闷泰｜Moeun-Thai
+表行：玛汉达延达亚｜Mahatayantaya｜猛安南｜Mon-Anam
+表行：蒙育瓦｜Monywa｜明基仰瑙｜Mingyiyannaung
+表行：孟｜Mon｜明康｜Minkhaung
+表行：孟(县)｜Muong｜明岩｜Minyan
+表行：孟拱｜Mogaung｜明因那拉登卡｜Minyinnalatheinka
+表行：孟河｜Mun River｜谬杭｜Myohaung
+表行：孟莱｜Mangrai｜摩尔根｜Morgan
+表行：孟叻｜Meng Lad｜摩诃蒂拉温达｜Shin Mahathilawuntha
+表行：孟銮｜Moeun-Louong｜摩诃拉塔达拉｜Shin Maharahtathara
+表行：孟养｜Mohnyin｜摩鹿加｜Moluca
+表行：孟养德多｜Mohnyinthado｜摩奴哈｜Manuhar
+表行：靡莫｜Mirmar｜抹谷｜Mogok
+表行：密教(密宗)｜Esoteric Budhism｜莫尔巴布｜Merbabu
+表行：密铁拉｜Meiktila｜莫塔马｜Muttama
+表行：缅甸｜Myanmar( Burma)｜莫佐克托｜Modjkerto
+表行：渺米亚｜Myaungmya｜墨朗音｜Merangin
+表行：妙齐提碑｜Myazedi Stele｜姆吕波瑞｜MluPrei
+表行：妙吴｜Myaunk U｜木掸｜Maw Shan
+表行：民都洛岛｜Mindoro｜穆罕默德｜Muhammad
+表行：敏杜温｜Minthuwun｜穆扎法尔·沙｜Muzafar Shah
+表行：敏格拉塔｜Mingala Pagoda｜那空猜是｜Nakhon Chaisi
+表行：敏塞(木连城)｜Myinsaing｜那空泰｜NakhonThai
+表行：敏绍孟｜Minsawmon｜那拉登卡乌兹那｜Naratheinka Uzana
+表行：敏梯｜Minhti｜那腊勃底西都｜Narapatisithu
+表行：敏巫｜Minbu｜那腊底哈勃德｜Narathihapate
+表行：明基纽｜Minkyinyo｜那腊都｜Narathu
+表行：明基苏瓦绍盖｜Mingyiswasawke｜纳姆比｜Nambi
+表行：娜伦德拉杜黑塔｜Narendraduhita｜婆罗浮屠｜Borobudur
+表行：乃銮努阿｜Nai Louong-Nheua｜婆罗洲｜Borneo
+表行：乃銮泰｜Nai Louong-Thai｜菩萨(地名)｜Pursat
+表行：南奔｜Lampum｜菩提沙拉｜Potisarat
+表行：南定｜Nam-dinh｜蒲甘｜Pagan
+表行：南掌｜Lan Chang｜普·瓦罕｜Pu Wahan
+表行：能人｜Mohabilis｜普拉蒂娜帕拉米塔｜Pradynaparamita
+表行：尼阿洞穴｜Niha Cave｜普拉莫达娃尔达妮｜Pramodawardhani
+表行：尼格利陀｜Negritos｜普拉纳｜Purana
+表行：侬诺他｜Non Nok Tha｜普兰巴南陵庙｜Candi Prambanan
+表行：诺雷｜Preah Noreay｜普老散｜Candi Plaosan
+表行：帕杭｜Pahang｜普列鲁普寺｜Pre Rup Temple
+表行：帕库安｜Pakuan｜普罗希塔｜Purohita
+表行：帕拉莫斯瓦拉(拜里米苏剌)｜Parameswara｜普能｜Phu Lon
+表行：帕苏鲁安｜Pasuruan｜钦｜Khyin
+表行：帕沃｜Pawon｜清莱｜Chieng Rai
+表行：帕希尔·阿威｜Pasir Awi｜清迈｜Chieng Mai
+表行：帕亚拉查｜Bhayaraja｜清线(昌盛)｜Chieng Sen
+表行：帕耀｜Phayao｜顷孟｜Kheng Muong
+表行：潘贾鲁园｜Panjalu｜求那跋摩｜Gunavarman
+表行：盘陀诃罗｜Bendahara｜区连(区怜)｜Khu Lien
+表行：彭世洛｜Phitsanulok｜曲承裕｜Khuc Thua Dua
+表行：披迈｜Phimai｜戎牙路｜Janggala
+表行：披梅那卡寺｜Phimean Akas Temple｜容马拉｜Nhommalat
+表行：毗舍耶｜Bisayas｜柔佛｜Johore
+表行：阮廌｜Nguyen Trai｜散查亚｜Sanjaya
+表行：瑞波｜Shwebo｜桑戈拉玛维贾雅｜Sri Sanggramawijaya
+表行：瑞德宫(仰光大金塔)｜Shwedagong Pagoda｜桑吉兰｜sangiren
+表行：瑞南觉欣｜Shwenankyawshin｜桑森泰｜Sam Sene Tai
+表行：瑞喜宫佛塔｜Shwezigon Pagoda｜桑央｜Sang hyang
+表行：若开(阿拉干)｜Arakan｜色固｜Sagu
+表行：萨登｜Sadeng｜色武｜Sewu
+表行：萨尔外斯哇拉｜Sarweswara｜瑟达｜Mpu Sedah
+表行：萨尔温江｜Salween River｜瑟纳帕蒂·萨尔哇贾拉｜Senapati Sarwajala
+表行：萨吉万｜Sajiwan｜沙马拉同嘎｜Samaratungga
+表行：萨克迪纳制｜Sakdi Na｜沙莹｜Sa Huynh
+表行：萨玛拉维贾亚｜Samarawijaya｜山韦文化｜Sonviian Culture
+表行：萨玛罗特沙哈｜Samarotsaha｜珊闍耶｜Sanjaya
+表行：萨牟陀梨｜Thamonttharit｜上缅甸文化｜Anyathian Culture
+表行：萨纳｜Sanna｜上座部佛教(小乘佛教)｜Theravada (Hinayana)
+表行：萨瓦尔达纳｜Sawarddhana｜闍耶跋摩二世｜Jayavarman II
+表行：塞萨｜Sesa｜闍耶跋摩六世｜Jayavarman VI
+表行：赛代斯(戈岱司)｜G. Coedès｜闍耶跋摩七世｜Jayavarman VII
+表行：赛育｜Sai Yok｜闍耶毗罗跋摩｜Jayaviravarman
+表行：三宝垄｜Semarang｜闍耶僧伽跋摩三世(制旻)｜Java Sinhavar man III (Che Man)
+表行：三隆盛｜Somrongsen｜闍耶僧伽跋摩四世(制至)｜Java Sinhavar man 1V (Che Chi)
+表行：三马林达｜Samarinda｜闍耶僧伽跋摩五世(巴的吏)｜Jaya Sinhavarman V (Pa-ti-lai)
+表行：阎耶僧诃跋摩二世(乍兜)｜Java Sinhavar man 11(Sa Dau)｜苏丹·马利克·阿斯一萨利赫｜Sultan Malik as-Saleh
+表行：沈海｜Tham Hai｜苏伐那蒲迷｜Suvarnabhumi
+表行：沈圈｜Tham Khuyen｜苏里达｜Suhita
+表行：沈壅｜Tham Om｜苏利耶跋摩二世｜Suryavarman II
+表行：升龙(今河内)｜Thang long( Hanoi)｜苏利耶跋摩一世｜Suryavarman I
+表行：实兑｜Aykab｜苏卢｜Sawlu
+表行：实皆｜Sagain｜苏禄｜Sulu
+表行：史前｜Prehistory｜苏门答腊｜Sumatra
+表行：室利·因塔拉提(室利·膺纱罗铁）｜Sri Indraditya｜苏门答腊式石器｜Sumatraliths
+表行：室利差呾罗｜Sriksetra｜苏蒙涅｜Sawmonhnit
+表行：室利佛逝(三佛齐)｜Srivijaya｜苏涅｜Sawhnit
+表行：首陀罗｜Sudra｜素可泰｜Sukhothai
+表行：斯科特｜William Henry Scott｜梭拉｜Sora
+表行：斯莉·伊萨娜冬卡维查雅｜Sri Isanatunggawijaya｜索尔海姆｜Solheim
+表行：斯利坎｜Sirikan｜索莉｜Paduka Sori
+表行：斯玛拉特哈哈纳｜Smaradhahama｜索里约太｜Preah Srei Soryotei
+表行：顺化｜Hue｜他冰瑜寺｜Thatpinnyu Temple
+表行：泗水｜Surabaya｜他曲｜Thakhek
+表行：宋加洛｜Sawankhalok｜塔邦洞｜Tabon Cave
+表行：宋卡｜Singora｜塔达｜Tadah
+表行：叟格德｜Sokkate｜塔銮寺｜That luong
+表行：苏达素玛｜Sutasoma｜塔纳空｜Tanakung
+表行：苏丹｜Sultan｜太公｜Tagaung
+表行：苏丹·阿贡｜Sultan Agung｜泰｜Thai
+表行：泰国｜Thailand｜王圈制｜Circles of kings
+表行：坦杭｜Tam Hang｜旺布里｜Vangbuli
+表行：坦焦尔｜Tanjore｜威查亚拉查沙｜Wijayarajasa
+表行：坦南安｜Tam Nang Anh｜维拉拉查｜Wiraraja
+表行：坦帕利｜Tam Paloi｜维沙里｜Wethali
+表行：特里布婆那迭多跋摩｜Tribhuvanadityavarman｜维苏纳腊(刀揽章)｜Visoun
+表行：特里尼尔村｜Trinil｜维苏寺｜Vat Visoun
+表行：特南蒙鲁塞｜Thnom Mong Kussi｜温孟｜Un Meang
+表行：特威迪｜Tweedie｜文莱｜Brunei
+表行：提罗明罗｜Htilominlo｜文斯洛｜Vieng-Sra
+表行：提婆罗阁｜Devaraja｜翁巴洞穴｜Ong Ba Cave
+表行：同豆｜Dong Dau｜翁克尔｜Wengker
+表行：图固｜Tugu｜乌塔拉｜Udara
+表行：图罗东｜Tulodong｜乌拉哇里｜Wurawari
+表行：土瓦｜Tavoy｜乌戎嘎鲁｜Ujung Galuh
+表行：托斯塔｜Tos-Tak Tangplok｜乌通｜U Thong
+表行：陀罗因陀罗跋摩一世｜Dharanindravarman I｜乌汶府｜Ubon Ratchathani
+表行：瓦丹玛斯｜Watan Mas｜乌枝达｜Ucchitta-Gakkavatti
+表行：瓦贾克｜Wadjak｜乌兹那｜Uzana
+表行：瓦里鲁｜Wariru｜乌兹那娑那｜Uzanathana
+表行：瓦纳吉里｜Wanagiri｜吴哥｜Angkor
+表行：瓦努｜Wanua｜吴哥城（吴哥通、大吴哥）｜Angkor Thom
+表行：万丹｜Bantam｜吴哥寺（吴哥窟、小吴哥）｜Angkor Vat
+表行：万象(永珍)｜Vientiane(Vien Chang)｜吴权｜Ngo Quyen
+表行：吴士连｜Ngo Si Lien｜亚扎底律｜Razadirit
+表行：吾洞｜Nguom｜亚扎丁坚｜Yazathinkyan
+表行：武吉尔山｜Wukir｜央米丁｜Yamethin
+表行：武景｜Vo Canh｜阳士｜Oiov Janse
+表行：勿里洞｜Billiton｜仰光｜Rangoon
+表行：西巴莱(西湖)｜West Baray｜耶婆提｜Yavadvipa
+表行：西亚克河｜Siak｜耶输跋摩二世｜Yasovarman II
+表行：锡当｜Sittaung｜耶输跋摩一世｜Yasovarman I
+表行：夏连特拉｜Cailendra｜耶输陀罗补罗｜Yasodrapura
+表行：遐旺·阿拉克·贝塔塔尔｜Awang Alak Betatar｜夜他｜Mae Tha
+表行：仙人洞｜Spirit Cave｜伊本·白图泰｜Ibn Battuta
+表行：暹｜Siam｜伊里安查亚｜Irian Jaya
+表行：暹粒｜Siem Reap｜伊洛瓦底江｜Irrawaddy river
+表行：暹罗｜Siam｜伊奢那跋摩二世｜Isanavarman II
+表行：香料群岛｜Spice Islands｜伊奢那补罗｜Isanapura
+表行：肖·蓬黑阿｜Ponhea Yat｜依朴｜Ipoh
+表行：新加坡｜Singapore｜义安｜Nghe-an
+表行：新柯沙里｜Singosari｜因德拉｜Indra
+表行：新托克｜Sindok｜因德拉吉利河｜Indragiri
+表行：信第达巴茂克｜Shin Dithapamautka｜因陀罗跋摩二世｜Indravarman II
+表行：信绍布｜Shinsawbu｜因陀罗补罗｜Indrapura
+表行：须文答刺｜Samudra 或 Sumadra｜因陀罗阁｜Intharaja
+表行：逊尼派｜Sunni｜赢陵｜Luy Lau
+表行：巽他｜Sunda｜优陀耶迭多跋摩一世｜Udayadityavarman I
+表行：亚齐｜Acheh｜原始国家｜Pristine state
+表行：越南｜Vietnam｜真腊｜Chenla
+表行：泽亚登卡南当米亚｜Zeyatheinkanantaungmya｜真言乘｜Mantrayana
+表行：扎巴拉｜Jepara｜镇宁｜Tran Ninh
+表行：占卑(占碑)｜Jambi｜芝阿鲁特温｜Ciaruteun
+表行：占婆｜Champa｜芝安屯河口｜Muara Cianten
+表行：占婆补罗｜Champapura｜芝当黑昂｜Cidanghiang
+表行：占特拉巴噶｜Candrabaga｜芝林京｜Cilincing
+表行：章嘎尔村｜Canggal｜芝沙丹尼河｜Tjisadane
+表行：昭巴会銮｜Chao Pak Houe-Louong｜直立人｜Homoerectus
+表行：昭孟丹珊闷｜Chao Muong Dan-Sam-Moeun｜直通｜Thaton
+表行：昭孟肯陶｜Chao Muong Ken-Tao｜制蓬峨｜Che Bong Nga
+表行：昭孟农巴｜Chao Muang Nong-Bua｜智人｜Homosapiens
+表行：昭孟清沙｜Chao Muong Xiang-Sa｜朱文安｜Chu Van An
+表行：昭孟赛考｜Chao Muong Sai-Kao｜竺多般｜Duttapaung
+表行：昭允坎｜Chao Vieng-Kang｜注辇(朱罗)｜Chola
+表行：昭允科｜Chao Viang-Ke｜爪哇｜Java
+表行：召坤努阿｜Chao Khoun-Nheua｜｜

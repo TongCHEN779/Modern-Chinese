@@ -1,0 +1,62 @@
+# Appendix: The Performances of Webster's Plays before 1708
+引诗：Abbreviations used:
+原：Bentley, Gerald E. The Jacobean and Caroline Stage. 7 vols., Oxford, 1941 ff. Chambers, Edmund K. The Elizabethan Stage. 4 vols., Oxford, 1923.
+原：Collier, John P. Memoirs of the Principal Actors in the Plays of Shakespeare.
+原：1846.
+原：Downes, John. Roscius Anglicanus. 1708.
+原：Fleay, Frederick G. A Biographical Chronicle of the English Drama 1559–
+原：1642. 2 vols., 1891.
+原：Genest, John. Some Account of the English Stage 1660–1830. 10 vols., 1832. Lawrence, William J. “The Date of The Duchess of Malfi” in The
+原：Athenaeum. No. 4673, for 21 Nov. 1919, p. 1235.
+原：Lucas, Frank L. The Complete Works of John Webster. 4 vols., 1927.
+原：Malone, Edmund. The Plays and Poems of William Shakespeare. (ed. James
+原：Boswell), 21 vols., 1821.
+原：Nicoll, Allardyce. History of Restoration Drama 1660–1700. Cambridge,
+原：1923, revised ed., 1927.
+原：Reynolds, George F. The Staging of Elizabethan Plays at the Red Bull Theatre
+原：1605-1625. New York and London, 1940.
+原：Stoll, Elmer E. John Webster, Cambridge: Mass., 1905.
+原：Summers, Montague. The Restoration Theatre. 1934.
+表题：1. The White Devil
+表头：Date｜Place｜Company｜Authority
+表行：1. 1609< >1612｜Red Bull｜Queen Anne’s Men｜1612 Q title-page
+注原：1609< >1612：Chambers, III, p. 509.
+注原：>1612｜Red Bull：Reynolds, p. 19.
+表行：2. 1622｜Phoenix｜Queen Henrietta’s Men｜1631 Q title-page
+注原：2. 1622：There seems to be some confusion about this performance, which has been generally taken to be the same as the 1609-1612 first performance. Malone, in his MS note on the fly-leaf of the 1631Q (Bodleian Malone 162[5]), says, “The first Edition was printed in 1612. See it in Vol. 59. M. It was originally (in 1612) played by the Queen's Servants (Queen Anne) who are mentioned in the present title-page, but the Phoenix Theatre in Drury Lane was not then built. They then played at the Red Bull, 1 believe". But the Queen's Servants mentioned on the 1631 title-page were Queen Henrietta's, who revived the play c. 1622, a date first suggested by Fleay, II, p. 271. See also Lucas, I, p. 195.
+表行：3. 2 Oct. 1661｜Vere St.｜King’s Men｜Pepys (Wheatley, II, 114)
+注原：Oct. 1661：I follow Pepys and not Downes here, because I suspect that they were referring to the same performances. Downes, p. 9, gives “Vittoria Corumbona” under the "Principal Old Stock Plays” in the repertoire of the King's Men. As he earlier mentioned the new house in Drury Lane, the position in which the play is put might lead one to believe that it was acted after the Theatre Royal in Drury Lane opened on May 7, 1663. But Downes, who gave the opening date mistakenly as “Thursday in Easter Week, being the 8th, Day of April 1663" (p. 3), was bad with dates. Besides, many of the old plays he listed here had been performed at the Vere Street theatre before 1663, as well as in the later Drury Lane house. Thus, The Scornful Lady was seen
+表行：4. 4 Oct. 1661｜Vere St.｜King’s Men｜Pepys (Wheatley, II, 116)
+表行：5. 11 Dec. 1661｜Vere St.｜King’s Men｜Herbert (Adams, p. 117)
+注原：p. 117)：by Pepys on Nov. 27, 1660, and again in January and February, 1661. Shakespeare's Merry Wives of Windsor, listed together with The White Devil here, was acted on Nov. 9 and Dec. 5, 1660, as well as on Sept. 25, 1661. The Jovial Carew, Philaster, The Merry Devil of Edmonton, all in the same group, had all been acted before 1663, at the old Vere Street theatre, by the King's Servants.
+表题：2. The Duchess of Malfi
+表头：Date｜Place｜Company｜Authority
+表行：1. 1613｜Globe & Blackfriars｜King’s Men｜1st actor’s list in 1623Q
+注原：1. 1613：Bentley, I, p. 132; Chambers, III, p. 510, “1613–1614”; Lawrence, p. 1235, “between Feb. 1613 and Nov. 1614".
+表行：2. ? 1617｜Globe & Blackfriars｜King’s Men｜(Lucas, II, 5)
+注原：II, 5：This performance is however not borne out by any actor's list. See also Chambers, III, pp. 510–511, where he mentions Stoll's quotation from Busino, which he thinks “appears to show that the play was on the stage at some date not long before Busino wrote on 7 February 1618”.
+表行：3. 1622｜Globe & Blackfriars｜King’s Men｜2nd actor’s list in 1623Q
+注原：3. 1622：Collier, p. 204, “. . . revived, perhaps in 1622”; Bentley, I, p. 132, “1619–1623”.
+表行：4. 26 Dec. 1630｜Cockpit-in-Court｜King’s Men｜Folger MS 2068. 8 cited Bentley, I, 28
+表行：5. 30 Sept. 1662｜Lincoln’s-Inn-Fields｜Duke’s Men｜Pepys (Wheatley, II, 348)
+表行：6. 26 Nov. 1668｜Lincoln’s-Inn-Fields｜Duke’s Men｜Pepys (Wheatley, VIII, 165)
+表行：7. 1676｜Dorset Garden｜Duke’s Men｜Actor’s list in 1678Q
+注原：7. 1676：Summers, p. 217.
+表行：8. 13 Jan. 1685/6｜Whitehall｜United Co.｜Royal Warrant dated 15 May 1686 cited Nicoll, p. 312
+表行：9. 22 July 1707｜Haymarket｜Queen’s Men｜Actor’s list in 1708Q
+注原：July 1707：Genest, II. p. 374.
+表题：3. The Devil’s Law-case
+表头：Date｜Place｜Company｜Authority
+表行：1. 1620｜Red Bull｜Queen Anne’s Men｜1623Q title-page
+注原：1. 1620：For date, I follow Lucas, II, p. 216. But Fleay, II, p. 273, suggests, “the true date 1610”. Bentley, I, p. 174, “after 1615".
+注原：1620｜Red Bull：Reynolds, p. 21.
+表题：4. Appius and Virginia
+表头：Date｜Place｜Company｜Authority
+表行：1. —1639｜Cockpit, Drury Lane｜Beeston’s Boys｜Lord Chamberlain’s records cited Malone, Var., III, 159
+注原：1. —1639：Different dates have been suggested. Thus Lucas, III, p. 130, “1625–1630”; Chambers, III, p. 508, “c. 1608”. But if the players were Beeston's Boys, the performance could not have taken place earlier than 1637, when the Company was first formed. The title-page of the 1654Q does not give any information about performance.
+注原：Drury Lane：There is a remote possibility that the place was Red Bull. See Reynolds, p. 18.
+表行：2. 12 May 1669｜Lincoln’s-Inn-Field｜Duke’s Men｜Pepys (Wheatley, VIII, 322)
+注原：VIII, 322)：Pepys, however, called it “The Roman Virgin”. Downes, p. 30, notes probably the same performance. The title-page of the 1679 reissue says, “Acted at the Dukes THEATRE under the name of THE ROMAN VIRGIN or UNJUST JUDGE".
+表题：5. A Cure for a Cuckold
+表头：Date｜Place｜Company｜Authority
+表行：1? ?｜?｜?｜Kirkman’s title-page of the 1661Q, “As it hath been several times Acted with great Applause”.

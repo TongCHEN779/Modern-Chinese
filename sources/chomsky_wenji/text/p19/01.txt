@@ -1,0 +1,156 @@
+# 术语索引
+原：问题(problem)1，2，378
+原：奥秘(mysteries）1，2，8，19, 20, 172, 378
+原：认知结构(cognitive structure)1, 2, 3, 6, 7, 18, 20,21, 22, 23, 24, 25,26, 31, 33,38,59,77, 81, 440
+原：初始态（initial state）1，7，8, 10, 16, 33, 34,170, 196, 215, 274,278, 424, 533, 553,561, 579
+原：恒定态（steady state）2，3，6, 7, 8,22,23,31,
+原：最终态（final state）2，6，7，24, 25, 36
+原：语言知识（language knowledge) 2, 6, 9, 24, 26,27, 28, 78, 417
+原：语言系统（language system）3, 33, 63
+原：常识(common sense) 3，6,7, 8, 18, 20, 22, 24,26, 28, 30, 41, 78, 80
+原：普遍语法特征（universal grammar features) 6
+原：特定进化适应（evolutionary adaptation)7
+原：普遍语法(universal grammar)10,16,17,18,22,26,27,31,33,34,38,40,61,63,64,65,66,70,75,77,78,101,170,276,336,341,342, 348,397,428, 468,482,534
+原：评价程序(evaluation procedure)
+原：学习理论（learning theory）11, 16, 20, 21, 22,33, 62, 67, 69, 71, 72
+原：转换语法（transformational grammar) 11, 317
+原：天赋共项(innate universals)17
+原：语言学习理论（language learning theory) 18
+原：先天认知（innate cognition）27
+原：知识（knowledge）28
+原：语言共项（language universals）63, 64,65, 66, 70
+原：先天语法（innate grammar）75
+原：语言心理学（language psychology) 83
+原：认知心理学（cognitive psychology) 84
+原：生成语法理论（generative grammar theory) 85
+原：行为主义（behaviorism）85，118, 447, 448
+原：心理实验（psychological experiment) 86
+原：实验心理语言学（experimental psycholinguistics) 86
+原：韵律学（prosody）86
+原：语言能力（language competence) 87, 343, 462
+原：语言运用(language performance)87
+原：语言能力模型（language competence model) 88
+原：视觉系统（visual system）89
+原：生成语法（generative grammar）90, 104, 126, 276,277, 418
+原：语言神经学(neurolinguistics)91
+原：大脑侧翼化(brain lateralization)91
+原：社会语言学（sociolinguistics）91
+原：马克思政治经济学（Marxist economics) 95
+原：功能主义（functionalism）97, 119
+原：语言哲学(language philosophy)99
+原：普遍语法理论（universal grammar theory) 101
+原：可获性理论（learn ability theory) 101
+原：经验主义（empiricism）103，107,115,122,123
+原：人类行为（human behavior）104
+原：人工语言(artificial language)105
+原：模型理论语义学（modeltheoretic semantics) 107
+原：理性主义（rationalism）111，118
+原：心身二元论（mind/body dualism) 115
+原：归纳法（induction）116
+原：语法自立(grammar autonomy)117
+原：哲学研究(philosophical study)118
+原：种族主义（racism）125
+原：唯心论(idealism)126
+原：唯物主义（materialism）126，182
+原：结构主义者(structuralist)129
+原：语言获得(language acquisition)130, 142, 337, 349
+原：行为科学(behavioral science)131
+原：形而上学（metaphysics）132
+原：认知革命(cognitive revolution)132, 276, 293, 580
+原：日常语言(common language)134
+原：刺激贫乏(poverty of stimulus)138
+原：统一性问题（unification）140
+原：语言官能（language faculty）146
+原：科学构建能力（science-forming capacity) 147, 171, 172,219,442
+原：新经院主义(neo-scholasticism)148
+原：周遭世界（umwelt）154
+原：笛卡儿主义者（Cartesian）169, 173, 174
+原：进化认识论（evolutionary epistemology) 169
+原：认识论自然主义(epistemological naturalism) 169
+原：语言机能（language faculty）170, 349, 351, 359,376,4433, 448, 452,465, 468, 471, 472,476, 482, 533, 492,489
+原：形而上学自然主义(metaphysical naturalism) 170, 175,182
+原：伦理科学（ethics science）181
+原：结构概念(structural concept)186
+原：二元论（dualism）186，194，195, 196, 199
+原：共同语言(common language)193
+原：连通主义（connectionism）197
+原：神经网络理论(neuro-network theory) 197
+原：消除性物质主义（reductive materialism) 198
+原：语言器官（language organ）274, 578
+原：语言使用（language use）287
+原：语义特征（semantic features)287
+原：语音表征（phonetic representation) 298
+原：语义表征（semantic representation) 298
+原：形式特征（formal features）304
+原：移位属性（movement feature) 306
+原：基础规则（base rules）316
+原：普遍语义学(general semantics)317
+原：内化的语法(innate grammar)324
+原：第二语言获得（second language acquisition) 327
+原：第二语言的学习者（second language learner) 328
+原：第一语言获得（first language acquisition) 329
+原：普遍性（universality）336
+原：可能的语言(possible language)325,336
+原：内省（retrospection）339
+原：原则（principle）349
+原：参数（parameter）349
+原：柏拉图问题(Plato's problem)349
+原：笛卡儿问题(Descartes problem)350, 351, 361
+原：不确定性（indeterminacy）379
+原：翻译的不确定性(indeterminacy of translation) 386
+原：生物禀赋(biological endowment)400
+原：触发和定型作用（triggering and shaping functions)400
+原：定型作用（shaping function）400
+原：触发作用(triggering function)401
+原：认知官能（cognitive faculty）409
+原：语法（grammar）417
+原：生成（generation）418
+原：递归（recursion）419
+原：语法能力（grammatical competence) 421
+原：语用能力（pragmatic competence) 421
+原：个别语法(individual grammar)428
+原：信念系统（belief system）25，26, 28, 72,440
+原：解释性理论（explanatory theory) 442
+原：田野语言学家（field linguist）447, 448, 454, 455,457, 465, 466
+原：内在假设（innateness hypothesis) 472, 515
+原：内部表征(innate representation)476
+原：1-语言（1-language）478，479, 480, 481, 482,491,4492, 495, 497,498, 512, 516, 522,523, 524
+原：认知机能（cognitive faculty）525
+原：认知科学（cognitive science）526,561
+原：机械论哲学（mechanical philosophy) 203, 208,527
+原：新学亚里士多德派（neo-Aristotelian) 528
+原：还原（reduction）201，531
+原：语言器官（language organ）533, 578
+原：语言获得机制（language acquisition device) 184,275, 533, 579
+原：推导性（derivational）535
+原：表征性（representational）535
+原：屈折形态学（inflectional morphology) 540
+原：C-R 理论（C-R theory）550,551, 555, 573
+原：索绪尔语言学（Saussurean linguistics) 553
+原：民众心理学(folk psychology)554
+原：路径理论（path theory）556，557
+原：公共语言（public language）556,559
+原：PF界面（PF interface）563
+原：LF表征（LF representation)563
+原：C-R 系统（C-R system）550, 567
+原：波尔—罗瓦雅尔语法（Portroyal grammar) 274,578
+原：解释充分性（explanatory adequacy) 581, 583
+原：描写充分性（descriptive adequacy) 582, 583
+原：最简方案（minimalist program) 584
+原：界面(interface）299，541，584
+原：深层结构（deep structure）316,584
+原：表层结构(surface structure)315,584
+原：原则与参数理论（principle and parameter ) 540,582,585
+原：异置特征（displacement features) 587
+原：隐性移位（covert movement）589
+原：自然主义（naturalism）204
+原：算术室（arithmetic room）.209
+原：内在语言(innate language)216, 217
+原：结构依存(structural dependency)218
+原：运算程序（computational procedure) 217
+原：词库（lexicon）217，540
+原：内在主义（innatism）126，234,293,485,523,524
+原：语言机能(language faculty）274
+原：语言获得的逻辑问题（the logical problem of language acquisition) 279
+原：心智/大脑（mind/brain） 307
+原：移位（movement）308

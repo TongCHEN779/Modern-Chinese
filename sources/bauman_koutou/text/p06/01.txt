@@ -1,0 +1,123 @@
+# 民俗表演的符号学
+原：贝弗莉·斯道杰[2]　理查德·鲍曼
+注原：本文原标题为“The Semiotics of Folkloric Performance”，载于《符号网络1987年卷》(The Semiotic Web 1988. Eds. Thomas A. Sebeok and Jean Umiker-Sebeok, 1988, pp. 585—599. Berlin and New York: Mouton de Gruyter)。本文的翻译得到了鲍曼教授和Mouton de Gruyter出版社的授权，特此致谢。——译者注
+注号：[2]贝弗莉·斯道杰(Beverly Stoeltje)，印第安纳大学人类学系教授，兼任民俗学与音乐文化学系、传媒与文化系教授。其研究涉及民俗学、非洲研究、美国研究、符号学研究等诸多领域，研究的兴趣主要集中在文化表演、性别研究、民间节日等方面，主要著述有《全球化舞台上的选美王后：性别，竞赛与权利》(1995)、《阿山提人的王后：女性权利研究》(1997)、《权利与仪式类型：美国的牛仔竞技表演》(1993)等。——译者注
+
+# 一　引言
+原：在符号学的发展中、特别是在索绪尔[3]以来的传统中，民俗占有十分重要的地位(Bauman 1982;McDowell1985)。在相当长的时期中，民俗的符号学研究所强调的重点一直放在对民俗事象——主要是文本——的形式或结构的分析上。不过，这种情况在过去的十五年间发生了一定程度的变化，对民俗的探讨从完全以文本为中心的视角转向了以表演为取向(performance-oriented)的研究思路。在民俗的表演研究方面，已经至少形成了两种主要的方法，二者都是在符号学的意义上建构起来的。第一种方法，主要植根于俄国形式主义和布拉格学派结构主义的学术传统，集中关注的是口头表演的诗学(poetics of oral performance);第二种，源于迪尔凯姆[4]、凡·根纳普[5]和简·埃伦·哈里森[6]的传统，主要关注文化表演的符号学(semiotics of culturalperformance)。下面对这两种方法分别加以介绍。其中，作为表演的言语艺术(spoken arts)部分由鲍曼来论述,斯道杰则负责介绍文化表演。
+注号：[3]费尔迪南·德·索绪尔(Ferdiand de Sausure,1857-1913)，瑞士语言学家，现代语言学的重要奠基者，也是结构主义的开创者之一，被誉为现代语言学之父、结构主义的鼻祖。由他的学生巴利和薛施蔼在他去世之后根据同学们在他课堂上的笔记整理成的《普通语言学教程》一书，是索绪尔的代表性著作，集中体现了他的基本语言学思想，对20世纪的现代语言学研究产生了深远的影响。同时，由于其研究视角和方法论所具有的一般性和深刻性，书中的思想成为20世纪重要的哲学流派结构主义的重要思想来源。——译者注
+注号：[4]埃米尔·迪尔凯姆(Emile Durkheim,1858—1917)，国内或译为杜而干、杜尔克姆、涂尔干等，法国著名社会学家，与马克思和韦伯一起，并称为社会学的三大奠基人。其学术研究领域广泛涉及哲学、宗教学、伦理学、人类学和社会学等，对西方思想界有巨大影响。其重要著作有《社会学方法论》(1895)、《社会分工论》(1893)、《自杀论》(1897)、《宗教生活的基本形式》(1912)等。——译者注
+注号：[5]阿诺德·凡·根纳普(Anold Van Gennep，1873—1957)，法国民俗学家、民族学家，被认为是法国民俗学的奠基人。他的代表作《通过礼仪》(1909年法文版，1960年英译本)是民俗学、人类学领域有关仪式研究的奠基性著作，至今在相关问题的研究中具有重要参考意义。者注
+注号：[6]简·埃伦·哈里森(Jane Ellen Harrison,1850—1928),英国古典学、语言学和女性主义研究的开拓者之一。她与同时代的几位重要学者一道，创立了现代希腊神话学，是曾在西方人类学、民俗学和神话学等领域盛极一时的“神话一仪典学派”的代表人物。同时，她最早采用19世纪考古学的发现来研究希腊宗教，为以后这一领域的研究确立了一种典范。其主要著作有《希腊宗教研究导论》(1903)、《异端与人性》(1911)和《古代艺术与仪式》(1912)等。——译者注
+
+# 二　作为表演的言语艺术
+原：表演[7]这一概念在有关语言的各种研究方法中已经十分引人注目——在有些方法中它是相关的(related)或趋同的(convergent)，在其他方法中则有着显著不同的定位。例如，在转换生成语法(transformational generative grammar)中，表演是“在具体情境中对语言的实际使用”、是“自然的言语”(Chomsky1964:4)，它是作为同语言能力或潜在语法知识相对立的因素而提出的一个术语。言语行为理论(speech act theory)主要关注表述行为(performative)，例如“许诺”(promise)这一类动词，其中言说即等于行动(Austin 1962)。而在言说民族志当中，从这种语言人类学方法首次出现以来，表演——就其作为在情境化的社会生活行为中语言的社会运用这一意义而言——已经成为一个基础概念(Bauman 1987)。所有这些有关表演的观点，尽管在各自赋予表演的意义程度方面具有根本的差别，却都认为表演同使用或实践有关。转换生成的语言学认为表演是属于语言学理论之外的内容，而言说民族志则把表演置于关注的中心。
+注号：[7]作为语言学的术语，performance主要是指语言的实际应用，因此在汉语语言学中被译为“语言运用”，而不是“表演”。为了统一，也为了避免误解，我们在全书中把performance一律译为“表演”。但需要指出的是，本书、特别是本文在介绍语言学的相关观点时提到的performance，指的就是语言运用，而表演理论也正是在这一层意义上来借鉴语言学的相关成果。——译者注
+原：以表演为中心的民俗学，是在与言说民族志的密切关联中发展起来的。它采用了表演的概念，来实践一种有效的、建设性的结果，即超越注重事象的、以文本为中心的传统民俗研究视角，而朝向种对于各种民俗形式（folklore forms）在社会生活中的功能的理解(Ben-Amos and Goldstein 1975; Paredes and Bauman 1972)。但是口头民俗的研究者也对表演更为显著的方面予以了关注，集中探讨这一术语所传达的艺术性因素(Bauman1977)。在其艺术意义上，口头表演可以被视为一个格外显著的言说方式，它建立或表现了一个特殊的阐释框架(Bauman 1972:222; Goffman 1974),正是在这个框架中，言说行为(act of speaking)才能够被理解。
+原：在表演的上述这层意义上，言说行为作为一个符号(sign)被加以展示和客观化，并在一定程度上从其语境背景中提取出来、由观众进行自由而仔细的观察。因此，表演要求对于言说符号(spoken sign)的特别注意和高度觉晓，同时允许观众以特别的热情来仔细观察表演和表演者。表演既使得言说者承担着交流的责任，也为观众分派了评价表演者达成表演的相关技巧与有效性的责任。
+原：表达的技巧和有效性可能成为任何表达行为(act of signification)中关注的焦点，就这一点而言，表演的潜力是始终存在的。那么，由此可以说，表演的突出特点是具有一种变异的属性(variable quality),并在交流行为的多种功能中或多或少占有相对支配的地位(Jakobson 1971)。与交流的其他功能——指称功能(Referential)、寒暄功能(Phatic)、意欲功能(Conative）或任何别的功能(Jakobson 1960)——相比，表演的相对支配性将取决于表演者在展示交流技巧和有效性方面对观众所承担责任的程度。在一个连续统一的范围(continuum)内，它可以包含从连续的完整表演(Hymes 1974)到短暂的突破性进入的表演(Hymes1975)——即对表演功能的瞬间的接触(参看Mukařovský1970)——的所有内容。
+原：作为展示言说行为内在属性的框架，表演概念的整合性体现在这一框架得以完成或标定(Goffman1974)的方式。从经验上来说，这里的关键问题是在一个特定的言语共同体中用以传达元信息(metamessage)——即“这是表演”——的一套符号学资源(semiotic resources)。这些资源中已被普遍证明为表演的标定要素(keys)的是：(1)特殊的框架套语(framing formulas)，例如“从前”和“从此他们过着幸福的生活”；(2)形式上的方法(formal device)，比如节奏、语法上的平行结构(grammaticalparallelism)、格律(meter)和表现激烈情感的声音(taking on voices)等；(3)特殊言说风格(styles)的应用；(4)比喻性的语言；(5)求诸传统；(6)为表演而预留的专门的场景；乃至(7)对表演的否认，如“我不习惯于……”。必须强调的是，以上这个目录只是列举性的，而不是一个完整的清单；其目的是为了从经验上确定在特定文化与社会语境以及特定言语共同体中用来标记(signal)表演的符号资源群(constellation)。而上述任何一种方法，无论它多么经常和普遍地被用作表演的标定，在特定情境中都不能自动成为关于表演的表征(index)。对表演的否认有时可能真的是表示不愿承担表演的责任；平行结构可能只是为了在讲话者难以想起下文的情况下充当保证言语流畅进行的内聚手段(mechanism of cohesion);某种通常被表演的口头形式可能会变成对较早的表演的一种报道，其中并没有对当前承担责任这一作为判断表演的标准的因素，等等。这里就需要对言说行为在其所有的形式与功能的复杂性——也即其所有交流的和元交流的成分之间在形式一功能关系方面的情境化互动——当中进行分析性的理解。
+原：像所有的交流一样，口头表演是情境化的——其形式、功能和意义都植根于由文化所规定的背景或事件中，这些背景或事件为行动、阐释和评价确立了富有意义的语境(Bauman 1986a; Jakobson 1960)。在表演民族志中，表演事件已经取得了与作为描述和分析基本单元的文本相接近的地位，它通过关注表演在社会生活中的实际施行，来表现用以理解作为社会行动的口头民俗的最具体可行的经验性框架。
+原：表演事件研究的首要任务，是要用在背景、制度性语境、引发表演的时机原则或其他任何因素方面，既同地方的理解相一致又与手头分析的问题相关联的方法，来确认这些事件本身。表演事件的结构是各种情境化因素系统互动的产物，这些情境化因素包括(但并不限于):参与者的身份与角色；表演中运用的表达方式(expressive means);社会互动的基本原则、规范、表演的策略(strategies)及阐释与评价表演的标准；以及构成事件梗概(scenario)的系列行动。
+原：就文化的每一个方面来说，表演事件的组织(organization)是可以进行一般化、标准化的民族志描写的。但是尽管传统表演事件的民族志构架进行的是标准化、均质化的描写，所有的表演却并不是完全一致的，而一个人想要了解的，既包括所有表演共有的一般结构，也包括每个表演事件的独特属性。每一个表演都会具有唯的、新生的一面，特殊环境所引发的结果在其中发挥着重要作用就此而言，事件并不是预先决定好的表演的模板(template)，而是情境化的社会交往的成果，在其中结构与惯习能够为可能选择的范围提供先例、预期或指针，但其中选择的可能性、参加者的目的与能力，以及事件本身新生的演变，都会导致变异性。在表演当中，事件的结构、口头文本及其意义，以及社会关系与社会互动的结构，都是新生的。我们在这里并不是要抛弃集体的、公共的(communal)、惯习的——这些在民俗符号学的经典著作中得到格外强调的因素(Bogatyrev and Jakobson 1982);相反，而是要使个体的、创造性的因素在情境化行动的语境所体现的辩证关系中，开始具有与传统相等的价值。
+原：这里所概括的有关表演的研究方法，已经被证明在诸多研究领域当中有用，它有助于把设计成表演的口头形式的演出和其他的表达模式——例如报告、戏剧、引用、模仿等——区分开来。此外，它不仅十分注意言说艺术在形式上的技巧与范式以及标定表演框架的形式手段，对制度性结构中口头表演的社会范式与功能，也予以了密切关注。这些制度性结构，例如婚姻协商、法律辩论、政治事件、仪式惯例等，作为更大的有关结构一功能关系的民族志调查项目的组成部分，是言说艺术得以为劝说、权力、快乐和社会经验的普遍强化等发挥作用的途径。另外，对口头表演的所有形式复杂性的研究，已经以这样一种方式，减少了有关书面呈现的口头民俗的疑问：它不只是仅仅记录表演文本在语言上的形态，而且注重其他的形式特征和模式法则(patterning principles),例如节律(prosodic)、辅助语言、身势语(kinesic)，等等。民族志诗学的目的，就在于以一种揭示被表达文本基本形式特征的方式在书面上呈现文本，也就是一种笔迹学式(graphological)的展示方法(Hymes1981;Tedlock 1983)。最后，值得指出的是，我们在这里围绕口头民间文学所概述的有关表演的研究方法，其概念和洞察力已经富有成效地延伸到了其他意义体系的研究领域，例如音乐、荣誉和性别等(如Bauman 1986b;Béhague 1984; Herzfeld 1985)，为探索能够把这些不同意义系统连接到更大的符号系统的结构与关系，开启了新的路径。
+
+# 三　文化表演
+原：在分析焦点和标准上同个人口头艺术家的表演迥然相异的，是另外一种长期吸引民俗学者研究兴趣的表演现象，也就是节日、仪式、典礼(ceremony)或奇观等被米尔顿·辛格称作文化表演的一类公共展演。在这些事件中，一种文化处于既为了其自身又为了外来者而被封装、上演和加以展示的状态。每个表演都构成了一个不连续的复合事件，其特征因素包括确定的时间跨度、活动的组织程序、表演者、观众、地点和特殊场合(Singer1972:71)。通常十分迷人的是，这些表演都集中在社会群体经验当中的某个突出主题上，例如季节、职业、民族、历史事件、宗教关怀或运动竞技等。作为表演关注的中心，这种主题将为许多表达活动(expressive activities)提供象征资源。因此，在多种不同的表演背景中，一条河流、一位首领、一个圣人、一则故事、某种谷物或者某个动物，都能够转化为交流的载体(Smith 1975;Stoeljie 1987)。
+原：以表演为中心的方法，可以让我们在不否认每种表演形式与不同的特性及其在不同区域展示出的巨大文化变异的前提下，看清这一范畴中各种事件的共同特征。这些事件被用来完成大规模的、通过多种符码(code)和途径(channel)而进行的交流，其共同特征中最为基本的一个，我们可以称之为“经验框架中的转换”(shift in the frame of experience)。在文化表演的研究方面，有的研究模式认为文化表演是一种从世俗到神圣的转换，有的赞成关于工作与游玩或休闲的区分，也有的对凡俗（mundane）与神秘（mystical）加以分别(Durkeheim 1965;Harrison 1963;Turner 1969;Van Gennep 1960)。尽管对这一现象的陈述各有不同，但相关研究始终注意到，文化表演会把它的神秘性加以神化，让人沉迷，甚至有时使人畏惧，却很少不去制造这种神秘性。要制造这种神秘性，牵涉到从日常符号系统到表演符号系统的框架转换，这一框架转换可以通过对相关特定文化的戏剧性、象征性展演，把经验与意识形态编织在一起。表演的符号学能够把熟悉的转化成特殊的，并且为它赋予有关社会和宇宙观的信息(Abrahams 1977; Eco et al. 1984; Leach 1976)。
+原：文化表演为一个社区的个体成员提供了特定的机会，使他(她)或者可以担当不同于日常生活的特殊表演角色，例如演员、入会仪式的接受者(initiand)、竞赛者、庆祝活动的参加者、音乐家或舞蹈者等，或者可以获得对日常生活中的自我更强、更深的确认。文化表演所强调的重点，就是这些角色的扮演，就是社会性的实践及这种实践的重复(social-doing and redoing)。与构成事件象征性焦点的概念相结合的角色，创造了可表达的观念和可展演的阐释，从而为个体提高自我意识、强化社会认同建立了机会，特别是当表演中首要的符号载体是人类自己的时候(Singer 1984)。
+原：承认演出中作为符号的自我的首要地位，就确立了同戏剧性的第一个纽带。这样，表演者为了完成表演事件而实际上演和重复上演的内容，就是从结合起来表达特定主题和信息的多组戏剧性元素中选择出来的。对这些主题以及运用它们来创造表演事件最终结果的原则加以确定，就构成了表演分析当中的主要因素。那么，从广义的角度来理解，一个文化表演可以通过下列各类戏剧性的交流元素、按照它们在文化上的定义来加以说明：1.场景(scenes)及其构成；2.运用的形式与文类；3.大量的符码(codes)。
+原：每个场景，不论它是一组包含在更大事件中的仪式、一项竞赛、一段舞蹈，或者是其他多种可能在全部表演事件中同时发生的类型之一，其本身都具有独立表演单元的资格。尽管每个场景都是处于某个特定的地点，有开始和结束，也有明确的目的，但它却是按照表达性的形式和文类——如音乐、史诗、戏剧、典礼等——在文化中的表演来利用它们的语料库。由于这些表达的载体代表着文化的风格、关注焦点和兴趣，它们把表达性元素组织成了审美的结构，并通过这些结构传播着事件的主要信息。这些基本的表达元素可以理解为符码——即那些包括了事件、空间、食物、服饰、运动、声音、光线等的符号系统(sign systems)，它们存在于所有的人类社会当中，通过各种官能来影响交流并因此使参加者能够进行理解和阐释。其中，有些符码值得给予特殊的有关文化表演的关注，因为它们是作为表演本质因素的框架转换中的核心；其他的则可能在一个特定的表演或表演系统中属于次要因素。下面选择介绍些例子。
+原：第一个需要考虑的问题，是有关时间本体(temporal reality)或时间(time)的处理。首先，文化表演属于在时间上有限定的事件，即从时间中截取的一段时间。进一步来说，许多类型的文化表演，都利用周期性和节奏来确立自己在历法中恒常的位置，而历法则掌握了与表演本身有关的基本原理，例如月亮的周期、季节的变化，或者某个历史事件等。因此，时间运转为文化表演提供了存在的理由，使个体受到社会群体的束缚，同时二者又一起为宇宙和永恒运动的力量所支配，而不受任何人为力量的制约。此外，这种周期性还发挥着以意义瞬间来点缀人类生活的功能。由于其不断的演变，时间也起着维持一年又一年进行的生活的连续性的作用(Ivanov 1973;Leach 1979)。
+原：当过去、现在以及有关未来的暗示相互碰撞之时，时间在表演本身当中又呈现出另外一种维度(Cox1969)。文化表演是从传统当中建构起来的，人们所了解和熟悉的内容连接起了现在和过去，而新鲜、相异的内容也必须被整合进来，以确保表演的魅力和激情。而且，文化表演提供了一个承认和反映社会地位与境况的时机，以及创造新的社会关系的机会。
+原：表演的环境或空间(space)，也是框架转换的基本组成因素，因为这些表演总是发生在专门设计的地点。在有些情况下，建筑、舞台、体育场或其他各种建造起来的环境，都是专为表演创建并专供其使用的；而在另外一些情况下，文化表演是通过把主要街道或广场之类的日常空间规定成混合人群、跳舞、提供食物、演奏音乐、举行仪式或进行比赛的场地，来把普通的空间转化为表演空间。这些特定活动举行的地点，通常都有明确标志，以便其空间布置能够为参加者显示更多有关正在发生什么以及如何参与的信息。所以，被特别规定和标示的空间对于表演信息的传递具有强大的影响，但由于这些空间实际上属于表演的环境，它们作为表演符号学基本组成部分之一的属性又往往容易被忽略。
+原：食品和饮料，在文化表演中更加显而易见同时对参加者有着明显影响，它们也具有作为完整规模的文化表演基本符码的资格。味觉符码可能会被语境化为特殊种族或节日的食品的盛宴，或者，食品和饮料可能只是用来随意消费，但在任何情况下，每当个体食用与文化传统相关的特殊食物时，他们都会在象征意义上咽下与确定的社会认同相关联的共鸣性物质(Douglas1984)。
+原：声音(sound)和运动(movement)渗透在表演环境当中并允许人们以多种多样的形式——从静静的观察与聆听到激烈复杂的运动与喧闹——来进行参与。不仅声音与运动被组织进我们所认可的音乐和舞蹈当中，而且打击乐器也在许多文化表演中扮演着重要的元交流角色(metacommunicative role)，钟、鼓和其他的打击乐器，还有焰火，都被广泛用来标记种种过渡(transitions)(Needham1979)。运动当然能够被组织进我们所了解的舞蹈形式中，但它在体育项目和其他戏剧性的形式中也同样会发挥强大的功能(Royce 1987)。
+原：视觉符码对于表演具有十分强大的影响。例如颜色和图案，是对信息进行编码以及引起回应的极为重要的载体。对于灯光——篝火、蜡烛、火炬、焰火等——和黑暗的处理，具有突出和强化表演事件的作用。而颜色和图案还为各种物品赋予了形态，使之成为在戏剧性表演中所使用的服装和面具形式以及其他各种象征物品。
+原：自始至终编织在整个表演肌理（texture）当中的是各种口头符码。这些符码可能采用从祝词到神话讲述再到演讲术的各种正式言语文类的形式，通过这些形式，表演中的社会关系能够在口头上得到构建和协商。不过，在作用于不同场景之间的空隙里的社会互动当中，非正式的口头文类也有着广泛的应用。
+原：在文化表演当中，构成表演的符码、形式和文类有着无尽的变异，但确定一个相对有限定的、这些大规模展演最为基本的场景的范围，还是有可能的。首先要考虑的，就是仪式(无论是神圣的还是世俗的)，它可能是最不易于明白又最让人感受深刻的场景之一；或者，它可能会体现为完整的文化表演。也许，只有少数被选定的人才有资格接近仪式表演，也许，仪式会吸引怀着特殊兴趣的个人，也许，整个社会都会被卷入其中；但无论如何，仪式都将导致一种转换，不管它涉及的是死亡、祖先、丰产(fertility)还是对于表演王后的加冕礼(Nketia 1976;Stoeltje1983)。
+原：戏剧(drama)和竞赛(contest)通常会表现构成一个文化表演的最核心、最大、最为公众化的场景。通过民间戏剧、体育比赛、运动会和各种竞赛，深植于群体经验中的张力与社会冲突能够得到表达。这些表演，依赖社会经验和那些控制着表演的力量，可以从根本上巩固社会秩序、引起变化，或促发巨大的变革(revolution)。戏剧性展演频繁地采用服装与面具，从而为角色担当与转换以及对一系列行为的扮演提供了可能(Bogatyrev 1971;Oguibenin 1975)。化妆会直接产生象征的、隐喻的结果，使得对情感的展演、对宗教人物的体现，以及对规范和意义的颠倒等选择成为可能。那种经常产生的范畴(category)混乱会质疑现状并促进探索与创造性，或者受表演的性质决定，它也许又会导致同超自然的或放肆的行为之间可能的交流。
+原：盛宴(feast)把人们聚集在一起来品尝美食、开怀畅饮，因此味觉符码被制造成了事件，来传递关于群体的被选择的信息。借助对食物和饮料的选择以及提供和食用这些饮食的方式，人们通过共餐(commensal)活动结合成了群体。你和自己正在食用的食物是同一的；通过象征性地咽下引发共鸣的物质，庆祝活动的参加者们为自己赋予了编码在那些物质当中的特殊意义。
+原：比较大的表演事件能把这些场景和其他因素成功设置为一个复杂的程序化整体。尽管有的文化表演是按照一个预定计划进行而有的似乎并非如此，每个表演却都将遵循一个范式，这个范式在不同的场合会有一些变化，但如果没有充足的原因，这种变化不会太大。在这一复合性活动的组织过程中，尤其重要的是开始和结束的场景。虽然这些因素包括的内容十分多样，但一般来说，表演往往是通过游行(parade)、队列(procession)或典礼来正式发动的，并且它会发生在特定的时间和地点。此外，它将展示一个群体的社会结构或至少是其片断，同时，它通常还将加强群体所拥有的主导价值观。在较大表演事件的进行过程中，活动可能会朝着混乱无序发展，也可能会导向一个正式的结局，但不论怎样，运动总是趋向于增加参与的强度，趋向于一个确定的时刻——在这个时刻，整个活动要么停滞，要么爆发为自发的声音与运动，而参与者则或者是骤然分离，或者是变成一个暂时的统一团体之后再逐渐散开。
+原：通过这一系列符码、形式和场景，一个社区就可以建构文化表演，并为个体创造机会，使他们得以巩固社会认同、遭遇神秘的艺术行为(esthetic behavior)或加强对这种行为的认识。当经验框架转而强调高度象征性的、多维的交流，而不是平实单一的有关日常生活和生存必需品的形式之时，形式上的方法和转换的原则就会被加以采用，来促使不同的部分开始运转并为它们赋予意义。这些方法和原则把平常的或非凡的经验转化为有意义的符号(signs）和信息(messages)，通过这些符号和信息，群体能够上演、展示和解释社会经验(Bakhtin 1968)。这些有关转换与意义的原则，包括重复(repetition)和变异(variation)、隐喻(metaphor)和转喻(metonymy)、压缩(condensation)和夸张(exaggeration)、并置(juxtaposition)和颠倒(reversal)、增扩(increase)和选择(selectivity)、活动的增殖(multiplication of activity)、组成部分的分解(dismemberment of parts),以及对社会范畴的操控(manipulation of social categories)。尽管在一个事件当中的场景可能会有很大的差别，而且世界各地的文化表演也各不相同(例如，加纳的某个节庆活动就可能同苏格兰的某个游行活动迥然不同)，但它们都会采用这些符号学的原则来强化经验和意义(Babcock 1978;Leach 1976)。
+原：表演符号学要确定事件的形式与结构，分析每个独特表演事件的构成场景及情节梗概(scenario)所体现和展演的信息。这些信息表达出的是群体共有的经验。文化表演举行的规模可以很大，比如印第安纳波利斯500赛车(Indianapolis 500)、世界杯足球赛，或杂技表演；也可以很小，比如葬礼或家庭聚会，其所有参加者都相互认识。然而，不管其规模和目的如何，表演研究方法是指向扎根于熟知却转化为特殊的那种活动的具体进行，指向自我与社会的互动、有关未知或超然的经验、使以上这些因素得以完成的方式，以及这类展演特定的结果。因此，表演符号学能够鉴别表演事件如何应用戏剧原则来达到转换和超越(transcendence)，不管它是定向到自反性、政治个体或派别、社会意识，还是宇宙。有关这种植根于特定文化的事件的以表演为中心的研究方法，结合了历史与社会的语境，分析的是聚合在被建构和强化的社会意义表达中的特定意义系统(system of signification)。
+
+# 参考书目
+原：Abrahams, Roger D.
+原：1977 Toward an Enactment-centered Theory of Folklore. In Frontiers of folklore, William Bascom (ed.), 79-120. Boulder, CO: Westview Press.
+原：Austin, J. L.
+原：1962 How to Do Things withWords. New York: Oxford University Press
+原：Babcock, Barbara (ed.)
+原：1977 The Reversible World. Ithaca: Cornell University Press.
+原：Bakhtin, Mikhail M.
+原：1968 Rabelais and His World. Cambridge: The MIT Press.
+原：Bateson, Gregory
+原：1972 Steps to an Ecology of Mind. New York: Ballantine.
+原：Bauman, Richard
+原：1977 Verbal Art as Performance. Prospect Heights, IL: Waveland Press.
+原：1982 Conception of Folklore in the Development of Literary Semiotics. Semiotica 39 (1/2), 1–20.
+原：1986a Story, Performance, and Event. Cambridge: Cambridge University Press.
+原：1986b Performance and Honor in 13th-century Iceland. Journal of American Folklore 99: 131–150.
+原：1987 The Role of Performance in the Ethnography of Speaking. Working Papers and Proceedings of the Center for Psychosocial Studies, no. 11. Chicago: Center for Psychosocial Studies.
+原：Béhague, Gerard (ed.)
+原：1984 Performance Practice. Westport, CT: Greenwood Press.
+原：Ben-Amos, Dan and Goldstein, Kenneth S. (eds.)
+原：1975 Folklore: Performance and Communication. The Hague: Mouton.
+原：Bogatyrev, Petr
+原：1971 The Function of Folk Customs in Moravian Slovakia. The Hague: Mouton.
+原：Bogatyrev, Petr and Jakobson , Roman
+原：1982 Folklore as a Special Form of Creativity. In The Prague School: Selected Writings, 1929-1946, Peter Steiner (ed.), 32-46. Austin: University of Texas Press.
+原：Chomsky, Noam
+原：1963 Aspects of the Theory of Syntax. Cambridge: The MIT Press.
+原：Cox, Harvey
+原：1969 The Feast of Fools. New York: Harper and Row.
+原：Douglas, Mary
+原：1984 Food in the Social Order. New York: Russell Sage Foundation.
+原：Dakheim, Emile
+原：1965 The Elementary Forms of the Religious Life. New York: Free Press
+原：Eco, Umbetre, Ivanov, V.V., and Rector, Monica
+原：1984 Carnival! The Hague: Mouton.
+原：Goffman, Erving
+原：1974 Frame Analysis. New York: Harper Colophon.
+原：Harrison, Jane Ellen
+原：1963 Themis. London: The Merlin Press.
+原：Herzfeld, Michael
+原：1985 The Poetics of Manhood. Princeton: Princeton University Press.
+原：Hymes, Dell H.
+原：1974 Ways of Speaking. In Exploration in the Ethnography of Speaking.Richard Bauman and Joel Sherzer (eds.), 433-451. Cambridge: Cambridge University Press.
+原：1975 Breakthrough into Performance. In Folklore: Performance and Communication, Dan Ben-Amos and Kenneth S. Goldstein (eds.), 11-74. The Hague: Mouton.
+原：1981 'In Vain I Tried to Tell You'. Philadelphia: University of Pennsylvania Press.
+原：Ivanov, Vjac ě slav V.
+原：1973 The Category of Time in Twentieth-century Art and Culture. Semiotica 8, 1-45.
+原：Jakobson, Roman
+原：1960 Linguistics and Poetics. In Style in Language, Thomas A. Sebeok (ed.), 350–373. Cambridge: The MIT Press.
+原：1971 The Dominant. In Readings in Russian Poetics, Ladislav Matejka and Krystyna Pomorska (eds.), 82–87. Cambridge: The MIT Press.
+原：Leach, Edmund
+原：1976 Culture and Communication. Cambridge: Cambridge University Press.
+原：1979 Two Essays Concerning the Symbolic Representation of Time. In Reader in Comparative Religion, 4th edition, William A. Lessa and Evon Z. Vogt (eds.), 221–228. New York: Harper and Row.
+原：McDowell, John H.
+原：1985 Folkloristics. In Encyclopedic Dictionary of Semiotics, Thomas A. Sebeok (ed.). Berlin: Mouton de Gruyter.
+原：Mukařovský, Jan
+原：1970 Aesthetic Function, Norm and Value as Social Facts. Ann Arbor: Department of Slavic Language and Literature, University of Michigan.
+原：Nketia, J.H. Kwabena
+原：1976 Traditional Festivals in Ghana and Community Life. Cultures 3 (2), 33-4.
+原：Oguibenin, B.L.
+原：1975 Mask in the Light of Semiotics: A Functional Approach. Semiotica 13, 1-9.
+原：Paredes, Américo and Bauman, Richard (eds.)
+原：1972 Toward New Perspectives in Folklore. Austin: University of Texas Press.
+原：Royce, Anya Peterson
+原：1987 Limit of Innovation in Dance and Mime. Semiotica 65 (3/4), 269–284.
+原：Singer, Milton
+原：1972When a Great Tradition Modernizes. New York: Praeger.
+原：1984 Man's Glassy Essence. Bloomington: Indiana University Press.
+原：Smith, Robert J.
+原：1975 The Art of the Festival (Publications in Anthropology 6). Lawrence: University of Kansas Press.
+原：Stoeltje, Beverly J.
+原：1983 Genre, Time, and Place in Cowboy Cosmology. Western Folklore 42, 29-37.
+原：1987 Riding, Roping, and Reunion: Cowboy Festival. In Time Out of Time, Alessandro Falassi (ed.), 137–151. Albuquerque: University of New Mexico Press.
+原：Tedlock, Dennis
+原：1983 The Spoken Word and the Work of Interpretation. Philadelphia: University of Pennsylvania Press.
+原：Turner, Victor
+原：1969 The Ritual Process. Chicago: Aldine.
+原：Van Gennep, Arnold
+原：1960 The Rites of Passage. Chicago: University of Chicago Press.

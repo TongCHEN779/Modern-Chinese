@@ -1,0 +1,638 @@
+# I. 原始资料
+小题：1. 未刊史料(按国家名称英文字母顺序)
+原：比利时
+原：比利时外交部档案馆，布鲁塞尔，比利时
+原：Classement B. 108;
+原：Classement B. 172; Affairs de Chine, janvier-juin, 1900;
+原：Correspondances Politiques, Chine, Serie Complementaire, 1900—1901;
+原：P. 162， Maurice Joostens，Papers(姚士登私人文件);
+原：P. 1799—1800, Microfilms;
+原：Dossier 129, (projet de Legation Belge, 1900);
+原：Indemnité Boxeurs, 19001901
+原：中国
+原：第一档案馆，北京
+原：清档
+原：义和团(农民运动类，2303—166—12)
+原：军机处录副折，义和团，2373—73
+原：宫中硃批，义和团，3334—54
+原：义和团运动，缩微胶卷N. 631
+原：法国
+原：法国外交部档案馆，巴黎，法国
+原：Chine NS
+原：Chine politique interiore I, II, II;
+原：Papiers Delcassé(德卡赛私人文件)
+原：德国
+原：德国外交部档案馆，波恩，德国
+原：B. 30, China No.24;
+原：File N. 12742, 17673, 18304, 18306, 18307, 18321—18324
+原：德国联邦档案馆，考布伦茨，德国
+原：Nachlass von Bülow（布洛大私人文件），N.1016/22
+原：德国联邦军事档案馆，弗莱堡
+原：Msg 2/5196
+原：RM 2/ 1857—1860, RM3/4270—4280, RM5/5599—5620, RM38/V/64
+原：Files of the Imperial Naval General Staff Office
+原：Soden, Graf von, Kriegestagebuch
+原：Nachlass von Below(贝娄私人文件)
+原：普鲁士中央档案馆，梅瑟堡，前东德
+原：Tagebüche des Alfred Graf von Waldersee(瓦德西元帅在华日记(全部])
+原：意大利
+原：意大利外交部档案馆(M.E.A.)，罗马，意大利
+原：Serie-P Cina, 1898—1901
+原：Pac. 405, 406, 407, 408, 409, 410, 411, 412
+原：Pac. 423, Comm. Luzzatti-operazioni finanziari e commerciali in Cina(罗莎第舰长在华的商务、金融活动)
+原：英国
+原：国家档案馆，伦敦
+原：CAB37/53/62(内阁关于义和团事件的日志)
+原：FO17/1368(反洋动乱，1897—1898)
+原：FO17/1411一1414(窦纳乐爵士的外交电报)
+原：F0228/1334(外交部收电，1900)
+原：FO228/1352(与驻华使馆的通电，1900)
+原：FO231/63(使馆来往通信)
+原：FO674/83—87(中国拳乱，北京来往信函，1900)
+原：FO881/8032X(北京使馆解围)
+原：FO881/9496X(诺里少校关于华北军事行动的报告)
+原：FO228/1343(外交部发电，杂类，1900)
+原：PRO(Private Collections)30/67/5(伯蒂私人文件)
+原：WO28/302(司令部记录，中国拳乱1900—1901)
+原：WO32/6411—6413(格里尔逊上校日记)
+原：WO106/72 1900(中国远征军)
+原：北爱尔兰女王大学，贝尔法斯特
+原：Sir Robert Hart Diaries(赫德爵士日记，,1897—1901)
+原：美国
+原：国家档案馆，华盛顿
+原：RG 45(海军部档)Area 10 File
+原：RG59国务院电报通信，驻华使馆电报，1896—1906，Vol. 102—128，国务院发往中国，1895—1903，Vol.5—7
+原：RG 395（对外远征军档，中国）
+原：国会图书馆，华盛顿
+原：麦金莱总统私人文件
+原：海约翰私人文件
+原：爱迪私人文件
+原：克林德夫人私人信件
+小题：2. 已刊史料
+原：比利时
+原：Schwertfeger, Bernard, Die Belgischen Dodumnete zur Vorgeschichte des Welkrieges, 1885-1914. Five volumes, Deutsche Verlagsgesellschaft für Politik und Geschichte; Berlin 1925
+原：中国
+原：《筹办夷务始末》(同治朝)，卷100
+原：《东北义和团运动史料》，沈阳，1981
+原：国家档案局：《戊戍变法档案史料》，北京，1958
+原：国家档案局：《义和团档案史料》，卷2，北京，1959
+原：国家档案局：《义和团档案史料续编》，卷2，北京，1990
+原：中国近代史研究所：《山东义和团案卷》，卷2，济南，1980
+原：《教务教案档》，九册，台北，1972
+原：李鸿章：《李文忠公全集》，南京，1908
+原：刘坤一：《刘忠诚公遗集》，台北，1965
+原：《清德宗实录》，北京，1987
+原：沈桐生：《光绪政要》，江苏，1991
+原：盛宣怀：《愚斋存稿》，武进，1939
+原：四川档案馆：《四川教案与义和团档案》，成都，1985
+原：王彦威：《清季外交史料》，台北，1973
+原：吴湘相：《驻德使馆档案钞》，台北，1966
+原：许景澄：《许文肃公遗集》，北京，1918
+原：张之洞：《张文襄公全集》，北京，1928
+原：中国社会科学院：《义和团史料》，卷2，北京，1982
+原：中国社会科学院：《筹笔偶存》，北京，1983
+原：中华书局：《义和团运动史料从编》，卷2，北京，1964
+原：朱寿明：《光绪朝东华录》，卷5，北京，1958
+原：中国义和团研究会，翦伯赞主编：《义和团》，卷4,北京，1949
+原：法国
+原：Documents diplomatiques français（DDF，法国外交文件），1871—1914, vol. 1—16
+原：Documents diplomatiques(Livre jaune，法国外交黄皮书)，Chine 1894—1898,1898—1899,1899—1900,1900—1901
+原：德国
+原：Behnen, Michael, Quellen zur deutschen Aussenpolitik im Zeitalter des Imperialismus 1890—1911, Darmstadt 1977
+原：Bölcke，Willi， Krupp und die Hobezollern in Dokumenten (克虏伯公司与德皇），Frankfurt am Main 1970
+原：Die Grosse Politik der Europäschen Kabinette 1871—1914(GP,德国外交文件），Berlin 1926
+原：Rich，Norman，The Holstein Papers (霍尔斯坦私人文件)，4 vol-umes, London, 1958—1963
+原：意大利
+原：Atti parlamentari italiani(议会文件)，1898—1901
+原：Documenti diplomatici sugli avvenimenti in Cina, Roma 1901
+原：i Documenti diplomatici italiani(DDI，意大利外交文件)，Terza se-rie, 18961907
+原：Per i documenti pontifici relativi alle missioni(教皇有关传教活动的文件), Grentrup, Theodorus, ed., 1925
+原：Valli, V., Gli avvenimenti in Cina nel 1900 e l’ azione della marina italiana（意大利海军在华军事行动），Milano，1905
+原：且本
+原：《日本外交文书》，卷33，《北清事变》，东京，1956
+原：《明治三十三年清国事变战史》，帝国总参谋部编，东京，1904
+原：荷兰
+原：Ministerie Van Buitenlansche Zaken, Zittung 1900—1901 , Staasberg-rooting voor Het Dienstjaar, 1901
+原：俄国
+原：苏联科学院：Vosstanie ikbetuanei，Dokumenti i materiali(有关义和团事件的文献），Moscow，1968
+原：中华书局：《红档杂志有关中国交涉史料选译》，北京，1968
+原：帝国总参谋部：《1900—1901在华军事行动资料》(中译)，卷3.济南，1980
+原：Krasnyi Arkhiv(红档杂志)，特别是 vol. LII，XIV，XVIII，XXV，Moscow 19261927
+原：美国
+原：Congress，Bombardment of Taku Forts in China(攻打大沽炮台战斗), 众院, Doc. 645, 57th Congress, 1st Session, Washington D. C., 1901
+原：Department of State , Papers Relating to the Foreign relations of the United States 1900, Washington D.C., 1902
+原：Department of State, Office of the Solicitor, Right to Protect Citizens in Foreign Countries by Landing Forces , Washington D.C.
+原：Department of State, Foreign Relations of the United States (FRUS,美国外交文件)， 1901，Washington D.C.，1902
+原：Navy Department, Annual Reports of the Vavy Department for the Year 1900, Washington D.C., 1900
+原：Navy Department, Annual Reports of the Vavy Department for the Year 1901, Washington D.C., 1901
+原：War Department, Annual Reports of the War Department for the Fiscal Year Ending June 30, 1900, Washington D.C., 1900
+原：War Department, Annual Reports of the War Department for the Fiscal Year Ending June 30, 1901, Washington D.C., 1901
+原：Adjutant General's Office, Reports on Military Operations in South Africa and China , July 1901 , Washington D.C., 1901
+原：英国
+原：议会文件
+原：China No. 1 (1898)
+原：China No. 2 (1898)
+原：China No. 3 (1898)
+原：China No. 1 (1899)
+原：China No. 1 (1900)
+原：China No. 2 (1900)
+原：China No. 3 (1900)
+原：China No. 4 (1900)
+原：China No. 5 (1900)
+原：China No. 1 (1901)
+原：China No. 2 (1901)
+原：China No. 3 (1901)
+原：China No. 4 (1901)
+原：China No. 5 (1901)
+原：China No. 6 (1901)
+原：议会辩论记录：Hansard，1895—1901.
+原：Bourne, K., D.C. Watt and M. Patridge, eds., British Cocuments on Foreign Affairs（BDFA，英国外交文件：外交部内部文件），Part I, Series E，Asia 1860—1914. 特别是 Vol， 24， 25，26，UPA，1994—1995.
+原：Gooch, G.P. and H. Temperley ed., British Documents on the Ori-gins of the War, 1898—1914, 11 volumes, London, 1927.
+小题：3. 日记与通信集
+原：据笔者的研究，很多所谓当时的日记是日后添加甚至编造的，比如朴南威尔的《北京使馆被围记》和玛丽·霍克的《北京事件的幕后》之类，极不可靠。这些人当时确实在北京，所以他们的一些叙述有一定的史料价值，但作为日记则不可信赖。所以笔者把一批不可靠的日记放在二手资料中。下面所列的是笔者验证过认为比较可靠的日记和通信集。
+原：Allen, Rolend,. The Siege of the Peking Legations, London, 1901.
+原：Cambon,Paul，Paul Cambon，correspondence（保罗·坎朋通信集），法文，1870—1924，3 volumes，Paris，1940—1944.
+原：Favier，Mgr. Alphonse，The Heart of Peking(樊主教日录)，Boston, 1901.
+原：高楞：《高给谏庚子日记》，《庚子记事》，北京，1978.
+原：Giles，Lancelot，The Siege of the Peking Legations(部分内容可疑), Nedland, West Australia, 1970.
+原：Goschen, Edward, The Diary of Edward Goschen, 1900—1914, London, 1980.
+原：Hart, Sir Robert
+原：《中国海关密档》，北京，1990—1993.
+原：I. C. in Peking，费正清等编 Cambridge MA，1975.
+原：Robert Hart and China's Early Modernization , His Journals , 1863—1866, ed., by Richard Smith et al. , Cambridge/MA, 1991.
+原：Hewlett, W.M. , Diary of the Siege of the Peking Legations , London, 1900.
+原：Heyking, Elisabeth von, Tagebücher aus Vier Weltteilen, 1886—1904(《海靖夫人日记》)，Leipzig，1926.
+原：Janssen Arnold and Freinademetz, Josef, Briefwechsel 1904—1907, St. Augustin, 1978.
+原：李慈铭：《越缦堂国事日记》，台北，1965.
+原：李鸿章：《李鸿章全集》，卷3，电稿，上海，1987.
+原：Morrison, G. E., The Correspondence of G. E. Morrison, 1895—1912(莫理逊通信集)，ed. by Jo Hui-min， London 1976.
+原：Oliphant, Negel, A Diary of the Siege of the Legations in Pekin , New York, 1901.
+原：Pichon, Stéphen，Dans la Battaille，la ville en flammes(《毕盛拳乱日记》)，Paris 1908.
+原：Price, Eva Jane, China Journal, 1889—1900, New York, 1989.
+原：Richthofen, Ferdinand von, Tagebücher aus China, Berlin, 1907.
+原：荣禄：《荣禄存札》，杜春和等编，济南，1986.
+原：荣庆：《荣庆日记》，北京，1984.
+原：Ruoff, E.G., ed. Death Throes of a Dynasty, Kent, 1990.
+原：王凯运：《湘绮楼日记》，卷2，台北，1964.
+原：王文韶：《王文韶日记》，杭州，1986.
+原：翁同龢：《翁文恭公日记》，台北，1964
+原：杨慕时：《庚子剿办拳匪电文录》，北京，1915.
+原：张謇：《张謇日记》，《张謇全集》，卷6，南京，1994.
+原：祝芾：《庚子教案函牍》，台北，1972.
+小题：4. 回忆录
+原：Anthouard, Baron Albert-François-Ildefonse d', Les Boxeurs, la Chine contre l'étranger(当都阿回忆录)，Paris，1902.
+原：青木周藏：《青木周藏自传》，东京平凡社，1970.
+原：Barnes, Arthur, On Active Service with the Chinese Regiment , London, 1902.
+原：Beatty, David, The Beatty Papers, London, 19891993.
+原：Bigham, Clive, A Year in China, 1899—1900, London, 1901.
+原：Brandt，Max von，Dreiunddreissig Jahre in Ost-Asien(巴兰德东亚回忆录)，Leipzig，1901.
+原：Broomhall, M. , Martyred Missionaries of the China Inland Mission , London, 1901.
+原：Brown, Frederick, From Tientsin to Peking with the Allied Forces, London, 1902.
+原：Bülow，Prince Benard von，Memoirs 1897—1903(布洛夫回忆录)，New York, 1903.
+原：Casserly, Gordón, The Land of the Boxers or China under the Allies, London, 1903.
+原：岑春煊：《乐斋漫笔》，见《近代稗海》，卷2,北京，1981.
+原：Chamberlain, Wilbert, Ordered to China, London, 1904.
+原：Cheminon, J. and G. Fauvel-Gallais, Les Evénements militaires en Chine , Paris, 1902.
+原：陈夔龙：《梦蕉亭杂记》，上海，1983.
+原：Collin, V. , Un Reportage belge en Extreme-Orient , Anvers, 1901.
+原：Coltman, Robert, Jr., Beleaguered in Peking; the Boxer's war against the foreigner, Philadelphia, 1901.
+原：Conger，Sarah P.，Letters from China(康格夫人信件)， London and Chicago, 1909.
+原：Crispi, Francesco, The Memoirs of Francesco Crispi , London, 1928.
+原：Crowe, G., The Commission of H. M. S. Terrible, 1898—1902, London, 1903.
+原：Daggett, A.S. , America in the China Relief Expedition , Kansas City, 1903.
+原：Darcy, Eugène, La Défense de la Légation de France à Pekin(达尔希舰长保卫法使馆回忆录)，Paris，1901.
+原：Daoulas，Alexis，Le siége de Tien-Tsin(达乌拉天津事变回忆录)，Paris, 1903.
+原：Dickman, Captain J.T., Experiences in China, Kansas, 1901.
+原：Dix, C. C. The World's Navies in the Boxer Rebellion, China, 1900, London, 1905.
+原：Frey, General H., Français et Alliés au Pé-Tchi-Li : campagne de Chine de 1900, Paris, 1904.
+原：Friederici, Georg, Berittene Infanterie in China und andere Feldzugs Erinnerungen, Berlin, 1904.
+原：Gerard, Auguste, Ma Mission en Chine, 1893—1897, Paris, 1918.
+原：Gipps, G., The Fighting in North China, London, 1900.
+原：Glover, Archibald, A Thousand Miles of Mirucle in China , London, 1904.
+原：Golitsyn，Vladimir et al.，《中东铁路护路队 1900年满洲事件记略》(中译)，北京，1984.
+原：辜鸿鸣：《张文襄幕府记闻》，长沙，1985.
+原：Hatzfeldt, Paul Graf von, Nachgelassene Papiere 1838—1901, Bop-pard, 1976.
+原：何刚德：《客座偶谈》，《春明梦录》，上海，1983.
+原：Hohenlohe-Schillinsfürst, Denkwürdigkeiten der Reichskanzlerzeit, Berlin, 1923.
+原：Jullian, General Elie, Souvenirs de l' expédition de Chine, 1900 1902, Paris, 1928.
+原：Kalmykow, Andrew D. , Memoirs of a Russian Diplomat , New Haven, 1971.
+原：Kaminiski, Gerd and E. Unterrieder, Wäre ich Chinese, So Wäre ich Boxer(罗斯通私人文件)，Wien-Zürich，1989.
+原：康有为：《康南海自编年谱》，《戊戌变法》，卷4,北京，1958.
+原：Korostovets, Ivan, Rossiia na Dal' nem Vostoke, Beijing, 1922.
+原：Korsakov, V.V., Pekinskiia Sobytiia, St. Petersburg, 1901.
+原：Kuropatkin, General A. N. , The Russian Army and the Japanese War, London, 1909.
+原：Laur, Francis, Siége de Pékin , Paris, 1904—1905.
+原：Lessel, General Emil von, Böhmen, Frankreich, China 1866—1901, Köln & Berlin, 1981.
+原：林学碱：《直东剿匪电存》，北京，1906.
+原：吕海寰：《庚子海外记事》，北京，1901.
+原：鹿完天：《庚子北京事变纪略》，北京，1901.
+原：Lynch, George, The War of Civilizations, London, 1901.
+原：Martin, W.A.P.(丁韪良), The Siege in Peking : China against the world, Edinburgh & New York, 1900.
+原：Mateer, A.H., Siege Days, New York, 1903.
+原：Matignon, J.J., La Défense de la Légation de France , Paris, 1902.
+原：McCalla, Bowman, Memoirs of a Naval Career, Typescript, 1910.
+原：Melotte de Lavaux, Adrian, Les deniers jours d' une légation , Liège, 1925.
+原：Mitford, A. B. F., The Attaché at Peking, London, 1900.
+原：Moltke, Helmuth von, Errinerungen-Briefe-Dokumente 1877—1916, Stuttgart, 1922.
+原：Pelacot, M. de, Expédition de Chine de 190Ojusqu’à l’ arrivée du général Voyron, Paris, 1903.
+原：Pontéves Ruffi de, Les marins en Chine , Souvenirs de la colonne Sey-mour, Paris, 1903.
+原：Ransome, Jessie, The Story of Sieged Hospital in Peking, New York, 1901.
+原：Richard, Timothy, Forty-five Years in China, London, 1916.
+原：Salvago-Raggi, Marquis Giuseppe, Salvago-Raggi Memoirs , in Lica-ta, Glauco, ed., Notabili della Terza Italia, Rome, 1968.
+原：Seymour, Admiral Sir Edward, My Naval Career and Travels, Lon-don,1911.
+原：柴五郎：《北京笼城日记》，东京，1965.
+原：Steel, Richard, Through Peking's Sewer Gate , New York, 1985.
+原：Stenz，Father Georg，In die Heimat des Kunfuzius(薛田资神父:在孔子的故乡)，Steyl，1902.
+原：Stewart, Major-General sir Norman, My Service Days , London, 1908.
+原：Tirpitz，Admiral Alfred von， My Memoirs(提尔皮茨海军上将回忆录), New York, 1919.
+原：Vaughan, H.B., St. George and the Dragon , London, 1902.
+原：Vereshchagin, A.V., Na voine. Razskazy ochevidtsev 1900—1901, St. Petersburg, 1904.
+原：Waldersee, Alfred Graf von, Denkwtirdigkciten des Generalfeld-marschalls Alfred Grafen von Waldersee(瓦德西元帅回忆录)，Stuttgart, 19231925.
+原：汪声龄：《枕戈偶录》，台北，1964.
+原：Wilson, James Harrison, Under the Old Flag, Greenwood, 1971.
+原：Winterhalder, Theodor Ritter von, Kampfe in China, Wien, 1902.
+原：Witte，Count Sergei，Memoirs(维特伯爵回忆录)，London，1922.
+原：徐一士：《一士谈荟》，北京，1983.
+
+# II. 二手资料
+小题：1. 西文书籍
+原：与义和团战争直接有关的西文书籍
+原：Allier, Raoul, Les troubles de Chine et les missions chretiennes, Paris, 1901.
+原：Atkinson, James, Australian Contingents to the China Field Force 1900—1901,Kensington, 1976.
+原：Bazin, Rene, L' Enseigne de Vaisseau Paul Henry, Tours, 1905.
+原：Beach, Harlan P., Princely Men in the Heavenly Kingdom, Boston, 1903.
+原：Bertrand, Pierre, Les atrocités de la guerre de China , Paris, 1901.
+原：Binder von Krieglstein, Eugen, Die Kömpfe des Deutschen Expedition-skorps in China und ihre militarischen Lehren, Berlin, 1902.
+原：Bodin, Lynn E., The Boxer Rebellion, London, 1979.
+原：Brandt, Nat, Massacre in Shansi, Syracuse, 1994.
+原：Buksgevden, A., Russkii Kitai. Ocherki diplomaticheskikh snoshenii Roossi s Kitaem, Port Arthur, 1902.
+原：Carlisle, Carris, Party in Peking, New York, 1987.
+原：Clements, Paul H., The Boxer Rebellion, New York, 1915.
+原：Cohen, Paul A., History in Three Keys, the Boxers as Event , Experi-ence and Myth , New York, 1997.
+原：Cordier, Henri, La révolution en Chine : les origines, Leiden, 1900.
+原：Duiker, William J. , Cultures in Collision, CA: Presidio, 1978.
+原：Edwards, E.H., Fire and Sword in Shansi, New York, 1970.
+原：Edwards, Neville, The Story of China , with description of the events relating to the present struggle , London, 1900.
+原：Esherick, Joseph, The Boxer Uprising, Berkeley, 1987.
+原：Felber, Roland, Der 'Hunnenkrieg’Kaiser Withelms, Berlin, 1987.
+原：Fleming,Peter(彼得·弗莱明)，The Siege at Peking，London, 1959.
+原：Grigoriantz, Alexandre, La siège de Pékin, Lausanne, 1989.
+原：Hart, Sir Roberl, These from the Land of Sinim, London, 1901.
+原：Heinze, Wolfgang, Die Belagerung der Pekinger Gesandtschaften: eine volkerrechtliche Studie, Heidelberg, 1901.
+原：Henry, Leon, Ie Siège du Pe-t 'ang dans Pékin en 1900, Bejing, 1921.
+原：Herrings, Joseph, Taku: die deutsche Reichsmarine in Dampf und Sieg, Berlin, 1903.
+原：Hirschfeld, Burt, Fifty-five Days of Terror, Julian Messner, 1964.
+原：Hooker, Mary, Behind the Seenes in Peking, London, 1910.
+原：Ianchevetskii，Dimitri，《八国联军月击记》(中译)，福州，1983.
+原：Jellicoe, George Patrick John Rushworth, Earl, The Boxer Rebellion, Southampton, 1993.
+原：Kaliuzhnaia, Nina Mikhailovna, Vosstanie ikhetuanei, Moscow, 1973.
+原：Kelly, John S. , A Forgotten Conference: the negotiations at Peking, 19001901, Geneva, 1963.
+原：Keown-Boyd, Henry, The Fists of Righteous Harmony : a history of the Boxer Uprising, London, 1991.
+原：Kieser, Egbert, Als China erwachte: Der Boxeraufstand, Esslingen-München, 1984.
+原：Kleine, Friedrich, Die Unterdruckung der Boxerunruhen in China 1900 nach ihrer volkerrechtlichen Bedeutung, Berlin, 1913.
+原：Krausse, Alexis, China in Decay, London, 1898.
+原：Krausse, Alexis, The Story of the Chinese Criris, London 1900.
+原：Lederer, André, La mission du commandant A. Wittamer en China, 1898—1900, Brussels, 1984.
+原：Lensen, George Alexander, The Russo-Chinese War, Tallahassee, 1967.
+原：Leslie, Edwin, Knights Who Fought the Dragon, Philadelphia, 1906.
+原：Loti, Pierre, Les dermiers jours de Pékin, Paris, 1901.
+原：Mabire, Jean, L'Eté rouge de Pékin, Paris, 1978.
+原：Martin, Christopher, The Boxer Rebellion, London, 1968.
+原：Miller, J. Martin, The Yellow Peril, China at War with the World, Chicago, 1900.
+原：Müller, Alfred, Die Wirren in China und die Kämpfe der Verbundeten Truppen, Berlin, 1902.
+原：Myshlaevskii, A., Voennyia deistviia v Kitae 19001901, St. Pe-tersburg, 1905.
+原：O'Connor, Richard, The Spirit Soldiers, New York, 1973.
+原：Plaschka, Richard Georg, Matrosen, Offiziere, Rebellen: Krisenkon-frontation zur See, 19001918, Wien, 1984.
+原：Pureell, Victor, The Boxer Uprising, Cambridge, 1963. Ricalton, James, James Ricalton's Photographs of China during the Boxer Rebellion, Lewiston, NY, 1990. Russell, J. M., The Story of the Siege in Peking, London, 1901.
+原：Savage-Landor, Henry, China and the Allies, 2 volumes, London, 1901.
+原：Scheibert, J., Der Krieg in China 1900—1901 nebst einer Beschrei-bung der Sitten, Gebräuche und Geschichte des Landes, Berlin, 1902.
+原：Sohreiber, Hermann, Opfergang in Peking, Ein Bueh um das Sterben des Gesandten von Ketteler, Berlin, 1936. Steiger, George Nye, China and the Occident; the origin and develop-ment of the Boxer movement, New Haven, 1927.
+原：Tan, Chester C., The Boxer Catastrophe, New York, 1955.
+原：Tesi, Luca, La rivolta dei Boxer, Firenze, 1995.
+原：Thery, Edmond, Le Peril Jaune, Paris, 1901.
+原：Waite, Carleton Frederick, Some Elements of Intemational Military Co-operation in the Suppression of the 1900 Antiforeign Rising in China with Special Reference to the Forces of the United States, Los Angeles, 1935.
+原：Weale, Putnam (B. L. Simpson), Indiscrete Letters from Peking, London, 1906.
+原：Wehrle, Edmund, Britain, China and the Antimissionary Riots, 1891—1900, Minneapolis, 1966.
+原：其他有关书籍
+原：Afflerbach, Holger, Falkenhayn, Politisches Denken und Handeln im Kaiserreich , München, 1994.
+原：Arminjon, Vittorio, La Cina e la mission italiana del 1866, Firenze, 1885.
+原：Andrew, Christopher M. , Théophile Delcassé and the Making of the Entente Cordiale , 1898—1905, London, 1968.
+原：Avarin, V.I. , Imperializm v Manzhurii , 2 volumes , Moscow, 1934.
+原：Ballini, Pier Luigi and Pecorari, Paolo, Luigi Luzzatti e il suo tempo, Venice, 1994.
+原：Banno, Masataka, China and the West (1858—1861), The Origins of the Tsungli Yamen , Cambridge/Harvard, 1964.
+原：Barzini, Luigi, Avventure in Oriente , Milan, 1960.
+原：Bassi, Ugo, italia e Cina: cenni storici sui rapporti diplomatici e com-mereiali, Modena, 1929.
+原：Bastid, Marianne, L'évolution de la société chinoise à la fin de la dy-natie des Qing, 1873-1911, Paris, 1979.
+原：Baungart, Winfried, Deutschland im Zeitalter des Imperialismus(18901914), Frankfurt am Main, 1972.
+原：Baumont, Maurice, L'essor industriel et l' imperialisme colonial(1878—1904), Paris, 1937.
+原：Beasley, W.C., Japanese Imperialism 1894—1945, Oxford, 1987.
+原：Beresford, Lord Charles, The Break-Up of China, London, 1899.
+原：Blake, Sir Henry, China, London, 1909.
+原：Bland, J.O.P. Houseboat Days in China, London, 1909.
+原：Boell, Paul, Le protectorat des missions catholiques en Chine et la politique de la France en Extrème Orient, Paris, 1899.
+原：Bornemann, Fritz, Armold Janssen, der Gründer des Steyler Mission-swerkes (1837—1909), Rome, 1969.
+原：Borsa, Giorgio, Italia e Cina nel secolo XIX, Milan, 1961.
+原：Bosworth, R.J. B., Italy, the least of the Great Powers, Cambridge, 1979.
+原：Braisted, William Reynolds, The United States Navy in the Pacific, 1897—1909, Austin, 1958.
+原：Brandt, Joseph van den, Les Lazarists en Chine 1897—1935, Peip-ing,1936.
+原：Brandt, Max von, Ostasiatische Fragen, China-Japan-Korea, Berlin, 1897.
+原：Bredon, Juliet, Sir Robert Hart, London, 1909.
+原：Cady, John F., The Roots of French Imperialism in Eastern Asia, New York, 1954.
+原：Calleo, David P., The German Problem Reconsidered, Cambridge, 1978.
+原：Camperio, M., Autografia, Quintieri, 1917.
+原：Carli, Mario, Ce-Kiang, Studio geografico-economico, Roma, 1899.
+原：Carter, Major General W. H., The Life of Lieutenant-General Chaf-fee, Chicago, 1917.
+原：Chabod, Federico, Storia della politica estera italiana dal 1870 al 1896, Bari, 1951.
+原：Chalmers, Rear-Admiral W. S., The Life and Letters of David, Earl Beatty, Admiral of the Fleet, London, 1951.
+原：Charbonnier, Jean, Histoire des chrétiens de Chine, Paris, 1992.
+原：Chen, Changbin, La press franc, aise et les questions chinoises(1894-1901), Paris, 1941.
+原：Ch'en, Jerome, China and the West: Society and Culture, 1815–1937, London, 1979.
+原：Chesneaux, Jean, Secret Societies in China in the Nineteenth and Twentieth Centuries, London, 1971.
+原：Chirol, Valentine, The Far Easten Question, London, 1898.
+原：Cohen, Paul A., China and Christianity, the Missionary Movement and the Growth of Chinese Antiforeignism 1860—1870, Cambridge, 1963.
+原：Colquhoun, Archibald, China in Transformation, London and New York,1898.
+原：Cordes, Heinrich, Handelsstrassen und Wasserverbindungen von Han-kau nach dem innem von China, Berlin, 1899.
+原：Cordier, Henri, Histoire des relations de la Chine avec les puissances occidentales 1860—1900, Three volumes, Paris, 1901—1902.
+原：Covell, Ralph, W. A.P. Martin, Pioneer of Progress in China, Wash-ington,1978.
+原：Curzon, G., Problems of the Far East, London, 1894.
+原：Denby, Charles, China and Her People, 2 volumes, Boston, 1906.
+原：Dennett, Tyler, Americans in Eastern Asia, New York, 1941.
+原：DuBois, Marcel, Les colonies françaises, un siècle d’expansion colo-niale, Paris, 1902.
+原：Dubosq, André, La Chine en face des puissances, Paris, 1926.
+原：Edgerton, Robert B. , Warriors of the Rising Sun: a history of the Japanese military, New York, 1997.
+原：Eng, Robert Y. , Economic Imperialism in China : Silk Production and Exports, 1861—1932, Berkeley, 1986.
+原：Fairbank, John King, ed., The Chinese World Order, Cambridge, 1968.
+原：Feng, Djen-djang, The Diplomatic Relations between China and Ger-many since 1898, Shanghai, 1936.
+原：Feuerwerker, Albert, Rebellion in Nineteenth Century China, Ann Ar-bor, 1975.
+原：Fischer, Otto, China und Deutschland, Ein Versuch, Münster, 1927.
+原：Folsom, Kenneth, Friends , Guests and Colleagues , The Mu-Fu Sys-tem in the Late Ching Period , Berkeley, 1968.
+原：Forsyth, Robert, Shantung , the Sacred Province of China, Shanghai, 1912.
+原：Franke, Otto, Ostasiatische Neubildungen , Hamburg, 1911.
+原：Franke, Wolfgang, Das Jahrhundert der chinesischen Revolution(1851—1949), München-Wien, 1980.
+原：Frey, General H., L' Armeé de Chine, Paris, 1902.
+原：Freytag, Anton, Die Missionen der Gesellschaft des Göttlichen Wortes, Steyl, 1912.
+原：Frochisse, J.M. , La Belgique et la Chine, Brussels, 1936.
+原：Geiss, I., German Foreign Policy, 1871—1914, London, 1976.
+原：Gernet, Jacques, Chine et christianisme, Action et réaction, Paris, 1982.
+原：- Grenville, J. A.S. , Lord Salisbury and Foreign Policy, The Close of the Nineteenth Century, London, 1964.
+原：Gründer, Horst, Christliche Mission und deutscher Imperialismus, Paderbom, 1982.
+原：Hajjar, Joseph, Le Vatican, la France et le Catholique Oriental(1878—1914), Paris, 1979.
+原：Hartwich, Richard, Steyler Missionare in China, 6 volumes, St. Au-gustin,1983—1991.
+原：Haverstock, Nathan, Fifty Years at the Front, Washington D. C., 1996.
+原：Horbach, Philipp, Offener Brief an Hern Bischop von Anzer über die Stellung der Mission zur Politik, Gütersloh, 1900.
+原：Hutin, Serge, Les sociétés secrètes en Chine , Robert Laffont, 1976.
+原：Jansen, Marius B., Japan and China from War to Peace 1894 1972, Chicago, 1975.
+原：Jenkins, E., The Coolie , His Rights and Wrongs, London, 1871.
+原：Johann, Ernst, ed. , Reden des Kaisers, München, 1977.
+原：Joseph, Philip, Foreign Diplomacy in China (1895—1900), Lon-don,1928.
+原：Kähler, Julius, Deutschland und China, Müncben, 1914.
+原：Kennedy, Paul M., The Rise of Anglo-German Antagonism 1860—1914, London, 1982.
+原：Kreissler, Francoise, L' action culturelle allemande en Chine, Paris, 1989.
+原：Kuepers, J. J. A. M., China und die Katholische Mission in Sud-Shantung, 1882—1900, Steyl, 1974.
+原：Kuo, Heng-yu, China and die ‘Barbaren’, Pfullingen, 1967.
+原：Kruschner, Joseph, ed. China: Schilderungen aus Leben und Geschichte Krieg und Sieg, Berlin, 1902.
+原：Langer, William L., The Diplomacy of Imperialism 1890—1902, New York, 1951. Latourette, Kenneth S. , A History of Christian Mission in China , Lon-don,1929.
+原：Lee, Robert, France and the Exploitation of China, 1885—1901. Oxford, 1989.
+原：Leygues, Jacques Rapphael and Jean Luc Barré, Delcassé, Paris, 1980.
+原：Li, Chien-mung, The Political History of China 18401928, Prince-ton, 1956.
+原：McCordock, R. Stanley, British Far Eastern Policy, 1894—1900, New York, 1931.
+原：Mahan, Captain A.T., The Problem of Asia and Its Effect upon Inter-national Policies , Boston, 1900.
+原：Balozemoff, Andrew, Russian Far Eastern Policy 1881—1904, Berkeley, 1958.
+原：March, G. Patrick, Eastern Destiny : Russia in Asia and the North Pa-cific, Westport, CT, 1996.
+原：Masini, E. , Viaggiatori e Naviganti fiorentini , Firenze, 1898.
+原：Nevius, John L., Demon Possession, New York, 1894.
+原：Nocentini, Lodovico, L’ Europa in Estremo Oriente e gli interessi ital-iani in Cina, Milano, 1904.
+原：Pademi, R., La nuova Cina, Milano, 1902.
+原：Paine, Ralph, Roads of Adventure, Boston & New York, 1925.
+原：Pearl, Cyril, Morrison of Peking, Sydney, 1967.
+原：Pelcovitz, Nathan, Old China Hands and the Foreign Office, New York, 1969.
+原：Perry, Elisabeth J., Rebels and Revolutionaries in North China, 1845-1945, Stanford, 1980.
+原：Piolet, J.B. , Les missions catholiques françaises au XIXe siècle, 5 vol-umes, Paries; 19011903.
+原：Ratenhof; Udo, Die Chinapolitik des Deutschen Reiches 1871bis 1945, Boppard, 1987.
+原：Reid, Gilbert, The Sources of the Anti-Roreign Disturbances in China , Shanghai, 1903.
+原：Reynolds, Douglas R., China 1898—1912, Cambridge/Harvard, 1993.
+原：Richard, Timothy, Conversion by the Million in China, 2 volumes, Shanghai, 1907.
+原：Rivinius, Karl Josef, Mission und Politik , St. Augustin, 1977.
+原：Ruland, Bernd, Deutsche Botschaft Peking, Beyreuth, 1973.
+原：Schmict, Vera, Die deutsche Eisenbahnpolitik in Shantung 1898—1914, Wiesbaden, 1976.
+原：Schrameier, Wilhelm, Kiaotschou, Berlin, 1915.
+原：Schrecker, John E., Imperialism and Chinese Nationalism, Cam-bridge/MA, 1971.
+原：Sorley, Captain L. S. , History of the Fourteenth United States In-fantry, Chicago, 1909.
+原：Spence, Jonathan D., To Change China, Boston, 1969.
+原：Steiner, Zara, The Foreign Office and Foreign Policy, 1898—1914, Cambridge, 1969.
+原：Stoecker, Helmuth, Deutschland und China im 19 Jahrbundert, Berlin, 1958.
+原：Tamagna, Frank M. , Italy's Interests und Policies in the Far East , New York, 1941.
+原：Thonas, A., Histoire de la mission de Pékin , 2 volumes, Paris, 1926.
+原：Thomas, Lowell, Old Gimlet Eye, New York, 1933.
+原：Trotta, Adolf von, Grossadmiral von Tirpitz, Breslau, 1933.
+原：Varé, Daniele, The Last of the Empresses , London, 1938.
+原：Varg, Paul A., Missionaries, Chinese and Diplomats, Princeton, 1958.
+原：Wakeman, Frederic, Jr., The Fall of Imperial China, London, 1977.
+原：Weir, Gary E., Building the Kaiser's Navy, Annapolis, 1992.
+原：Wilgus, Mary H., Sir Claude MacDonald, the Open Door, and British Informal Empire in China, 1895—1900, New York, 1987.
+原：Winzen, Peter, Bülows Weltmachtkonzept, 1897—1901, Boppard, 1977.
+原：Wright, Mary C. , The Last Stand of Chinese Conservatism, Stanford, 1957.
+原：Wu, Chao-kwang, The International Aspect of the Missionary Movement in China, Baltimore, 1930.
+原：Young, Marilyn B., The Rhetoric of Empire, Cambridge/MA, 1968.
+原：Young, L. K., British Policy in China 1895—1902 , Oxford, 1970.
+原：Zabel, Rudolf, Deutschland in China , Leipzig, 1902.
+小题：2. 中文、日文书籍
+原：中文书籍
+原：阿英：《庚子事变文学集》，北京，1959
+原：陈贵宗：《义和团的组织与宗旨》，长春，1987。
+原：程啸：《晚清乡土意识》，北京，1990。
+原：商务印书馆：《近代稗海》，北京，1981。
+原：戴玄之：《义和团研究》，台北，1963。
+原：戴逸等：《清代人物传稿》，北京，1988—1995。
+原：多布隆拉洛夫：《一个俄国军官的满洲札记》(中译)，济南，1982。
+原：董守义：《恭亲王奕诉大传》，沈阳，1989。
+原：范文澜：《中国近代史》，北京，1955。
+原：冯天瑜何晓明：《张之洞评传》，南京，1991。
+原：顾长声：《传教士与近代中国》，上海，1991。
+原：郭松义等：《清朝典制》，长春，1993。
+原：贺长龄：《皇朝经世文编》，台北，1972。
+原：侯宜杰：《袁世凯详传》，郑州，1986。
+原：胡绳：《从鸦片战争到五四运动》，北京，1981。
+原：蒋廷黻：《中国近代史》，长沙，1987。
+原：康有为：《新学伪经考》，北京，1956。
+原：康有为：《康有为政论集》，汤志钧编，北京，1981。
+原：康有为：《孔子改制考》，台北，1968。
+原：李柢：《拳祸记》，上海，1905。
+原：李广等：《义和团运动在东北》，长春，1981。
+原：李喜所等：《梁启超传》，北京，1993。
+原：李文海等：《义和团运动史实要录》，济南，1986。
+原：李宗一：《袁世凯传》，北京，1995。
+原：廖一中：《义和团在天津的反帝斗争》，香港，1984。
+原：廖中：《义和团运动史》，北京，1981。
+原：廖一中：《义和团大辞典》，北京，1995。
+原：林华国：《义和团史实考》，北京，1993。
+原：刘体仁：《异辞录》，上海，1984。
+原：路遥等：《义和拳运动起源探索》，济南，1990。
+原：路遥、程啸编：《义和团运动史研究》，济南，1990。
+原：路遥、程啸编：《山东义和团调查资料选编》，济南，1980。
+原：路遥、程啸编：《义和团运动》，成都，1985。
+原：罗尔纲：《绿营兵志》，长沙，1945。
+原：马东王：《八国联军侵华》，沈阳，1986。
+原：马东王：《张之洞大传》，沈阳，1989。
+原：佐原笃介等：《拳匪记事》，台北，1972。
+原：沈云龙主编：《近代中国史料丛刊》。
+原：沈云龙主编：(八咏楼主)《西巡回銮始末记》，台北，1972。
+原：沈云龙主编、劳乃宣著：《奉禁义和拳汇录》(包括蒋楷：《平原拳匪纪事》)，台北，1977。
+原：沈云龙主编、乔析生著：《拳匪纪略》，台北，1967。
+原：沈云龙主编、王镜航著：《庚辛之际月表》，台北，1966。
+原：汤志钧：《戊戌变法人物传稿》，北京，1961。
+原：天津史学会：《八国联军在天津》，天津，1980。
+原：天津史学会：《天津义和团调查》，天津，1990。
+原：王广远等编：《义和团廊坊大捷》，北京，1992。
+原：王树槐：《庚子赔款》，台北，1974。
+原：伍廷芳：《伍廷芳集》，卷2，北京，1993。
+原：吴湘相：《晚清宫廷实纪》，台北，1961。
+原：夏东元：《盛宣怀传》，成都，1988。
+原：夏东元：《洋务运动史》，上海，1992。
+原：熊月之：《西学东渐与晚清社会》，上海，1992。
+原：徐绪典等：《义和团运动时期报刊资料选编》，济南，1990。
+原：薛毅：《英国福公司在中国》，武汉，1992。
+原：杨森富：《基督教在中国》，台北，1980。
+原：张力等：《四川义和团运动》，成都，1982。
+原：张力等：《中国教案史》，成都，1987。
+原：赵尔巽等：《清史稿》，北京，1921。
+原：中国科学院近代史研究所：《洋务运动》，卷8，上海，1961。
+原：中国义和团史学研究会：《义和团运动与近代中国社会》，成都，1987。
+原：中华书局：《中国海关与义和团运动》，北京，1983。
+原：中华书局：《庚子记事》，北京，1978。
+原：周育民、邵雍：《中国帮会史》，上海，1993。
+原：日文书籍
+原：小林一美：《义和团战争と明治国家》，东京汲古书院，1986。
+原：《近卫文唐日记》；东京，1968—1969。
+原：铃木良：《帝国主义への道一义和团事变と日本》，每日新闻社，1967。
+原：水沢周：《青木周藏—明治外交の创造》，东京，1989。
+小题：3. 部分论文
+原：西文论文
+原：Barrett, John, ‘America in the Pacific', in The Forum, vol. 30, December 1900, pp. 478—491.
+原：Beach, H. P. , ‘The Anti-Foreign Uprising in China', in Missionary Review of the World , vol. 23, September 1900, pp. 659—668.
+原：Bevan, James A. , From Filipinos to Boxers in 1900', in The Leath-erneck, vol. 18, No. 4, April 1935, pp. 5—7, 65—66.
+原：Brandt, Max von, 'China and the Missionaries', in The Independent, vol. 53, March 14, 1901.
+原：Campiche, P. , 'Notes sur la carrière d' Auguste Chamot', in Revue historique vaudoise , March 1955.
+原：Carroll, H.K., ‘Protection for Missionaries in China', in Gospel in All Lands , July 1900, p. 335.
+原：Chalfant, F. H., 'An Argument for Indemnity’, in Chinese Recorder, vol. 31, November 1900, pp. 540—542.
+原：Ch'en, Jerome, ‘The Nature and Characteristics of the Boxer Move-ment-a Morphological Study', in Bulletin of the School of Oriental and African Studies, vol. 23, no. 2, 1960, pp. 287—308.
+原：Cole, H. M., ‘Origins of the French Protectorate over Catholic Mis-sions in China', in The American Journal of International Law, vol. 34, 1940, pp. 473—491.
+原：Colman, Fl. , ‘Des congolais agrées à la légion chinoise de 1900’, in Les Vetérans coloniaux, March 1949, pp. 3031.
+原：Cornaby, William Authur, 'Forty Facts from China', in Missionary Review of the World, vol. 23, November 1900, pp. 849—852.
+原：Denby, Charles, 'The Future of China and of the Missionaries', in The Forun, vol. 30, October 1900, pp. 161—171.
+原：‘The Missionary Question in China', in Missionary Review of the World, vol. 23, October 1900, pp. 769—774.
+原：The world, ‘Partition of China and Rights of Missionaries', in The In-dependent , vol. 53, January 24, 1901.
+原：Doyle, A.P., ‘The Crisis in China and the Missions', in Catholic World, vol, 71, July.1900, pp, 548-554.
+原：Dubose, Hampden, Are Missionaries in any way Responsible for the Present Disturbances in China ?', in Chinese Recorder, vol. 31, December 1900, pp. 606617.
+原：Duchesne, A., ‘La dissolution de la Légation belge de Chine', in Carnets de la Fourragere, 1950, pp. 193—216, Brussels.
+原：Carnets de, ‘Les aspects diplomatiques du projet d’ expédition belge en Chine en 1900', in Revue Belge de Philologie et d' Histoire, vol, XXXII, n.1, 1954, pp.,77—96.
+原：Grinevich, P. ,‘Bokserkoe Vosstanie', in Problemi Kitaia, vol. 13, 1934,pp.242275.,
+原：Jansen, Marius B., ‘Opportunists in South China during the Boxer Rebellion', in Pacific Historical Quarterly, vol. 20, 1951, pp. 241—250.
+原：Kurgan Van Hentenrijk, G., ‘La mission Fivé 1898—1900', in Mededelingen der Zittingen van de Koninlijke Academie voor Overzeese Weten-schappen,1962,pp. 1001—1036.
+原：Lichtervelde, Baron de, ‘Il y a cinquante ans. . . Comment l' envoi d’un bataillon balge en Chine ne fut qu' une vélléité san suite', in Bulletin de l' Institut Royal Colonial Belge, vol. XXI, 1950, pp. 883—886.
+原：Morrison, G.E., ‘The Siege of the Peking Legations', in The Times(London), October 13 and 15.
+原：Morsey, Rudolf, ‘Die deutschen Katholiken und der Nationalstaat zwischen Kulturkampf und Eastem Weltkrieg', in Historisches Jahrbuch der Görres-Gesellschaft, vol. 90, 1970, pp. 31—64.
+原：Muramatsu, Yuji, The Boxers in 1898—1899, the Origin of the I-Ho-ch' üan Uprising', in Annals of the Hitotsubashi Academy, vol. 3, 1953,pp. 236—261.
+原：Myers, Captain John T., ‘Military Operations and Defenses of the Siege of Peking', in Proceedings of the United States Naval Institute , 1902, pp. 541-551.
+原：Orlov, General N. A., ‘Srashenie pri Onguni', in Istorichskü Vest-nik, vol. LXXXIV, 1901, pp. 137—162.
+原：Popov, A., ‘Dal' nevostochnaia politika tsarizma v 1894 – 1901 gg’, in Istorik Marksist, vol. 3, 1935, pp. 35—37.
+原：Reid, Gilbert, American Opportunities in China', in The Forun, vol. 27, 1899, pp. 237—242.
+原：Reinsch, Paul S., ‘China against the World, The National Uprísing against the Foreigners', in The Forum, vol. 30, 1900, pp. 67—75.
+原：Rockhill, William W., 'The Impending Partition of China', in Col-lier's Weekly, 1900, pp. 3-5.
+原：Sheffield, D. Z., The Siege of Peking', in Chinese Recorder, vol. 31, 1900, pp. 512—515.
+原：Smith, Arthur H., ‘China a Year after the Siege in Peking', in The Outlook, vol. 68, 1901, pp. 969—975.
+原：Eight Months of Parleying in China', in The Outlook, vol. 68, June 1901, pp. 440-444.
+原：Smith, Judson, ‘The Situation in North China', in Missionary Her-ald, vol. 96, May 1900, pp. 188—190.
+原：Van de Elst, ‘Léopold I et la Chine', in Revue générale , vol. CXI, 1924, pp. 410—437 and 590—597.
+原：中文论文
+原：陈贵宗：《义和团是否反封建?》，《史学季刊》，卷2,1983。
+原：程献：《关于义和团源流研究的几点体会》，《义和团研究会会刊》，卷1,1983。
+原：程献：《民间宗教与义和团揭帖》，《历史研究》，卷2,1983。
+原：陈振江、李喜所：《真假义和团辨析》，《南开史学》，卷2,1982。
+原：丁名楠：《义和团运动评价的几个问题》，《文史哲》，卷1，1981。
+原：顾颉刚：《关于义和团的传说故事》，《民间文学》，卷4,1958。
+原：侯斌：《那拉氏、荣禄与义和团运动》，《义和团研究会会刊》，卷2,1983。
+原：李德征：《论袁世凯对待义和团的态度》，《义和团运动研究论丛》，1982。
+原：李德征、丁风林：《论义和团时期的围攻使馆事件》，《文史哲》，卷1,1981。
+原：李宏声：《毓贤与山东义和团运动》，《山东史学月报》，卷5, 1980。李文海：《论义和团的纪律》，《近代史研究》，卷4,1980。
+原：李文海：《义和团“扶清”口号的两重含义》，《人民日报》，1982年2月8日。
+原：廖一中：《义和团运动》，《中国历史学年鉴》，1983。廖一中：《略论天津义和团运动》，《天津史学月报》，卷5,1980。
+原：廖一中：《论载漪》，《天津史学月报》，卷4,1983。
+原：林华国：《关于义和团运动高潮阶段的几个问题》，《近代史研究》，卷1，1981。
+原：路遥：《义和团研究述评》，《近代史研究》，卷2.1982。
+原：戚其章：《义和团评价中的不同见解》，《人民日报》，1980年12月15日。戚其章：《义和团与八卦教》，《齐鲁学刊》，卷5,1981。
+原：戚其章：《赵三多与义和团》，《光明日报》，1983年1月26日。
+原：孙石月、宋守鹏：《毓贤与山西义和团运动》，《山西师院学报》，卷4,1982。
+原：孙孝思：《试论义和团时期的光绪》，《北方论丛》，卷5,1981。
+原：涂鸣皋：《余栋臣起义和〈顺清灭洋》口号》，《社会科学研究》，卷5,1982。
+原：王彬：《谁烧的大栅栏?》，《北京晚报》，1982年10月9日。
+原：王纪河：《义和团运动在直求》，《河北师大学报》，卷4,1982。
+原：王守中：《巨野教案与德占胶澳》，《东岳论丛》，卷5,1983。
+原：王守中：《梨园屯教案浅谈》，《历史教学》，卷11,1983。
+原：王希隆：《董福祥事迹述评》，《甘肃社会科学》，卷3,1982。
+原：王致中：《封建蒙昧主义与义和团运动》，《历史研究》，卷1，1980。
+原：吴金钟：《反洋教运动与余栋臣起义讨论》，《社会科学研究》，卷5,1982。
+原：武育文等：《义和团运动在东北》，《社会科学季刊》，卷4，1980。
+原：徐绪典：《教会、教民和民教冲突——山东义和团运动爆发原因初探》，《文史哲》，卷2,1983。
+原：杨树华、韩居乐：《廊坊地区发现义和团乐曲》，《河北日报》，1983年3月23日。
+原：毓运：《记祖父端郡王载漪庚子被罪后的二十余年》，《文史资料》，卷120,1983。
+原：郑永福：《评聂士成》，《史学月刊》，卷4，1981。
+原：周海青：《大刀会及其反洋教斗争》，《齐鲁学刊》，卷5,1981。
+原：庄建平、朱金甫：《论义和团运动的性质》，《清史研究集》，卷2，1982。
+小题：4. 未刊博士、硕士论文选
+原：Ford, Andrew T., The Diplomacy of the Boxer Uprising with Special Reference to American Foreign Policy, Ph. D. dissertation, University of Wisconsin, 1971.
+原：Ford, Harold, Russian Far Eastern Diplomacy, Count Witte and the Penetration of China , Ph. D. dissertation, University of Chicago, 1950.
+原：Glatfelter, Ralph Edward, Russia in China, the Russian Reaction to the Boxer Rebellion, Ph. D, dissertation, Indiana University, 1975.
+原：Glickert, Robert Winslow, The Role of the United States Marine Corps in the Boxer Rebellion, M. A. thesis, The American University, 1938.
+原：Lindbeck, John M. H. , American Missionaries and the Policies of the United States in China, 1898—1901, Ph.D. dissertation, Yale Universi-ty, 1948.
+原：Rosenbaum, Arthur L., China' s First Railway : The Imperial Rail-ways of North China, 1880-1911, Ph. D. dissertation, Yale University, 1972.
+原：Siegler, Sylvia H., Imperial Servant : The Life and Times of Sir Claude MacDonald , Ph. D. dissertaion, Claremont Graduate School, 1975.
+小题：5. 部分报刊
+原：Anzeiger und Königlich Preussischen Staats-Anzeiger(柏林)
+原：Berliner Tageblatt(柏林)
+原：China Recorder(上海)
+原：The Chinese Repository(上海)
+原：Collier's Weekly(纽约)
+原：Corriere della Sera(米兰)
+原：Deutsche Asiatische Worte(青岛)
+原：L'Echo de Paris(巴黎)
+原：The Economist(伦敦)
+原：L'Etoile belge(布鲁塞尔)
+原：Le Figaro(巴黎)
+原：The Forum(纽约)
+原：Frankfurter Zeitung (法兰克福)
+原：Le Gazette(布鲁塞尔)
+原：The Independent(纽约)
+原：Istorichskii Vestnik(圣彼得堡)
+原：lstorik Marksist(莫斯科)
+原：Kölnische Volkszeitung(科隆)
+原：Kölnische Zeitung(科隆)
+原：The London Gazette(伦敦)
+原：Le Matin(巴黎)
+原：Le Messager de Bruxelles(布鲁塞尔)
+原：Missionary Review of the World
+原：The North China Herald(北华捷报，上海)
+原：The North China Daily News(字林西报,上海)
+原：L'Osservatore Cattolico(梵蒂冈)
+原：The Outlook(纽约)
+原：Peking and Tientsin Times(天津)
+原：La Petite Républic(法国)
+原：Le Peuple(比利时)
+原：Problemi Kitaia(莫斯科)
+原：Proceedings of the United States Naval Institute(安纳波利斯)
+原：Il Secolo(罗马)
+原：申报(上海)
+原：Le Siècle(法)
+原：La Stampa(都灵)
+原：Il Tempo(米兰)
+原：Le Temps(巴黎)
+原：The Times(伦敦)
+原：中外日报(上海)
+小题：（二）中日文书目
+小题：(1) 中文书目(近 100种，略)
+小题：(2) 日文书目(10种，略)
+小题：（三）所引文章
+小题：(1) 西文 80 篇
+小题：(2) 中文近 100 篇
+小题：(四)未刊西文博士、硕士论文(各地收藏),8部
+小题：（五）报刊杂志，中西文字40种

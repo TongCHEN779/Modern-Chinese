@@ -1,0 +1,15 @@
+# 3.6 参考文献
+原：Baron, D., and R. Myerson. 1982. “Regulating a Monopolist with Unknown Cost." Econometrica 50:911—30.
+原：Bulow, J., and P. Klemperer. 1991, “Rational Frenzies and Crashes."Stanford University Graduate School of Business Research Paper # 1150.
+原：Chatterjee, K., and W. Samuelson. 1983. “Bargaining under Incomplete Information." Operations Research 31:835—51.
+原：Deere, D. 1988. “Bilateral Trading as an Efficient Auction over Time."Journal of Political Economy 96: 100—15.
+原：Hall, R., and E. Lazear. 1984. “The Excess Sensitivity of Layoffs and Quits to Demand." Journal of Labor Economics 2:233—57.
+原：Harsanyi, J. 1967. “Games with Incomplete Information Played by Bayesian Players Parts I Ⅱ and Ⅲ" Management Science 14; 159—82,320—34,486—502.
+原：-. 1973. “Games with Randomly Disturbed Payoffs: A New Rationale for Mixed Strategy Equilibrium Points." International Journal of Game Theory2:1-23.
+原：Hart, O.. 1983. “Optimal Labour Contracts under Asymmetric Information." Review of Economic Studies 50:3—35.
+原：McAfee, P. , and McMillan. 1987. “Auctions and Bidding." Journal of Economic Literature 25:699—738.
+原：Myerson, R. 1979. “Incentive Compatibility and the Bargaining Problem." Econometrica . 47:61—73.
+原：1981. “Optimal Auction Design." Mathematics of Operations Research 6:58-73.
+原：—. 1985. "Bayesian Equilibrium and Incentive Compatibility: An Introduction." In Social Goals and Social Organization. L. Hurwicz, D. Schmeidler, and H. Sonnenschein, eds. Cambridge: Cambridge University Press.
+原：Myerson, R., and M. Satterthwaite. 1983. “Efficient Mechanisms for Bilateral Trading." Journal of Economic Theory 28:265-81.
+原：Sappington, D. 1983. “Limited Liability Contracts between Principal and Agent." Journal of Economic Theory 29:1—21.

@@ -1,0 +1,187 @@
+# 人名对照
+诗：A
+原：阿波罗Apollo
+原：阿尔巴Alba
+原：阿尔巴图斯·马格努斯Albertus Magnus
+原：阿伽门农Agamemnon
+原：阿格妮特Agnete
+原：阿克塞尔Axel
+原：阿拉丁Aladdin
+原：阿里斯托芬Aristophanes
+原：阿斯帕齐娅Aspasia
+原：阿特拉斯Atlas
+原：阿特纳奥斯Athenæus
+原：爱德华四世KongEdvard d. 4.
+原：爱尔薇拉Elvire
+原：埃莫Amor
+原：埃塞克斯Essex
+原：艾申迈尔Eschenmayer
+原：安提-克利马库斯Anti – Climacus
+原：奥古斯丁Augustin
+诗：B
+原：巴格森Baggesen
+原：巴库斯Bacchus
+原：拜伦Byron
+原：保罗·缪勒PoulMøller
+原：保罗o马丁o缪勒PoulMartin Møller
+原：贝尔曼Bellmann
+原：贝克曼Beckmann
+原：毕达哥拉斯Pythagoras
+原：彼拉多Pilatus
+原：柏拉图Plato
+原：柏勒罗丰Bellerophon
+原：布鲁图斯Brutus
+原：布农维尔Bournonville
+原：布瓦鲁Boileau
+诗：C
+诗：D
+原：黛安娜Diana
+原：但丁Dante
+原：道布Daub
+原：德尔图良Tertullian
+原：德谟纳克斯Demonax
+原：笛卡儿Cartesius
+原：第欧根尼Diogenes
+原：狄德罗Diderot
+原：多俾亚Tobias
+原：多米提安Domitian
+原：杜夏特勒Duchatelet
+诗：E
+原：俄耳甫斯Orpheus
+原：厄得纳Edna
+原：厄勒梯亚Ilithyia
+原：厄庇墨透斯埃庇米修斯Epimetheus
+诗：F
+原：法朗茨·巴德尔Fr. Baader
+原：法瑞内利Farinelli
+原：菲罗克忒忒斯Philoktet
+原：费希特Fichte
+原：伏尔泰Voltaire
+原：浮士德Faust
+原：弗利提欧福Frithiof
+诗：G
+原：该隐Kain
+原：歌德Goethe
+原：格尔斯Görres
+原：格罗贝克尔Grobecker
+原：葛罗斯特Gloster
+诗：H
+原：哈曼Hamann
+原：海贝尔Heiberg
+原：赫尔巴特Herbart
+原：赫拉克利特Heraklit
+原：荷马Homer
+原：黑格尔Hegel
+原：黑米尼的贵格利Gregor fra Rimini
+原：亨利五世Henrich V
+原：霍尔堡Holberg
+原：霍夫曼Hoffmann
+诗：J
+原：基督Christus
+原：吉勒瓦勒Kildevalle
+原：伽倪墨得斯Ganymed
+诗：K
+原：恺撒Cæsar
+原：坎伯兰Cumberland
+原：康德Kant
+原：康斯坦丁o康斯坦丁努斯Constantin Constantius
+原：考多维克基Chodowiecki
+原：克拉伦斯Clarence
+原：克利斯腾·马岑ChristenMadsen
+原：克伦威尔Cromwell
+原：克吕泰涅斯特拉Klytaimnestra
+原：克律西波斯Chrysipp.
+诗：L
+原：拉班Laban
+原：辣古耳Raguel
+原：拉撒路Lazarus
+原：拉瓦塔Lavater
+原：莱布尼兹/莱布尼茨Leibnitz
+原：莱辛Lessing
+原：理查二世Richard II
+原：理查三世Richard den Tredje/ Richard III
+原：李尔Lear
+原：罗森克朗茨Rosenkranz
+原：鲁滨孙Robinson
+原：卢梭Rousseau
+原：卢西安Lucian
+原：吕格Johan Christian Ryge
+诗：M
+原：马尔巴赫Marbach
+原：马尔海尼克Marheineke
+原：马尔斯Mars
+原：马利亚Maria
+原：麦克白Macbeth
+原：靡菲斯特Mephistopheles
+原：米迦勒Michael
+原：米提亚德Miltiades
+原：明希豪森Münchhausen
+原：缪斯Muse
+原：墨丘利Mercurius
+原：摩西Moses
+诗：N
+原：男人鱼Havmand
+原：尼布甲尼撒Nebucadnezar
+原：努拉丁Noureddin
+诗：P
+原：普洛塞尔皮娜Proserpina
+原：普绪客Psyche
+诗：Q
+原：邱多维基Chodowiecki
+诗：P
+原：普罗米修斯Prometheus
+原：普帖努斯Puteanus
+诗：S
+原：撒拉Sara
+原：撒辣Sara
+原：色诺芬Xenophon
+原：莎士比亚Shakespeare
+原：施莱尔马赫Schleiermacher
+原：斯戴尔·霍尔斯坦Staël - Holstein
+原：所罗门Salomon
+原：苏格拉底Socrates
+诗：T
+原：塔克文o苏佩布TarquiniusSuperbus
+原：塔列朗Talleyrand
+原：唐璜Don Juan
+原：滕纳曼Tennemann
+原：帖木儿Tamerlan
+原：图密善皇帝Keiser Domitian
+诗：W
+原：瓦尔堡Valborg
+原：维吉利乌斯o豪夫尼恩希斯VigiliusHaufniensis
+原：维纳斯Venus
+原：温斯吕夫Winsløv
+原：乌斯特里Leonhard Usteri
+诗：X
+原：希律王Herodes
+原：西蒙o托尔纳森西斯Simon Tornacensis
+原：西塞罗Cicero
+原：夏甲Hagar
+原：夏娃Eva
+原：谢林Schelling
+原：星期五Fredag
+原：雪莱Shelley
+诗：Y
+原：亚伯拉罕Abraham
+原：亚当Adam
+原：亚里士多德Aristoteles
+原：亚历山大的克莱门Clemens Alexandrinus
+原：扬Young
+原：耶弗他Jephtah
+原：伊菲革涅亚Iphigenia
+原：伊丽莎白女王DronningElisabeth
+原：以利以谢Elieser
+原：以撒Isaak
+原：英戈波尔Ingeborg
+原：犹大Judas
+原：尤斯蒂努斯·科尔纳尔Justinus Kerner
+原：约伯Job
+原：约翰·巴普提斯塔·撒库姆Joh. Bapt. Saccum
+原：约翰纳斯o德o希伦提欧（沉默之约翰纳斯）Johannes de silentio
+原：约翰那斯o冯o缪勒Johannes von Müller
+原：约拿Jonas
+诗：Z
+原：粘西比Xantippe
+原：宙斯Zeus
+原：朱庇特Jupiter

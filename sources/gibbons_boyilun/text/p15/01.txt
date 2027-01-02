@@ -1,0 +1,35 @@
+# 2.7 参考文献
+原：Abreu, D. 1986. “Extremal Equilibria of Oligopolistic Superganes."”Journal of Economic Theory 39:191—225.
+原：1988. “On the Theory of Infinitely Repeated Games with Discounting."Econometrica 56:38396.
+原：Abreu, D. , D. Pearce, and E. Stacchetti. 1986. “Optimal Cartel Equi libria with Imperfect Monitoring." Journal of Economic Theory 39: 251—69.
+原：Admati, A., and M. Perry. 1991. “Joint Projects without Commitment." Review of Economic Studies 58:259—76.
+原：Akerlof, G., and J. Yellen, eds. 1986. Efficiency Wage Models of the Labor Market . Cambridge, England: Cambrige University Press. Ball, L. 1990. “Time-Consistent Policy and Persistent Changes in Inflation." National Bureau of Economic Research Working Paper # 3529 (December).
+原：Barro, R., and D. Gordon. 1983 “Rules, Discretion, and Reputation in a Model of Monetary Policy." Journal of Monetary Economics 12: 101—21. Becker, G. 1974. “A Theory of Social Interactions." Journal of Political Economy82:1063-93.
+原：Benoit, J-P., and V. Krishna. 1985. “Finitely Repeated Games."Econometrica 53:905—22.
+原：——. 1989. "Renegotiation in Finitely Repeated Games." Harvard Business School Working Paper # 89-004.
+原：Buchanan, J. 1975. “The Samaritan's Dilemma." In Altruism, Morality, and Economic Theory, E. Phelps, ed. New York: Russell Sage Foundation.
+原：Bulow, J., and K. Rogoff. 1989. “Sovereign Debt: Is to Forgive to Foget?" American Economic Review 79:43—50.
+原：Diamond, D., and P. Dybvig. 1983. “Bank Runs, Deposit Insurance, and Liquidity." Journal of Political Economy 91:401—19.
+原：Espinosa, M. , and C. Rhee. 1989. “Efficient Wage Bargaining as a Repeated Games." Quarterly Journal of Economics 104:565—88.
+原：Farrell, J. , and E. Maskin. 1989. “Renegotiation in Repeated Games."Games and Economic Behavior 1:327—60.
+原：Fernandez, R., and J. Glazer. 1991. “Striking for a Bargain Between Two Completely Informed Agents." American Economic Review 81: 240—52.
+原：Friedman, J. 1971. “A Non-cooperative Equilibrium for Supergames.”Review of Economic Studies 38:1—12.
+原：Fudenberg, D., and E. Maskin. 1986. “The Folk Theorem in Repeated Games with Discounting and Incomplete Information." Econometrica 54:53354.
+原：Green, E., and R. Porter. 1984. “Noncooperative Collusion Under Imperfect Price Information." Econometrica 52:87—100.
+原：Huizinga, H. 1989. “Union Wage Bargaining and Industry Structure."Stanford University, Mimeo.
+原：Jacklin, C., and S. Bhattacharya. 1988. “Distinguishing Panics and Information – based Bank Runs: Welfare and Policy Implications." Journal of Political Economy96:568—92.
+原：Kreps, D. 1990. A Course in Microeconomic Theory. Princeton, NJ:Princeton University Press.
+原：Kreps, D., and R. Wilson. 1982 “Sequential Equilibrium." Econometrica 50:863—94.
+原：Lazear, E. 1989. “Pay Equality and Industrial Politics. " Journal of Political Economy 97:561—80.
+原：Lazear, E., and S. Rosen. 1981. “Rank-Order Tournaments as Optimum Labor Contracts." Journal of Political Economy 89:841—64. Leontief, W. 1946. “The Pure Theory of the Guaranteed Annual Wage Contract." Journal of Political Economy 54:76—79.
+原：McMillan, J. 1986. Game Theory in International Economics . Chur, Switzerland: Harwood Academic Publishers.
+原：Osborne, M., and A. Rubinstein. 1990. Bargaining and Markets. San Diego: Academic Press.
+原：Prendergast, C. 1992. “The Role of Promotion in Inducing Specific Human Capital Acquisition." Forthcoming in Quarterly Journal of Economics. Rosen, S. 1986. “Prizes and Incentives in Elimination Tournaments.”American Economic Review 76:701—15.
+原：Rotemberg, J., and G. Saloner. 1986. “A Supergame-Theoretic Model of Business Cycles and Price Wars during Booms." American Economic Review76:390407.
+原：Rubinstein, A. 1982. “Perfect Equilibrium in a Bargaining Model."Econometrica 50:97—109.
+原：Selten, R. 1965. “Spieltheoretische Behandlung eines Oligopolmodells mit Nachfragetragheit." Zeitschrift fur Gesamte Staatswissenschaft 121:301-24.
+原：Shaked, A., and J. Sutton. 1984. “Involuntary Unemployment as a Perfect Equilibrium in a Bargaining Model." Econometrica 52:1351—64. Shapiro, C., and J. Stiglitz. 1984. “Equilibrium Unemployment as a Discipline Device." American Economic Review 74:433—44.
+原：Sobel, J., and I. Takahashi. 1983. “A Multistage Model of Bargaining." Review of Economic Studies 50:411—26.
+原：Stackelberg, H. von 1934. Marktform und Gleichgewicht. Vienna:Julius Springer.
+原：Staiger, D. 1991. “Why Do Union Contracts Exclude Employment?"Stanford University, Mimeo.
+原：Tirole, J. 1988. The Theory of Industrail Organization . Cambridge:MIT Press.
